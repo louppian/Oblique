@@ -6,11 +6,10 @@ if hasattr(sys.stderr,"reconfigure"):sys.stderr.reconfigure(encoding="utf-8")
 from dataclasses import replace
 import numpy as np
 ROOT=next(p for p in Path(__file__).resolve().parents if (p/'code').is_dir() and (p/'third_party').is_dir())
-sys.path.insert(0,str(ROOT/'code'/'old'/'utils'))
 sys.path.insert(0,str(ROOT/'code'/'utils'))
 from build_embedding_cache import load_cache
 from output import workspace
-an=importlib.import_module('1_analysis')
+import fixed_encoder_analysis as an
 from coordinate_geometry import CoordinateAxes, geometry_stats
 an.Axes=CoordinateAxes
 an.geometry_stats=geometry_stats
@@ -18,6 +17,15 @@ weights=sorted((ROOT/'ckpt').glob('**/open_clip_model.safetensors'))
 CONFIG=replace(an.CONFIG,clip_model='ViT-B-32-quickgelu',clip_pretrained=str(weights[0] if weights else ROOT/'ckpt/ViT-B-32.pt'))
 
 class Context(an.Context):
+    def encoder(self,name):
+        from models.encoders import ClipEncoder,CarzeroEncoder
+        if name not in self._encoders:self._encoders[name]={'clip':ClipEncoder,'carzero':CarzeroEncoder}[name](self.cfg)
+        return self._encoders[name]
+
+    def reference_noise(self,enc,seed):
+        family='uniform_gray' if an.DOMAIN[enc]=='nih' else 'uniform'
+        return self.image_noise(enc,family,family,float(1/np.sqrt(12)),seed)
+
     def images(self,enc,dataset):
         key=(enc,dataset)
         if key in self._images:return self._images[key]

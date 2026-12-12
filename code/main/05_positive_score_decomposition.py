@@ -1,4 +1,4 @@
-"""Positive-score analysis using alpha*rhat + beta*bhat + e + delta."""
+"""Positive-score analysis using alpha*rhat + beta*bhat + v."""
 from pathlib import Path
 import sys
 ROOT=Path(__file__).resolve().parents[2]

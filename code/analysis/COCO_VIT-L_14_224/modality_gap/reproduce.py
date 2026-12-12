@@ -10,6 +10,12 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[4]
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from data.embedding_cache import collect,batches,get_arrays
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from models.clip import load as load_clip
 sys.path.insert(0,str(ROOT/'code/utils'))
 from modality_gap_reproduction import gap_direction
 
@@ -27,21 +33,17 @@ def main(siglip=False):
     annotation=json.loads((ROOT/'data/coco/annotations/captions_val2017.json').read_text())
     ids=sorted(r['id'] for r in annotation['images']); lookup={v:k for k,v in enumerate(ids)}
     captions=sorted(annotation['annotations'],key=lambda r:r['id'])
-    if not (cache/'embeddings.npz').exists():
-        if siglip:
-            from open_clip.tokenizer import HFTokenizer
-            model,_,transform=open_clip.create_model_and_transforms('ViT-B-16-SigLIP',pretrained=str(ROOT/'ckpt/ViT-B-16-SigLIP/open_clip_pytorch_model.bin'),device='cuda',image_mean=(.5,.5,.5),image_std=(.5,.5,.5),image_resize_mode='squash')
-            tokenizer=HFTokenizer(str(ROOT/'ckpt/ViT-B-16-SigLIP'),context_length=64,clean='canonicalize')
-        else:
-            model,_,transform=open_clip.create_model_and_transforms('ViT-L-14',pretrained=str(ROOT/'ckpt/ViT-L-14.pt'),device='cuda',force_quick_gelu=True,load_weights_only=False)
-            tokenizer=open_clip.get_tokenizer('ViT-L-14')
+    def build_embeddings():
+        model,transform,tokenizer=load_clip('ViT-B-16-SigLIP' if siglip else 'ViT-L-14',**(dict(image_mean=(.5,.5,.5),image_std=(.5,.5,.5),image_resize_mode='squash') if siglip else {}))
         model.eval(); x=[];t=[]
         with torch.inference_mode(),torch.autocast('cuda'):
-            for batch in DataLoader(Images(ids,transform),batch_size=64,num_workers=4,pin_memory=True):x.append(model.encode_image(batch.cuda(non_blocking=True),normalize=True).float().cpu().numpy())
-            for start in range(0,len(captions),256):t.append(model.encode_text(tokenizer([r['caption'] for r in captions[start:start+256]]).cuda(),normalize=True).float().cpu().numpy())
-        np.savez(cache/'embeddings.npz',images=np.concatenate(x),texts=np.concatenate(t),image_ids=ids,caption_ids=[r['id'] for r in captions],caption_image=[lookup[r['image_id']] for r in captions])
+            x=collect(DataLoader(Images(ids,transform),batch_size=64,num_workers=4,pin_memory=True),lambda batch:model.encode_image(batch.cuda(non_blocking=True),normalize=True))
+            t=collect(batches(captions,256),lambda rows:model.encode_text(tokenizer([r['caption'] for r in rows]).cuda(),normalize=True))
+        arrays=dict(images=x, texts=t, image_ids=ids, caption_ids=[r['id'] for r in captions], caption_image=[lookup[r['image_id']] for r in captions])
         del model;torch.cuda.empty_cache();print('COCO embeddings ready',name,flush=True)
-    a=np.load(cache/'embeddings.npz');x=torch.tensor(a['images'],device='cuda');t=torch.tensor(a['texts'],device='cuda');owner=torch.tensor(a['caption_image'],device='cuda');y=torch.arange(len(x),device='cuda')
+        return arrays
+    a=get_arrays(cache / 'embeddings.npz',build_embeddings)
+    x=torch.tensor(a['images'],device='cuda');t=torch.tensor(a['texts'],device='cuda');owner=torch.tensor(a['caption_image'],device='cuda');y=torch.arange(len(x),device='cuda')
     thresholds=(0.,1.,2.,5.,10.,15.,20.)
     directions=[gap_direction(x,t,e,singular_threshold=True)[0] for e in thresholds]
     configs=[(e,step,d) for e,d in zip(thresholds,directions) for step in (0.,1.)]

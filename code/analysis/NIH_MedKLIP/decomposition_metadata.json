@@ -1,0 +1,77 @@
+{
+  "images": 112120,
+  "image_label_entries": 141537,
+  "pairs": 283074,
+  "directions": [
+    "T2I"
+  ],
+  "dimension": 256,
+  "checkpoint": "ckpt/MedKLIP/checkpoint_final.pth",
+  "extraction": "last multihead_attn output before query addition, FFN, final normalization and classifier",
+  "normalization": "unit L2 per output",
+  "pairs_sha256": "6daa323819de02985a108ce00fc865658a80314ec3e26a24b66e844cce341469",
+  "source_pairs_sha256": "6daa323819de02985a108ce00fc865658a80314ec3e26a24b66e844cce341469",
+  "noise_family": "uniform_gray",
+  "noise_seed": 0,
+  "noise_images": 1000,
+  "noise_pairs": 2000,
+  "noise_text": "same CARZero source sentence choices; MedKLIP token-length-preserving random vocabulary tokens; seed 0",
+  "paired_single_max_error": 1.4901161193847656e-08,
+  "reverse_direction": "deferred by user",
+  "classifier_used": false,
+  "unit_norm_max_error": 1.7881393432617188e-07,
+  "statistics": {
+    "N": 283074,
+    "R": 0.8254346662697019,
+    "noise_R": 0.9999261294529852,
+    "gamma": 0.9023075365602476,
+    "theta": 25.536939882291595,
+    "arc": 0.4457036818298415,
+    "phi": 77.2315300588542,
+    "mean_residual": 5.7393215991417375e-15,
+    "kappa": 1.4804028461467257e-14,
+    "V": 1.0,
+    "variance": 0.16788594413624522,
+    "correlation": 0.4628815403540797,
+    "alpha": [
+      0.8254346662697025,
+      0.6039250361970593
+    ],
+    "beta": [
+      -3.900286584191675e-15,
+      0.7931953744553503
+    ],
+    "c": [
+      0.8254346662696991,
+      0.1839784748139612
+    ],
+    "noise_cos": [
+      0.7447959203132417,
+      0.28808103968657783
+    ],
+    "C": [
+      0.6813423882797718,
+      0.15186221095887084
+    ],
+    "h": [
+      0.912717333134853,
+      0.6943126990883393
+    ],
+    "residual": [
+      0.3876864742647828,
+      0.1326089808737971
+    ],
+    "angle": [
+      27.62406188633755,
+      26.261354043005745
+    ]
+  },
+  "residual_pc1_fraction": 0.21338981103247232,
+  "orthogonality_max_error": 1.2988742026376343e-15,
+  "outputs": [
+    "decompostion.md",
+    "figure1.png",
+    "figure2.png",
+    "figure3.png"
+  ]
+}

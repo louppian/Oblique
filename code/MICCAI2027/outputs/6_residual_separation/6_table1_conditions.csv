@@ -1,0 +1,4 @@
+comparison,condition,angle,change
+original,원본 이미지–원본 텍스트 차벡터,"theta(u_I,w_d)",원본 기준
+image_residual,이미지 잔차–원본 텍스트 차벡터,"theta(v_I,w_d)",텍스트 기준을 유지하고 이미지 평면 성분 제거 후 단위화
+both_residual,이미지 잔차–텍스트 잔차 차벡터,"theta(v_I,Delta_v_T_d)",같은 이미지 잔차에서 텍스트 평면 성분도 제거 후 단위화

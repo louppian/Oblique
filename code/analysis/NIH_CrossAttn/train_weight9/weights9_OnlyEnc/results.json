@@ -1,0 +1,659 @@
+{
+  "protocol": {
+    "model": "CARZero_best_model.ckpt; frozen image/text encoder global outputs before attention",
+    "parameters": "nine global weights initialized to 1, no bias",
+    "data": "112120 images x 15 findings x positive/negative text; includes No Finding",
+    "split": "existing patient-disjoint alignment split; official test",
+    "reference": "train image mean; fixed 300-prompt text bank mean; original checkpoint synthetic noise",
+    "loss": "softplus(-label*(positive-negative)); each disease and present/absent side equally weighted; tau=1",
+    "selection": "minimum validation loss including initial weights",
+    "optimizer": "L-BFGS-B maxiter=200",
+    "selected_iteration": 31,
+    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "reconstruction_error": 4.163336342344337e-16
+  },
+  "comparison": [
+    {
+      "split": "train",
+      "condition": "original",
+      "images": 73510,
+      "pairs": 1102650,
+      "present_accuracy": 0.4676240385047906,
+      "absent_accuracy": 0.6877173910899,
+      "accuracy": 0.6699678048338095,
+      "macro_balanced_accuracy": 0.5143213107593588,
+      "true_minus_false_mean": 0.0138511941571205
+    },
+    {
+      "split": "train",
+      "condition": "learned",
+      "images": 73510,
+      "pairs": 1102650,
+      "present_accuracy": 0.5794723584184247,
+      "absent_accuracy": 0.6539972339665748,
+      "accuracy": 0.6479871219335238,
+      "macro_balanced_accuracy": 0.5541208918372832,
+      "true_minus_false_mean": 0.0855326513003894
+    },
+    {
+      "split": "validation",
+      "condition": "original",
+      "images": 13014,
+      "pairs": 195210,
+      "present_accuracy": 0.4752991123118487,
+      "absent_accuracy": 0.6910510731142577,
+      "accuracy": 0.6738691665385994,
+      "macro_balanced_accuracy": 0.5158415509177195,
+      "true_minus_false_mean": 0.0139639684128811
+    },
+    {
+      "split": "validation",
+      "condition": "learned",
+      "images": 13014,
+      "pairs": 195210,
+      "present_accuracy": 0.5733950855525537,
+      "absent_accuracy": 0.6543770593997684,
+      "accuracy": 0.6479278725475129,
+      "macro_balanced_accuracy": 0.5432621527724878,
+      "true_minus_false_mean": 0.0854976183318855
+    },
+    {
+      "split": "test",
+      "condition": "original",
+      "images": 25596,
+      "pairs": 383940,
+      "present_accuracy": 0.4330536595893922,
+      "absent_accuracy": 0.6639490533999476,
+      "accuracy": 0.6416575506589571,
+      "macro_balanced_accuracy": 0.5148484995437886,
+      "true_minus_false_mean": 0.0120261439971259
+    },
+    {
+      "split": "test",
+      "condition": "learned",
+      "images": 25596,
+      "pairs": 383940,
+      "present_accuracy": 0.5657053443763995,
+      "absent_accuracy": 0.5290207078671445,
+      "accuracy": 0.5325623795384695,
+      "macro_balanced_accuracy": 0.5294646326742004,
+      "true_minus_false_mean": 0.0023275615573992
+    }
+  ],
+  "disease": [
+    {
+      "condition": "original",
+      "disease": "Atelectasis",
+      "n_present": 3279,
+      "present_accuracy": 0.4879536444037816,
+      "absent_accuracy": 0.5804543621454497,
+      "balanced_accuracy": 0.5342040032746156
+    },
+    {
+      "condition": "original",
+      "disease": "Cardiomegaly",
+      "n_present": 1069,
+      "present_accuracy": 0.4583723105706268,
+      "absent_accuracy": 0.5700656419456109,
+      "balanced_accuracy": 0.5142189762581189
+    },
+    {
+      "condition": "original",
+      "disease": "Effusion",
+      "n_present": 4658,
+      "present_accuracy": 0.3857878917990553,
+      "absent_accuracy": 0.5993409112618207,
+      "balanced_accuracy": 0.492564401530438
+    },
+    {
+      "condition": "original",
+      "disease": "Infiltration",
+      "n_present": 6112,
+      "present_accuracy": 0.2529450261780104,
+      "absent_accuracy": 0.712328064052556,
+      "balanced_accuracy": 0.4826365451152832
+    },
+    {
+      "condition": "original",
+      "disease": "Mass",
+      "n_present": 1748,
+      "present_accuracy": 0.3541189931350114,
+      "absent_accuracy": 0.7054260315330426,
+      "balanced_accuracy": 0.529772512334027
+    },
+    {
+      "condition": "original",
+      "disease": "Nodule",
+      "n_present": 1623,
+      "present_accuracy": 0.436845348120764,
+      "absent_accuracy": 0.6398865390230676,
+      "balanced_accuracy": 0.5383659435719158
+    },
+    {
+      "condition": "original",
+      "disease": "Pneumonia",
+      "n_present": 555,
+      "present_accuracy": 0.4,
+      "absent_accuracy": 0.6385927079589473,
+      "balanced_accuracy": 0.5192963539794737
+    },
+    {
+      "condition": "original",
+      "disease": "Pneumothorax",
+      "n_present": 2665,
+      "present_accuracy": 0.4769230769230769,
+      "absent_accuracy": 0.6144956608957307,
+      "balanced_accuracy": 0.5457093689094038
+    },
+    {
+      "condition": "original",
+      "disease": "Consolidation",
+      "n_present": 1815,
+      "present_accuracy": 0.3520661157024793,
+      "absent_accuracy": 0.6265085572515874,
+      "balanced_accuracy": 0.4892873364770334
+    },
+    {
+      "condition": "original",
+      "disease": "Edema",
+      "n_present": 925,
+      "present_accuracy": 0.3027027027027027,
+      "absent_accuracy": 0.6291192087876454,
+      "balanced_accuracy": 0.465910955745174
+    },
+    {
+      "condition": "original",
+      "disease": "Emphysema",
+      "n_present": 1093,
+      "present_accuracy": 0.1738334858188472,
+      "absent_accuracy": 0.9001346773864425,
+      "balanced_accuracy": 0.5369840816026449
+    },
+    {
+      "condition": "original",
+      "disease": "Fibrosis",
+      "n_present": 435,
+      "present_accuracy": 0.2551724137931034,
+      "absent_accuracy": 0.7777512817455586,
+      "balanced_accuracy": 0.516461847769331
+    },
+    {
+      "condition": "original",
+      "disease": "Pleural Thickening",
+      "n_present": 1143,
+      "present_accuracy": 0.2957130358705161,
+      "absent_accuracy": 0.7759784075573549,
+      "balanced_accuracy": 0.5358457217139355
+    },
+    {
+      "condition": "original",
+      "disease": "Hernia",
+      "n_present": 86,
+      "present_accuracy": 0.3488372093023256,
+      "absent_accuracy": 0.7088984711877695,
+      "balanced_accuracy": 0.5288678402450475
+    },
+    {
+      "condition": "original",
+      "disease": "No Finding",
+      "n_present": 9861,
+      "present_accuracy": 0.6297535746881655,
+      "absent_accuracy": 0.3554496345726088,
+      "balanced_accuracy": 0.4926016046303871
+    },
+    {
+      "condition": "learned",
+      "disease": "Atelectasis",
+      "n_present": 3279,
+      "present_accuracy": 0.5315645013723697,
+      "absent_accuracy": 0.4804857283685083,
+      "balanced_accuracy": 0.506025114870439
+    },
+    {
+      "condition": "learned",
+      "disease": "Cardiomegaly",
+      "n_present": 1069,
+      "present_accuracy": 0.4770813844714686,
+      "absent_accuracy": 0.5097239776572756,
+      "balanced_accuracy": 0.4934026810643721
+    },
+    {
+      "condition": "learned",
+      "disease": "Effusion",
+      "n_present": 4658,
+      "present_accuracy": 0.4113353370545298,
+      "absent_accuracy": 0.5898366606170599,
+      "balanced_accuracy": 0.5005859988357948
+    },
+    {
+      "condition": "learned",
+      "disease": "Infiltration",
+      "n_present": 6112,
+      "present_accuracy": 0.6757198952879581,
+      "absent_accuracy": 0.4767501539724902,
+      "balanced_accuracy": 0.5762350246302241
+    },
+    {
+      "condition": "learned",
+      "disease": "Mass",
+      "n_present": 1748,
+      "present_accuracy": 0.7219679633867276,
+      "absent_accuracy": 0.4361791345186179,
+      "balanced_accuracy": 0.5790735489526728
+    },
+    {
+      "condition": "learned",
+      "disease": "Nodule",
+      "n_present": 1623,
+      "present_accuracy": 0.6001232285890327,
+      "absent_accuracy": 0.4619780586493138,
+      "balanced_accuracy": 0.5310506436191732
+    },
+    {
+      "condition": "learned",
+      "disease": "Pneumonia",
+      "n_present": 555,
+      "present_accuracy": 0.6216216216216216,
+      "absent_accuracy": 0.4809712072201589,
+      "balanced_accuracy": 0.5512964144208903
+    },
+    {
+      "condition": "learned",
+      "disease": "Pneumothorax",
+      "n_present": 2665,
+      "present_accuracy": 0.4168855534709193,
+      "absent_accuracy": 0.6314595961798439,
+      "balanced_accuracy": 0.5241725748253816
+    },
+    {
+      "condition": "learned",
+      "disease": "Consolidation",
+      "n_present": 1815,
+      "present_accuracy": 0.7520661157024794,
+      "absent_accuracy": 0.4067953408183003,
+      "balanced_accuracy": 0.5794307282603899
+    },
+    {
+      "condition": "learned",
+      "disease": "Edema",
+      "n_present": 925,
+      "present_accuracy": 0.7113513513513513,
+      "absent_accuracy": 0.4602164484617567,
+      "balanced_accuracy": 0.585783899906554
+    },
+    {
+      "condition": "learned",
+      "disease": "Emphysema",
+      "n_present": 1093,
+      "present_accuracy": 0.3119853613906679,
+      "absent_accuracy": 0.7068930335061013,
+      "balanced_accuracy": 0.5094391974483846
+    },
+    {
+      "condition": "learned",
+      "disease": "Fibrosis",
+      "n_present": 435,
+      "present_accuracy": 0.3931034482758621,
+      "absent_accuracy": 0.5934978736934144,
+      "balanced_accuracy": 0.4933006609846382
+    },
+    {
+      "condition": "learned",
+      "disease": "Pleural Thickening",
+      "n_present": 1143,
+      "present_accuracy": 0.4278215223097112,
+      "absent_accuracy": 0.5912566965198545,
+      "balanced_accuracy": 0.5095391094147829
+    },
+    {
+      "condition": "learned",
+      "disease": "Hernia",
+      "n_present": 86,
+      "present_accuracy": 0.313953488372093,
+      "absent_accuracy": 0.5874950999607997,
+      "balanced_accuracy": 0.4507242941664464
+    },
+    {
+      "condition": "learned",
+      "disease": "No Finding",
+      "n_present": 9861,
+      "present_accuracy": 0.6010546597708143,
+      "absent_accuracy": 0.5027645376549095,
+      "balanced_accuracy": 0.5519095987128619
+    }
+  ],
+  "history": [
+    {
+      "iteration": 0,
+      "train_loss": 0.6926465600781299,
+      "validation_loss": 0.6927250805168372
+    },
+    {
+      "iteration": 1,
+      "train_loss": 0.6921110977194024,
+      "validation_loss": 0.6923811019513645
+    },
+    {
+      "iteration": 2,
+      "train_loss": 0.6910084381568525,
+      "validation_loss": 0.6920829269819386
+    },
+    {
+      "iteration": 3,
+      "train_loss": 0.6907561119545628,
+      "validation_loss": 0.6919948744179504
+    },
+    {
+      "iteration": 4,
+      "train_loss": 0.6885027060822129,
+      "validation_loss": 0.6911383558465878
+    },
+    {
+      "iteration": 5,
+      "train_loss": 0.6865807255667201,
+      "validation_loss": 0.6902667813290401
+    },
+    {
+      "iteration": 6,
+      "train_loss": 0.6846569718142956,
+      "validation_loss": 0.6894558864714102
+    },
+    {
+      "iteration": 7,
+      "train_loss": 0.6844210407463787,
+      "validation_loss": 0.6891050358484747
+    },
+    {
+      "iteration": 8,
+      "train_loss": 0.684233004980171,
+      "validation_loss": 0.6886334521524216
+    },
+    {
+      "iteration": 9,
+      "train_loss": 0.6840777549747684,
+      "validation_loss": 0.6881172057687698
+    },
+    {
+      "iteration": 10,
+      "train_loss": 0.6840190692840042,
+      "validation_loss": 0.6879718471688905
+    },
+    {
+      "iteration": 11,
+      "train_loss": 0.6837789373049445,
+      "validation_loss": 0.6874422880666183
+    },
+    {
+      "iteration": 12,
+      "train_loss": 0.6835709623127662,
+      "validation_loss": 0.6870444903671087
+    },
+    {
+      "iteration": 13,
+      "train_loss": 0.6834927579615377,
+      "validation_loss": 0.6868282470698044
+    },
+    {
+      "iteration": 14,
+      "train_loss": 0.6834078466254033,
+      "validation_loss": 0.6867331793831508
+    },
+    {
+      "iteration": 15,
+      "train_loss": 0.6833828328278134,
+      "validation_loss": 0.6867302609836072
+    },
+    {
+      "iteration": 16,
+      "train_loss": 0.6833377445060694,
+      "validation_loss": 0.6866855745389457
+    },
+    {
+      "iteration": 17,
+      "train_loss": 0.6832300715378838,
+      "validation_loss": 0.6865562306516682
+    },
+    {
+      "iteration": 18,
+      "train_loss": 0.6830363686026297,
+      "validation_loss": 0.6865283878022524
+    },
+    {
+      "iteration": 19,
+      "train_loss": 0.682829932223515,
+      "validation_loss": 0.6862079734657259
+    },
+    {
+      "iteration": 20,
+      "train_loss": 0.6827000888591196,
+      "validation_loss": 0.6862160900536646
+    },
+    {
+      "iteration": 21,
+      "train_loss": 0.6826400634620206,
+      "validation_loss": 0.6862169518367999
+    },
+    {
+      "iteration": 22,
+      "train_loss": 0.6826327278248269,
+      "validation_loss": 0.6863191722450371
+    },
+    {
+      "iteration": 23,
+      "train_loss": 0.6825963449888581,
+      "validation_loss": 0.6862887412931652
+    },
+    {
+      "iteration": 24,
+      "train_loss": 0.682431188893512,
+      "validation_loss": 0.6861876991144255
+    },
+    {
+      "iteration": 25,
+      "train_loss": 0.6823831359382273,
+      "validation_loss": 0.6860750870493287
+    },
+    {
+      "iteration": 26,
+      "train_loss": 0.6822834991922356,
+      "validation_loss": 0.6859032996676773
+    },
+    {
+      "iteration": 27,
+      "train_loss": 0.6821868258790512,
+      "validation_loss": 0.6855751689605099
+    },
+    {
+      "iteration": 28,
+      "train_loss": 0.6821325162251545,
+      "validation_loss": 0.6853651832623423
+    },
+    {
+      "iteration": 29,
+      "train_loss": 0.682086488885576,
+      "validation_loss": 0.6852561031283071
+    },
+    {
+      "iteration": 30,
+      "train_loss": 0.6820381879474142,
+      "validation_loss": 0.6853006903369432
+    },
+    {
+      "iteration": 31,
+      "train_loss": 0.6819779566269615,
+      "validation_loss": 0.6852418928349653
+    },
+    {
+      "iteration": 32,
+      "train_loss": 0.6819244796837551,
+      "validation_loss": 0.6852802418346933
+    },
+    {
+      "iteration": 33,
+      "train_loss": 0.681876251838229,
+      "validation_loss": 0.6853858431769635
+    },
+    {
+      "iteration": 34,
+      "train_loss": 0.6818725219979563,
+      "validation_loss": 0.6853171358670925
+    },
+    {
+      "iteration": 35,
+      "train_loss": 0.6818595333321517,
+      "validation_loss": 0.6853620578537498
+    },
+    {
+      "iteration": 36,
+      "train_loss": 0.6818546099553141,
+      "validation_loss": 0.6853711331231728
+    },
+    {
+      "iteration": 37,
+      "train_loss": 0.6818526280038852,
+      "validation_loss": 0.6853280751498846
+    },
+    {
+      "iteration": 38,
+      "train_loss": 0.6818506548705517,
+      "validation_loss": 0.6853293029838171
+    },
+    {
+      "iteration": 39,
+      "train_loss": 0.681850437865022,
+      "validation_loss": 0.6853251740971444
+    },
+    {
+      "iteration": 40,
+      "train_loss": 0.6818501814705397,
+      "validation_loss": 0.6853177599561269
+    },
+    {
+      "iteration": 41,
+      "train_loss": 0.6818501645919144,
+      "validation_loss": 0.6853170756201851
+    },
+    {
+      "iteration": 42,
+      "train_loss": 0.6818501549160184,
+      "validation_loss": 0.6853181609537895
+    },
+    {
+      "iteration": 43,
+      "train_loss": 0.681850150069394,
+      "validation_loss": 0.6853184526069594
+    },
+    {
+      "iteration": 44,
+      "train_loss": 0.6818501488201635,
+      "validation_loss": 0.6853189952016125
+    },
+    {
+      "iteration": 45,
+      "train_loss": 0.6818501477190549,
+      "validation_loss": 0.6853184377142771
+    },
+    {
+      "iteration": 46,
+      "train_loss": 0.6818501466151458,
+      "validation_loss": 0.6853175241380359
+    },
+    {
+      "iteration": 47,
+      "train_loss": 0.681850146049942,
+      "validation_loss": 0.6853170790271688
+    },
+    {
+      "iteration": 48,
+      "train_loss": 0.6818501456260074,
+      "validation_loss": 0.6853169341652767
+    },
+    {
+      "iteration": 49,
+      "train_loss": 0.681850145270982,
+      "validation_loss": 0.6853172773276315
+    },
+    {
+      "iteration": 50,
+      "train_loss": 0.6818501450791231,
+      "validation_loss": 0.6853172616239009
+    },
+    {
+      "iteration": 51,
+      "train_loss": 0.6818501446384708,
+      "validation_loss": 0.6853174532613311
+    },
+    {
+      "iteration": 52,
+      "train_loss": 0.6818501442928956,
+      "validation_loss": 0.685317699122102
+    },
+    {
+      "iteration": 53,
+      "train_loss": 0.6818501440707657,
+      "validation_loss": 0.6853180769531635
+    },
+    {
+      "iteration": 54,
+      "train_loss": 0.681850144033588,
+      "validation_loss": 0.6853180465204384
+    },
+    {
+      "iteration": 55,
+      "train_loss": 0.6818501440156166,
+      "validation_loss": 0.6853180562297796
+    }
+  ],
+  "same_actual_label_pairs": [
+    {
+      "condition": "original",
+      "n": 37067,
+      "accuracy": 0.4388269889659266,
+      "margin_mean": -0.0049135054026267
+    },
+    {
+      "condition": "learned",
+      "n": 37067,
+      "accuracy": 0.5708851539104864,
+      "margin_mean": 0.0744970484339469
+    }
+  ],
+  "weights": [
+    {
+      "term": "mean_mean",
+      "weight": 1.130467239599097
+    },
+    {
+      "term": "mean_noise",
+      "weight": -5.185928645490323
+    },
+    {
+      "term": "mean_residual",
+      "weight": 4.043394485597107
+    },
+    {
+      "term": "noise_mean",
+      "weight": -32.16156722846633
+    },
+    {
+      "term": "noise_noise",
+      "weight": 174.44024915275165
+    },
+    {
+      "term": "noise_residual",
+      "weight": 30.71012405946932
+    },
+    {
+      "term": "residual_mean",
+      "weight": -9.323316839580372
+    },
+    {
+      "term": "residual_noise",
+      "weight": 83.47683037176833
+    },
+    {
+      "term": "residual_residual",
+      "weight": 0.8956259470070669
+    }
+  ]
+}

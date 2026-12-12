@@ -1,0 +1,4 @@
+dataset,N,mean_concentration,noise_concentration,mean_noise_angle,mean_noise_cos,alpha_std,beta_std,residual_mean,residual_std,residual_variance,own_angle_std,coco_plane_angle_mean,coco_plane_residual_mean
+CIFAR-10,10000,0.8712,0.9948,49.1829,0.5694,0.0551,0.0452,0.4823,0.0732,0.2379,2.3130,41.1326,0.6516
+COCO,5000,0.7035,0.9948,54.4152,0.4093,0.0645,0.0538,0.7033,0.0632,0.4986,3.6892,54.5468,0.7033
+NIH,25596,0.9576,0.9948,61.5350,0.4564,0.0240,0.0418,0.2803,0.0528,0.0814,2.2140,47.0880,0.7407

@@ -1,0 +1,7 @@
+model,comparison,positive_cosine,negative_cosine,cosine_gap
+chexzero,original,0.0534,-0.0028,0.0562
+chexzero,image_residual,0.0915,-0.0059,0.0975
+chexzero,both_residual,0.0913,-0.0061,0.0974
+biovil,original,0.2895,0.0361,0.2534
+biovil,image_residual,0.2130,0.0030,0.2100
+biovil,both_residual,0.1678,-0.0033,0.1711

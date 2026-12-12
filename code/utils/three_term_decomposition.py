@@ -2,6 +2,8 @@
 from pathlib import Path
 import json
 import numpy as np
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -9,6 +11,9 @@ from matplotlib.ticker import FormatStrFormatter
 from threadpoolctl import threadpool_limits
 
 ROOT = Path(__file__).resolve().parents[2]
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from data.embedding_cache import save_array,collect
 OUT = ROOT/'code/analysis'
 TITLE = ''
 
@@ -246,6 +251,7 @@ def figure3(data):
 
 
 CONFIG = {
+ 'NIH_VIT-L_14_224':('nih_test_vitl14_224','ViT-L-14','NIH test'),
  'CIFAR10_VIT-L_14':('cifar10_vitl14','ViT-L-14','CIFAR-10 test'),
  'CIFAR100_VIT-B_16':('cifar100_vitb16','ViT-B-16','CIFAR-100 test'),
  'AOKVQA_VIT-B_16':('aokvqa_vitb16','ViT-B-16','A-OKVQA validation'),
@@ -253,6 +259,8 @@ CONFIG = {
  'COCO_VIT-L_14_224':('coco_val_vitl14_224','ViT-L-14','COCO val2017'),
  'COCO_SigLIP_VIT-B_16':('coco_val_siglip_vitb16','ViT-B-16-SigLIP','COCO val2017'),
 }
+
+from image_noise_cache import clip_noise,clip_noise_path
 
 def run(name):
     import torch,open_clip,hashlib
@@ -262,7 +270,9 @@ def run(name):
     OUT=ROOT/'code/analysis'/name;OUT.mkdir(parents=True,exist_ok=True)
     TITLE=f'{split} - {model_name} 224px'
     arrays=np.load(cache/'embeddings.npz');images=arrays['images'];texts=arrays['texts'].reshape(-1,arrays['texts'].shape[-1])
-    if name.startswith('CIFAR'):
+    if name.startswith('NIH'):
+        prompts=arrays['prompts'].tolist()
+    elif name.startswith('CIFAR'):
         import pyarrow.parquet as pq
         dataset='cifar100' if name.startswith('CIFAR100') else 'cifar10'
         table=pq.read_schema(ROOT/'data/cifar'/f'{dataset}_test.parquet')
@@ -270,48 +280,36 @@ def run(name):
         classes=features['fine_label' if dataset=='cifar100' else 'label']['names']
         prompts=[f'a photo of a {("crab" if c=="cra" else c).replace("_"," ")}.' for c in classes]
     elif name.startswith('AOK'):
-        rows=json.loads((ROOT/'data/aokvqa/aokvqa_v1p0_val.json').read_text())
-        prompts=[r['question']+' '+c for r in rows for c in r['choices']]
+        from data.aokvqa import records,prompts as question_prompts
+        prompts=question_prompts(records())
     else:
-        annotation=json.loads((ROOT/'data/coco/annotations/captions_val2017.json').read_text())
-        rows=sorted(annotation['annotations'],key=lambda r:r['id'])
+        from data.coco import records
+        _,rows=records()
         assert np.array_equal(arrays['caption_ids'],[r['id'] for r in rows])
         prompts=[r['caption'] for r in rows]
     assert len(prompts)==len(texts)
     siglip='SigLIP' in model_name
     weight=ROOT/'ckpt'/('ViT-B-16-SigLIP/open_clip_pytorch_model.bin' if siglip else f'{model_name}.pt')
-    noise_cache=ROOT/'cache/clip'/('decomposition_noise_'+model_name.lower())
-    noise_cache.mkdir(parents=True,exist_ok=True)
-    image_path=noise_cache/'image_noise.npy';text_path=cache/'random_token_noise.npy'
-    if not image_path.exists() or not text_path.exists():
-        if siglip:
-            from open_clip.tokenizer import HFTokenizer
-            model,_,_=open_clip.create_model_and_transforms(model_name,pretrained=str(weight),device='cuda')
-            tokenizer=HFTokenizer(str(weight.parent),context_length=64,clean='canonicalize')
-            specials=tokenizer.tokenizer.all_special_ids;vocabulary=np.setdiff1d(np.arange(len(tokenizer.tokenizer)),specials)
-        else:
-            model,_,_=open_clip.create_model_and_transforms(model_name,pretrained=str(weight),device='cuda',force_quick_gelu=True,load_weights_only=False)
-            tokenizer=open_clip.get_tokenizer(model_name);specials=[0,49406,49407];vocabulary=np.arange(1,49406)
+    dataset='nih' if name.startswith('NIH') else 'natural'
+    image_path=clip_noise_path(model_name,dataset);text_path=cache/'random_token_noise.npy'
+    image_noise=clip_noise(model_name,dataset)
+    from data.token_cache import nih_paths,uniform_tokens
+    token_path,length_path=nih_paths() if dataset=='nih' else (cache/'random_tokens.npy',cache/'token_lengths.npy')
+    if not text_path.exists():
+        from models.clip import load
+        model,_,tokenizer=load(model_name)
+        specials=tokenizer.tokenizer.all_special_ids if siglip else [0,49406,49407]
+        vocabulary=np.setdiff1d(np.arange(len(tokenizer.tokenizer)),specials) if siglip else np.arange(1,49406)
         model.eval().requires_grad_(False)
         with torch.inference_mode(),torch.autocast('cuda'):
-            if not image_path.exists():
-                rng=np.random.default_rng(np.random.SeedSequence([0,1101]));encoded=[]
-                mean=torch.tensor([.5]*3 if siglip else [.48145466,.4578275,.40821073],device='cuda')[None,:,None,None]
-                std=torch.tensor([.5]*3 if siglip else [.26862954,.26130258,.27577711],device='cuda')[None,:,None,None]
-                for start in range(0,1000,32):
-                    pixels=rng.uniform(0,1,(min(32,1000-start),224,224,3)).astype(np.float32)
-                    batch=torch.from_numpy(pixels).permute(0,3,1,2).cuda()
-                    encoded.append(model.encode_image((batch-mean)/std,normalize=True).float().cpu().numpy())
-                np.save(image_path,np.concatenate(encoded))
             if not text_path.exists():
-                tokens=tokenizer(prompts).numpy();mask=~np.isin(tokens,specials)
-                rng=np.random.default_rng(0);random=tokens.copy();random[mask]=rng.choice(vocabulary,int(mask.sum()))
-                np.save(cache/'random_tokens.npy',random);np.save(cache/'token_lengths.npy',mask.sum(1))
+                tokens=tokenizer(prompts).numpy();random,lengths=uniform_tokens(tokens,specials,vocabulary)
+                save_array(token_path,random);save_array(length_path,lengths)
                 encoded=[]
                 for start in range(0,len(random),256):encoded.append(model.encode_text(torch.from_numpy(random[start:start+256]).cuda(),normalize=True).float().cpu().numpy())
-                np.save(text_path,np.concatenate(encoded))
+                save_array(text_path,np.concatenate(encoded))
         del model;torch.cuda.empty_cache()
-    image_noise=np.load(image_path);text_noise=np.load(text_path);lengths=np.load(cache/'token_lengths.npy')
+    image_noise=np.load(image_path);text_noise=np.load(text_path);lengths=np.load(length_path)
     assert image_noise.shape==(1000,images.shape[-1]) and text_noise.shape==texts.shape
     data=[analyze(images,image_noise),analyze(texts,text_noise)]
     assert all(np.isfinite(d[0]).all() and np.isfinite(d[1]).all() for d in data)
@@ -321,9 +319,9 @@ def run(name):
     metadata={'description':[
         f'- 모델: {model_name}, '+('WebLI SigLIP' if siglip else 'OpenAI CLIP')+f', 224px, 출력 {images.shape[-1]}차원.',
         f'- 표본: {split}, 이미지 출력 {len(images):,}개, 텍스트 출력 {len(texts):,}개. 각 출력을 단위 정규화한다.',
-        '- 이미지 노이즈: 224×224 RGB 균등분포 [0,1) 1,000개, SeedSequence([0,1101]). 모델의 이미지 정규화를 적용한다.',
+        f'- 이미지 노이즈: 224×224 {"1ch grayscale" if dataset=="nih" else "3ch RGB"} 균등분포 [0,1) 1,000개, SeedSequence([0,1101]). 모델의 이미지 정규화를 적용한다.',
         f'- 텍스트 노이즈: 본문 token 수를 각각 맞춘 random token {len(texts):,}개, seed 0. 특수 token 위치와 padding을 유지하고 특수 ID를 제외한 어휘에서 추출한다. 평균 본문 길이 {lengths.mean():.4f}.',
-        '- CIFAR는 클래스 프롬프트 각각 한 개, A-OKVQA는 질문–보기 4개씩, COCO는 전체 캡션을 사용한다. A-OKVQA 이미지 출력은 질문별 표본이므로 같은 영상이 반복될 수 있다.',
+        '- CIFAR는 클래스 프롬프트 각각 한 개, A-OKVQA는 질문–보기 4개씩, COCO는 전체 캡션을 사용한다. NIH는 기존 NIH 분해와 동일한 15항목 × 긍정·부정 × 10템플릿의 300문장을 사용한다. A-OKVQA 이미지 출력은 질문별 표본이므로 같은 영상이 반복될 수 있다.',
         '- 각 모달리티의 전체 표본으로 평균 방향을, 같은 인코더의 입력 노이즈 출력으로 노이즈 방향을 구한다. 기존 COCO와 같은 비직교 3항 분해를 적용한다.',
         '- 소수점 네 자리, 표준편차는 전체 표본 수 기준. 그림은 전체 표본을 표시한다.',
         f'- 데이터 캐시: `{cache.relative_to(ROOT)}/embeddings.npz`. 이미지 노이즈: `{image_path.relative_to(ROOT)}`. 텍스트 노이즈: `{text_path.relative_to(ROOT)}`.',

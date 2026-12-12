@@ -9,15 +9,21 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[2]
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from data.cache import save_arrays
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from models.clip import load as load_clip
 
 def run(siglip=False):
     torch.set_num_threads(8)
     name='SigLIP_VIT-B_16' if siglip else 'VIT-B_16'
     out=ROOT/'code/analysis'/f'AOKVQA_{name}'/'modality_gap'
     cache=ROOT/'cache/clip'/('aokvqa_siglip_vitb16' if siglip else 'aokvqa_vitb16')
-    rows=json.loads((ROOT/'data/aokvqa/aokvqa_v1p0_val.json').read_text())
-    train=json.loads((ROOT/'data/aokvqa/aokvqa_v1p0_train.json').read_text())
-    bank=np.array(sorted({a for r in train+rows for a in r['choices']+r['direct_answers']}))
+    from data.aokvqa import records,answer_bank
+    rows=records()
+    bank=np.array(answer_bank(rows))
     a=np.load(cache/'embeddings.npz'); x=torch.tensor(a['images'],device='cuda'); t=torch.tensor(a['texts'],device='cuda')
     centered=t.double()-t.double().mean(1,keepdim=True); _,s,v=torch.linalg.svd(centered,full_matrices=False)
     g=t.double().mean(1)-x.double(); b=v*(s>s[:,:1]*1e-6).unsqueeze(-1)
@@ -25,13 +31,7 @@ def run(siglip=False):
     steps=np.linspace(-2,1,13)
     path=cache/'rephrasing.npz'
     counts=np.load(path)['counts'] if path.exists() else np.full((len(rows),len(steps)),-1,dtype=np.int32)
-    if siglip:
-        from open_clip.tokenizer import HFTokenizer
-        model,_,_=open_clip.create_model_and_transforms('ViT-B-16-SigLIP',pretrained=str(ROOT/'ckpt/ViT-B-16-SigLIP/open_clip_pytorch_model.bin'),device='cuda')
-        tokenize=HFTokenizer(str(ROOT/'ckpt/ViT-B-16-SigLIP'),context_length=64,clean='canonicalize')
-    else:
-        model,_,_=open_clip.create_model_and_transforms('ViT-B-16',pretrained=str(ROOT/'ckpt/ViT-B-16.pt'),force_quick_gelu=True,device='cuda',load_weights_only=False)
-        tokenize=open_clip.get_tokenizer('ViT-B-16')
+    model,_,tokenize=load_clip('ViT-B-16-SigLIP' if siglip else 'ViT-B-16')
     model.eval()
     with torch.inference_mode():
         for i,r in enumerate(rows):
@@ -50,7 +50,7 @@ def run(siglip=False):
             base=(z*x[i]).sum(-1)-.5*z.square().sum(-1); offset=(z*d[i]).sum(-1)
             counts[i]=torch.stack([((base+float(step)*offset).argmax(-1)==0).sum() for step in steps]).cpu().numpy()
             if i%25==24 or i==len(rows)-1:
-                np.savez(path,counts=counts);print(name,'rephrasing',i+1,'/',len(rows),flush=True)
+                save_arrays(path,counts=counts);print(name,'rephrasing',i+1,'/',len(rows),flush=True)
     frame=pd.DataFrame(dict(step=steps,gap=[float((g.float()-float(step)*d).norm(dim=-1).mean()) for step in steps],accuracy=counts.sum(0)/(len(rows)*500)))
     frame.to_csv(out/'rephrasing.csv',index=False,float_format='%.4f')
     fig,ax=plt.subplots(figsize=(6,4),constrained_layout=True);ax.plot(frame.gap,frame.accuracy,'o-');ax.set(xlabel='Mean per-question gap norm',ylabel='Rephrased answer accuracy');ax.xaxis.set_major_formatter(FormatStrFormatter('%.4f'));ax.yaxis.set_major_formatter(FormatStrFormatter('%.4f'));fig.savefig(out/'figure2.png',dpi=180);plt.close(fig)

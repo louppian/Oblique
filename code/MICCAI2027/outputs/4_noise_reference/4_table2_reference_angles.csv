@@ -1,0 +1,5 @@
+model,distribution,reference_to_endpoint_deg
+chexzero,uniform,0.0996
+chexzero,gaussian,0.8399
+biovil,uniform,0.1438
+biovil,gaussian,7.7507

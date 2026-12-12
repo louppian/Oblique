@@ -1,19 +1,34 @@
-# 주분석 실행
+# 모델·데이터셋 공통 구조
 
-root의 code/main에 있는 번호별 Python 파일을 직접 실행합니다. 각 파일은 results/main에 같은 이름의 CSV 한 개와 PNG 한 개를 저장합니다.
+- `data/`: 데이터셋별 ID·경로·라벨·문장, 노이즈 생성, 캐시 저장.
+- `models/`: 모델별 체크포인트·전처리·토큰화·인코딩. CLIP의 224 OpenCLIP과 336 OpenAI 입력 조건을 구분한다.
+- `utils/build_embedding_cache.py`: 공통 모델·데이터셋 캐시 생성. `image`, `text`, `noise`에 원본·단위 임베딩과 입력 ID·설정을 저장한다.
+- `utils/fixed_encoder_analysis.py`: main의 고정 인코더 분석. 모델은 models, 데이터는 data를 호출한다.
+- `analysis/`: 실험별 계산·표·그림. 모델별 출력 종류(전역 임베딩·CrossAttn·MedKLIP)를 유지한다.
+- `old/`: 이전 실험 및 호환 진입점.
 
-| 코드 | 분석 |
+기준 이미지 노이즈는 X-ray 1채널 U(0,1), 자연영상 3개 독립 채널 U(0,1)이다. X-ray의 3채널 복제는 모델 입력 변환이다. 별도로 요청한 Gaussian 손상 비교는 해당 실험에서 명시적으로 호출한다.
+
+텍스트 노이즈는 원문을 해당 모델 tokenizer로 변환한 뒤 본문 토큰만 uniform으로 추출한다. 특수 토큰·padding·attention mask와 토큰 길이를 유지한다. data/token_cache.py가 공통 생성 규칙을 제공한다.
+
+main/01–04는 집중도·평면·손상 반응·기준점 대조를 실행한다. main/05는 `u = alpha*rhat + beta*bhat + v`의 3항 분해와 긍정 문장 점수를 분석한다. 글로벌 잔차와 표본별 로컬 평면은 각각 utils/geometry.py와 utils/sample_geometry.py의 정의를 사용한다.
+
+MICCAI2027은 별도 제출 패키지다.
+
+## 캐시 생성 코드
+
+공통 생성 구현은 `data/embedding_cache.py`에 있다. `collect`는 배치 추출·배열 수집, `get_arrays`는 NPZ 생성·재사용, `get_array`는 행 순서를 보존하는 NPY 추출·정규화·완료 후 교체를 담당한다. `open_array`와 `write_rows`는 CrossAttn·손상 비율별 출력처럼 재개 지점이 있는 생성기에 사용한다. 실제 NPZ 저장은 `data/cache.py`를 호출한다.
+
+| 모델·데이터셋 | 공통 생성 코드 연결 |
 |---|---|
-| 01_noise_concentration.py | 이미지·텍스트 노이즈 집중과 기준 방향 안정성 |
-| 02_distribution_geometry.py | 평균–노이즈 평면의 이미지·텍스트 분포와 기하 |
-| 03_corruption_response.py | 손상 전후 c, n, h 변화 |
-| 04_reference_controls.py | 같은 conformity·같은 기울기의 무작위 기준점 대조 |
-| 05_positive_score_decomposition.py | 새 네 항의 크기·분산·코사인 범위·긍정 점수 분해·성분 제거 |
+| CLIP B/32·CARZero 전역 × NIH/COCO | models/encoders → collect, utils/build_embedding_cache → data/cache |
+| CLIP B/16 × CIFAR-100/A-OKVQA/ImageNet | get_arrays, collect |
+| CLIP L/14 224 × NIH/COCO/CIFAR-10/ImageNet | get_arrays, collect |
+| CLIP L/14 336 × COCO | get_array |
+| SigLIP B/16 × COCO/A-OKVQA/ImageNet | get_arrays, collect |
+| CheXzero × NIH | get_arrays, save_array; 손상 출력은 open_array/write_rows |
+| BioViL × NIH 손상 출력 | open_array, write_rows |
+| CARZero CrossAttn × NIH | open_array, write_rows, data/cache |
+| MedKLIP 인코더·CrossAttn × NIH | open_array, write_rows, data/cache |
 
-분해는 u = alpha*rhat + beta*bhat + e_u + delta_u를 사용합니다. rhat과 bhat은 참조 집합에서 추정한 고정 방향이며, e_u는 평균–노이즈 평면 밖 최대 분산 방향으로의 투영입니다. 나머지는 delta_u입니다. 코드의 공통 좌표 c, n, h는 code/utils/coordinate_geometry.py에, 네 항 정의는 code/utils/geometry.py에 있습니다.
-
-05는 code/utils/positive_analysis.py에서 CLIP·CARZero × COCO·NIH의 2×2 조합, seed 0·1·2를 계산합니다. 참조 이미지 2,000장과 평가 이미지를 분리하며 COCO 텍스트도 대응 이미지에 따라 분리합니다. NIH는 긍정 문항 140개를 기준 및 평가에 사용합니다. 성분 크기와 분산은 이미지·텍스트 모두 CSV에 기록하고 그림에는 이미지 결과를 표시합니다. 점수는 이미지의 네 성분과 전체 긍정 텍스트의 내적으로 분해합니다.
-
-성분 제거는 이미지에서 alpha*rhat, beta*bhat, e_u, delta_u를 각각 뺀 뒤 재정규화합니다. 추가로 이미지 평면 밖 공간과 이미지 delta 공간에 이미지·텍스트를 함께 투영하고 재정규화합니다. 모든 변형은 같은 평가 문항을 사용합니다. CSV에는 문항별 AUC·분리도·점수 기여와 seed별 재구성 검증을 보관합니다. 코사인 범위는 평가 배열의 이웃한 표본 쌍에서 평면 또는 평면+e 투영을 고정하여 계산합니다.
-
-01–04는 보관된 입력 생성·대조·그리기 절차를 재사용하며, 좌표 계산은 현재 공통 좌표 구현에 연결됩니다. 05는 새 네 항 분석을 직접 호출합니다. PNG는 기존 서체·색상 체계를 따릅니다. 파일 경로는 root 기준으로 해석하고 data·ckpt·cache를 공통으로 사용합니다.
+모델·데이터셋별 입력과 출력 선택은 각 어댑터가 맡는다. 캐시 생성은 사용자가 실행을 지시한 단계에서 수행한다.

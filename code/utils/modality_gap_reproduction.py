@@ -10,6 +10,12 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter
 
 ROOT = Path(__file__).resolve().parents[2]
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from data.embedding_cache import collect,batches,get_arrays
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from models.clip import load as load_clip
 
 def markdown_table(frame):
     labels={'model':'모델','noise_std':'잡음 표준편차','sigma':'잡음 표준편차','step':'이동 계수','gap':'gap 크기','threshold':'특이값 임계값','accuracy_before_pct':'원본 정확도 (%)','accuracy_after_pct':'이동 후 정확도 (%)','robustness_before_pct':'원본 예측 유지율 (%)','robustness_after_pct':'이동 후 예측 유지율 (%)','clean_accuracy_pct':'잡음 없는 정확도 (%)','noisy_accuracy_pct':'잡음 추가 정확도 (%)','robustness_pct':'예측 유지율 (%)'}
@@ -18,22 +24,7 @@ def markdown_table(frame):
         lines.append('| '+' | '.join(f'{v:.4f}' if isinstance(v,(float,np.floating)) else str(v) for v in row)+' |')
     return '\n'.join(lines)
 
-class CifarParquet(Dataset):
-    def __init__(self, path, transform):
-        import pyarrow.parquet as pq
-        table = pq.read_table(path)
-        self.data, self.transform = table.to_pydict(), transform
-        self.label = 'fine_label' if 'fine_label' in self.data else 'label'
-        metadata = json.loads(table.schema.metadata[b'huggingface'])
-        self.classes = metadata['info']['features'][self.label]['names']
-        self.classes = ['crab' if c == 'cra' else c for c in self.classes]
-    def __len__(self): return len(self.data[self.label])
-    def __getitem__(self, i):
-        from PIL import Image
-        from io import BytesIO
-        image_key = 'img' if 'img' in self.data else 'image'
-        image = Image.open(BytesIO(self.data[image_key][i]['bytes'])).convert('RGB')
-        return self.transform(image), self.data[self.label][i]
+from data.cifar import CifarParquet
 
 def gap_direction(images, texts, threshold=0., singular_threshold=False):
     centered = texts.double() - texts.double().mean(0)
@@ -98,18 +89,17 @@ def cifar(dataset, model_name):
     cache = ROOT/'cache/clip'/f'{dataset.lower()}_{model_name.lower().replace("-", "").replace("/", "")}'
     cache.mkdir(parents=True, exist_ok=True)
     out = ROOT/'code/analysis'/f'{dataset}_{model_name.replace("ViT", "VIT").replace("-14", "_14").replace("-16", "_16")}'/'modality_gap'
-    if not (cache/'embeddings.npz').exists():
-        model, _, transform = open_clip.create_model_and_transforms(model_name, pretrained=str(ROOT/'ckpt'/f'{model_name}.pt'), force_quick_gelu=True, device='cuda', load_weights_only=False)
-        model.eval(); tokenizer = open_clip.get_tokenizer(model_name)
+    def build_embeddings():
+        model,transform,tokenizer=load_clip(model_name)
         data = CifarParquet(ROOT/'data/cifar'/f'{dataset.lower()}_test.parquet', transform)
         images, labels = [], []
         with torch.inference_mode(), torch.autocast('cuda'):
-            for batch, target in DataLoader(data, batch_size=128, num_workers=4, pin_memory=True):
-                images.append(model.encode_image(batch.cuda(non_blocking=True), normalize=True).float().cpu().numpy()); labels.append(target.numpy())
+            encoded=collect(DataLoader(data,batch_size=128,num_workers=4,pin_memory=True),lambda batch:dict(images=model.encode_image(batch[0].cuda(non_blocking=True),normalize=True),labels=batch[1]))
             texts = model.encode_text(tokenizer([f'a photo of a {c.replace("_", " ") }.' for c in data.classes]).cuda(), normalize=True).float().cpu().numpy()
-        np.savez(cache/'embeddings.npz', images=np.concatenate(images), texts=texts, labels=np.concatenate(labels))
+        arrays=dict(texts=texts, **encoded)
         (cache/'metadata.json').write_text(json.dumps(dict(dataset=dataset, split='test', model=model_name, pretrained='OpenAI', resolution=224, prompt='a photo of a {class}.', note='Checkpoint and prompt are explicit reproduction choices; paper does not give exact pretrained identifiers.'), indent=2), encoding='utf-8')
         del model; torch.cuda.empty_cache()
-    data = np.load(cache/'embeddings.npz')
+        return arrays
+    data=get_arrays(cache / 'embeddings.npz',build_embeddings)
     evaluate(data['images'], data['texts'], data['labels'], out)
     print('Complete', out, flush=True)

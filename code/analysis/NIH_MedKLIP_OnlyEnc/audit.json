@@ -1,0 +1,18 @@
+{
+  "checkpoint_tensors_exact": 342,
+  "checkpoint_sha256": "b44748e00cae76f60b76a3f35d2459527fdb7624562f393de05b89c3174f8de4",
+  "batch16_vs_cached128_image_max_error": 2.299109473824501e-05,
+  "official_forward_same_batch_image_max_error": 0.0,
+  "official_forward_text_max_error": 0.0,
+  "fresh_images_checked_same_batch": 508,
+  "fresh_texts_checked": 300,
+  "direct_matrix_margin_max_error": 2.3592239273284576e-16,
+  "qr_residual_margin_max_error": 1.2628786905111156e-15,
+  "test_ids": 25596,
+  "actual_label_pairs": 37067,
+  "all_disease_rows_verified": 15,
+  "prompt_polarity_and_disease_verified": true,
+  "nine_term_sum_max_error": 3.642919299551295e-16,
+  "pooling": "arithmetic mean of 196 projected patches before unit L2; analysis pooling applied to official decoder memory",
+  "qr_residual_group_gap_max_error": 1.0408340855860843e-16
+}

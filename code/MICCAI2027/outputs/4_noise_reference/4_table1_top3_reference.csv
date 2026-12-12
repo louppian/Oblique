@@ -1,0 +1,13 @@
+model,distribution,endpoint_rank,prompt,reference_rank,reference_cosine,endpoint_mean_cosine
+chexzero,uniform,1,There is evidence of fibrosis.,1,0.4374,0.4366
+chexzero,uniform,2,Pneumonia is seen in the image.,2,0.4355,0.4347
+chexzero,uniform,3,There is evidence of pneumonia.,3,0.4332,0.4325
+chexzero,gaussian,1,There is evidence of fibrosis.,1,0.4374,0.4370
+chexzero,gaussian,2,Pneumonia is seen in the image.,2,0.4355,0.4350
+chexzero,gaussian,3,There is evidence of pneumonia.,3,0.4332,0.4327
+biovil,uniform,1,An image with pleural effusion.,1,0.4515,0.4468
+biovil,uniform,2,The image shows pleural effusion.,2,0.3865,0.3822
+biovil,uniform,3,The image is positive for pleural effusion.,3,0.2880,0.2848
+biovil,gaussian,1,An image with pleural effusion.,1,0.4515,0.4669
+biovil,gaussian,2,The image shows pleural effusion.,2,0.3865,0.3941
+biovil,gaussian,3,The image is positive for pleural effusion.,3,0.2880,0.3075

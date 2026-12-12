@@ -12,6 +12,12 @@ from matplotlib.ticker import FormatStrFormatter
 import pandas as pd
 
 ROOT=Path(__file__).resolve().parents[4]
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from data.embedding_cache import collect,batches,get_arrays
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from models.clip import load as load_clip
 sys.path.insert(0,str(ROOT/'code/utils'))
 from modality_gap_reproduction import markdown_table
 OUT=Path(__file__).resolve().parent
@@ -31,25 +37,21 @@ def main(siglip=False):
         OUT=ROOT/'code/analysis/AOKVQA_SigLIP_VIT-B_16/modality_gap'
         OUT.mkdir(parents=True,exist_ok=True)
     torch.set_num_threads(8); torch.manual_seed(2026); CACHE.mkdir(parents=True,exist_ok=True)
-    rows=json.loads((ROOT/'data/aokvqa/aokvqa_v1p0_val.json').read_text())
-    if not (CACHE/'embeddings.npz').exists():
-        if siglip:
-            from open_clip.tokenizer import HFTokenizer
-            model,_,transform=open_clip.create_model_and_transforms('ViT-B-16-SigLIP',pretrained=str(ROOT/'ckpt/ViT-B-16-SigLIP/open_clip_pytorch_model.bin'),device='cuda',image_mean=(.5,.5,.5),image_std=(.5,.5,.5),image_resize_mode='squash')
-            tokenizer=HFTokenizer(str(ROOT/'ckpt/ViT-B-16-SigLIP'),context_length=64,clean='canonicalize')
-        else:
-            model,_,transform=open_clip.create_model_and_transforms('ViT-B-16',pretrained=str(ROOT/'ckpt/ViT-B-16.pt'),force_quick_gelu=True,device='cuda',load_weights_only=False)
-            tokenizer=open_clip.get_tokenizer('ViT-B-16')
+    from data.aokvqa import records,answer_bank
+    rows=records()
+    def build_embeddings():
+        model,transform,tokenizer=load_clip('ViT-B-16-SigLIP' if siglip else 'ViT-B-16',**(dict(image_mean=(.5,.5,.5),image_std=(.5,.5,.5),image_resize_mode='squash') if siglip else {}))
         model.eval(); images=[]; texts=[]
         prompts=[r['question']+' '+choice for r in rows for choice in r['choices']]
         with torch.inference_mode(),torch.autocast('cuda'):
-            for batch in DataLoader(Images(rows,transform),batch_size=128,num_workers=4,pin_memory=True):
-                images.append(model.encode_image(batch.cuda(non_blocking=True),normalize=True).float().cpu().numpy())
-            for start in range(0,len(prompts),512): texts.append(model.encode_text(tokenizer(prompts[start:start+512]).cuda(),normalize=True).float().cpu().numpy())
-        np.savez(CACHE/'embeddings.npz',images=np.concatenate(images),texts=np.concatenate(texts).reshape(len(rows),4,-1),labels=[r['correct_choice_idx'] for r in rows])
+            images=collect(DataLoader(Images(rows,transform),batch_size=128,num_workers=4,pin_memory=True),lambda batch:model.encode_image(batch.cuda(non_blocking=True),normalize=True))
+            texts=collect(batches(prompts,512),lambda batch:model.encode_text(tokenizer(batch).cuda(),normalize=True))
+        arrays=dict(images=images, texts=texts.reshape(len(rows), 4, -1), labels=[r['correct_choice_idx'] for r in rows])
         del model; torch.cuda.empty_cache()
         print('Embeddings ready',flush=True)
-    a=np.load(CACHE/'embeddings.npz'); x=torch.tensor(a['images'],device='cuda'); t=torch.tensor(a['texts'],device='cuda'); y=torch.tensor(a['labels'],device='cuda')
+        return arrays
+    a=get_arrays(CACHE / 'embeddings.npz',build_embeddings)
+    x=torch.tensor(a['images'],device='cuda'); t=torch.tensor(a['texts'],device='cuda'); y=torch.tensor(a['labels'],device='cuda')
     centered=t.double()-t.double().mean(1,keepdim=True)
     _,s,v=torch.linalg.svd(centered,full_matrices=False)
     g=t.double().mean(1)-x.double(); b=v*(s>s[:,:1]*1e-6).unsqueeze(-1)

@@ -1,0 +1,2001 @@
+{
+  "previous_scatter_experiment": {
+    "protocol": {
+      "source": "same pairs.npz, T2I.npy, I2T.npy and noise.npz as NIH_CrossAttn/decomposition.py scatter",
+      "scope": "141537 actual image-label entries; positive and negative text each; 283074 outputs per direction; No Finding included",
+      "representation": "last cross-attention output before query addition, FFN, final normalization and MLP; frozen",
+      "reference": "exact existing scatter mean/noise directions, computed from full scatter data and held fixed",
+      "parameters": "nine global unconstrained weights initialized to 1, no bias",
+      "loss": "mean softplus(-(positive-negative)); tau=1",
+      "optimizer": "L-BFGS-B maxiter=200",
+      "selection": "minimum validation loss including initial weights",
+      "selected_iteration": 46,
+      "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "split": "existing patient-disjoint alignment split; official test",
+      "reconstruction_error": 1.2212453270876722e-15,
+      "scatter_coordinate_max_error": 5.960377635894076e-08,
+      "corrected": 14303,
+      "broken": 7154
+    },
+    "geometry": [
+      {
+        "direction": "T2I",
+        "R": 0.6276454801992463,
+        "mean_noise_cosine": -0.04842956666364932
+      },
+      {
+        "direction": "I2T",
+        "R": 0.6881669456115783,
+        "mean_noise_cosine": 0.6096715719647572
+      }
+    ],
+    "comparison": [
+      {
+        "split": "train",
+        "condition": "original",
+        "n": 88924,
+        "accuracy": 0.4949057622239216,
+        "positive_mean": 0.1580772803765802,
+        "negative_mean": 0.19134460431940747,
+        "margin_mean": -0.03326732394282726,
+        "pair_loss": 0.7165608927512189
+      },
+      {
+        "split": "train",
+        "condition": "learned",
+        "n": 88924,
+        "accuracy": 0.7041743511313031,
+        "positive_mean": -2.0457324529947005,
+        "negative_mean": -2.4547239010850874,
+        "margin_mean": 0.4089914480903863,
+        "pair_loss": 0.6040405479036693
+      },
+      {
+        "split": "validation",
+        "condition": "original",
+        "n": 15546,
+        "accuracy": 0.49581886015695353,
+        "positive_mean": 0.1599921387465015,
+        "negative_mean": 0.19224258361436114,
+        "margin_mean": -0.03225044486785963,
+        "pair_loss": 0.7161007162093683
+      },
+      {
+        "split": "validation",
+        "condition": "learned",
+        "n": 15546,
+        "accuracy": 0.6961276212530555,
+        "positive_mean": -2.0944186425050098,
+        "negative_mean": -2.4823709747766576,
+        "margin_mean": 0.38795233227164716,
+        "pair_loss": 0.6131384540888385
+      },
+      {
+        "split": "test",
+        "condition": "original",
+        "n": 37067,
+        "accuracy": 0.46672242156095717,
+        "positive_mean": 0.15508437086982996,
+        "negative_mean": 0.18714198637737184,
+        "margin_mean": -0.03205761550754187,
+        "pair_loss": 0.7170919578902484
+      },
+      {
+        "split": "test",
+        "condition": "learned",
+        "n": 37067,
+        "accuracy": 0.659589392181725,
+        "positive_mean": -1.190216330586066,
+        "negative_mean": -1.5781363394949361,
+        "margin_mean": 0.3879200089088704,
+        "pair_loss": 0.6306641414239627
+      }
+    ],
+    "disease": [
+      {
+        "condition": "original",
+        "disease": "Atelectasis",
+        "n": 3279,
+        "accuracy": 0.5629765172308631,
+        "margin_mean": 0.020506369486622017
+      },
+      {
+        "condition": "original",
+        "disease": "Cardiomegaly",
+        "n": 1069,
+        "accuracy": 0.6978484565014031,
+        "margin_mean": 0.13687444174916777
+      },
+      {
+        "condition": "original",
+        "disease": "Effusion",
+        "n": 4658,
+        "accuracy": 0.5560326320309146,
+        "margin_mean": 0.02711896957332655
+      },
+      {
+        "condition": "original",
+        "disease": "Infiltration",
+        "n": 6112,
+        "accuracy": 0.3902159685863874,
+        "margin_mean": -0.08932657941029629
+      },
+      {
+        "condition": "original",
+        "disease": "Mass",
+        "n": 1748,
+        "accuracy": 0.4691075514874142,
+        "margin_mean": -0.04039464814853061
+      },
+      {
+        "condition": "original",
+        "disease": "Nodule",
+        "n": 1623,
+        "accuracy": 0.5686999383857055,
+        "margin_mean": 0.02405927111641374
+      },
+      {
+        "condition": "original",
+        "disease": "Pneumonia",
+        "n": 555,
+        "accuracy": 0.43423423423423424,
+        "margin_mean": -0.04434944870429243
+      },
+      {
+        "condition": "original",
+        "disease": "Pneumothorax",
+        "n": 2665,
+        "accuracy": 0.30356472795497186,
+        "margin_mean": -0.10282734024705568
+      },
+      {
+        "condition": "original",
+        "disease": "Consolidation",
+        "n": 1815,
+        "accuracy": 0.4484848484848485,
+        "margin_mean": -0.03685270422773393
+      },
+      {
+        "condition": "original",
+        "disease": "Edema",
+        "n": 925,
+        "accuracy": 0.7837837837837838,
+        "margin_mean": 0.16301781433106824
+      },
+      {
+        "condition": "original",
+        "disease": "Emphysema",
+        "n": 1093,
+        "accuracy": 0.18847209515096067,
+        "margin_mean": -0.20335990435191528
+      },
+      {
+        "condition": "original",
+        "disease": "Fibrosis",
+        "n": 435,
+        "accuracy": 0.5287356321839081,
+        "margin_mean": 0.01142225164838174
+      },
+      {
+        "condition": "original",
+        "disease": "Pleural Thickening",
+        "n": 1143,
+        "accuracy": 0.39457567804024496,
+        "margin_mean": -0.09551562114289155
+      },
+      {
+        "condition": "original",
+        "disease": "Hernia",
+        "n": 86,
+        "accuracy": 0.46511627906976744,
+        "margin_mean": -0.05279148991285869
+      },
+      {
+        "condition": "original",
+        "disease": "No Finding",
+        "n": 9861,
+        "accuracy": 0.45370652063685224,
+        "margin_mean": -0.04105771747032425
+      },
+      {
+        "condition": "learned",
+        "disease": "Atelectasis",
+        "n": 3279,
+        "accuracy": 0.7291857273559011,
+        "margin_mean": 0.5343899013952537
+      },
+      {
+        "condition": "learned",
+        "disease": "Cardiomegaly",
+        "n": 1069,
+        "accuracy": 0.3376987839101964,
+        "margin_mean": -0.5786684648386377
+      },
+      {
+        "condition": "learned",
+        "disease": "Effusion",
+        "n": 4658,
+        "accuracy": 0.5714899098325461,
+        "margin_mean": 0.16238922236864584
+      },
+      {
+        "condition": "learned",
+        "disease": "Infiltration",
+        "n": 6112,
+        "accuracy": 0.8532395287958116,
+        "margin_mean": 1.0585910076394844
+      },
+      {
+        "condition": "learned",
+        "disease": "Mass",
+        "n": 1748,
+        "accuracy": 0.8100686498855835,
+        "margin_mean": 0.9143253601556107
+      },
+      {
+        "condition": "learned",
+        "disease": "Nodule",
+        "n": 1623,
+        "accuracy": 0.6401725200246458,
+        "margin_mean": 0.3408086190881175
+      },
+      {
+        "condition": "learned",
+        "disease": "Pneumonia",
+        "n": 555,
+        "accuracy": 0.7261261261261261,
+        "margin_mean": 0.5181890945801575
+      },
+      {
+        "condition": "learned",
+        "disease": "Pneumothorax",
+        "n": 2665,
+        "accuracy": 0.5474671669793622,
+        "margin_mean": 0.03758970115318658
+      },
+      {
+        "condition": "learned",
+        "disease": "Consolidation",
+        "n": 1815,
+        "accuracy": 0.7790633608815427,
+        "margin_mean": 0.7640199483425669
+      },
+      {
+        "condition": "learned",
+        "disease": "Edema",
+        "n": 925,
+        "accuracy": 0.43675675675675674,
+        "margin_mean": -0.11324892366084417
+      },
+      {
+        "condition": "learned",
+        "disease": "Emphysema",
+        "n": 1093,
+        "accuracy": 0.5681610247026533,
+        "margin_mean": 0.2260938949424395
+      },
+      {
+        "condition": "learned",
+        "disease": "Fibrosis",
+        "n": 435,
+        "accuracy": 0.6873563218390805,
+        "margin_mean": 0.45196383772657966
+      },
+      {
+        "condition": "learned",
+        "disease": "Pleural Thickening",
+        "n": 1143,
+        "accuracy": 0.7139107611548556,
+        "margin_mean": 0.45598015186255164
+      },
+      {
+        "condition": "learned",
+        "disease": "Hernia",
+        "n": 86,
+        "accuracy": 0.6744186046511628,
+        "margin_mean": 0.6349060416889174
+      },
+      {
+        "condition": "learned",
+        "disease": "No Finding",
+        "n": 9861,
+        "accuracy": 0.5974039144103032,
+        "margin_mean": 0.1194856642304903
+      }
+    ],
+    "weights": {
+      "mean_mean": -32.781772098105186,
+      "mean_noise": -3.076590097249284,
+      "mean_residual": 0.3173579938684466,
+      "noise_mean": -71.86527674939717,
+      "noise_noise": -47.78562347023435,
+      "noise_residual": 22.27586697466317,
+      "residual_mean": -7.404718291571853,
+      "residual_noise": -8.35276784497668,
+      "residual_residual": -1.8955119245879828
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "train_loss": 0.7165608927512189,
+        "validation_loss": 0.7161007162093683
+      },
+      {
+        "iteration": 1,
+        "train_loss": 0.698747622376855,
+        "validation_loss": 0.6998173652789632
+      },
+      {
+        "iteration": 2,
+        "train_loss": 0.6877708789908672,
+        "validation_loss": 0.690303486587981
+      },
+      {
+        "iteration": 3,
+        "train_loss": 0.6842532380721683,
+        "validation_loss": 0.686941473576477
+      },
+      {
+        "iteration": 4,
+        "train_loss": 0.6702324283144617,
+        "validation_loss": 0.6733855130374622
+      },
+      {
+        "iteration": 5,
+        "train_loss": 0.6578486279658247,
+        "validation_loss": 0.6623678388641115
+      },
+      {
+        "iteration": 6,
+        "train_loss": 0.6507577734850117,
+        "validation_loss": 0.6585469122550693
+      },
+      {
+        "iteration": 7,
+        "train_loss": 0.644909296947879,
+        "validation_loss": 0.6526872110287515
+      },
+      {
+        "iteration": 8,
+        "train_loss": 0.6424737559697802,
+        "validation_loss": 0.6505972597869669
+      },
+      {
+        "iteration": 9,
+        "train_loss": 0.6392666124297064,
+        "validation_loss": 0.6478732570514687
+      },
+      {
+        "iteration": 10,
+        "train_loss": 0.632618352391049,
+        "validation_loss": 0.6416571708136123
+      },
+      {
+        "iteration": 11,
+        "train_loss": 0.6241148214994113,
+        "validation_loss": 0.6321865877813481
+      },
+      {
+        "iteration": 12,
+        "train_loss": 0.6217828748332477,
+        "validation_loss": 0.63123722795436
+      },
+      {
+        "iteration": 13,
+        "train_loss": 0.619839539252376,
+        "validation_loss": 0.627881174993039
+      },
+      {
+        "iteration": 14,
+        "train_loss": 0.6190684432565077,
+        "validation_loss": 0.626504266871725
+      },
+      {
+        "iteration": 15,
+        "train_loss": 0.6179675819451889,
+        "validation_loss": 0.6249597313857841
+      },
+      {
+        "iteration": 16,
+        "train_loss": 0.6160287912584793,
+        "validation_loss": 0.6228420311006124
+      },
+      {
+        "iteration": 17,
+        "train_loss": 0.6128447443408873,
+        "validation_loss": 0.6203767054633231
+      },
+      {
+        "iteration": 18,
+        "train_loss": 0.6118820517115875,
+        "validation_loss": 0.6195596903389393
+      },
+      {
+        "iteration": 19,
+        "train_loss": 0.6094504110439203,
+        "validation_loss": 0.6184989072627218
+      },
+      {
+        "iteration": 20,
+        "train_loss": 0.6084477973959395,
+        "validation_loss": 0.6183978712401461
+      },
+      {
+        "iteration": 21,
+        "train_loss": 0.6082216973538385,
+        "validation_loss": 0.6184670777048162
+      },
+      {
+        "iteration": 22,
+        "train_loss": 0.6080638062736992,
+        "validation_loss": 0.6183871549473476
+      },
+      {
+        "iteration": 23,
+        "train_loss": 0.6078149447040145,
+        "validation_loss": 0.6180940209698994
+      },
+      {
+        "iteration": 24,
+        "train_loss": 0.6073268893651316,
+        "validation_loss": 0.6175169486499781
+      },
+      {
+        "iteration": 25,
+        "train_loss": 0.6070824283408572,
+        "validation_loss": 0.6161264943876178
+      },
+      {
+        "iteration": 26,
+        "train_loss": 0.605968885251667,
+        "validation_loss": 0.6156913541409554
+      },
+      {
+        "iteration": 27,
+        "train_loss": 0.6055173002732791,
+        "validation_loss": 0.6154288833659971
+      },
+      {
+        "iteration": 28,
+        "train_loss": 0.6052128283456442,
+        "validation_loss": 0.6151880849815443
+      },
+      {
+        "iteration": 29,
+        "train_loss": 0.6051056106369207,
+        "validation_loss": 0.6152864052642225
+      },
+      {
+        "iteration": 30,
+        "train_loss": 0.6050866293464919,
+        "validation_loss": 0.6152557074687608
+      },
+      {
+        "iteration": 31,
+        "train_loss": 0.6050690981484016,
+        "validation_loss": 0.6152604371233836
+      },
+      {
+        "iteration": 32,
+        "train_loss": 0.604970513199568,
+        "validation_loss": 0.6150778776233837
+      },
+      {
+        "iteration": 33,
+        "train_loss": 0.6048804601756498,
+        "validation_loss": 0.6148608405493627
+      },
+      {
+        "iteration": 34,
+        "train_loss": 0.6048096688671064,
+        "validation_loss": 0.6140458412694152
+      },
+      {
+        "iteration": 35,
+        "train_loss": 0.6046552313112072,
+        "validation_loss": 0.6141255202211298
+      },
+      {
+        "iteration": 36,
+        "train_loss": 0.604507451430031,
+        "validation_loss": 0.6141432025804905
+      },
+      {
+        "iteration": 37,
+        "train_loss": 0.6043608212384396,
+        "validation_loss": 0.6140406688368424
+      },
+      {
+        "iteration": 38,
+        "train_loss": 0.6041811016865223,
+        "validation_loss": 0.6136998314034545
+      },
+      {
+        "iteration": 39,
+        "train_loss": 0.6041408831497161,
+        "validation_loss": 0.6136238508499986
+      },
+      {
+        "iteration": 40,
+        "train_loss": 0.604058059592866,
+        "validation_loss": 0.6133246630322255
+      },
+      {
+        "iteration": 41,
+        "train_loss": 0.604048924982496,
+        "validation_loss": 0.6132344799169599
+      },
+      {
+        "iteration": 42,
+        "train_loss": 0.6040468992176454,
+        "validation_loss": 0.6132126710773133
+      },
+      {
+        "iteration": 43,
+        "train_loss": 0.6040449117695125,
+        "validation_loss": 0.6131889020576238
+      },
+      {
+        "iteration": 44,
+        "train_loss": 0.6040427190941905,
+        "validation_loss": 0.613163604299651
+      },
+      {
+        "iteration": 45,
+        "train_loss": 0.6040411447382762,
+        "validation_loss": 0.6131416385938646
+      },
+      {
+        "iteration": 46,
+        "train_loss": 0.6040405479036693,
+        "validation_loss": 0.6131384540888385
+      },
+      {
+        "iteration": 47,
+        "train_loss": 0.6040401256104346,
+        "validation_loss": 0.613141016711329
+      },
+      {
+        "iteration": 48,
+        "train_loss": 0.6040398200772836,
+        "validation_loss": 0.6131494912709701
+      },
+      {
+        "iteration": 49,
+        "train_loss": 0.6040395236881636,
+        "validation_loss": 0.6131569840454295
+      },
+      {
+        "iteration": 50,
+        "train_loss": 0.6040394638141388,
+        "validation_loss": 0.6131740396896134
+      },
+      {
+        "iteration": 51,
+        "train_loss": 0.6040391713599976,
+        "validation_loss": 0.6131635404191574
+      },
+      {
+        "iteration": 52,
+        "train_loss": 0.6040391131293938,
+        "validation_loss": 0.6131642320400229
+      },
+      {
+        "iteration": 53,
+        "train_loss": 0.6040390136344171,
+        "validation_loss": 0.6131512014423788
+      },
+      {
+        "iteration": 54,
+        "train_loss": 0.6040388974925314,
+        "validation_loss": 0.613151042241589
+      },
+      {
+        "iteration": 55,
+        "train_loss": 0.6040388338578363,
+        "validation_loss": 0.6131546344502711
+      },
+      {
+        "iteration": 56,
+        "train_loss": 0.6040387952460584,
+        "validation_loss": 0.613155542757021
+      },
+      {
+        "iteration": 57,
+        "train_loss": 0.6040387842957697,
+        "validation_loss": 0.6131562197588771
+      },
+      {
+        "iteration": 58,
+        "train_loss": 0.6040387752037069,
+        "validation_loss": 0.6131538532471177
+      },
+      {
+        "iteration": 59,
+        "train_loss": 0.6040387691172368,
+        "validation_loss": 0.613151946496936
+      },
+      {
+        "iteration": 60,
+        "train_loss": 0.6040387632464523,
+        "validation_loss": 0.6131497251139826
+      },
+      {
+        "iteration": 61,
+        "train_loss": 0.6040387523575613,
+        "validation_loss": 0.6131472063378234
+      },
+      {
+        "iteration": 62,
+        "train_loss": 0.604038745610772,
+        "validation_loss": 0.6131473425729599
+      },
+      {
+        "iteration": 63,
+        "train_loss": 0.604038743537542,
+        "validation_loss": 0.6131465466675621
+      },
+      {
+        "iteration": 64,
+        "train_loss": 0.6040387414215405,
+        "validation_loss": 0.6131485147901722
+      },
+      {
+        "iteration": 65,
+        "train_loss": 0.6040387411752483,
+        "validation_loss": 0.6131486475716824
+      },
+      {
+        "iteration": 66,
+        "train_loss": 0.6040387411544829,
+        "validation_loss": 0.6131487154463645
+      },
+      {
+        "iteration": 67,
+        "train_loss": 0.604038741150971,
+        "validation_loss": 0.6131487448428556
+      },
+      {
+        "iteration": 68,
+        "train_loss": 0.6040387411487282,
+        "validation_loss": 0.6131487375867537
+      },
+      {
+        "iteration": 69,
+        "train_loss": 0.6040387411471401,
+        "validation_loss": 0.6131487088717392
+      },
+      {
+        "iteration": 70,
+        "train_loss": 0.6040387411452495,
+        "validation_loss": 0.6131486774672572
+      },
+      {
+        "iteration": 71,
+        "train_loss": 0.6040387411451273,
+        "validation_loss": 0.6131486510508015
+      }
+    ],
+    "auc_evaluation": {
+      "protocol": "Frozen nine weights from actual-label 141537-pair scatter experiment; evaluate official NIH 25596 images, 14 diseases, cached random positive/negative prompts; POS=AUC(y,S+), NEG=AUC(1-y,S-), PNC=AUC(y,(S+-S-)/2); no refit",
+      "images": 25596,
+      "macro": {
+        "POS": 0.49756786372474543,
+        "NEG": 0.48111095639094587,
+        "PNC": 0.48302514759587184
+      },
+      "disease": [
+        {
+          "disease": "Atelectasis",
+          "POS": 0.44605970995734295,
+          "NEG": 0.5354959041135121,
+          "PNC": 0.48251020468151645
+        },
+        {
+          "disease": "Cardiomegaly",
+          "POS": 0.40885253390786036,
+          "NEG": 0.39708001296599005,
+          "PNC": 0.2799434143384795
+        },
+        {
+          "disease": "Effusion",
+          "POS": 0.5124763142740302,
+          "NEG": 0.4329379792743925,
+          "PNC": 0.4313685878129386
+        },
+        {
+          "disease": "Infiltration",
+          "POS": 0.6188452738372524,
+          "NEG": 0.3704497417534699,
+          "PNC": 0.525841598718132
+        },
+        {
+          "disease": "Mass",
+          "POS": 0.4816969141711388,
+          "NEG": 0.5642548689372893,
+          "PNC": 0.5617648424768001
+        },
+        {
+          "disease": "Nodule",
+          "POS": 0.4775651541029458,
+          "NEG": 0.5438447530530792,
+          "PNC": 0.5314691288944672
+        },
+        {
+          "disease": "Pneumonia",
+          "POS": 0.6251426939099156,
+          "NEG": 0.38190938032797384,
+          "PNC": 0.5707279341159777
+        },
+        {
+          "disease": "Pneumothorax",
+          "POS": 0.42407580028608544,
+          "NEG": 0.5752851343000369,
+          "PNC": 0.5172642161740953
+        },
+        {
+          "disease": "Consolidation",
+          "POS": 0.6346724466820342,
+          "NEG": 0.37941227474812345,
+          "PNC": 0.5525578155026416
+        },
+        {
+          "disease": "Edema",
+          "POS": 0.7211827432799424,
+          "NEG": 0.24145880873374692,
+          "PNC": 0.36961592941488364
+        },
+        {
+          "disease": "Emphysema",
+          "POS": 0.40913178321723886,
+          "NEG": 0.5519879019239162,
+          "PNC": 0.44874673934095266
+        },
+        {
+          "disease": "Fibrosis",
+          "POS": 0.38580726329335635,
+          "NEG": 0.6318257547828764,
+          "PNC": 0.5239222167859674
+        },
+        {
+          "disease": "Pleural Thickening",
+          "POS": 0.434387656517785,
+          "NEG": 0.5681046708812976,
+          "PNC": 0.492931053229437
+        },
+        {
+          "disease": "Hernia",
+          "POS": 0.38605380470950745,
+          "NEG": 0.5615062036775365,
+          "PNC": 0.4736883848559161
+        }
+      ]
+    },
+    "audit": {
+      "checks": {
+        "weight_source": "previous_weights, actual-label 141537-pair model; not full-15-item model",
+        "label_order": true,
+        "prompt_order": true,
+        "all_training_actual_labels_present": true,
+        "official_test_images": 25596,
+        "old_pairs": 141537,
+        "score_check_max_error": 5.773159728050814e-15,
+        "independent_rank_auc_max_error": 1.1102230246251565e-16,
+        "identical_image_prompt_matches": 7471,
+        "cache_max_abs_difference": 1.7881393432617188e-07,
+        "training_vs_eval_same_prompt_pair_fraction": 0.00938840478053255,
+        "NEG_direction": "AUC(1-y,S-)",
+        "POS_direction": "AUC(y,S+)",
+        "PNC_direction": "AUC(y,(S+-S-)/2)"
+      },
+      "replayed_original_experiment": [
+        {
+          "split": "train",
+          "condition": "original",
+          "n": 88924,
+          "accuracy": 0.4949057622239216,
+          "pair_loss": 0.7165608927512189,
+          "margin_mean": -0.03326732394282726
+        },
+        {
+          "split": "train",
+          "condition": "learned",
+          "n": 88924,
+          "accuracy": 0.7041743511313031,
+          "pair_loss": 0.6040405479036693,
+          "margin_mean": 0.4089914480903864
+        },
+        {
+          "split": "validation",
+          "condition": "original",
+          "n": 15546,
+          "accuracy": 0.49581886015695353,
+          "pair_loss": 0.7161007162093683,
+          "margin_mean": -0.032250444867859634
+        },
+        {
+          "split": "validation",
+          "condition": "learned",
+          "n": 15546,
+          "accuracy": 0.6961276212530555,
+          "pair_loss": 0.6131384540888385,
+          "margin_mean": 0.3879523322716472
+        },
+        {
+          "split": "test",
+          "condition": "original",
+          "n": 37067,
+          "accuracy": 0.46672242156095717,
+          "pair_loss": 0.7170919578902484,
+          "margin_mean": -0.03205761550754187
+        },
+        {
+          "split": "test",
+          "condition": "learned",
+          "n": 37067,
+          "accuracy": 0.659589392181725,
+          "pair_loss": 0.6306641414239629,
+          "margin_mean": 0.3879200089088704
+        }
+      ],
+      "all_test_summary": [
+        {
+          "condition": "original",
+          "POS": 0.5251654384402519,
+          "NEG": 0.49759201812426823,
+          "PNC": 0.5176317073107687,
+          "present_positive_choice": 0.4786306411557683,
+          "absent_positive_choice": 0.4557910482159598,
+          "present_margin_mean": -0.022450484694379807,
+          "absent_margin_mean": -0.03925618880105002,
+          "micro_present_positive_choice": 0.47004337278541497,
+          "micro_absent_positive_choice": 0.4563746836666284
+        },
+        {
+          "condition": "learned",
+          "POS": 0.49756786372474543,
+          "NEG": 0.48111095639094587,
+          "PNC": 0.48302514759587184,
+          "present_positive_choice": 0.6574707929792435,
+          "absent_positive_choice": 0.700800816599459,
+          "present_margin_mean": 0.39637563147432403,
+          "absent_margin_mean": 0.48477219381983233,
+          "micro_present_positive_choice": 0.6829743438947291,
+          "micro_absent_positive_choice": 0.7000253670675066
+        }
+      ],
+      "disease": [
+        {
+          "condition": "original",
+          "disease": "Atelectasis",
+          "POS": 0.5299720570996174,
+          "NEG": 0.48561998811573676,
+          "PNC": 0.5148243427964543,
+          "present_positive_choice": 0.5605367490088442,
+          "absent_positive_choice": 0.5399919343997849,
+          "present_margin_mean": 0.021547250284551126,
+          "absent_margin_mean": 0.010415404075741303,
+          "present_pos_score": 0.21226136887630603,
+          "absent_pos_score": 0.19245838284712205,
+          "present_neg_score": 0.1907141185917549,
+          "absent_neg_score": 0.18204297877138076
+        },
+        {
+          "condition": "original",
+          "disease": "Cardiomegaly",
+          "POS": 0.5475597557423497,
+          "NEG": 0.5691123769864279,
+          "PNC": 0.5948878315617355,
+          "present_positive_choice": 0.6856875584658559,
+          "absent_positive_choice": 0.5807885187752273,
+          "present_margin_mean": 0.13450104286745035,
+          "absent_margin_mean": 0.04574453851576529,
+          "present_pos_score": 0.24897384744320958,
+          "absent_pos_score": 0.22098012361341152,
+          "present_neg_score": 0.11447280457575926,
+          "absent_neg_score": 0.17523558509764625
+        },
+        {
+          "condition": "original",
+          "disease": "Effusion",
+          "POS": 0.539363163468452,
+          "NEG": 0.5097913082526542,
+          "PNC": 0.531911210923038,
+          "present_positive_choice": 0.5592528982395878,
+          "absent_positive_choice": 0.518005540166205,
+          "present_margin_mean": 0.027741681914678545,
+          "absent_margin_mean": -0.009970496357565034,
+          "present_pos_score": 0.18398512162247593,
+          "absent_pos_score": 0.14743238469699735,
+          "present_neg_score": 0.1562434397077974,
+          "absent_neg_score": 0.15740288105456238
+        },
+        {
+          "condition": "original",
+          "disease": "Infiltration",
+          "POS": 0.5757871893947618,
+          "NEG": 0.5001596742420416,
+          "PNC": 0.5501808824074741,
+          "present_positive_choice": 0.39725130890052357,
+          "absent_positive_choice": 0.3281667008827756,
+          "present_margin_mean": -0.08925411795748776,
+          "absent_margin_mean": -0.14235981112183482,
+          "present_pos_score": 0.10922251050949382,
+          "absent_pos_score": 0.0569139757424089,
+          "present_neg_score": 0.19847662846698158,
+          "absent_neg_score": 0.19927378686424374
+        },
+        {
+          "condition": "original",
+          "disease": "Mass",
+          "POS": 0.4940703786068441,
+          "NEG": 0.46923418780422466,
+          "PNC": 0.46842586476364034,
+          "present_positive_choice": 0.44679633867276886,
+          "absent_positive_choice": 0.5000838644750084,
+          "present_margin_mean": -0.0481636272376981,
+          "absent_margin_mean": -0.021314712450300078,
+          "present_pos_score": 0.16469796040684548,
+          "absent_pos_score": 0.1686430603135979,
+          "present_neg_score": 0.2128615876445436,
+          "absent_neg_score": 0.189957772763898
+        },
+        {
+          "condition": "original",
+          "disease": "Nodule",
+          "POS": 0.44798993291359124,
+          "NEG": 0.5082933076873117,
+          "PNC": 0.47097244001062094,
+          "present_positive_choice": 0.5606900800985829,
+          "absent_positive_choice": 0.5943770074667334,
+          "present_margin_mean": 0.015757174500088855,
+          "absent_margin_mean": 0.044133490911097646,
+          "present_pos_score": 0.15885660235981205,
+          "absent_pos_score": 0.19416008146067165,
+          "present_neg_score": 0.14309942785972318,
+          "absent_neg_score": 0.15002659054957404
+        },
+        {
+          "condition": "original",
+          "disease": "Pneumonia",
+          "POS": 0.4376696092282531,
+          "NEG": 0.5608175565046297,
+          "PNC": 0.4935647520049102,
+          "present_positive_choice": 0.42882882882882883,
+          "absent_positive_choice": 0.43340920889740825,
+          "present_margin_mean": -0.04138128616019761,
+          "absent_margin_mean": -0.03829375909828209,
+          "present_pos_score": 0.147558422508182,
+          "absent_pos_score": 0.18756397153568072,
+          "present_neg_score": 0.18893970866837959,
+          "absent_neg_score": 0.22585773063396278
+        },
+        {
+          "condition": "original",
+          "disease": "Pneumothorax",
+          "POS": 0.45811155630199185,
+          "NEG": 0.50650087140449,
+          "PNC": 0.4637740123052901,
+          "present_positive_choice": 0.27654784240150093,
+          "absent_positive_choice": 0.3601238498103005,
+          "present_margin_mean": -0.1129831343605383,
+          "absent_margin_mean": -0.09500590504816186,
+          "present_pos_score": 0.17690786062580452,
+          "absent_pos_score": 0.20109878908988163,
+          "present_neg_score": 0.28989099498634285,
+          "absent_neg_score": 0.29610469413804347
+        },
+        {
+          "condition": "original",
+          "disease": "Consolidation",
+          "POS": 0.545765834080799,
+          "NEG": 0.5013806771917716,
+          "PNC": 0.5336151056072613,
+          "present_positive_choice": 0.4539944903581267,
+          "absent_positive_choice": 0.3939699760312855,
+          "present_margin_mean": -0.037088515456753235,
+          "absent_margin_mean": -0.06193256746883099,
+          "present_pos_score": 0.16083984529835335,
+          "absent_pos_score": 0.13690823177047984,
+          "present_neg_score": 0.19792836075510656,
+          "absent_neg_score": 0.19884079923931083
+        },
+        {
+          "condition": "original",
+          "disease": "Edema",
+          "POS": 0.5302261217076182,
+          "NEG": 0.6414611311891519,
+          "PNC": 0.6364894114656995,
+          "present_positive_choice": 0.7913513513513514,
+          "absent_positive_choice": 0.6020428843581533,
+          "present_margin_mean": 0.15811620621733533,
+          "absent_margin_mean": 0.054422465965378176,
+          "present_pos_score": 0.27998255931043575,
+          "absent_pos_score": 0.2637727668210867,
+          "present_neg_score": 0.12186635309310052,
+          "absent_neg_score": 0.20935030085570852
+        },
+        {
+          "condition": "original",
+          "disease": "Emphysema",
+          "POS": 0.603433886897506,
+          "NEG": 0.29749793693690024,
+          "PNC": 0.43916279796050894,
+          "present_positive_choice": 0.21500457456541627,
+          "absent_positive_choice": 0.2764967554993266,
+          "present_margin_mean": -0.19800929175377485,
+          "absent_margin_mean": -0.14259378112386772,
+          "present_pos_score": 0.08997568442397255,
+          "absent_pos_score": 0.007557285656951795,
+          "present_neg_score": 0.2879849761777475,
+          "absent_neg_score": 0.15015106678081952
+        },
+        {
+          "condition": "original",
+          "disease": "Fibrosis",
+          "POS": 0.6272079531952159,
+          "NEG": 0.4253198824855288,
+          "PNC": 0.5413410738293665,
+          "present_positive_choice": 0.5218390804597701,
+          "absent_positive_choice": 0.4620245618218672,
+          "present_margin_mean": 0.02063114807850005,
+          "absent_margin_mean": -0.017277001094448685,
+          "present_pos_score": 0.10638125032667359,
+          "absent_pos_score": 0.010935279961676954,
+          "present_neg_score": 0.08575010224817355,
+          "absent_neg_score": 0.028212281056125638
+        },
+        {
+          "condition": "original",
+          "disease": "Pleural Thickening",
+          "POS": 0.45296876944894626,
+          "NEG": 0.4535668779348846,
+          "PNC": 0.4312462721082696,
+          "present_positive_choice": 0.40769903762029747,
+          "absent_positive_choice": 0.48681143417985523,
+          "present_margin_mean": -0.09017641456613203,
+          "absent_margin_mean": -0.018122624529586965,
+          "present_pos_score": 0.07547114470317198,
+          "absent_pos_score": 0.10898576360230143,
+          "present_neg_score": 0.165647559269304,
+          "absent_neg_score": 0.1271083881318884
+        },
+        {
+          "condition": "original",
+          "disease": "Hernia",
+          "POS": 0.5621899300775801,
+          "NEG": 0.5375324770040021,
+          "PNC": 0.5764479046064926,
+          "present_positive_choice": 0.3953488372093023,
+          "absent_positive_choice": 0.30478243825950607,
+          "present_margin_mean": -0.07554490209133975,
+          "absent_margin_mean": -0.15743188438980454,
+          "present_pos_score": -0.009542462825988729,
+          "absent_pos_score": -0.05767742473385604,
+          "present_neg_score": 0.06600243926535103,
+          "absent_neg_score": 0.09975445965594852
+        },
+        {
+          "condition": "learned",
+          "disease": "Atelectasis",
+          "POS": 0.44605970995734295,
+          "NEG": 0.5354959041135121,
+          "PNC": 0.48251020468151645,
+          "present_positive_choice": 0.7313205245501677,
+          "absent_positive_choice": 0.7485325088497558,
+          "present_margin_mean": 0.5360850024378597,
+          "absent_margin_mean": 0.5961317721897522,
+          "present_pos_score": -1.0924659377392458,
+          "absent_pos_score": -0.8062272380184485,
+          "present_neg_score": -1.6285509401771054,
+          "absent_neg_score": -1.4023590102082009
+        },
+        {
+          "condition": "learned",
+          "disease": "Cardiomegaly",
+          "POS": 0.40885253390786036,
+          "NEG": 0.39708001296599005,
+          "PNC": 0.2799434143384795,
+          "present_positive_choice": 0.3479887745556595,
+          "absent_positive_choice": 0.6775798100053003,
+          "present_margin_mean": -0.5876380498531316,
+          "absent_margin_mean": 0.44349762633597317,
+          "present_pos_score": -1.1579592626179427,
+          "absent_pos_score": -0.6635032933077791,
+          "present_neg_score": -0.570321212764811,
+          "absent_neg_score": -1.1070009196437522
+        },
+        {
+          "condition": "learned",
+          "disease": "Effusion",
+          "POS": 0.5124763142740302,
+          "NEG": 0.4329379792743925,
+          "PNC": 0.4313685878129386,
+          "present_positive_choice": 0.5680549592099614,
+          "absent_positive_choice": 0.6700257904288853,
+          "present_margin_mean": 0.1631903539307309,
+          "absent_margin_mean": 0.42033149908590256,
+          "present_pos_score": -1.1330694827972498,
+          "absent_pos_score": -1.1786622441305687,
+          "present_neg_score": -1.2962598367279807,
+          "absent_neg_score": -1.5989937432164711
+        },
+        {
+          "condition": "learned",
+          "disease": "Infiltration",
+          "POS": 0.6188452738372524,
+          "NEG": 0.3704497417534699,
+          "PNC": 0.525841598718132,
+          "present_positive_choice": 0.8476767015706806,
+          "absent_positive_choice": 0.8259597618558817,
+          "present_margin_mean": 1.0556818595805961,
+          "absent_margin_mean": 0.9881541836883787,
+          "present_pos_score": -0.31606326287701825,
+          "absent_pos_score": -0.9043929876741927,
+          "present_neg_score": -1.3717451224576147,
+          "absent_neg_score": -1.8925471713625714
+        },
+        {
+          "condition": "learned",
+          "disease": "Mass",
+          "POS": 0.4816969141711388,
+          "NEG": 0.5642548689372893,
+          "PNC": 0.5617648424768001,
+          "present_positive_choice": 0.8117848970251716,
+          "absent_positive_choice": 0.7860617242536062,
+          "present_margin_mean": 0.9418836168228402,
+          "absent_margin_mean": 0.7079388848632792,
+          "present_pos_score": -1.2066847656442956,
+          "absent_pos_score": -1.0705561822713334,
+          "present_neg_score": -2.1485683824671358,
+          "absent_neg_score": -1.7784950671346125
+        },
+        {
+          "condition": "learned",
+          "disease": "Nodule",
+          "POS": 0.4775651541029458,
+          "NEG": 0.5438447530530792,
+          "PNC": 0.5314691288944672,
+          "present_positive_choice": 0.6487985212569316,
+          "absent_positive_choice": 0.6184040378759438,
+          "present_margin_mean": 0.3479445355018875,
+          "absent_margin_mean": 0.2527808196987946,
+          "present_pos_score": -1.5862479395460582,
+          "absent_pos_score": -1.4291520393793653,
+          "present_neg_score": -1.934192475047946,
+          "absent_neg_score": -1.68193285907816
+        },
+        {
+          "condition": "learned",
+          "disease": "Pneumonia",
+          "POS": 0.6251426939099156,
+          "NEG": 0.38190938032797384,
+          "PNC": 0.5707279341159777,
+          "present_positive_choice": 0.7243243243243244,
+          "absent_positive_choice": 0.6459007228145841,
+          "present_margin_mean": 0.5498006563087735,
+          "absent_margin_mean": 0.3572990424748391,
+          "present_pos_score": -0.5497821880336757,
+          "absent_pos_score": -1.318165730857974,
+          "present_neg_score": -1.0995828443424494,
+          "absent_neg_score": -1.675464773332813
+        },
+        {
+          "condition": "learned",
+          "disease": "Pneumothorax",
+          "POS": 0.42407580028608544,
+          "NEG": 0.5752851343000369,
+          "PNC": 0.5172642161740953,
+          "present_positive_choice": 0.5519699812382739,
+          "absent_positive_choice": 0.5033360952422485,
+          "present_margin_mean": 0.015609450738501729,
+          "absent_margin_mean": 0.011805202976687142,
+          "present_pos_score": -1.2755056053971117,
+          "absent_pos_score": -0.9052872258007627,
+          "present_neg_score": -1.2911150561356133,
+          "absent_neg_score": -0.9170924287774499
+        },
+        {
+          "condition": "learned",
+          "disease": "Consolidation",
+          "POS": 0.6346724466820342,
+          "NEG": 0.37941227474812345,
+          "PNC": 0.5525578155026416,
+          "present_positive_choice": 0.793939393939394,
+          "absent_positive_choice": 0.7376897523232833,
+          "present_margin_mean": 0.7649853527384136,
+          "absent_margin_mean": 0.6038575385157479,
+          "present_pos_score": -0.2715456448058162,
+          "absent_pos_score": -1.0139773578455589,
+          "present_neg_score": -1.0365309975442298,
+          "absent_neg_score": -1.6178348963613067
+        },
+        {
+          "condition": "learned",
+          "disease": "Edema",
+          "POS": 0.7211827432799424,
+          "NEG": 0.24145880873374692,
+          "PNC": 0.36961592941488364,
+          "present_positive_choice": 0.42702702702702705,
+          "absent_positive_choice": 0.6247415994487455,
+          "present_margin_mean": -0.11682596595511607,
+          "absent_margin_mean": 0.27928865415406257,
+          "present_pos_score": 0.6779745843880687,
+          "absent_pos_score": -0.413589321101576,
+          "present_neg_score": 0.7948005503431848,
+          "absent_neg_score": -0.6928779752556383
+        },
+        {
+          "condition": "learned",
+          "disease": "Emphysema",
+          "POS": 0.40913178321723886,
+          "NEG": 0.5519879019239162,
+          "PNC": 0.44874673934095266,
+          "present_positive_choice": 0.576395242451967,
+          "absent_positive_choice": 0.662816797943109,
+          "present_margin_mean": 0.23501834217459183,
+          "absent_margin_mean": 0.37301174089388217,
+          "present_pos_score": -1.5302211168008841,
+          "absent_pos_score": -1.1633513657556127,
+          "present_neg_score": -1.765239458975476,
+          "absent_neg_score": -1.5363631066494947
+        },
+        {
+          "condition": "learned",
+          "disease": "Fibrosis",
+          "POS": 0.38580726329335635,
+          "NEG": 0.6318257547828764,
+          "PNC": 0.5239222167859674,
+          "present_positive_choice": 0.6919540229885057,
+          "absent_positive_choice": 0.7221891021819482,
+          "present_margin_mean": 0.42365582966617216,
+          "absent_margin_mean": 0.3694520331393292,
+          "present_pos_score": -1.8527000406916785,
+          "absent_pos_score": -1.1793900869784861,
+          "present_neg_score": -2.276355870357851,
+          "absent_neg_score": -1.5488421201178153
+        },
+        {
+          "condition": "learned",
+          "disease": "Pleural Thickening",
+          "POS": 0.434387656517785,
+          "NEG": 0.5681046708812976,
+          "PNC": 0.492931053229437,
+          "present_positive_choice": 0.7042869641294838,
+          "absent_positive_choice": 0.7617879196826566,
+          "present_margin_mean": 0.4707891119558473,
+          "absent_margin_mean": 0.4925119060120281,
+          "present_pos_score": -1.605814189979326,
+          "absent_pos_score": -1.2221809403983197,
+          "present_neg_score": -2.076603301935173,
+          "absent_neg_score": -1.714692846410348
+        },
+        {
+          "condition": "learned",
+          "disease": "Hernia",
+          "POS": 0.38605380470950745,
+          "NEG": 0.5615062036775365,
+          "PNC": 0.4736883848559161,
+          "present_positive_choice": 0.7790697674418605,
+          "absent_positive_choice": 0.8261858094864759,
+          "present_margin_mean": 0.74907874459257,
+          "absent_margin_mean": 0.8907498094489953,
+          "present_pos_score": -0.7659542444650068,
+          "absent_pos_score": -0.34354193439874803,
+          "present_neg_score": -1.5150329890575769,
+          "absent_neg_score": -1.2342917438477432
+        }
+      ],
+      "original_actual_label_prompts_preserved_auc": [
+        {
+          "condition": "original",
+          "POS": 0.5274171319318772,
+          "NEG": 0.4978603692262689,
+          "PNC": 0.5219964918770038
+        },
+        {
+          "condition": "learned",
+          "POS": 0.49551575251539354,
+          "NEG": 0.48107014184285857,
+          "PNC": 0.47858966922402235
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "completed_images": 112120,
+    "total_images": 112120,
+    "images_per_second": 61.91952551436595,
+    "remaining_seconds": 0.0
+  },
+  "protocol": {
+    "model": "CARZero_best_model.ckpt; frozen last T2I/I2T attention output before query addition/FFN/MLP",
+    "data": "same encoder pairs.npz: 112120 images x 15 findings x positive/negative text, including No Finding",
+    "parameters": "nine global weights initialized to 1, no bias",
+    "loss": "softplus(-label*(positive-negative)); each disease and present/absent side equally weighted; tau=1",
+    "selection": "minimum validation loss including initial weights",
+    "selected_iteration": 47,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "reference": "mean from train pairs only; fixed existing synthetic noise cache",
+    "split": "same encoder patient-disjoint alignment split; official test",
+    "reconstruction_error": 1.4432899320127035e-15
+  },
+  "comparison": [
+    {
+      "split": "train",
+      "condition": "original",
+      "images": 73510,
+      "pairs": 1102650,
+      "present_accuracy": 0.49776213395708696,
+      "absent_accuracy": 0.646555380842555,
+      "accuracy": 0.634555842742484,
+      "macro_balanced_accuracy": 0.5608065332993436,
+      "true_minus_false_mean": 0.09313914015422367
+    },
+    {
+      "split": "train",
+      "condition": "learned",
+      "images": 73510,
+      "pairs": 1102650,
+      "present_accuracy": 0.5121002204129369,
+      "absent_accuracy": 0.7044378855824946,
+      "accuracy": 0.6889266766426336,
+      "macro_balanced_accuracy": 0.6012917822240418,
+      "true_minus_false_mean": 0.31370750299775596
+    },
+    {
+      "split": "validation",
+      "condition": "original",
+      "images": 13014,
+      "pairs": 195210,
+      "present_accuracy": 0.4946610060465715,
+      "absent_accuracy": 0.646367664084068,
+      "accuracy": 0.6342861533732903,
+      "macro_balanced_accuracy": 0.5509106898429464,
+      "true_minus_false_mean": 0.09320168130331767
+    },
+    {
+      "split": "validation",
+      "condition": "learned",
+      "images": 13014,
+      "pairs": 195210,
+      "present_accuracy": 0.5043097902997555,
+      "absent_accuracy": 0.7125857155579304,
+      "accuracy": 0.6959991803698581,
+      "macro_balanced_accuracy": 0.5981823975689866,
+      "true_minus_false_mean": 0.32122667447024084
+    },
+    {
+      "split": "test",
+      "condition": "original",
+      "images": 25596,
+      "pairs": 383940,
+      "present_accuracy": 0.4659670326705695,
+      "absent_accuracy": 0.5447930510590331,
+      "accuracy": 0.5371828931603897,
+      "macro_balanced_accuracy": 0.5114614189819818,
+      "true_minus_false_mean": 0.03147334629409615
+    },
+    {
+      "split": "test",
+      "condition": "learned",
+      "images": 25596,
+      "pairs": 383940,
+      "present_accuracy": 0.5578816737259557,
+      "absent_accuracy": 0.5538049949116823,
+      "accuracy": 0.55419857269365,
+      "macro_balanced_accuracy": 0.5735489943741648,
+      "true_minus_false_mean": 0.12507583025533262
+    }
+  ],
+  "disease": [
+    {
+      "condition": "original",
+      "disease": "Atelectasis",
+      "n_present": 3279,
+      "present_accuracy": 0.5605367490088442,
+      "absent_accuracy": 0.46000806560021507,
+      "balanced_accuracy": 0.5102724073045296
+    },
+    {
+      "condition": "original",
+      "disease": "Cardiomegaly",
+      "n_present": 1069,
+      "present_accuracy": 0.6856875584658559,
+      "absent_accuracy": 0.4192114812247727,
+      "balanced_accuracy": 0.5524495198453143
+    },
+    {
+      "condition": "original",
+      "disease": "Effusion",
+      "n_present": 4658,
+      "present_accuracy": 0.5592528982395878,
+      "absent_accuracy": 0.481994459833795,
+      "balanced_accuracy": 0.5206236790366914
+    },
+    {
+      "condition": "original",
+      "disease": "Infiltration",
+      "n_present": 6112,
+      "present_accuracy": 0.39725130890052357,
+      "absent_accuracy": 0.6718332991172243,
+      "balanced_accuracy": 0.5345423040088739
+    },
+    {
+      "condition": "original",
+      "disease": "Mass",
+      "n_present": 1748,
+      "present_accuracy": 0.44679633867276886,
+      "absent_accuracy": 0.4999161355249916,
+      "balanced_accuracy": 0.4733562370988802
+    },
+    {
+      "condition": "original",
+      "disease": "Nodule",
+      "n_present": 1623,
+      "present_accuracy": 0.5606900800985829,
+      "absent_accuracy": 0.4056229925332666,
+      "balanced_accuracy": 0.48315653631592476
+    },
+    {
+      "condition": "original",
+      "disease": "Pneumonia",
+      "n_present": 555,
+      "present_accuracy": 0.42882882882882883,
+      "absent_accuracy": 0.5665907911025917,
+      "balanced_accuracy": 0.49770980996571024
+    },
+    {
+      "condition": "original",
+      "disease": "Pneumothorax",
+      "n_present": 2665,
+      "present_accuracy": 0.27654784240150093,
+      "absent_accuracy": 0.6398761501896996,
+      "balanced_accuracy": 0.4582119962956003
+    },
+    {
+      "condition": "original",
+      "disease": "Consolidation",
+      "n_present": 1815,
+      "present_accuracy": 0.4539944903581267,
+      "absent_accuracy": 0.6060300239687145,
+      "balanced_accuracy": 0.5300122571634206
+    },
+    {
+      "condition": "original",
+      "disease": "Edema",
+      "n_present": 925,
+      "present_accuracy": 0.7913513513513514,
+      "absent_accuracy": 0.3979571156418467,
+      "balanced_accuracy": 0.5946542334965991
+    },
+    {
+      "condition": "original",
+      "disease": "Emphysema",
+      "n_present": 1093,
+      "present_accuracy": 0.21500457456541627,
+      "absent_accuracy": 0.7235032445006734,
+      "balanced_accuracy": 0.4692539095330448
+    },
+    {
+      "condition": "original",
+      "disease": "Fibrosis",
+      "n_present": 435,
+      "present_accuracy": 0.5218390804597701,
+      "absent_accuracy": 0.5379754381781329,
+      "balanced_accuracy": 0.5299072593189516
+    },
+    {
+      "condition": "original",
+      "disease": "Pleural Thickening",
+      "n_present": 1143,
+      "present_accuracy": 0.40769903762029747,
+      "absent_accuracy": 0.5131885658201447,
+      "balanced_accuracy": 0.4604438017202211
+    },
+    {
+      "condition": "original",
+      "disease": "Hernia",
+      "n_present": 86,
+      "present_accuracy": 0.3953488372093023,
+      "absent_accuracy": 0.6952175617404939,
+      "balanced_accuracy": 0.5452831994748981
+    },
+    {
+      "condition": "original",
+      "disease": "No Finding",
+      "n_present": 9861,
+      "present_accuracy": 0.45472061657032753,
+      "absent_accuracy": 0.569367651731808,
+      "balanced_accuracy": 0.5120441341510678
+    },
+    {
+      "condition": "learned",
+      "disease": "Atelectasis",
+      "n_present": 3279,
+      "present_accuracy": 0.5532174443427874,
+      "absent_accuracy": 0.5983779181789667,
+      "balanced_accuracy": 0.575797681260877
+    },
+    {
+      "condition": "learned",
+      "disease": "Cardiomegaly",
+      "n_present": 1069,
+      "present_accuracy": 0.6061739943872778,
+      "absent_accuracy": 0.6173196885065438,
+      "balanced_accuracy": 0.6117468414469108
+    },
+    {
+      "condition": "learned",
+      "disease": "Effusion",
+      "n_present": 4658,
+      "present_accuracy": 0.6386861313868614,
+      "absent_accuracy": 0.574601203553348,
+      "balanced_accuracy": 0.6066436674701047
+    },
+    {
+      "condition": "learned",
+      "disease": "Infiltration",
+      "n_present": 6112,
+      "present_accuracy": 0.5922774869109948,
+      "absent_accuracy": 0.5446006980086224,
+      "balanced_accuracy": 0.5684390924598086
+    },
+    {
+      "condition": "learned",
+      "disease": "Mass",
+      "n_present": 1748,
+      "present_accuracy": 0.8197940503432495,
+      "absent_accuracy": 0.34879235155987925,
+      "balanced_accuracy": 0.5842932009515643
+    },
+    {
+      "condition": "learned",
+      "disease": "Nodule",
+      "n_present": 1623,
+      "present_accuracy": 0.6863832409118915,
+      "absent_accuracy": 0.2794810828849122,
+      "balanced_accuracy": 0.4829321618984018
+    },
+    {
+      "condition": "learned",
+      "disease": "Pneumonia",
+      "n_present": 555,
+      "present_accuracy": 0.6486486486486487,
+      "absent_accuracy": 0.4146000559083104,
+      "balanced_accuracy": 0.5316243522784796
+    },
+    {
+      "condition": "learned",
+      "disease": "Pneumothorax",
+      "n_present": 2665,
+      "present_accuracy": 0.5084427767354597,
+      "absent_accuracy": 0.7342898259997384,
+      "balanced_accuracy": 0.621366301367599
+    },
+    {
+      "condition": "learned",
+      "disease": "Consolidation",
+      "n_present": 1815,
+      "present_accuracy": 0.6457300275482094,
+      "absent_accuracy": 0.5347966864303435,
+      "balanced_accuracy": 0.5902633569892765
+    },
+    {
+      "condition": "learned",
+      "disease": "Edema",
+      "n_present": 925,
+      "present_accuracy": 0.5589189189189189,
+      "absent_accuracy": 0.6867982651696324,
+      "balanced_accuracy": 0.6228585920442756
+    },
+    {
+      "condition": "learned",
+      "disease": "Emphysema",
+      "n_present": 1093,
+      "present_accuracy": 0.4254345837145471,
+      "absent_accuracy": 0.6632657225645839,
+      "balanced_accuracy": 0.5443501531395656
+    },
+    {
+      "condition": "learned",
+      "disease": "Fibrosis",
+      "n_present": 435,
+      "present_accuracy": 0.6206896551724138,
+      "absent_accuracy": 0.509121259091451,
+      "balanced_accuracy": 0.5649054571319324
+    },
+    {
+      "condition": "learned",
+      "disease": "Pleural Thickening",
+      "n_present": 1143,
+      "present_accuracy": 0.7926509186351706,
+      "absent_accuracy": 0.37210158262789844,
+      "balanced_accuracy": 0.5823762506315345
+    },
+    {
+      "condition": "learned",
+      "disease": "Hernia",
+      "n_present": 86,
+      "present_accuracy": 0.3372093023255814,
+      "absent_accuracy": 0.7655429243433948,
+      "balanced_accuracy": 0.5513761133344881
+    },
+    {
+      "condition": "learned",
+      "disease": "No Finding",
+      "n_present": 9861,
+      "present_accuracy": 0.40573978298347024,
+      "absent_accuracy": 0.7227836034318399,
+      "balanced_accuracy": 0.5642616932076551
+    }
+  ],
+  "errors": [
+    {
+      "condition": "original",
+      "disease_positive_pairs": 27206,
+      "disease_negative_pairs": 331138,
+      "FN": 14418,
+      "FP": 151123,
+      "no_finding_images": 9861,
+      "no_finding_FP": 5377
+    },
+    {
+      "condition": "learned",
+      "disease_positive_pairs": 27206,
+      "disease_negative_pairs": 331138,
+      "FN": 10528,
+      "FP": 150411,
+      "no_finding_images": 9861,
+      "no_finding_FP": 5860
+    }
+  ],
+  "weights": {
+    "mean_mean": 2.1256589538630735,
+    "mean_noise": 0.27220748187768895,
+    "mean_residual": 3.422914079604835,
+    "noise_mean": -1.410830049529958,
+    "noise_noise": -7.221236311719975,
+    "noise_residual": -3.7023146102366753,
+    "residual_mean": -1.27085696856183,
+    "residual_noise": -0.3502906829356584,
+    "residual_residual": -0.11353083803918654
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "train_loss": 0.6829696918404105,
+      "validation_loss": 0.6841398046520024
+    },
+    {
+      "iteration": 1,
+      "train_loss": 0.6712500254145954,
+      "validation_loss": 0.6727933525917846
+    },
+    {
+      "iteration": 2,
+      "train_loss": 0.6627960549466277,
+      "validation_loss": 0.6650921921510574
+    },
+    {
+      "iteration": 3,
+      "train_loss": 0.6624497499854374,
+      "validation_loss": 0.6650577329411462
+    },
+    {
+      "iteration": 4,
+      "train_loss": 0.6620968585721964,
+      "validation_loss": 0.6648262429704146
+    },
+    {
+      "iteration": 5,
+      "train_loss": 0.6616631229089808,
+      "validation_loss": 0.6645144487106366
+    },
+    {
+      "iteration": 6,
+      "train_loss": 0.6615473597641999,
+      "validation_loss": 0.6642564981949497
+    },
+    {
+      "iteration": 7,
+      "train_loss": 0.6614901112169381,
+      "validation_loss": 0.6641525719926265
+    },
+    {
+      "iteration": 8,
+      "train_loss": 0.6614557886502688,
+      "validation_loss": 0.6640632178859298
+    },
+    {
+      "iteration": 9,
+      "train_loss": 0.6614250718937281,
+      "validation_loss": 0.6640041994368517
+    },
+    {
+      "iteration": 10,
+      "train_loss": 0.6613973542238061,
+      "validation_loss": 0.6639607729338822
+    },
+    {
+      "iteration": 11,
+      "train_loss": 0.6613728127026284,
+      "validation_loss": 0.6639358810175212
+    },
+    {
+      "iteration": 12,
+      "train_loss": 0.6613429555875856,
+      "validation_loss": 0.6638718800643846
+    },
+    {
+      "iteration": 13,
+      "train_loss": 0.6612898981787514,
+      "validation_loss": 0.6637448514503875
+    },
+    {
+      "iteration": 14,
+      "train_loss": 0.6612674198083326,
+      "validation_loss": 0.6634731787359599
+    },
+    {
+      "iteration": 15,
+      "train_loss": 0.6612208110213039,
+      "validation_loss": 0.6634936571318382
+    },
+    {
+      "iteration": 16,
+      "train_loss": 0.661209778718578,
+      "validation_loss": 0.6634889149026185
+    },
+    {
+      "iteration": 17,
+      "train_loss": 0.6612033078386182,
+      "validation_loss": 0.6634786373965404
+    },
+    {
+      "iteration": 18,
+      "train_loss": 0.6611898701903681,
+      "validation_loss": 0.6634604319846866
+    },
+    {
+      "iteration": 19,
+      "train_loss": 0.6611732112695009,
+      "validation_loss": 0.6634963157703938
+    },
+    {
+      "iteration": 20,
+      "train_loss": 0.6611629820637728,
+      "validation_loss": 0.6634730471428695
+    },
+    {
+      "iteration": 21,
+      "train_loss": 0.6611551600375168,
+      "validation_loss": 0.6634903927981016
+    },
+    {
+      "iteration": 22,
+      "train_loss": 0.661151245779649,
+      "validation_loss": 0.6635069142441249
+    },
+    {
+      "iteration": 23,
+      "train_loss": 0.6611490618893847,
+      "validation_loss": 0.6635105968271239
+    },
+    {
+      "iteration": 24,
+      "train_loss": 0.6611357896407921,
+      "validation_loss": 0.6635226715094404
+    },
+    {
+      "iteration": 25,
+      "train_loss": 0.6611162050442003,
+      "validation_loss": 0.6635248913062224
+    },
+    {
+      "iteration": 26,
+      "train_loss": 0.6610863345969729,
+      "validation_loss": 0.6635058098967844
+    },
+    {
+      "iteration": 27,
+      "train_loss": 0.6610843705468926,
+      "validation_loss": 0.6634995721250896
+    },
+    {
+      "iteration": 28,
+      "train_loss": 0.6610679288720392,
+      "validation_loss": 0.6634552969034451
+    },
+    {
+      "iteration": 29,
+      "train_loss": 0.6610649707272365,
+      "validation_loss": 0.6634618629567453
+    },
+    {
+      "iteration": 30,
+      "train_loss": 0.661062982263481,
+      "validation_loss": 0.6634353676495164
+    },
+    {
+      "iteration": 31,
+      "train_loss": 0.6610624878928224,
+      "validation_loss": 0.6634415503694292
+    },
+    {
+      "iteration": 32,
+      "train_loss": 0.6610617448497433,
+      "validation_loss": 0.6634498691790628
+    },
+    {
+      "iteration": 33,
+      "train_loss": 0.661060417685319,
+      "validation_loss": 0.6634638340653738
+    },
+    {
+      "iteration": 34,
+      "train_loss": 0.6610588920740884,
+      "validation_loss": 0.6634745608681444
+    },
+    {
+      "iteration": 35,
+      "train_loss": 0.6610570419730789,
+      "validation_loss": 0.6634959468481223
+    },
+    {
+      "iteration": 36,
+      "train_loss": 0.6610552790515296,
+      "validation_loss": 0.6634738270870855
+    },
+    {
+      "iteration": 37,
+      "train_loss": 0.6610540566487347,
+      "validation_loss": 0.6634641793430472
+    },
+    {
+      "iteration": 38,
+      "train_loss": 0.6610525711181374,
+      "validation_loss": 0.663445708148022
+    },
+    {
+      "iteration": 39,
+      "train_loss": 0.6610505698357473,
+      "validation_loss": 0.6634217337082577
+    },
+    {
+      "iteration": 40,
+      "train_loss": 0.6610481192322982,
+      "validation_loss": 0.6633677450628379
+    },
+    {
+      "iteration": 41,
+      "train_loss": 0.6610457395501124,
+      "validation_loss": 0.663342741022554
+    },
+    {
+      "iteration": 42,
+      "train_loss": 0.6610441692434764,
+      "validation_loss": 0.6633461726248162
+    },
+    {
+      "iteration": 43,
+      "train_loss": 0.6610434589787278,
+      "validation_loss": 0.663346127069167
+    },
+    {
+      "iteration": 44,
+      "train_loss": 0.6610429501100715,
+      "validation_loss": 0.6633436570747138
+    },
+    {
+      "iteration": 45,
+      "train_loss": 0.6610412615497661,
+      "validation_loss": 0.663330473113901
+    },
+    {
+      "iteration": 46,
+      "train_loss": 0.6610391511712959,
+      "validation_loss": 0.6633076005701729
+    },
+    {
+      "iteration": 47,
+      "train_loss": 0.661036358926002,
+      "validation_loss": 0.6632534420547979
+    },
+    {
+      "iteration": 48,
+      "train_loss": 0.6610350891241699,
+      "validation_loss": 0.6632609088234946
+    },
+    {
+      "iteration": 49,
+      "train_loss": 0.6610347742336835,
+      "validation_loss": 0.6632664349572219
+    },
+    {
+      "iteration": 50,
+      "train_loss": 0.6610346878275405,
+      "validation_loss": 0.6632669438198701
+    },
+    {
+      "iteration": 51,
+      "train_loss": 0.6610346506194268,
+      "validation_loss": 0.6632666379814939
+    },
+    {
+      "iteration": 52,
+      "train_loss": 0.6610345849167669,
+      "validation_loss": 0.6632658774073876
+    },
+    {
+      "iteration": 53,
+      "train_loss": 0.6610345106193645,
+      "validation_loss": 0.6632656876362133
+    },
+    {
+      "iteration": 54,
+      "train_loss": 0.6610344269196045,
+      "validation_loss": 0.663271261445092
+    },
+    {
+      "iteration": 55,
+      "train_loss": 0.6610343924251028,
+      "validation_loss": 0.6632708469889199
+    },
+    {
+      "iteration": 56,
+      "train_loss": 0.661034365244978,
+      "validation_loss": 0.663269397544021
+    },
+    {
+      "iteration": 57,
+      "train_loss": 0.6610343559371801,
+      "validation_loss": 0.6632706074627539
+    },
+    {
+      "iteration": 58,
+      "train_loss": 0.6610343472973484,
+      "validation_loss": 0.6632699254005832
+    },
+    {
+      "iteration": 59,
+      "train_loss": 0.6610343426862,
+      "validation_loss": 0.6632702251056398
+    },
+    {
+      "iteration": 60,
+      "train_loss": 0.6610343346307871,
+      "validation_loss": 0.66326722843868
+    },
+    {
+      "iteration": 61,
+      "train_loss": 0.6610343324450025,
+      "validation_loss": 0.6632667098179734
+    },
+    {
+      "iteration": 62,
+      "train_loss": 0.6610343304070001,
+      "validation_loss": 0.663266248084012
+    },
+    {
+      "iteration": 63,
+      "train_loss": 0.6610343300488236,
+      "validation_loss": 0.6632662124249483
+    },
+    {
+      "iteration": 64,
+      "train_loss": 0.6610343296430778,
+      "validation_loss": 0.6632665425618343
+    },
+    {
+      "iteration": 65,
+      "train_loss": 0.6610343293373853,
+      "validation_loss": 0.6632669822275996
+    },
+    {
+      "iteration": 66,
+      "train_loss": 0.6610343293327448,
+      "validation_loss": 0.6632669554396304
+    }
+  ]
+}

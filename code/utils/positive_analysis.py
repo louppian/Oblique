@@ -7,7 +7,7 @@ from threadpoolctl import threadpool_limits
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from build_embedding_cache import load_cache, ROOT
+from build_embedding_cache import load_cache, reference_identity, ROOT
 from geometry import fit_frame, components, unit, residual
 from output import workspace
 
@@ -82,7 +82,7 @@ def run(name='05_positive_score_decomposition'):
     with threadpool_limits(limits=4):
         for model,dataset in PAIRS:
             image,text,noise=[load_cache(ROOT/'cache'/model/dataset/f'{kind}.npz') for kind in ('image','text','noise')]
-            if any(d['metadata']!=image['metadata'] for d in (text,noise)):raise ValueError('Cache metadata differs')
+            if any(reference_identity(d['metadata'])!=reference_identity(image['metadata']) for d in (text,noise)):raise ValueError('Cache metadata differs')
             z=unit(image['unit']);t=unit(text['unit'])
             for seed in SEEDS:
                 order=np.random.default_rng(seed).permutation(len(z));ref,ev=order[:N_REFERENCE],order[N_REFERENCE:]
