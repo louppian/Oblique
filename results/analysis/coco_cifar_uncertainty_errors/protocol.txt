@@ -1,0 +1,6 @@
+A=(1-alpha+beta)/2=1-h, raw values retained. E=mean of 1-q dot q_neighbor for k=20. Current dataset is the reference, with self excluded. Existing E values reused from the verified exact-neighbor calculation.
+Encoder, mean direction and existing independent RGB U(0,1) 1000-image noise direction are fixed per condition. Mean matches the existing plane_residual analysis.
+CIFAR: original frozen image/text cosine argmax versus class label. COCO: original cosine top-1 caption belongs to the query image. All 25014 captions are candidates. Original correctness agrees with existing plane_residual results.
+For each metric compare correct and error distributions. Difference=error minus correct. AUROC=P(metric(error)>metric(correct))+0.5*P(tie); 0.5 is chance, greater than 0.5 means errors tend to receive higher uncertainty. Direction remains higher=more uncertain for both A and E.
+These results evaluate association of the proposed uncertainty proxies with prediction errors. Cause-specific aleatoric/epistemic validation requires observation ambiguity and training-support interventions. This analysis keeps the encoder and data fixed.
+Boxplots show median, interquartile range and 1.5-IQR whiskers; triangles mark means; outliers omitted from plot only. CSV retains all samples.

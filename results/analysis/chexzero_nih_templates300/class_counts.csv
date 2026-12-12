@@ -1,0 +1,16 @@
+label,true_N,predicted_N,correct_N
+Atelectasis,3279,560,161
+Cardiomegaly,1069,911,295
+Effusion,4658,4734,2012
+Infiltration,6112,1575,305
+Mass,1748,3176,426
+Nodule,1623,420,18
+Pneumonia,555,122,8
+Pneumothorax,2665,1116,246
+Consolidation,1815,7028,794
+Edema,925,927,128
+Emphysema,1093,235,4
+Fibrosis,435,8,0
+Pleural_Thickening,1143,463,29
+Hernia,86,99,16
+No Finding,9861,4222,3072

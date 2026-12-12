@@ -1,0 +1,34 @@
+{
+  "objective": "For each disease: 2x2 logits [positive image,negative image] x [affirmative text,negative text]; symmetric diagonal-positive InfoNCE + rho*(noise-image vs affirmative-minus-negative text cos^2 + noise-text vs positive-minus-negative image cos^2). NO KL.",
+  "tau": 0.07,
+  "rho": 1.0,
+  "batch_disease_pairs": 256,
+  "epochs": 30,
+  "optimizer": "Adam lr=.001",
+  "seed": 0,
+  "text": "14 disease pairs: Findings suggesting {disease} / No evidence of {disease}; same precomputed28 text embeddings",
+  "parameters": "Wi and Wt only, identity initialized; P W P raw residuals; encoders and reference directions fixed",
+  "cohort": "Intersection of already completed clean/.25/.5 train/validation caches across both models; equal cohort for models; official full test held out from map learning",
+  "train": 24632,
+  "validation": 4168,
+  "test": 25596,
+  "sampling": "Uniform disease schedule; present/absent image sampled within each disease with replacement, No Finding eligible as absent. Validation fixed seeded pairs and all3 levels.",
+  "noise": "Own native-resolution grayscale uniform endpoints using training SeedSequence([1,row,2026]); existing300 random-token noise outputs for text",
+  "train_levels": [
+    0,
+    0.25,
+    0.5
+  ],
+  "evaluation_levels": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.99,
+    1
+  ],
+  "fixed_geometry": "Same preceding image mean and noise direction; text300 mean and random-token noise direction. Image references inherited from test cache as explicitly fixed before; no test labels used for training or selection.",
+  "selection": "minimum validation total over epochs0..30; evaluation margin always same-disease affirmative-minus-negative; sign stability relative to own clean output",
+  "orth_evaluation": "Image-noise vs all14 PN text directions over25596 images; text-noise vs512 held-out positive/negative image pairs per disease"
+}

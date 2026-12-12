@@ -1,0 +1,10 @@
+{
+  "selected_epoch": 2,
+  "epochs_completed": 5,
+  "validation_nce": 1.1701431274414062,
+  "after_macro_auc": 0.7520358812347573,
+  "cache_parity": [
+    0.9999993855652195,
+    1.0
+  ]
+}

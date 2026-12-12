@@ -1,0 +1,15 @@
+{
+  "images": 25596,
+  "models": [
+    "CheXzero original single checkpoint",
+    "BioViL v1.1"
+  ],
+  "inputs": "Existing native-resolution grayscale uniform-noise paths; same realization per image across levels/models; frozen encoders",
+  "references": "Fixed clean-image mean; first 1000 pure-noise endpoints for image noise mean; existing 300-prompt text mean and random-token noise",
+  "text": "14 positive Findings suggesting {disease} prompts; first 14 embeddings in biovil_prompt14.npz",
+  "score": "q_I(lambda)^T q_T; each modality uses its own fixed mean-noise plane; normalized residual directions",
+  "pairs": "All 91 unordered positive-text pairs per image, 2329236 comparisons per level; order compared with clean same-model residual scores",
+  "endpoint": "Each image compared with residual of its own sampled pure-noise output; no assumed monotonic direction path",
+  "checks": "Official test IDs equal; residual orthogonality and reconstruction error below 1e-10",
+  "scope": "Descriptive recomputation from saved embeddings; no label-based accuracy, no training loss evaluation"
+}

@@ -1,0 +1,11 @@
+{
+  "weights": "original pretrained CheXzero and BioViL; no learned maps or fine-tuned weights",
+  "images": 25596,
+  "texts": "same14 positive and14 negative prompts; reference means from300 templates",
+  "plane": "span{u_M-mu_M,u_M-b_M}; mu is unnormalized mean of unit outputs, b is unit mean noise direction",
+  "image_noise": "native grayscale uniform, original saved paths; reference first1000 endpoints",
+  "text_noise": "same original300 token-noise outputs",
+  "angles": "two principal angles for each image and each of28 text sample planes",
+  "noise_preference": "sign of b_I dot (t_positive-t_negative); compare with full positive-minus-negative score",
+  "residual": "original fixed mean-noise reference decomposition; distinct from the user-defined sample plane"
+}

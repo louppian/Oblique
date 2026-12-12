@@ -1,0 +1,4 @@
+Same frozen encoder, mean, independent RGB uniform noise direction and A/E arrays as chexzero_nih_uncertainty. Only prediction rule changes.
+Candidate texts: Atelectasis, Cardiomegaly, Pleural Effusion, Infiltration, Lung Mass, Lung Nodule, Pneumonia, Pneumothorax, Consolidation, Edema, Emphysema, Fibrosis, Pleural Thickening, Hernia
+Top-1 positive text by cosine. A prediction is correct when its disease occurs in the NIH multi-label ground truth. Each image contributes once.
+All 25596 official test images retained. No Finding images have no positive disease among these 14 candidates and thus count as errors under this rule. A separate row restricted to images with at least one of the 14 diseases makes this effect explicit.

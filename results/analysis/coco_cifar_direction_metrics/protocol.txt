@@ -1,0 +1,7 @@
+Frozen cached image encoders. Fixed per-condition mean directions match plane_residual.py; fixed noise directions reuse existing 1000-image independent RGB U(0,1) caches (224x224, SeedSequence([0,1101])). No encoder fitting.
+CIFAR-10/100: 10000 test images each. COCO: 5000 val2017 images per encoder. Image residual directions only.
+All metrics describe the listed set. k=20, exact within-set nearest neighbors, self excluded. Each sample CSV contains E and its two half-weighted terms. CIFAR image_id is zero-based cache row; COCO uses original image ID.
+V_chord=1-||mean(q)||^2. V_geo is squared geodesic distance (radians squared) around a numerically optimized Frechet mean. Three solver initializations: normalized mean(q), q[0], -q[0]; best objective retained. Solver diagnostics record convergence; numerical solutions estimate the minimum.
+vMF is a single distribution fitted by maximum likelihood on S^(d-3), with ambient residual dimension p=d-2. Negative log density uses surface-area measure; larger values mean lower fitted density within the condition. Absolute density values depend on dimension.
+Fixed mean/noise and fitted directional centers are saved in each geometry NPZ.
+Checks: residual orthogonality, chord variance identity, and samplewise E decomposition (absolute tolerance 1e-12).

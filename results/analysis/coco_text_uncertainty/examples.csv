@@ -1,0 +1,13 @@
+model,rank_low_E,caption_id,caption,owner_image_id,selected_image_id,A,E,identical_text_count,selected_image_nearest_caption,caption_residual_cosine,image_cosine
+CLIP L/14,1,70009,A man holding a tennis racquet on a tennis court.,343524,162581,0.01838931279,0.02968326688,9,A man on a court with a tennis racket.,0.8338941418,0.617289758
+CLIP L/14,2,83470,A man holding a tennis racquet on a tennis court.,133418,162581,0.01838931279,0.02968326688,9,A man on a court with a tennis racket.,0.8338941418,0.5862853441
+CLIP L/14,3,86851,A man holding a tennis racquet on a tennis court.,451435,162581,0.01838931279,0.02968326688,9,A man on a court with a tennis racket.,0.8338941418,0.5472765561
+CLIP L/14,4,123999,A man holding a tennis racquet on a tennis court.,351823,162581,0.01838931279,0.02968326688,9,A man on a court with a tennis racket.,0.8338941418,0.5586821739
+CLIP L/14,5,151748,A man holding a tennis racquet on a tennis court.,133244,162581,0.01838931279,0.02968326688,9,A man on a court with a tennis racket.,0.8338941418,0.5429915965
+CLIP L/14,6,165809,A man holding a tennis racquet on a tennis court.,325347,162581,0.01838931279,0.02968326688,9,A man on a court with a tennis racket.,0.8338941418,0.7354578634
+SigLIP B/16,1,70009,A man holding a tennis racquet on a tennis court.,343524,80022,0.4357883083,0.01470233409,9,A man holding a tennis racquet on a tennis court.,1,0.8349964635
+SigLIP B/16,2,83470,A man holding a tennis racquet on a tennis court.,133418,80022,0.4357883083,0.01470233409,9,A man holding a tennis racquet on a tennis court.,1,0.8090919752
+SigLIP B/16,3,86851,A man holding a tennis racquet on a tennis court.,451435,80022,0.4357883083,0.01470233409,9,A man holding a tennis racquet on a tennis court.,1,0.8292473203
+SigLIP B/16,4,123999,A man holding a tennis racquet on a tennis court.,351823,80022,0.4357883083,0.01470233409,9,A man holding a tennis racquet on a tennis court.,1,0.8107672355
+SigLIP B/16,5,151748,A man holding a tennis racquet on a tennis court.,133244,80022,0.4357883083,0.01470233409,9,A man holding a tennis racquet on a tennis court.,1,0.7845289141
+SigLIP B/16,6,165809,A man holding a tennis racquet on a tennis court.,325347,80022,0.4357883083,0.01470233409,9,A man holding a tennis racquet on a tennis court.,1,0.8224083345

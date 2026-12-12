@@ -1,0 +1,94 @@
+{
+  "CIFAR-10 CLIP L/14": [
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.424024232323841,
+      "gradient_norm": 1.0725062100202745e-08,
+      "iterations": 22
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "objective": 2.424024232323839,
+      "gradient_norm": 7.104074094954279e-09,
+      "iterations": 23
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "objective": 2.4240242323238395,
+      "gradient_norm": 2.7734925736221538e-09,
+      "iterations": 24
+    }
+  ],
+  "CIFAR-100 CLIP B/16": [
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.4281306544027124,
+      "gradient_norm": 2.9457933930844488e-08,
+      "iterations": 18
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.4281306544027097,
+      "gradient_norm": 8.647351717120515e-09,
+      "iterations": 20
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.428130654402711,
+      "gradient_norm": 5.3532476355760715e-09,
+      "iterations": 20
+    }
+  ],
+  "COCO CLIP L/14": [
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.451162838016083,
+      "gradient_norm": 1.679715675113372e-08,
+      "iterations": 23
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.4511628380160704,
+      "gradient_norm": 7.017840959829244e-09,
+      "iterations": 27
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.4511628380160726,
+      "gradient_norm": 5.207743311172013e-09,
+      "iterations": 28
+    }
+  ],
+  "COCO SigLIP B/16": [
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.4587501667982106,
+      "gradient_norm": 1.2663390431521794e-08,
+      "iterations": 41
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "objective": 2.4587501667982012,
+      "gradient_norm": 5.060106241378107e-09,
+      "iterations": 47
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 2.4587501667981853,
+      "gradient_norm": 4.903790635568596e-09,
+      "iterations": 47
+    }
+  ]
+}

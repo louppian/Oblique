@@ -1,0 +1,253 @@
+model,distribution,level,prompt_id,prompt,mean_cosine,rank
+chexzero,uniform,0.0,77,Pneumothorax is seen in the image.,0.4177459874449446,3
+chexzero,uniform,0.0,224,The image shows no evidence of pneumothorax.,0.42010497103913186,1
+chexzero,uniform,0.0,227,No pneumothorax is seen in the image.,0.41919933641787915,2
+chexzero,uniform,0.05,77,Pneumothorax is seen in the image.,0.41714384370677654,3
+chexzero,uniform,0.05,224,The image shows no evidence of pneumothorax.,0.41981253166559346,1
+chexzero,uniform,0.05,227,No pneumothorax is seen in the image.,0.41885733191174823,2
+chexzero,uniform,0.1,222,The image shows no pneumothorax.,0.4167686347831682,3
+chexzero,uniform,0.1,224,The image shows no evidence of pneumothorax.,0.4196777537221463,1
+chexzero,uniform,0.1,227,No pneumothorax is seen in the image.,0.41885417333006314,2
+chexzero,uniform,0.15,222,The image shows no pneumothorax.,0.41710369388696633,3
+chexzero,uniform,0.15,224,The image shows no evidence of pneumothorax.,0.41976585039971004,1
+chexzero,uniform,0.15,227,No pneumothorax is seen in the image.,0.41929976357628307,2
+chexzero,uniform,0.2,222,The image shows no pneumothorax.,0.4174692494651374,3
+chexzero,uniform,0.2,224,The image shows no evidence of pneumothorax.,0.419886358452926,2
+chexzero,uniform,0.2,227,No pneumothorax is seen in the image.,0.42000996911762495,1
+chexzero,uniform,0.25,222,The image shows no pneumothorax.,0.4175093593734779,3
+chexzero,uniform,0.25,224,The image shows no evidence of pneumothorax.,0.41965245768869486,2
+chexzero,uniform,0.25,227,No pneumothorax is seen in the image.,0.4205169674061834,1
+chexzero,uniform,0.3,97,Pulmonary edema is seen in the image.,0.42307317511855635,1
+chexzero,uniform,0.3,224,The image shows no evidence of pneumothorax.,0.4187526505131134,3
+chexzero,uniform,0.3,227,No pneumothorax is seen in the image.,0.42038636674827984,2
+chexzero,uniform,0.35,91,There is evidence of pulmonary edema.,0.42373086252469483,2
+chexzero,uniform,0.35,97,Pulmonary edema is seen in the image.,0.42854834294338295,1
+chexzero,uniform,0.35,115,Signs of fibrosis are observed.,0.42323966285789183,3
+chexzero,uniform,0.4,91,There is evidence of pulmonary edema.,0.42963158548379976,3
+chexzero,uniform,0.4,97,Pulmonary edema is seen in the image.,0.4322757006480388,1
+chexzero,uniform,0.4,115,Signs of fibrosis are observed.,0.43010230600946975,2
+chexzero,uniform,0.45,91,There is evidence of pulmonary edema.,0.43383997690539766,3
+chexzero,uniform,0.45,97,Pulmonary edema is seen in the image.,0.43468764080077943,2
+chexzero,uniform,0.45,115,Signs of fibrosis are observed.,0.43533665982897923,1
+chexzero,uniform,0.5,91,There is evidence of pulmonary edema.,0.4370185625570783,2
+chexzero,uniform,0.5,97,Pulmonary edema is seen in the image.,0.43653098557505193,3
+chexzero,uniform,0.5,115,Signs of fibrosis are observed.,0.43887289264504054,1
+chexzero,uniform,0.55,91,There is evidence of pulmonary edema.,0.4398088761572093,2
+chexzero,uniform,0.55,97,Pulmonary edema is seen in the image.,0.4384383776252514,3
+chexzero,uniform,0.55,115,Signs of fibrosis are observed.,0.4407276191675681,1
+chexzero,uniform,0.6,91,There is evidence of pulmonary edema.,0.4426365623078794,1
+chexzero,uniform,0.6,97,Pulmonary edema is seen in the image.,0.4407216932526944,3
+chexzero,uniform,0.6,115,Signs of fibrosis are observed.,0.44088895690765406,2
+chexzero,uniform,0.65,91,There is evidence of pulmonary edema.,0.44561072653067013,1
+chexzero,uniform,0.65,95,Signs of pulmonary edema are observed.,0.4405636543814949,3
+chexzero,uniform,0.65,97,Pulmonary edema is seen in the image.,0.44328487965116914,2
+chexzero,uniform,0.7,91,There is evidence of pulmonary edema.,0.44851450569917417,1
+chexzero,uniform,0.7,95,Signs of pulmonary edema are observed.,0.4448953197393268,3
+chexzero,uniform,0.7,97,Pulmonary edema is seen in the image.,0.44566635605433713,2
+chexzero,uniform,0.75,91,There is evidence of pulmonary edema.,0.4509109290343415,1
+chexzero,uniform,0.75,95,Signs of pulmonary edema are observed.,0.44823862312350604,2
+chexzero,uniform,0.75,97,Pulmonary edema is seen in the image.,0.4471979887235558,3
+chexzero,uniform,0.8,91,There is evidence of pulmonary edema.,0.4518082897781654,1
+chexzero,uniform,0.8,95,Signs of pulmonary edema are observed.,0.4496604740830931,2
+chexzero,uniform,0.8,97,Pulmonary edema is seen in the image.,0.44687250961375846,3
+chexzero,uniform,0.85,91,There is evidence of pulmonary edema.,0.4489314676717379,1
+chexzero,uniform,0.85,95,Signs of pulmonary edema are observed.,0.44698744957374725,2
+chexzero,uniform,0.85,97,Pulmonary edema is seen in the image.,0.44279344503393875,3
+chexzero,uniform,0.9,61,There is evidence of pneumonia.,0.4369112333882461,3
+chexzero,uniform,0.9,91,There is evidence of pulmonary edema.,0.44155794173358454,1
+chexzero,uniform,0.9,95,Signs of pulmonary edema are observed.,0.43938483937356343,2
+chexzero,uniform,0.95,67,Pneumonia is seen in the image.,0.43500315399966605,2
+chexzero,uniform,0.95,91,There is evidence of pulmonary edema.,0.43471615122394414,3
+chexzero,uniform,0.95,111,There is evidence of fibrosis.,0.43682752381355255,1
+chexzero,uniform,1.0,61,There is evidence of pneumonia.,0.4325086187418841,3
+chexzero,uniform,1.0,67,Pneumonia is seen in the image.,0.43472258571128153,2
+chexzero,uniform,1.0,111,There is evidence of fibrosis.,0.43661076861680226,1
+chexzero,gaussian,0.0,77,Pneumothorax is seen in the image.,0.4177459874449446,3
+chexzero,gaussian,0.0,224,The image shows no evidence of pneumothorax.,0.42010497103913186,1
+chexzero,gaussian,0.0,227,No pneumothorax is seen in the image.,0.41919933641787915,2
+chexzero,gaussian,0.05,77,Pneumothorax is seen in the image.,0.41715707600167407,3
+chexzero,gaussian,0.05,224,The image shows no evidence of pneumothorax.,0.41980789594255413,1
+chexzero,gaussian,0.05,227,No pneumothorax is seen in the image.,0.4188404751035484,2
+chexzero,gaussian,0.1,222,The image shows no pneumothorax.,0.4167131626337892,3
+chexzero,gaussian,0.1,224,The image shows no evidence of pneumothorax.,0.41963655016991597,1
+chexzero,gaussian,0.1,227,No pneumothorax is seen in the image.,0.4187553743914151,2
+chexzero,gaussian,0.15,222,The image shows no pneumothorax.,0.4169832747070509,3
+chexzero,gaussian,0.15,224,The image shows no evidence of pneumothorax.,0.4196615431117994,1
+chexzero,gaussian,0.15,227,No pneumothorax is seen in the image.,0.4190576494733482,2
+chexzero,gaussian,0.2,222,The image shows no pneumothorax.,0.41734127660411496,3
+chexzero,gaussian,0.2,224,The image shows no evidence of pneumothorax.,0.41976733856659076,1
+chexzero,gaussian,0.2,227,No pneumothorax is seen in the image.,0.41965104044119383,2
+chexzero,gaussian,0.25,222,The image shows no pneumothorax.,0.41749187160600737,3
+chexzero,gaussian,0.25,224,The image shows no evidence of pneumothorax.,0.4196447139069651,2
+chexzero,gaussian,0.25,227,No pneumothorax is seen in the image.,0.42018496011087175,1
+chexzero,gaussian,0.3,97,Pulmonary edema is seen in the image.,0.42075686960223774,1
+chexzero,gaussian,0.3,224,The image shows no evidence of pneumothorax.,0.4189689137672567,3
+chexzero,gaussian,0.3,227,No pneumothorax is seen in the image.,0.4202382720617413,2
+chexzero,gaussian,0.35,91,There is evidence of pulmonary edema.,0.4209820423779141,2
+chexzero,gaussian,0.35,97,Pulmonary edema is seen in the image.,0.4266545747085312,1
+chexzero,gaussian,0.35,115,Signs of fibrosis are observed.,0.42040181232867624,3
+chexzero,gaussian,0.4,91,There is evidence of pulmonary edema.,0.4274863267848718,3
+chexzero,gaussian,0.4,97,Pulmonary edema is seen in the image.,0.4309407133120997,1
+chexzero,gaussian,0.4,115,Signs of fibrosis are observed.,0.42755708462271935,2
+chexzero,gaussian,0.45,91,There is evidence of pulmonary edema.,0.4322854654656114,3
+chexzero,gaussian,0.45,97,Pulmonary edema is seen in the image.,0.4338106168046821,1
+chexzero,gaussian,0.45,115,Signs of fibrosis are observed.,0.4332990240956427,2
+chexzero,gaussian,0.5,91,There is evidence of pulmonary edema.,0.43583658028104866,3
+chexzero,gaussian,0.5,97,Pulmonary edema is seen in the image.,0.4358501142754417,2
+chexzero,gaussian,0.5,115,Signs of fibrosis are observed.,0.43739837527653164,1
+chexzero,gaussian,0.55,91,There is evidence of pulmonary edema.,0.4387776926218976,2
+chexzero,gaussian,0.55,97,Pulmonary edema is seen in the image.,0.4377238334473473,3
+chexzero,gaussian,0.55,115,Signs of fibrosis are observed.,0.4398266342617572,1
+chexzero,gaussian,0.6,91,There is evidence of pulmonary edema.,0.4416234121968413,1
+chexzero,gaussian,0.6,97,Pulmonary edema is seen in the image.,0.43988852195801875,3
+chexzero,gaussian,0.6,115,Signs of fibrosis are observed.,0.4405093077789809,2
+chexzero,gaussian,0.65,91,There is evidence of pulmonary edema.,0.4446173116901879,1
+chexzero,gaussian,0.65,97,Pulmonary edema is seen in the image.,0.4424133531638289,2
+chexzero,gaussian,0.65,115,Signs of fibrosis are observed.,0.4394569477651935,3
+chexzero,gaussian,0.7,91,There is evidence of pulmonary edema.,0.4476371478406831,1
+chexzero,gaussian,0.7,95,Signs of pulmonary edema are observed.,0.44373675594026296,3
+chexzero,gaussian,0.7,97,Pulmonary edema is seen in the image.,0.4449347227885712,2
+chexzero,gaussian,0.75,91,There is evidence of pulmonary edema.,0.45023032392277185,1
+chexzero,gaussian,0.75,95,Signs of pulmonary edema are observed.,0.4474267589072085,2
+chexzero,gaussian,0.75,97,Pulmonary edema is seen in the image.,0.44673546236006567,3
+chexzero,gaussian,0.8,91,There is evidence of pulmonary edema.,0.4515298229699356,1
+chexzero,gaussian,0.8,95,Signs of pulmonary edema are observed.,0.4493765857689172,2
+chexzero,gaussian,0.8,97,Pulmonary edema is seen in the image.,0.4468724981550059,3
+chexzero,gaussian,0.85,91,There is evidence of pulmonary edema.,0.44936832176077,1
+chexzero,gaussian,0.85,95,Signs of pulmonary edema are observed.,0.44752611786903196,2
+chexzero,gaussian,0.85,97,Pulmonary edema is seen in the image.,0.44344768647236105,3
+chexzero,gaussian,0.9,61,There is evidence of pneumonia.,0.43717928269760814,3
+chexzero,gaussian,0.9,91,There is evidence of pulmonary edema.,0.4421867280012973,1
+chexzero,gaussian,0.9,95,Signs of pulmonary edema are observed.,0.44020087089761845,2
+chexzero,gaussian,0.95,67,Pneumonia is seen in the image.,0.4353315551825126,2
+chexzero,gaussian,0.95,91,There is evidence of pulmonary edema.,0.4349720852224279,3
+chexzero,gaussian,0.95,111,There is evidence of fibrosis.,0.4373089182353281,1
+chexzero,gaussian,1.0,61,There is evidence of pneumonia.,0.4326829896891661,3
+chexzero,gaussian,1.0,67,Pneumonia is seen in the image.,0.43499496624503137,2
+chexzero,gaussian,1.0,111,There is evidence of fibrosis.,0.43703561146074077,1
+biovil,uniform,0.0,73,Pneumothorax is present.,0.2809009010633704,2
+biovil,uniform,0.0,76,An image with pneumothorax.,0.2928308709522879,1
+biovil,uniform,0.0,78,The image is positive for pneumothorax.,0.26731831553188407,3
+biovil,uniform,0.05,72,The image shows pneumothorax.,0.2975673688769461,3
+biovil,uniform,0.05,73,Pneumothorax is present.,0.30832092761299484,2
+biovil,uniform,0.05,76,An image with pneumothorax.,0.3189468588326921,1
+biovil,uniform,0.1,72,The image shows pneumothorax.,0.3352469038318324,3
+biovil,uniform,0.1,73,Pneumothorax is present.,0.3370967706939729,2
+biovil,uniform,0.1,76,An image with pneumothorax.,0.34283550128628354,1
+biovil,uniform,0.15,72,The image shows pneumothorax.,0.31784203278336254,3
+biovil,uniform,0.15,73,Pneumothorax is present.,0.3195787307453062,2
+biovil,uniform,0.15,76,An image with pneumothorax.,0.3254414095193966,1
+biovil,uniform,0.2,22,The image shows pleural effusion.,0.24218648146612343,3
+biovil,uniform,0.2,25,Signs of pleural effusion are observed.,0.2568594095319451,1
+biovil,uniform,0.2,26,An image with pleural effusion.,0.24887456118968437,2
+biovil,uniform,0.25,10,There is cardiomegaly.,0.2708172757882837,1
+biovil,uniform,0.25,11,There is evidence of cardiomegaly.,0.2593862903591825,2
+biovil,uniform,0.25,26,An image with pleural effusion.,0.2561556105831452,3
+biovil,uniform,0.3,10,There is cardiomegaly.,0.38553512371220366,1
+biovil,uniform,0.3,11,There is evidence of cardiomegaly.,0.3730605021205551,3
+biovil,uniform,0.3,13,Cardiomegaly is present.,0.37683662805526225,2
+biovil,uniform,0.35,10,There is cardiomegaly.,0.467745230673114,1
+biovil,uniform,0.35,13,Cardiomegaly is present.,0.46321160121564464,2
+biovil,uniform,0.35,16,An image with cardiomegaly.,0.45369904686646445,3
+biovil,uniform,0.4,10,There is cardiomegaly.,0.5403770381905735,1
+biovil,uniform,0.4,13,Cardiomegaly is present.,0.5388404776089268,2
+biovil,uniform,0.4,16,An image with cardiomegaly.,0.5313036014783006,3
+biovil,uniform,0.45,10,There is cardiomegaly.,0.6042364196856405,2
+biovil,uniform,0.45,13,Cardiomegaly is present.,0.6044103084146091,1
+biovil,uniform,0.45,16,An image with cardiomegaly.,0.6018073040488354,3
+biovil,uniform,0.5,10,There is cardiomegaly.,0.646427079362508,3
+biovil,uniform,0.5,13,Cardiomegaly is present.,0.6467416398998878,2
+biovil,uniform,0.5,16,An image with cardiomegaly.,0.6506602739231799,1
+biovil,uniform,0.55,10,There is cardiomegaly.,0.6603699713211477,2
+biovil,uniform,0.55,13,Cardiomegaly is present.,0.6594718850351717,3
+biovil,uniform,0.55,16,An image with cardiomegaly.,0.6705074046145618,1
+biovil,uniform,0.6,10,There is cardiomegaly.,0.6426223282043989,2
+biovil,uniform,0.6,13,Cardiomegaly is present.,0.6399469078424804,3
+biovil,uniform,0.6,16,An image with cardiomegaly.,0.6580488110297201,1
+biovil,uniform,0.65,10,There is cardiomegaly.,0.5935995623872117,2
+biovil,uniform,0.65,13,Cardiomegaly is present.,0.5899602728809972,3
+biovil,uniform,0.65,16,An image with cardiomegaly.,0.61432192058983,1
+biovil,uniform,0.7,10,There is cardiomegaly.,0.522962464756337,3
+biovil,uniform,0.7,16,An image with cardiomegaly.,0.5491684324783349,1
+biovil,uniform,0.7,93,Pulmonary edema is present.,0.5263356352665418,2
+biovil,uniform,0.75,92,The image shows pulmonary edema.,0.5389703878679142,1
+biovil,uniform,0.75,93,Pulmonary edema is present.,0.5227459979012328,2
+biovil,uniform,0.75,96,An image with pulmonary edema.,0.5215635679057173,3
+biovil,uniform,0.8,92,The image shows pulmonary edema.,0.5263271956749661,1
+biovil,uniform,0.8,96,An image with pulmonary edema.,0.4946654448701326,3
+biovil,uniform,0.8,97,Pulmonary edema is seen in the image.,0.49519080998146553,2
+biovil,uniform,0.85,92,The image shows pulmonary edema.,0.4727850811815511,1
+biovil,uniform,0.85,96,An image with pulmonary edema.,0.42527198630586865,3
+biovil,uniform,0.85,97,Pulmonary edema is seen in the image.,0.4400114590942137,2
+biovil,uniform,0.9,26,An image with pleural effusion.,0.41395411012174976,1
+biovil,uniform,0.9,92,The image shows pulmonary edema.,0.37408886203911806,2
+biovil,uniform,0.9,97,Pulmonary edema is seen in the image.,0.343898108296421,3
+biovil,uniform,0.95,22,The image shows pleural effusion.,0.3680193121492824,2
+biovil,uniform,0.95,26,An image with pleural effusion.,0.4451800576879548,1
+biovil,uniform,0.95,28,The image is positive for pleural effusion.,0.28878330039742917,3
+biovil,uniform,1.0,22,The image shows pleural effusion.,0.3821914611738465,2
+biovil,uniform,1.0,26,An image with pleural effusion.,0.44683224322479276,1
+biovil,uniform,1.0,28,The image is positive for pleural effusion.,0.28483678437082394,3
+biovil,gaussian,0.0,73,Pneumothorax is present.,0.2809009010633704,2
+biovil,gaussian,0.0,76,An image with pneumothorax.,0.2928308709522879,1
+biovil,gaussian,0.0,78,The image is positive for pneumothorax.,0.26731831553188407,3
+biovil,gaussian,0.05,72,The image shows pneumothorax.,0.2933897554467433,3
+biovil,gaussian,0.05,73,Pneumothorax is present.,0.3056514045249456,2
+biovil,gaussian,0.05,76,An image with pneumothorax.,0.31664325469182364,1
+biovil,gaussian,0.1,72,The image shows pneumothorax.,0.33205357739338237,3
+biovil,gaussian,0.1,73,Pneumothorax is present.,0.334323844949096,2
+biovil,gaussian,0.1,76,An image with pneumothorax.,0.34037533179676094,1
+biovil,gaussian,0.15,72,The image shows pneumothorax.,0.32722229133434655,3
+biovil,gaussian,0.15,73,Pneumothorax is present.,0.32941190607394455,2
+biovil,gaussian,0.15,76,An image with pneumothorax.,0.3347284264825056,1
+biovil,gaussian,0.2,25,Signs of pleural effusion are observed.,0.24947996531289307,2
+biovil,gaussian,0.2,73,Pneumothorax is present.,0.24530235472424355,3
+biovil,gaussian,0.2,76,An image with pneumothorax.,0.25137363724195927,1
+biovil,gaussian,0.25,23,Pleural effusion is present.,0.2458107012777185,3
+biovil,gaussian,0.25,25,Signs of pleural effusion are observed.,0.25211051400877904,2
+biovil,gaussian,0.25,26,An image with pleural effusion.,0.2601414643884109,1
+biovil,gaussian,0.3,10,There is cardiomegaly.,0.35051596834483817,1
+biovil,gaussian,0.3,11,There is evidence of cardiomegaly.,0.33867239965917184,3
+biovil,gaussian,0.3,13,Cardiomegaly is present.,0.33956983900627236,2
+biovil,gaussian,0.35,10,There is cardiomegaly.,0.43941699307648596,1
+biovil,gaussian,0.35,11,There is evidence of cardiomegaly.,0.42653579073523784,3
+biovil,gaussian,0.35,13,Cardiomegaly is present.,0.4328537817310263,2
+biovil,gaussian,0.4,10,There is cardiomegaly.,0.5142517193797698,1
+biovil,gaussian,0.4,13,Cardiomegaly is present.,0.5108709486474203,2
+biovil,gaussian,0.4,16,An image with cardiomegaly.,0.501936655977667,3
+biovil,gaussian,0.45,10,There is cardiomegaly.,0.5851664164016428,1
+biovil,gaussian,0.45,13,Cardiomegaly is present.,0.5839228082621828,2
+biovil,gaussian,0.45,16,An image with cardiomegaly.,0.5789963051080502,3
+biovil,gaussian,0.5,10,There is cardiomegaly.,0.6423644273188036,2
+biovil,gaussian,0.5,13,Cardiomegaly is present.,0.641884060156512,3
+biovil,gaussian,0.5,16,An image with cardiomegaly.,0.6430762957260454,1
+biovil,gaussian,0.55,10,There is cardiomegaly.,0.675797119442366,2
+biovil,gaussian,0.55,13,Cardiomegaly is present.,0.6747580836787701,3
+biovil,gaussian,0.55,16,An image with cardiomegaly.,0.6831004494795732,1
+biovil,gaussian,0.6,10,There is cardiomegaly.,0.6794217979570667,2
+biovil,gaussian,0.6,13,Cardiomegaly is present.,0.6769547567164927,3
+biovil,gaussian,0.6,16,An image with cardiomegaly.,0.6927283194316628,1
+biovil,gaussian,0.65,10,There is cardiomegaly.,0.6500168641247708,2
+biovil,gaussian,0.65,13,Cardiomegaly is present.,0.6462921567090076,3
+biovil,gaussian,0.65,16,An image with cardiomegaly.,0.6689705617650308,1
+biovil,gaussian,0.7,10,There is cardiomegaly.,0.5919553206962949,2
+biovil,gaussian,0.7,13,Cardiomegaly is present.,0.5883050987313647,3
+biovil,gaussian,0.7,16,An image with cardiomegaly.,0.6165503300601675,1
+biovil,gaussian,0.75,92,The image shows pulmonary edema.,0.5584884722565718,2
+biovil,gaussian,0.75,93,Pulmonary edema is present.,0.5648844554700002,1
+biovil,gaussian,0.75,96,An image with pulmonary edema.,0.555524247040226,3
+biovil,gaussian,0.8,92,The image shows pulmonary edema.,0.5610768083087109,1
+biovil,gaussian,0.8,93,Pulmonary edema is present.,0.5442997373065017,2
+biovil,gaussian,0.8,96,An image with pulmonary edema.,0.5440442786449594,3
+biovil,gaussian,0.85,92,The image shows pulmonary edema.,0.5272929776410809,1
+biovil,gaussian,0.85,93,Pulmonary edema is present.,0.488677466079092,3
+biovil,gaussian,0.85,96,An image with pulmonary edema.,0.4949650797556214,2
+biovil,gaussian,0.9,26,An image with pleural effusion.,0.4020936454457207,3
+biovil,gaussian,0.9,92,The image shows pulmonary edema.,0.4489479564081477,1
+biovil,gaussian,0.9,97,Pulmonary edema is seen in the image.,0.40677144460395986,2
+biovil,gaussian,0.95,22,The image shows pleural effusion.,0.3605942274021158,2
+biovil,gaussian,0.95,26,An image with pleural effusion.,0.44672884664743456,1
+biovil,gaussian,0.95,92,The image shows pulmonary edema.,0.32469351819830106,3
+biovil,gaussian,1.0,22,The image shows pleural effusion.,0.39407610162178913,2
+biovil,gaussian,1.0,26,An image with pleural effusion.,0.46685482791164284,1
+biovil,gaussian,1.0,28,The image is positive for pleural effusion.,0.30749677352442084,3

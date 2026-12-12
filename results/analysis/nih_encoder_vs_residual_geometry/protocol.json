@@ -1,0 +1,9 @@
+{
+  "images": "full official NIH test 25596, clean grayscale; identical model-specific preprocessing",
+  "image_noise": "same native grayscale uniform endpoints first1000, SeedSequence([0,row,2026])",
+  "text": "same 300 reference texts and saved random-token IDs; same 28 PN decision prompts",
+  "conditions": "original encoders; fixed original planes with learned PWP residual maps; fine-tuned encoders with reestimated planes; fine-tuned outputs on original planes as coordinate check",
+  "orth_I": "1000 matched noise residuals x14 PN differences",
+  "orth_T": "300 token noises x512 held-out present/absent image pairs per disease",
+  "performance": "same-disease positive-minus-negative scores and macro AUROC; full scores for encoders, raw residual scores for maps"
+}

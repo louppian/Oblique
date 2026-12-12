@@ -1,0 +1,151 @@
+label,template,positive,negative
+Atelectasis,1,There is atelectasis.,There is no atelectasis.
+Atelectasis,2,There is evidence of atelectasis.,There is no evidence of atelectasis.
+Atelectasis,3,The image shows atelectasis.,The image shows no atelectasis.
+Atelectasis,4,Atelectasis is present.,No atelectasis is present.
+Atelectasis,5,The image shows evidence of atelectasis.,The image shows no evidence of atelectasis.
+Atelectasis,6,Signs of atelectasis are observed.,No signs of atelectasis are observed.
+Atelectasis,7,An image with atelectasis.,An image without atelectasis.
+Atelectasis,8,Atelectasis is seen in the image.,No atelectasis is seen in the image.
+Atelectasis,9,The image is positive for atelectasis.,The image is negative for atelectasis.
+Atelectasis,10,Atelectasis is detected in the image.,Atelectasis is not detected in the image.
+Cardiomegaly,1,There is cardiomegaly.,There is no cardiomegaly.
+Cardiomegaly,2,There is evidence of cardiomegaly.,There is no evidence of cardiomegaly.
+Cardiomegaly,3,The image shows cardiomegaly.,The image shows no cardiomegaly.
+Cardiomegaly,4,Cardiomegaly is present.,No cardiomegaly is present.
+Cardiomegaly,5,The image shows evidence of cardiomegaly.,The image shows no evidence of cardiomegaly.
+Cardiomegaly,6,Signs of cardiomegaly are observed.,No signs of cardiomegaly are observed.
+Cardiomegaly,7,An image with cardiomegaly.,An image without cardiomegaly.
+Cardiomegaly,8,Cardiomegaly is seen in the image.,No cardiomegaly is seen in the image.
+Cardiomegaly,9,The image is positive for cardiomegaly.,The image is negative for cardiomegaly.
+Cardiomegaly,10,Cardiomegaly is detected in the image.,Cardiomegaly is not detected in the image.
+Effusion,1,There is pleural effusion.,There is no pleural effusion.
+Effusion,2,There is evidence of pleural effusion.,There is no evidence of pleural effusion.
+Effusion,3,The image shows pleural effusion.,The image shows no pleural effusion.
+Effusion,4,Pleural effusion is present.,No pleural effusion is present.
+Effusion,5,The image shows evidence of pleural effusion.,The image shows no evidence of pleural effusion.
+Effusion,6,Signs of pleural effusion are observed.,No signs of pleural effusion are observed.
+Effusion,7,An image with pleural effusion.,An image without pleural effusion.
+Effusion,8,Pleural effusion is seen in the image.,No pleural effusion is seen in the image.
+Effusion,9,The image is positive for pleural effusion.,The image is negative for pleural effusion.
+Effusion,10,Pleural effusion is detected in the image.,Pleural effusion is not detected in the image.
+Infiltration,1,There is infiltration.,There is no infiltration.
+Infiltration,2,There is evidence of infiltration.,There is no evidence of infiltration.
+Infiltration,3,The image shows infiltration.,The image shows no infiltration.
+Infiltration,4,Infiltration is present.,No infiltration is present.
+Infiltration,5,The image shows evidence of infiltration.,The image shows no evidence of infiltration.
+Infiltration,6,Signs of infiltration are observed.,No signs of infiltration are observed.
+Infiltration,7,An image with infiltration.,An image without infiltration.
+Infiltration,8,Infiltration is seen in the image.,No infiltration is seen in the image.
+Infiltration,9,The image is positive for infiltration.,The image is negative for infiltration.
+Infiltration,10,Infiltration is detected in the image.,Infiltration is not detected in the image.
+Mass,1,There is lung mass.,There is no lung mass.
+Mass,2,There is evidence of lung mass.,There is no evidence of lung mass.
+Mass,3,The image shows lung mass.,The image shows no lung mass.
+Mass,4,Lung mass is present.,No lung mass is present.
+Mass,5,The image shows evidence of lung mass.,The image shows no evidence of lung mass.
+Mass,6,Signs of lung mass are observed.,No signs of lung mass are observed.
+Mass,7,An image with lung mass.,An image without lung mass.
+Mass,8,Lung mass is seen in the image.,No lung mass is seen in the image.
+Mass,9,The image is positive for lung mass.,The image is negative for lung mass.
+Mass,10,Lung mass is detected in the image.,Lung mass is not detected in the image.
+Nodule,1,There is lung nodule.,There is no lung nodule.
+Nodule,2,There is evidence of lung nodule.,There is no evidence of lung nodule.
+Nodule,3,The image shows lung nodule.,The image shows no lung nodule.
+Nodule,4,Lung nodule is present.,No lung nodule is present.
+Nodule,5,The image shows evidence of lung nodule.,The image shows no evidence of lung nodule.
+Nodule,6,Signs of lung nodule are observed.,No signs of lung nodule are observed.
+Nodule,7,An image with lung nodule.,An image without lung nodule.
+Nodule,8,Lung nodule is seen in the image.,No lung nodule is seen in the image.
+Nodule,9,The image is positive for lung nodule.,The image is negative for lung nodule.
+Nodule,10,Lung nodule is detected in the image.,Lung nodule is not detected in the image.
+Pneumonia,1,There is pneumonia.,There is no pneumonia.
+Pneumonia,2,There is evidence of pneumonia.,There is no evidence of pneumonia.
+Pneumonia,3,The image shows pneumonia.,The image shows no pneumonia.
+Pneumonia,4,Pneumonia is present.,No pneumonia is present.
+Pneumonia,5,The image shows evidence of pneumonia.,The image shows no evidence of pneumonia.
+Pneumonia,6,Signs of pneumonia are observed.,No signs of pneumonia are observed.
+Pneumonia,7,An image with pneumonia.,An image without pneumonia.
+Pneumonia,8,Pneumonia is seen in the image.,No pneumonia is seen in the image.
+Pneumonia,9,The image is positive for pneumonia.,The image is negative for pneumonia.
+Pneumonia,10,Pneumonia is detected in the image.,Pneumonia is not detected in the image.
+Pneumothorax,1,There is pneumothorax.,There is no pneumothorax.
+Pneumothorax,2,There is evidence of pneumothorax.,There is no evidence of pneumothorax.
+Pneumothorax,3,The image shows pneumothorax.,The image shows no pneumothorax.
+Pneumothorax,4,Pneumothorax is present.,No pneumothorax is present.
+Pneumothorax,5,The image shows evidence of pneumothorax.,The image shows no evidence of pneumothorax.
+Pneumothorax,6,Signs of pneumothorax are observed.,No signs of pneumothorax are observed.
+Pneumothorax,7,An image with pneumothorax.,An image without pneumothorax.
+Pneumothorax,8,Pneumothorax is seen in the image.,No pneumothorax is seen in the image.
+Pneumothorax,9,The image is positive for pneumothorax.,The image is negative for pneumothorax.
+Pneumothorax,10,Pneumothorax is detected in the image.,Pneumothorax is not detected in the image.
+Consolidation,1,There is pulmonary consolidation.,There is no pulmonary consolidation.
+Consolidation,2,There is evidence of pulmonary consolidation.,There is no evidence of pulmonary consolidation.
+Consolidation,3,The image shows pulmonary consolidation.,The image shows no pulmonary consolidation.
+Consolidation,4,Pulmonary consolidation is present.,No pulmonary consolidation is present.
+Consolidation,5,The image shows evidence of pulmonary consolidation.,The image shows no evidence of pulmonary consolidation.
+Consolidation,6,Signs of pulmonary consolidation are observed.,No signs of pulmonary consolidation are observed.
+Consolidation,7,An image with pulmonary consolidation.,An image without pulmonary consolidation.
+Consolidation,8,Pulmonary consolidation is seen in the image.,No pulmonary consolidation is seen in the image.
+Consolidation,9,The image is positive for pulmonary consolidation.,The image is negative for pulmonary consolidation.
+Consolidation,10,Pulmonary consolidation is detected in the image.,Pulmonary consolidation is not detected in the image.
+Edema,1,There is pulmonary edema.,There is no pulmonary edema.
+Edema,2,There is evidence of pulmonary edema.,There is no evidence of pulmonary edema.
+Edema,3,The image shows pulmonary edema.,The image shows no pulmonary edema.
+Edema,4,Pulmonary edema is present.,No pulmonary edema is present.
+Edema,5,The image shows evidence of pulmonary edema.,The image shows no evidence of pulmonary edema.
+Edema,6,Signs of pulmonary edema are observed.,No signs of pulmonary edema are observed.
+Edema,7,An image with pulmonary edema.,An image without pulmonary edema.
+Edema,8,Pulmonary edema is seen in the image.,No pulmonary edema is seen in the image.
+Edema,9,The image is positive for pulmonary edema.,The image is negative for pulmonary edema.
+Edema,10,Pulmonary edema is detected in the image.,Pulmonary edema is not detected in the image.
+Emphysema,1,There is pulmonary emphysema.,There is no pulmonary emphysema.
+Emphysema,2,There is evidence of pulmonary emphysema.,There is no evidence of pulmonary emphysema.
+Emphysema,3,The image shows pulmonary emphysema.,The image shows no pulmonary emphysema.
+Emphysema,4,Pulmonary emphysema is present.,No pulmonary emphysema is present.
+Emphysema,5,The image shows evidence of pulmonary emphysema.,The image shows no evidence of pulmonary emphysema.
+Emphysema,6,Signs of pulmonary emphysema are observed.,No signs of pulmonary emphysema are observed.
+Emphysema,7,An image with pulmonary emphysema.,An image without pulmonary emphysema.
+Emphysema,8,Pulmonary emphysema is seen in the image.,No pulmonary emphysema is seen in the image.
+Emphysema,9,The image is positive for pulmonary emphysema.,The image is negative for pulmonary emphysema.
+Emphysema,10,Pulmonary emphysema is detected in the image.,Pulmonary emphysema is not detected in the image.
+Fibrosis,1,There is fibrosis.,There is no fibrosis.
+Fibrosis,2,There is evidence of fibrosis.,There is no evidence of fibrosis.
+Fibrosis,3,The image shows fibrosis.,The image shows no fibrosis.
+Fibrosis,4,Fibrosis is present.,No fibrosis is present.
+Fibrosis,5,The image shows evidence of fibrosis.,The image shows no evidence of fibrosis.
+Fibrosis,6,Signs of fibrosis are observed.,No signs of fibrosis are observed.
+Fibrosis,7,An image with fibrosis.,An image without fibrosis.
+Fibrosis,8,Fibrosis is seen in the image.,No fibrosis is seen in the image.
+Fibrosis,9,The image is positive for fibrosis.,The image is negative for fibrosis.
+Fibrosis,10,Fibrosis is detected in the image.,Fibrosis is not detected in the image.
+Pleural_Thickening,1,There is pleural thickening.,There is no pleural thickening.
+Pleural_Thickening,2,There is evidence of pleural thickening.,There is no evidence of pleural thickening.
+Pleural_Thickening,3,The image shows pleural thickening.,The image shows no pleural thickening.
+Pleural_Thickening,4,Pleural thickening is present.,No pleural thickening is present.
+Pleural_Thickening,5,The image shows evidence of pleural thickening.,The image shows no evidence of pleural thickening.
+Pleural_Thickening,6,Signs of pleural thickening are observed.,No signs of pleural thickening are observed.
+Pleural_Thickening,7,An image with pleural thickening.,An image without pleural thickening.
+Pleural_Thickening,8,Pleural thickening is seen in the image.,No pleural thickening is seen in the image.
+Pleural_Thickening,9,The image is positive for pleural thickening.,The image is negative for pleural thickening.
+Pleural_Thickening,10,Pleural thickening is detected in the image.,Pleural thickening is not detected in the image.
+Hernia,1,There is hernia.,There is no hernia.
+Hernia,2,There is evidence of hernia.,There is no evidence of hernia.
+Hernia,3,The image shows hernia.,The image shows no hernia.
+Hernia,4,Hernia is present.,No hernia is present.
+Hernia,5,The image shows evidence of hernia.,The image shows no evidence of hernia.
+Hernia,6,Signs of hernia are observed.,No signs of hernia are observed.
+Hernia,7,An image with hernia.,An image without hernia.
+Hernia,8,Hernia is seen in the image.,No hernia is seen in the image.
+Hernia,9,The image is positive for hernia.,The image is negative for hernia.
+Hernia,10,Hernia is detected in the image.,Hernia is not detected in the image.
+No Finding,1,There is no finding.,There is a finding.
+No Finding,2,There is no evidence of abnormal findings.,There is evidence of abnormal findings.
+No Finding,3,The image shows no abnormal findings.,The image shows abnormal findings.
+No Finding,4,No abnormal findings is present.,Abnormal findings is present.
+No Finding,5,The image shows no evidence of abnormal findings.,The image shows evidence of abnormal findings.
+No Finding,6,No signs of abnormal findings are observed.,Signs of abnormal findings are observed.
+No Finding,7,An image without abnormal findings.,An image with abnormal findings.
+No Finding,8,No abnormal findings is seen in the image.,Abnormal findings is seen in the image.
+No Finding,9,The image is negative for abnormal findings.,The image is positive for abnormal findings.
+No Finding,10,Abnormal findings is not detected in the image.,Abnormal findings is detected in the image.

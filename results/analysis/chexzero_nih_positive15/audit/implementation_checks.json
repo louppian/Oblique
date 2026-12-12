@@ -1,0 +1,15 @@
+{
+  "checkpoint": "D:\\Oblique\\ckpt\\CheXzero\\best_64_0.0001_original_35000_0.864.pt",
+  "sha256": "40ad37ea1933b6ae021a570d1a228e1b21ce1f7f4741348050766c365de214e9",
+  "strict_load": "<All keys matched successfully>",
+  "architecture": "OpenAI CLIP ViT-B/32, 224px, 512-dimensional embeddings, 77 tokens",
+  "pixel_max_abs_error": 0.0,
+  "tokenizer_exact_match": true,
+  "checked_images": 24,
+  "fp32_image_cosine_min": 0.9999988675117493,
+  "fp32_text_cosine_min": 0.9999995827674866,
+  "fp32_score_max_abs_error": 0.0002332627773284912,
+  "fp32_top1_agreement": 1.0,
+  "full_half_image_cosine_min": 0.9999999403953552,
+  "fp32_AUROC_note": "This is an inference consistency audit on 24 fixed evenly spaced images, not a new full evaluation."
+}

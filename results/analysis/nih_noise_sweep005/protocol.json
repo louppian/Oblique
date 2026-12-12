@@ -1,0 +1,40 @@
+{
+  "images": 25596,
+  "noise_reference_n": 1000,
+  "levels": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "uniform": "native 1ch U(0,255)",
+  "gaussian": "native 1ch clip(N(0.5,1/12),0,1)*255",
+  "seed": "SeedSequence([0,official_test_row,2026]); same realization across levels and models",
+  "mix": "(1-level)*original+level*noise before existing model preprocessing",
+  "text_noise": "corrected raw-prompt tokenizer uniform noise, seed0, 300",
+  "weights": "frozen original CheXzero and BioViL",
+  "inference": "Frozen eval/inference_mode; CheXzero original fp16; BioViL CUDA AMP; BioViL channels_last from test row 3584 onward",
+  "execution_checks": {
+    "one_channel_preprocessing_max_abs_difference": 0.0,
+    "biovil_channels_last_benchmark_min_output_cosine": 0.9999995827674866,
+    "completed_new_arrays": 70,
+    "max_unit_norm_error": 2.384185791015625e-07
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "models": [
+    "CheXzero",
+    "BioViL v1.1"
+  ],
+  "training": "both complete encoders and their original embedding projections; clean full unit embeddings",
+  "loss": "same-disease 2x2 symmetric InfoNCE only",
+  "tau": 0.07,
+  "optimizer": "AdamW lr=1e-5 weight_decay=.01",
+  "max_epochs": 10,
+  "early_stop_patience": 3,
+  "selection": "minimum validation InfoNCE including epoch0",
+  "effective_batch_pairs": 256,
+  "microbatch_pairs": 16,
+  "seed": 0,
+  "train": 24632,
+  "validation": 4168,
+  "test": 25596,
+  "cohort": "results/analysis/nih_pn_orthogonal_infonce/cohort.npz",
+  "prompts": "same cached Findings suggesting {disease} / No evidence of {disease}",
+  "sampling": "uniform diseases; present/absent pairs sampled with replacement",
+  "evaluation": "clean full NIH test; per-disease positive-minus-negative cosine; macro AUROC"
+}

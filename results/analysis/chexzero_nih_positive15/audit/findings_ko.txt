@@ -1,0 +1,21 @@
+체크포인트·전처리·프롬프트 검증
+
+1. 체크포인트
+공식 CheXzero README가 연결한 Google Drive에서 받은 best_64_0.0001_original_35000_0.864.pt. SHA-256 및 파일 식별자는 기존 protocol.json과 implementation_checks.json에 기록했다.
+실제 구조는 ViT-B/32, 입력 224, 임베딩 512, 문맥 길이 77이다. 이 구조를 명시적으로 생성한 모델에 strict=True로 로드했고 모든 키가 일치했다. 공식 make(pretrained=True) 경로와 대응한다. 이번 실행은 단일 체크포인트이며 공식 예제는 여러 체크포인트를 평균하는 앙상블도 지원한다.
+
+2. 전처리
+공식 data_process.py의 preprocess 함수를 직접 실행해 현재 NIHImages와 대조했다. Pillow의 ANTIALIAS 이름만 현재 LANCZOS 상수에 연결했다. 320 크기 비율 유지 리사이즈 및 패딩, grayscale RGB 반복, 픽셀 평균 101.48761/표준편차 83.43944 정규화, 224 bicubic 리사이즈를 적용한다. 동일한 현재 torchvision 환경에서 고정 24장 입력의 최대 차이는 0이었다.
+명시적으로 생성한 FP32 모델로 재추론한 24장의 기존 캐시와 이미지 임베딩 cosine 최솟값은 0.99999887, 텍스트 15개의 cosine 최솟값은 0.99999958, top-1 일치율은 100%였다. 수치 정밀도에 따른 score 최대 차이는 0.00023326이었다.
+
+3. 텍스트
+공식 예제는 ('{}','no {}') 템플릿으로 질환마다 긍정·부정 문장을 만든다. 요청한 15개 긍정 top-1에서는 '{}' 부분을 사용했고 No Finding을 추가했다. 토큰은 OpenCLIP의 CLIP 토크나이저와 완전히 일치했다.
+NIH 라벨에 맞춰 Effusion->Pleural Effusion, Mass->Lung Mass, Nodule->Lung Nodule, Pleural_Thickening->Pleural Thickening으로 매핑했다. 공식 CheXpert 14라벨 목록을 NIH 15라벨 목록으로 바꾼 것이며, 이 특정 NIH 문구 조합의 최적성을 검증한 범위는 포함하지 않는다.
+
+4. 20.60% 해석
+사용자 요청의 15개 긍정 텍스트 중 최대 cosine을 고르는 평가를 수행했다. 공식 zero_shot.py의 run_softmax_eval은 각 질환에서 긍정과 부정 cosine의 쌍별 softmax를 계산하고, 모델 앙상블을 지원한다. 공식 질환별 AUROC와 이번 이미지당 top-1 정확도는 평가량이 다르다.
+현재 양성 텍스트 top-1은 Pneumothorax 7051장, Edema 3620장을 선택했고 No Finding은 657장만 선택했다. 실제 No Finding 9861장 중 467장이 맞았다.
+기존 캐시의 질환별 AUROC 비교(양성 cosine -> 긍정-부정 margin): Effusion 0.5760->0.7929, Infiltration 0.3901->0.6530, Pneumonia 0.5007->0.6914, Consolidation 0.4996->0.6915. 이 값은 새 모델 실험 없이 동일 임베딩과 기존 점수로 계산했다.
+따라서 확인된 구현 검증 결과와 점수 진단은, 낮은 top-1 정확도를 현재 NIH 문구·긍정 원점수 간 경쟁·단일 체크포인트 조건에서 해석하도록 뒷받침한다. 각 요인의 기여율은 이 점검에서 분리 추정하지 않았다. 요청한 긍정 15개 평가 결과는 그대로 보존했다.
+
+공식 소스: https://github.com/rajpurkarlab/CheXzero

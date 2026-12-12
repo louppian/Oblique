@@ -1,0 +1,32 @@
+{
+  "weights": "original pretrained CheXzero and BioViL",
+  "images": 25596,
+  "items": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Effusion",
+    "Infiltration",
+    "Mass",
+    "Nodule",
+    "Pneumonia",
+    "Pneumothorax",
+    "Consolidation",
+    "Edema",
+    "Emphysema",
+    "Fibrosis",
+    "Pleural_Thickening",
+    "Hernia",
+    "No Finding"
+  ],
+  "prompts": "15 items x positive/negative x10 existing matched templates =300; identical strings across models",
+  "no_finding": "positive means no finding/absence of abnormal findings; negative means a finding/presence of abnormal findings",
+  "ensemble": "arithmetic mean of10 matched positive-minus-negative cosine scores; no renormalization of averaged embeddings",
+  "planes": "span{u-mu,u-b}, unnormalized mean of unit reference outputs; image mean from entire clean test; text mean from all300; fixed across noise levels",
+  "noise": "same native grayscale uniform paths and same300 random-token noise; image reference first1000 endpoints",
+  "scope": "same previous sample-plane, common-score, PN decomposition and noise-preference analysis expanded to all templates",
+  "text_noise": "300 raw prompts including punctuation -> model tokenizer -> preserve lengths, special tokens and padding -> uniform body vocabulary, seed 0; corrected BioViL noise",
+  "text_noise_concentration": {
+    "chexzero": 0.8601136493099492,
+    "biovil": 0.48868237975728623
+  }
+}

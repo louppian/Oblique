@@ -1,0 +1,601 @@
+model,index,disease,template,polarity,text
+chexzero,0,Atelectasis,1,positive,There is atelectasis.
+chexzero,1,Atelectasis,2,positive,There is evidence of atelectasis.
+chexzero,2,Atelectasis,3,positive,The image shows atelectasis.
+chexzero,3,Atelectasis,4,positive,Atelectasis is present.
+chexzero,4,Atelectasis,5,positive,The image shows evidence of atelectasis.
+chexzero,5,Atelectasis,6,positive,Signs of atelectasis are observed.
+chexzero,6,Atelectasis,7,positive,An image with atelectasis.
+chexzero,7,Atelectasis,8,positive,Atelectasis is seen in the image.
+chexzero,8,Atelectasis,9,positive,The image is positive for atelectasis.
+chexzero,9,Atelectasis,10,positive,Atelectasis is detected in the image.
+chexzero,10,Cardiomegaly,1,positive,There is cardiomegaly.
+chexzero,11,Cardiomegaly,2,positive,There is evidence of cardiomegaly.
+chexzero,12,Cardiomegaly,3,positive,The image shows cardiomegaly.
+chexzero,13,Cardiomegaly,4,positive,Cardiomegaly is present.
+chexzero,14,Cardiomegaly,5,positive,The image shows evidence of cardiomegaly.
+chexzero,15,Cardiomegaly,6,positive,Signs of cardiomegaly are observed.
+chexzero,16,Cardiomegaly,7,positive,An image with cardiomegaly.
+chexzero,17,Cardiomegaly,8,positive,Cardiomegaly is seen in the image.
+chexzero,18,Cardiomegaly,9,positive,The image is positive for cardiomegaly.
+chexzero,19,Cardiomegaly,10,positive,Cardiomegaly is detected in the image.
+chexzero,20,Effusion,1,positive,There is pleural effusion.
+chexzero,21,Effusion,2,positive,There is evidence of pleural effusion.
+chexzero,22,Effusion,3,positive,The image shows pleural effusion.
+chexzero,23,Effusion,4,positive,Pleural effusion is present.
+chexzero,24,Effusion,5,positive,The image shows evidence of pleural effusion.
+chexzero,25,Effusion,6,positive,Signs of pleural effusion are observed.
+chexzero,26,Effusion,7,positive,An image with pleural effusion.
+chexzero,27,Effusion,8,positive,Pleural effusion is seen in the image.
+chexzero,28,Effusion,9,positive,The image is positive for pleural effusion.
+chexzero,29,Effusion,10,positive,Pleural effusion is detected in the image.
+chexzero,30,Infiltration,1,positive,There is infiltration.
+chexzero,31,Infiltration,2,positive,There is evidence of infiltration.
+chexzero,32,Infiltration,3,positive,The image shows infiltration.
+chexzero,33,Infiltration,4,positive,Infiltration is present.
+chexzero,34,Infiltration,5,positive,The image shows evidence of infiltration.
+chexzero,35,Infiltration,6,positive,Signs of infiltration are observed.
+chexzero,36,Infiltration,7,positive,An image with infiltration.
+chexzero,37,Infiltration,8,positive,Infiltration is seen in the image.
+chexzero,38,Infiltration,9,positive,The image is positive for infiltration.
+chexzero,39,Infiltration,10,positive,Infiltration is detected in the image.
+chexzero,40,Mass,1,positive,There is lung mass.
+chexzero,41,Mass,2,positive,There is evidence of lung mass.
+chexzero,42,Mass,3,positive,The image shows lung mass.
+chexzero,43,Mass,4,positive,Lung mass is present.
+chexzero,44,Mass,5,positive,The image shows evidence of lung mass.
+chexzero,45,Mass,6,positive,Signs of lung mass are observed.
+chexzero,46,Mass,7,positive,An image with lung mass.
+chexzero,47,Mass,8,positive,Lung mass is seen in the image.
+chexzero,48,Mass,9,positive,The image is positive for lung mass.
+chexzero,49,Mass,10,positive,Lung mass is detected in the image.
+chexzero,50,Nodule,1,positive,There is lung nodule.
+chexzero,51,Nodule,2,positive,There is evidence of lung nodule.
+chexzero,52,Nodule,3,positive,The image shows lung nodule.
+chexzero,53,Nodule,4,positive,Lung nodule is present.
+chexzero,54,Nodule,5,positive,The image shows evidence of lung nodule.
+chexzero,55,Nodule,6,positive,Signs of lung nodule are observed.
+chexzero,56,Nodule,7,positive,An image with lung nodule.
+chexzero,57,Nodule,8,positive,Lung nodule is seen in the image.
+chexzero,58,Nodule,9,positive,The image is positive for lung nodule.
+chexzero,59,Nodule,10,positive,Lung nodule is detected in the image.
+chexzero,60,Pneumonia,1,positive,There is pneumonia.
+chexzero,61,Pneumonia,2,positive,There is evidence of pneumonia.
+chexzero,62,Pneumonia,3,positive,The image shows pneumonia.
+chexzero,63,Pneumonia,4,positive,Pneumonia is present.
+chexzero,64,Pneumonia,5,positive,The image shows evidence of pneumonia.
+chexzero,65,Pneumonia,6,positive,Signs of pneumonia are observed.
+chexzero,66,Pneumonia,7,positive,An image with pneumonia.
+chexzero,67,Pneumonia,8,positive,Pneumonia is seen in the image.
+chexzero,68,Pneumonia,9,positive,The image is positive for pneumonia.
+chexzero,69,Pneumonia,10,positive,Pneumonia is detected in the image.
+chexzero,70,Pneumothorax,1,positive,There is pneumothorax.
+chexzero,71,Pneumothorax,2,positive,There is evidence of pneumothorax.
+chexzero,72,Pneumothorax,3,positive,The image shows pneumothorax.
+chexzero,73,Pneumothorax,4,positive,Pneumothorax is present.
+chexzero,74,Pneumothorax,5,positive,The image shows evidence of pneumothorax.
+chexzero,75,Pneumothorax,6,positive,Signs of pneumothorax are observed.
+chexzero,76,Pneumothorax,7,positive,An image with pneumothorax.
+chexzero,77,Pneumothorax,8,positive,Pneumothorax is seen in the image.
+chexzero,78,Pneumothorax,9,positive,The image is positive for pneumothorax.
+chexzero,79,Pneumothorax,10,positive,Pneumothorax is detected in the image.
+chexzero,80,Consolidation,1,positive,There is pulmonary consolidation.
+chexzero,81,Consolidation,2,positive,There is evidence of pulmonary consolidation.
+chexzero,82,Consolidation,3,positive,The image shows pulmonary consolidation.
+chexzero,83,Consolidation,4,positive,Pulmonary consolidation is present.
+chexzero,84,Consolidation,5,positive,The image shows evidence of pulmonary consolidation.
+chexzero,85,Consolidation,6,positive,Signs of pulmonary consolidation are observed.
+chexzero,86,Consolidation,7,positive,An image with pulmonary consolidation.
+chexzero,87,Consolidation,8,positive,Pulmonary consolidation is seen in the image.
+chexzero,88,Consolidation,9,positive,The image is positive for pulmonary consolidation.
+chexzero,89,Consolidation,10,positive,Pulmonary consolidation is detected in the image.
+chexzero,90,Edema,1,positive,There is pulmonary edema.
+chexzero,91,Edema,2,positive,There is evidence of pulmonary edema.
+chexzero,92,Edema,3,positive,The image shows pulmonary edema.
+chexzero,93,Edema,4,positive,Pulmonary edema is present.
+chexzero,94,Edema,5,positive,The image shows evidence of pulmonary edema.
+chexzero,95,Edema,6,positive,Signs of pulmonary edema are observed.
+chexzero,96,Edema,7,positive,An image with pulmonary edema.
+chexzero,97,Edema,8,positive,Pulmonary edema is seen in the image.
+chexzero,98,Edema,9,positive,The image is positive for pulmonary edema.
+chexzero,99,Edema,10,positive,Pulmonary edema is detected in the image.
+chexzero,100,Emphysema,1,positive,There is pulmonary emphysema.
+chexzero,101,Emphysema,2,positive,There is evidence of pulmonary emphysema.
+chexzero,102,Emphysema,3,positive,The image shows pulmonary emphysema.
+chexzero,103,Emphysema,4,positive,Pulmonary emphysema is present.
+chexzero,104,Emphysema,5,positive,The image shows evidence of pulmonary emphysema.
+chexzero,105,Emphysema,6,positive,Signs of pulmonary emphysema are observed.
+chexzero,106,Emphysema,7,positive,An image with pulmonary emphysema.
+chexzero,107,Emphysema,8,positive,Pulmonary emphysema is seen in the image.
+chexzero,108,Emphysema,9,positive,The image is positive for pulmonary emphysema.
+chexzero,109,Emphysema,10,positive,Pulmonary emphysema is detected in the image.
+chexzero,110,Fibrosis,1,positive,There is fibrosis.
+chexzero,111,Fibrosis,2,positive,There is evidence of fibrosis.
+chexzero,112,Fibrosis,3,positive,The image shows fibrosis.
+chexzero,113,Fibrosis,4,positive,Fibrosis is present.
+chexzero,114,Fibrosis,5,positive,The image shows evidence of fibrosis.
+chexzero,115,Fibrosis,6,positive,Signs of fibrosis are observed.
+chexzero,116,Fibrosis,7,positive,An image with fibrosis.
+chexzero,117,Fibrosis,8,positive,Fibrosis is seen in the image.
+chexzero,118,Fibrosis,9,positive,The image is positive for fibrosis.
+chexzero,119,Fibrosis,10,positive,Fibrosis is detected in the image.
+chexzero,120,Pleural_Thickening,1,positive,There is pleural thickening.
+chexzero,121,Pleural_Thickening,2,positive,There is evidence of pleural thickening.
+chexzero,122,Pleural_Thickening,3,positive,The image shows pleural thickening.
+chexzero,123,Pleural_Thickening,4,positive,Pleural thickening is present.
+chexzero,124,Pleural_Thickening,5,positive,The image shows evidence of pleural thickening.
+chexzero,125,Pleural_Thickening,6,positive,Signs of pleural thickening are observed.
+chexzero,126,Pleural_Thickening,7,positive,An image with pleural thickening.
+chexzero,127,Pleural_Thickening,8,positive,Pleural thickening is seen in the image.
+chexzero,128,Pleural_Thickening,9,positive,The image is positive for pleural thickening.
+chexzero,129,Pleural_Thickening,10,positive,Pleural thickening is detected in the image.
+chexzero,130,Hernia,1,positive,There is hernia.
+chexzero,131,Hernia,2,positive,There is evidence of hernia.
+chexzero,132,Hernia,3,positive,The image shows hernia.
+chexzero,133,Hernia,4,positive,Hernia is present.
+chexzero,134,Hernia,5,positive,The image shows evidence of hernia.
+chexzero,135,Hernia,6,positive,Signs of hernia are observed.
+chexzero,136,Hernia,7,positive,An image with hernia.
+chexzero,137,Hernia,8,positive,Hernia is seen in the image.
+chexzero,138,Hernia,9,positive,The image is positive for hernia.
+chexzero,139,Hernia,10,positive,Hernia is detected in the image.
+chexzero,140,No Finding,1,positive,There is no finding.
+chexzero,141,No Finding,2,positive,There is no evidence of abnormal findings.
+chexzero,142,No Finding,3,positive,The image shows no abnormal findings.
+chexzero,143,No Finding,4,positive,No abnormal findings is present.
+chexzero,144,No Finding,5,positive,The image shows no evidence of abnormal findings.
+chexzero,145,No Finding,6,positive,No signs of abnormal findings are observed.
+chexzero,146,No Finding,7,positive,An image without abnormal findings.
+chexzero,147,No Finding,8,positive,No abnormal findings is seen in the image.
+chexzero,148,No Finding,9,positive,The image is negative for abnormal findings.
+chexzero,149,No Finding,10,positive,Abnormal findings is not detected in the image.
+chexzero,150,Atelectasis,1,negative,There is no atelectasis.
+chexzero,151,Atelectasis,2,negative,There is no evidence of atelectasis.
+chexzero,152,Atelectasis,3,negative,The image shows no atelectasis.
+chexzero,153,Atelectasis,4,negative,No atelectasis is present.
+chexzero,154,Atelectasis,5,negative,The image shows no evidence of atelectasis.
+chexzero,155,Atelectasis,6,negative,No signs of atelectasis are observed.
+chexzero,156,Atelectasis,7,negative,An image without atelectasis.
+chexzero,157,Atelectasis,8,negative,No atelectasis is seen in the image.
+chexzero,158,Atelectasis,9,negative,The image is negative for atelectasis.
+chexzero,159,Atelectasis,10,negative,Atelectasis is not detected in the image.
+chexzero,160,Cardiomegaly,1,negative,There is no cardiomegaly.
+chexzero,161,Cardiomegaly,2,negative,There is no evidence of cardiomegaly.
+chexzero,162,Cardiomegaly,3,negative,The image shows no cardiomegaly.
+chexzero,163,Cardiomegaly,4,negative,No cardiomegaly is present.
+chexzero,164,Cardiomegaly,5,negative,The image shows no evidence of cardiomegaly.
+chexzero,165,Cardiomegaly,6,negative,No signs of cardiomegaly are observed.
+chexzero,166,Cardiomegaly,7,negative,An image without cardiomegaly.
+chexzero,167,Cardiomegaly,8,negative,No cardiomegaly is seen in the image.
+chexzero,168,Cardiomegaly,9,negative,The image is negative for cardiomegaly.
+chexzero,169,Cardiomegaly,10,negative,Cardiomegaly is not detected in the image.
+chexzero,170,Effusion,1,negative,There is no pleural effusion.
+chexzero,171,Effusion,2,negative,There is no evidence of pleural effusion.
+chexzero,172,Effusion,3,negative,The image shows no pleural effusion.
+chexzero,173,Effusion,4,negative,No pleural effusion is present.
+chexzero,174,Effusion,5,negative,The image shows no evidence of pleural effusion.
+chexzero,175,Effusion,6,negative,No signs of pleural effusion are observed.
+chexzero,176,Effusion,7,negative,An image without pleural effusion.
+chexzero,177,Effusion,8,negative,No pleural effusion is seen in the image.
+chexzero,178,Effusion,9,negative,The image is negative for pleural effusion.
+chexzero,179,Effusion,10,negative,Pleural effusion is not detected in the image.
+chexzero,180,Infiltration,1,negative,There is no infiltration.
+chexzero,181,Infiltration,2,negative,There is no evidence of infiltration.
+chexzero,182,Infiltration,3,negative,The image shows no infiltration.
+chexzero,183,Infiltration,4,negative,No infiltration is present.
+chexzero,184,Infiltration,5,negative,The image shows no evidence of infiltration.
+chexzero,185,Infiltration,6,negative,No signs of infiltration are observed.
+chexzero,186,Infiltration,7,negative,An image without infiltration.
+chexzero,187,Infiltration,8,negative,No infiltration is seen in the image.
+chexzero,188,Infiltration,9,negative,The image is negative for infiltration.
+chexzero,189,Infiltration,10,negative,Infiltration is not detected in the image.
+chexzero,190,Mass,1,negative,There is no lung mass.
+chexzero,191,Mass,2,negative,There is no evidence of lung mass.
+chexzero,192,Mass,3,negative,The image shows no lung mass.
+chexzero,193,Mass,4,negative,No lung mass is present.
+chexzero,194,Mass,5,negative,The image shows no evidence of lung mass.
+chexzero,195,Mass,6,negative,No signs of lung mass are observed.
+chexzero,196,Mass,7,negative,An image without lung mass.
+chexzero,197,Mass,8,negative,No lung mass is seen in the image.
+chexzero,198,Mass,9,negative,The image is negative for lung mass.
+chexzero,199,Mass,10,negative,Lung mass is not detected in the image.
+chexzero,200,Nodule,1,negative,There is no lung nodule.
+chexzero,201,Nodule,2,negative,There is no evidence of lung nodule.
+chexzero,202,Nodule,3,negative,The image shows no lung nodule.
+chexzero,203,Nodule,4,negative,No lung nodule is present.
+chexzero,204,Nodule,5,negative,The image shows no evidence of lung nodule.
+chexzero,205,Nodule,6,negative,No signs of lung nodule are observed.
+chexzero,206,Nodule,7,negative,An image without lung nodule.
+chexzero,207,Nodule,8,negative,No lung nodule is seen in the image.
+chexzero,208,Nodule,9,negative,The image is negative for lung nodule.
+chexzero,209,Nodule,10,negative,Lung nodule is not detected in the image.
+chexzero,210,Pneumonia,1,negative,There is no pneumonia.
+chexzero,211,Pneumonia,2,negative,There is no evidence of pneumonia.
+chexzero,212,Pneumonia,3,negative,The image shows no pneumonia.
+chexzero,213,Pneumonia,4,negative,No pneumonia is present.
+chexzero,214,Pneumonia,5,negative,The image shows no evidence of pneumonia.
+chexzero,215,Pneumonia,6,negative,No signs of pneumonia are observed.
+chexzero,216,Pneumonia,7,negative,An image without pneumonia.
+chexzero,217,Pneumonia,8,negative,No pneumonia is seen in the image.
+chexzero,218,Pneumonia,9,negative,The image is negative for pneumonia.
+chexzero,219,Pneumonia,10,negative,Pneumonia is not detected in the image.
+chexzero,220,Pneumothorax,1,negative,There is no pneumothorax.
+chexzero,221,Pneumothorax,2,negative,There is no evidence of pneumothorax.
+chexzero,222,Pneumothorax,3,negative,The image shows no pneumothorax.
+chexzero,223,Pneumothorax,4,negative,No pneumothorax is present.
+chexzero,224,Pneumothorax,5,negative,The image shows no evidence of pneumothorax.
+chexzero,225,Pneumothorax,6,negative,No signs of pneumothorax are observed.
+chexzero,226,Pneumothorax,7,negative,An image without pneumothorax.
+chexzero,227,Pneumothorax,8,negative,No pneumothorax is seen in the image.
+chexzero,228,Pneumothorax,9,negative,The image is negative for pneumothorax.
+chexzero,229,Pneumothorax,10,negative,Pneumothorax is not detected in the image.
+chexzero,230,Consolidation,1,negative,There is no pulmonary consolidation.
+chexzero,231,Consolidation,2,negative,There is no evidence of pulmonary consolidation.
+chexzero,232,Consolidation,3,negative,The image shows no pulmonary consolidation.
+chexzero,233,Consolidation,4,negative,No pulmonary consolidation is present.
+chexzero,234,Consolidation,5,negative,The image shows no evidence of pulmonary consolidation.
+chexzero,235,Consolidation,6,negative,No signs of pulmonary consolidation are observed.
+chexzero,236,Consolidation,7,negative,An image without pulmonary consolidation.
+chexzero,237,Consolidation,8,negative,No pulmonary consolidation is seen in the image.
+chexzero,238,Consolidation,9,negative,The image is negative for pulmonary consolidation.
+chexzero,239,Consolidation,10,negative,Pulmonary consolidation is not detected in the image.
+chexzero,240,Edema,1,negative,There is no pulmonary edema.
+chexzero,241,Edema,2,negative,There is no evidence of pulmonary edema.
+chexzero,242,Edema,3,negative,The image shows no pulmonary edema.
+chexzero,243,Edema,4,negative,No pulmonary edema is present.
+chexzero,244,Edema,5,negative,The image shows no evidence of pulmonary edema.
+chexzero,245,Edema,6,negative,No signs of pulmonary edema are observed.
+chexzero,246,Edema,7,negative,An image without pulmonary edema.
+chexzero,247,Edema,8,negative,No pulmonary edema is seen in the image.
+chexzero,248,Edema,9,negative,The image is negative for pulmonary edema.
+chexzero,249,Edema,10,negative,Pulmonary edema is not detected in the image.
+chexzero,250,Emphysema,1,negative,There is no pulmonary emphysema.
+chexzero,251,Emphysema,2,negative,There is no evidence of pulmonary emphysema.
+chexzero,252,Emphysema,3,negative,The image shows no pulmonary emphysema.
+chexzero,253,Emphysema,4,negative,No pulmonary emphysema is present.
+chexzero,254,Emphysema,5,negative,The image shows no evidence of pulmonary emphysema.
+chexzero,255,Emphysema,6,negative,No signs of pulmonary emphysema are observed.
+chexzero,256,Emphysema,7,negative,An image without pulmonary emphysema.
+chexzero,257,Emphysema,8,negative,No pulmonary emphysema is seen in the image.
+chexzero,258,Emphysema,9,negative,The image is negative for pulmonary emphysema.
+chexzero,259,Emphysema,10,negative,Pulmonary emphysema is not detected in the image.
+chexzero,260,Fibrosis,1,negative,There is no fibrosis.
+chexzero,261,Fibrosis,2,negative,There is no evidence of fibrosis.
+chexzero,262,Fibrosis,3,negative,The image shows no fibrosis.
+chexzero,263,Fibrosis,4,negative,No fibrosis is present.
+chexzero,264,Fibrosis,5,negative,The image shows no evidence of fibrosis.
+chexzero,265,Fibrosis,6,negative,No signs of fibrosis are observed.
+chexzero,266,Fibrosis,7,negative,An image without fibrosis.
+chexzero,267,Fibrosis,8,negative,No fibrosis is seen in the image.
+chexzero,268,Fibrosis,9,negative,The image is negative for fibrosis.
+chexzero,269,Fibrosis,10,negative,Fibrosis is not detected in the image.
+chexzero,270,Pleural_Thickening,1,negative,There is no pleural thickening.
+chexzero,271,Pleural_Thickening,2,negative,There is no evidence of pleural thickening.
+chexzero,272,Pleural_Thickening,3,negative,The image shows no pleural thickening.
+chexzero,273,Pleural_Thickening,4,negative,No pleural thickening is present.
+chexzero,274,Pleural_Thickening,5,negative,The image shows no evidence of pleural thickening.
+chexzero,275,Pleural_Thickening,6,negative,No signs of pleural thickening are observed.
+chexzero,276,Pleural_Thickening,7,negative,An image without pleural thickening.
+chexzero,277,Pleural_Thickening,8,negative,No pleural thickening is seen in the image.
+chexzero,278,Pleural_Thickening,9,negative,The image is negative for pleural thickening.
+chexzero,279,Pleural_Thickening,10,negative,Pleural thickening is not detected in the image.
+chexzero,280,Hernia,1,negative,There is no hernia.
+chexzero,281,Hernia,2,negative,There is no evidence of hernia.
+chexzero,282,Hernia,3,negative,The image shows no hernia.
+chexzero,283,Hernia,4,negative,No hernia is present.
+chexzero,284,Hernia,5,negative,The image shows no evidence of hernia.
+chexzero,285,Hernia,6,negative,No signs of hernia are observed.
+chexzero,286,Hernia,7,negative,An image without hernia.
+chexzero,287,Hernia,8,negative,No hernia is seen in the image.
+chexzero,288,Hernia,9,negative,The image is negative for hernia.
+chexzero,289,Hernia,10,negative,Hernia is not detected in the image.
+chexzero,290,No Finding,1,negative,There is a finding.
+chexzero,291,No Finding,2,negative,There is evidence of abnormal findings.
+chexzero,292,No Finding,3,negative,The image shows abnormal findings.
+chexzero,293,No Finding,4,negative,Abnormal findings is present.
+chexzero,294,No Finding,5,negative,The image shows evidence of abnormal findings.
+chexzero,295,No Finding,6,negative,Signs of abnormal findings are observed.
+chexzero,296,No Finding,7,negative,An image with abnormal findings.
+chexzero,297,No Finding,8,negative,Abnormal findings is seen in the image.
+chexzero,298,No Finding,9,negative,The image is positive for abnormal findings.
+chexzero,299,No Finding,10,negative,Abnormal findings is detected in the image.
+biovil,0,Atelectasis,1,positive,There is atelectasis.
+biovil,1,Atelectasis,2,positive,There is evidence of atelectasis.
+biovil,2,Atelectasis,3,positive,The image shows atelectasis.
+biovil,3,Atelectasis,4,positive,Atelectasis is present.
+biovil,4,Atelectasis,5,positive,The image shows evidence of atelectasis.
+biovil,5,Atelectasis,6,positive,Signs of atelectasis are observed.
+biovil,6,Atelectasis,7,positive,An image with atelectasis.
+biovil,7,Atelectasis,8,positive,Atelectasis is seen in the image.
+biovil,8,Atelectasis,9,positive,The image is positive for atelectasis.
+biovil,9,Atelectasis,10,positive,Atelectasis is detected in the image.
+biovil,10,Cardiomegaly,1,positive,There is cardiomegaly.
+biovil,11,Cardiomegaly,2,positive,There is evidence of cardiomegaly.
+biovil,12,Cardiomegaly,3,positive,The image shows cardiomegaly.
+biovil,13,Cardiomegaly,4,positive,Cardiomegaly is present.
+biovil,14,Cardiomegaly,5,positive,The image shows evidence of cardiomegaly.
+biovil,15,Cardiomegaly,6,positive,Signs of cardiomegaly are observed.
+biovil,16,Cardiomegaly,7,positive,An image with cardiomegaly.
+biovil,17,Cardiomegaly,8,positive,Cardiomegaly is seen in the image.
+biovil,18,Cardiomegaly,9,positive,The image is positive for cardiomegaly.
+biovil,19,Cardiomegaly,10,positive,Cardiomegaly is detected in the image.
+biovil,20,Effusion,1,positive,There is pleural effusion.
+biovil,21,Effusion,2,positive,There is evidence of pleural effusion.
+biovil,22,Effusion,3,positive,The image shows pleural effusion.
+biovil,23,Effusion,4,positive,Pleural effusion is present.
+biovil,24,Effusion,5,positive,The image shows evidence of pleural effusion.
+biovil,25,Effusion,6,positive,Signs of pleural effusion are observed.
+biovil,26,Effusion,7,positive,An image with pleural effusion.
+biovil,27,Effusion,8,positive,Pleural effusion is seen in the image.
+biovil,28,Effusion,9,positive,The image is positive for pleural effusion.
+biovil,29,Effusion,10,positive,Pleural effusion is detected in the image.
+biovil,30,Infiltration,1,positive,There is infiltration.
+biovil,31,Infiltration,2,positive,There is evidence of infiltration.
+biovil,32,Infiltration,3,positive,The image shows infiltration.
+biovil,33,Infiltration,4,positive,Infiltration is present.
+biovil,34,Infiltration,5,positive,The image shows evidence of infiltration.
+biovil,35,Infiltration,6,positive,Signs of infiltration are observed.
+biovil,36,Infiltration,7,positive,An image with infiltration.
+biovil,37,Infiltration,8,positive,Infiltration is seen in the image.
+biovil,38,Infiltration,9,positive,The image is positive for infiltration.
+biovil,39,Infiltration,10,positive,Infiltration is detected in the image.
+biovil,40,Mass,1,positive,There is lung mass.
+biovil,41,Mass,2,positive,There is evidence of lung mass.
+biovil,42,Mass,3,positive,The image shows lung mass.
+biovil,43,Mass,4,positive,Lung mass is present.
+biovil,44,Mass,5,positive,The image shows evidence of lung mass.
+biovil,45,Mass,6,positive,Signs of lung mass are observed.
+biovil,46,Mass,7,positive,An image with lung mass.
+biovil,47,Mass,8,positive,Lung mass is seen in the image.
+biovil,48,Mass,9,positive,The image is positive for lung mass.
+biovil,49,Mass,10,positive,Lung mass is detected in the image.
+biovil,50,Nodule,1,positive,There is lung nodule.
+biovil,51,Nodule,2,positive,There is evidence of lung nodule.
+biovil,52,Nodule,3,positive,The image shows lung nodule.
+biovil,53,Nodule,4,positive,Lung nodule is present.
+biovil,54,Nodule,5,positive,The image shows evidence of lung nodule.
+biovil,55,Nodule,6,positive,Signs of lung nodule are observed.
+biovil,56,Nodule,7,positive,An image with lung nodule.
+biovil,57,Nodule,8,positive,Lung nodule is seen in the image.
+biovil,58,Nodule,9,positive,The image is positive for lung nodule.
+biovil,59,Nodule,10,positive,Lung nodule is detected in the image.
+biovil,60,Pneumonia,1,positive,There is pneumonia.
+biovil,61,Pneumonia,2,positive,There is evidence of pneumonia.
+biovil,62,Pneumonia,3,positive,The image shows pneumonia.
+biovil,63,Pneumonia,4,positive,Pneumonia is present.
+biovil,64,Pneumonia,5,positive,The image shows evidence of pneumonia.
+biovil,65,Pneumonia,6,positive,Signs of pneumonia are observed.
+biovil,66,Pneumonia,7,positive,An image with pneumonia.
+biovil,67,Pneumonia,8,positive,Pneumonia is seen in the image.
+biovil,68,Pneumonia,9,positive,The image is positive for pneumonia.
+biovil,69,Pneumonia,10,positive,Pneumonia is detected in the image.
+biovil,70,Pneumothorax,1,positive,There is pneumothorax.
+biovil,71,Pneumothorax,2,positive,There is evidence of pneumothorax.
+biovil,72,Pneumothorax,3,positive,The image shows pneumothorax.
+biovil,73,Pneumothorax,4,positive,Pneumothorax is present.
+biovil,74,Pneumothorax,5,positive,The image shows evidence of pneumothorax.
+biovil,75,Pneumothorax,6,positive,Signs of pneumothorax are observed.
+biovil,76,Pneumothorax,7,positive,An image with pneumothorax.
+biovil,77,Pneumothorax,8,positive,Pneumothorax is seen in the image.
+biovil,78,Pneumothorax,9,positive,The image is positive for pneumothorax.
+biovil,79,Pneumothorax,10,positive,Pneumothorax is detected in the image.
+biovil,80,Consolidation,1,positive,There is pulmonary consolidation.
+biovil,81,Consolidation,2,positive,There is evidence of pulmonary consolidation.
+biovil,82,Consolidation,3,positive,The image shows pulmonary consolidation.
+biovil,83,Consolidation,4,positive,Pulmonary consolidation is present.
+biovil,84,Consolidation,5,positive,The image shows evidence of pulmonary consolidation.
+biovil,85,Consolidation,6,positive,Signs of pulmonary consolidation are observed.
+biovil,86,Consolidation,7,positive,An image with pulmonary consolidation.
+biovil,87,Consolidation,8,positive,Pulmonary consolidation is seen in the image.
+biovil,88,Consolidation,9,positive,The image is positive for pulmonary consolidation.
+biovil,89,Consolidation,10,positive,Pulmonary consolidation is detected in the image.
+biovil,90,Edema,1,positive,There is pulmonary edema.
+biovil,91,Edema,2,positive,There is evidence of pulmonary edema.
+biovil,92,Edema,3,positive,The image shows pulmonary edema.
+biovil,93,Edema,4,positive,Pulmonary edema is present.
+biovil,94,Edema,5,positive,The image shows evidence of pulmonary edema.
+biovil,95,Edema,6,positive,Signs of pulmonary edema are observed.
+biovil,96,Edema,7,positive,An image with pulmonary edema.
+biovil,97,Edema,8,positive,Pulmonary edema is seen in the image.
+biovil,98,Edema,9,positive,The image is positive for pulmonary edema.
+biovil,99,Edema,10,positive,Pulmonary edema is detected in the image.
+biovil,100,Emphysema,1,positive,There is pulmonary emphysema.
+biovil,101,Emphysema,2,positive,There is evidence of pulmonary emphysema.
+biovil,102,Emphysema,3,positive,The image shows pulmonary emphysema.
+biovil,103,Emphysema,4,positive,Pulmonary emphysema is present.
+biovil,104,Emphysema,5,positive,The image shows evidence of pulmonary emphysema.
+biovil,105,Emphysema,6,positive,Signs of pulmonary emphysema are observed.
+biovil,106,Emphysema,7,positive,An image with pulmonary emphysema.
+biovil,107,Emphysema,8,positive,Pulmonary emphysema is seen in the image.
+biovil,108,Emphysema,9,positive,The image is positive for pulmonary emphysema.
+biovil,109,Emphysema,10,positive,Pulmonary emphysema is detected in the image.
+biovil,110,Fibrosis,1,positive,There is fibrosis.
+biovil,111,Fibrosis,2,positive,There is evidence of fibrosis.
+biovil,112,Fibrosis,3,positive,The image shows fibrosis.
+biovil,113,Fibrosis,4,positive,Fibrosis is present.
+biovil,114,Fibrosis,5,positive,The image shows evidence of fibrosis.
+biovil,115,Fibrosis,6,positive,Signs of fibrosis are observed.
+biovil,116,Fibrosis,7,positive,An image with fibrosis.
+biovil,117,Fibrosis,8,positive,Fibrosis is seen in the image.
+biovil,118,Fibrosis,9,positive,The image is positive for fibrosis.
+biovil,119,Fibrosis,10,positive,Fibrosis is detected in the image.
+biovil,120,Pleural_Thickening,1,positive,There is pleural thickening.
+biovil,121,Pleural_Thickening,2,positive,There is evidence of pleural thickening.
+biovil,122,Pleural_Thickening,3,positive,The image shows pleural thickening.
+biovil,123,Pleural_Thickening,4,positive,Pleural thickening is present.
+biovil,124,Pleural_Thickening,5,positive,The image shows evidence of pleural thickening.
+biovil,125,Pleural_Thickening,6,positive,Signs of pleural thickening are observed.
+biovil,126,Pleural_Thickening,7,positive,An image with pleural thickening.
+biovil,127,Pleural_Thickening,8,positive,Pleural thickening is seen in the image.
+biovil,128,Pleural_Thickening,9,positive,The image is positive for pleural thickening.
+biovil,129,Pleural_Thickening,10,positive,Pleural thickening is detected in the image.
+biovil,130,Hernia,1,positive,There is hernia.
+biovil,131,Hernia,2,positive,There is evidence of hernia.
+biovil,132,Hernia,3,positive,The image shows hernia.
+biovil,133,Hernia,4,positive,Hernia is present.
+biovil,134,Hernia,5,positive,The image shows evidence of hernia.
+biovil,135,Hernia,6,positive,Signs of hernia are observed.
+biovil,136,Hernia,7,positive,An image with hernia.
+biovil,137,Hernia,8,positive,Hernia is seen in the image.
+biovil,138,Hernia,9,positive,The image is positive for hernia.
+biovil,139,Hernia,10,positive,Hernia is detected in the image.
+biovil,140,No Finding,1,positive,There is no finding.
+biovil,141,No Finding,2,positive,There is no evidence of abnormal findings.
+biovil,142,No Finding,3,positive,The image shows no abnormal findings.
+biovil,143,No Finding,4,positive,No abnormal findings is present.
+biovil,144,No Finding,5,positive,The image shows no evidence of abnormal findings.
+biovil,145,No Finding,6,positive,No signs of abnormal findings are observed.
+biovil,146,No Finding,7,positive,An image without abnormal findings.
+biovil,147,No Finding,8,positive,No abnormal findings is seen in the image.
+biovil,148,No Finding,9,positive,The image is negative for abnormal findings.
+biovil,149,No Finding,10,positive,Abnormal findings is not detected in the image.
+biovil,150,Atelectasis,1,negative,There is no atelectasis.
+biovil,151,Atelectasis,2,negative,There is no evidence of atelectasis.
+biovil,152,Atelectasis,3,negative,The image shows no atelectasis.
+biovil,153,Atelectasis,4,negative,No atelectasis is present.
+biovil,154,Atelectasis,5,negative,The image shows no evidence of atelectasis.
+biovil,155,Atelectasis,6,negative,No signs of atelectasis are observed.
+biovil,156,Atelectasis,7,negative,An image without atelectasis.
+biovil,157,Atelectasis,8,negative,No atelectasis is seen in the image.
+biovil,158,Atelectasis,9,negative,The image is negative for atelectasis.
+biovil,159,Atelectasis,10,negative,Atelectasis is not detected in the image.
+biovil,160,Cardiomegaly,1,negative,There is no cardiomegaly.
+biovil,161,Cardiomegaly,2,negative,There is no evidence of cardiomegaly.
+biovil,162,Cardiomegaly,3,negative,The image shows no cardiomegaly.
+biovil,163,Cardiomegaly,4,negative,No cardiomegaly is present.
+biovil,164,Cardiomegaly,5,negative,The image shows no evidence of cardiomegaly.
+biovil,165,Cardiomegaly,6,negative,No signs of cardiomegaly are observed.
+biovil,166,Cardiomegaly,7,negative,An image without cardiomegaly.
+biovil,167,Cardiomegaly,8,negative,No cardiomegaly is seen in the image.
+biovil,168,Cardiomegaly,9,negative,The image is negative for cardiomegaly.
+biovil,169,Cardiomegaly,10,negative,Cardiomegaly is not detected in the image.
+biovil,170,Effusion,1,negative,There is no pleural effusion.
+biovil,171,Effusion,2,negative,There is no evidence of pleural effusion.
+biovil,172,Effusion,3,negative,The image shows no pleural effusion.
+biovil,173,Effusion,4,negative,No pleural effusion is present.
+biovil,174,Effusion,5,negative,The image shows no evidence of pleural effusion.
+biovil,175,Effusion,6,negative,No signs of pleural effusion are observed.
+biovil,176,Effusion,7,negative,An image without pleural effusion.
+biovil,177,Effusion,8,negative,No pleural effusion is seen in the image.
+biovil,178,Effusion,9,negative,The image is negative for pleural effusion.
+biovil,179,Effusion,10,negative,Pleural effusion is not detected in the image.
+biovil,180,Infiltration,1,negative,There is no infiltration.
+biovil,181,Infiltration,2,negative,There is no evidence of infiltration.
+biovil,182,Infiltration,3,negative,The image shows no infiltration.
+biovil,183,Infiltration,4,negative,No infiltration is present.
+biovil,184,Infiltration,5,negative,The image shows no evidence of infiltration.
+biovil,185,Infiltration,6,negative,No signs of infiltration are observed.
+biovil,186,Infiltration,7,negative,An image without infiltration.
+biovil,187,Infiltration,8,negative,No infiltration is seen in the image.
+biovil,188,Infiltration,9,negative,The image is negative for infiltration.
+biovil,189,Infiltration,10,negative,Infiltration is not detected in the image.
+biovil,190,Mass,1,negative,There is no lung mass.
+biovil,191,Mass,2,negative,There is no evidence of lung mass.
+biovil,192,Mass,3,negative,The image shows no lung mass.
+biovil,193,Mass,4,negative,No lung mass is present.
+biovil,194,Mass,5,negative,The image shows no evidence of lung mass.
+biovil,195,Mass,6,negative,No signs of lung mass are observed.
+biovil,196,Mass,7,negative,An image without lung mass.
+biovil,197,Mass,8,negative,No lung mass is seen in the image.
+biovil,198,Mass,9,negative,The image is negative for lung mass.
+biovil,199,Mass,10,negative,Lung mass is not detected in the image.
+biovil,200,Nodule,1,negative,There is no lung nodule.
+biovil,201,Nodule,2,negative,There is no evidence of lung nodule.
+biovil,202,Nodule,3,negative,The image shows no lung nodule.
+biovil,203,Nodule,4,negative,No lung nodule is present.
+biovil,204,Nodule,5,negative,The image shows no evidence of lung nodule.
+biovil,205,Nodule,6,negative,No signs of lung nodule are observed.
+biovil,206,Nodule,7,negative,An image without lung nodule.
+biovil,207,Nodule,8,negative,No lung nodule is seen in the image.
+biovil,208,Nodule,9,negative,The image is negative for lung nodule.
+biovil,209,Nodule,10,negative,Lung nodule is not detected in the image.
+biovil,210,Pneumonia,1,negative,There is no pneumonia.
+biovil,211,Pneumonia,2,negative,There is no evidence of pneumonia.
+biovil,212,Pneumonia,3,negative,The image shows no pneumonia.
+biovil,213,Pneumonia,4,negative,No pneumonia is present.
+biovil,214,Pneumonia,5,negative,The image shows no evidence of pneumonia.
+biovil,215,Pneumonia,6,negative,No signs of pneumonia are observed.
+biovil,216,Pneumonia,7,negative,An image without pneumonia.
+biovil,217,Pneumonia,8,negative,No pneumonia is seen in the image.
+biovil,218,Pneumonia,9,negative,The image is negative for pneumonia.
+biovil,219,Pneumonia,10,negative,Pneumonia is not detected in the image.
+biovil,220,Pneumothorax,1,negative,There is no pneumothorax.
+biovil,221,Pneumothorax,2,negative,There is no evidence of pneumothorax.
+biovil,222,Pneumothorax,3,negative,The image shows no pneumothorax.
+biovil,223,Pneumothorax,4,negative,No pneumothorax is present.
+biovil,224,Pneumothorax,5,negative,The image shows no evidence of pneumothorax.
+biovil,225,Pneumothorax,6,negative,No signs of pneumothorax are observed.
+biovil,226,Pneumothorax,7,negative,An image without pneumothorax.
+biovil,227,Pneumothorax,8,negative,No pneumothorax is seen in the image.
+biovil,228,Pneumothorax,9,negative,The image is negative for pneumothorax.
+biovil,229,Pneumothorax,10,negative,Pneumothorax is not detected in the image.
+biovil,230,Consolidation,1,negative,There is no pulmonary consolidation.
+biovil,231,Consolidation,2,negative,There is no evidence of pulmonary consolidation.
+biovil,232,Consolidation,3,negative,The image shows no pulmonary consolidation.
+biovil,233,Consolidation,4,negative,No pulmonary consolidation is present.
+biovil,234,Consolidation,5,negative,The image shows no evidence of pulmonary consolidation.
+biovil,235,Consolidation,6,negative,No signs of pulmonary consolidation are observed.
+biovil,236,Consolidation,7,negative,An image without pulmonary consolidation.
+biovil,237,Consolidation,8,negative,No pulmonary consolidation is seen in the image.
+biovil,238,Consolidation,9,negative,The image is negative for pulmonary consolidation.
+biovil,239,Consolidation,10,negative,Pulmonary consolidation is not detected in the image.
+biovil,240,Edema,1,negative,There is no pulmonary edema.
+biovil,241,Edema,2,negative,There is no evidence of pulmonary edema.
+biovil,242,Edema,3,negative,The image shows no pulmonary edema.
+biovil,243,Edema,4,negative,No pulmonary edema is present.
+biovil,244,Edema,5,negative,The image shows no evidence of pulmonary edema.
+biovil,245,Edema,6,negative,No signs of pulmonary edema are observed.
+biovil,246,Edema,7,negative,An image without pulmonary edema.
+biovil,247,Edema,8,negative,No pulmonary edema is seen in the image.
+biovil,248,Edema,9,negative,The image is negative for pulmonary edema.
+biovil,249,Edema,10,negative,Pulmonary edema is not detected in the image.
+biovil,250,Emphysema,1,negative,There is no pulmonary emphysema.
+biovil,251,Emphysema,2,negative,There is no evidence of pulmonary emphysema.
+biovil,252,Emphysema,3,negative,The image shows no pulmonary emphysema.
+biovil,253,Emphysema,4,negative,No pulmonary emphysema is present.
+biovil,254,Emphysema,5,negative,The image shows no evidence of pulmonary emphysema.
+biovil,255,Emphysema,6,negative,No signs of pulmonary emphysema are observed.
+biovil,256,Emphysema,7,negative,An image without pulmonary emphysema.
+biovil,257,Emphysema,8,negative,No pulmonary emphysema is seen in the image.
+biovil,258,Emphysema,9,negative,The image is negative for pulmonary emphysema.
+biovil,259,Emphysema,10,negative,Pulmonary emphysema is not detected in the image.
+biovil,260,Fibrosis,1,negative,There is no fibrosis.
+biovil,261,Fibrosis,2,negative,There is no evidence of fibrosis.
+biovil,262,Fibrosis,3,negative,The image shows no fibrosis.
+biovil,263,Fibrosis,4,negative,No fibrosis is present.
+biovil,264,Fibrosis,5,negative,The image shows no evidence of fibrosis.
+biovil,265,Fibrosis,6,negative,No signs of fibrosis are observed.
+biovil,266,Fibrosis,7,negative,An image without fibrosis.
+biovil,267,Fibrosis,8,negative,No fibrosis is seen in the image.
+biovil,268,Fibrosis,9,negative,The image is negative for fibrosis.
+biovil,269,Fibrosis,10,negative,Fibrosis is not detected in the image.
+biovil,270,Pleural_Thickening,1,negative,There is no pleural thickening.
+biovil,271,Pleural_Thickening,2,negative,There is no evidence of pleural thickening.
+biovil,272,Pleural_Thickening,3,negative,The image shows no pleural thickening.
+biovil,273,Pleural_Thickening,4,negative,No pleural thickening is present.
+biovil,274,Pleural_Thickening,5,negative,The image shows no evidence of pleural thickening.
+biovil,275,Pleural_Thickening,6,negative,No signs of pleural thickening are observed.
+biovil,276,Pleural_Thickening,7,negative,An image without pleural thickening.
+biovil,277,Pleural_Thickening,8,negative,No pleural thickening is seen in the image.
+biovil,278,Pleural_Thickening,9,negative,The image is negative for pleural thickening.
+biovil,279,Pleural_Thickening,10,negative,Pleural thickening is not detected in the image.
+biovil,280,Hernia,1,negative,There is no hernia.
+biovil,281,Hernia,2,negative,There is no evidence of hernia.
+biovil,282,Hernia,3,negative,The image shows no hernia.
+biovil,283,Hernia,4,negative,No hernia is present.
+biovil,284,Hernia,5,negative,The image shows no evidence of hernia.
+biovil,285,Hernia,6,negative,No signs of hernia are observed.
+biovil,286,Hernia,7,negative,An image without hernia.
+biovil,287,Hernia,8,negative,No hernia is seen in the image.
+biovil,288,Hernia,9,negative,The image is negative for hernia.
+biovil,289,Hernia,10,negative,Hernia is not detected in the image.
+biovil,290,No Finding,1,negative,There is a finding.
+biovil,291,No Finding,2,negative,There is evidence of abnormal findings.
+biovil,292,No Finding,3,negative,The image shows abnormal findings.
+biovil,293,No Finding,4,negative,Abnormal findings is present.
+biovil,294,No Finding,5,negative,The image shows evidence of abnormal findings.
+biovil,295,No Finding,6,negative,Signs of abnormal findings are observed.
+biovil,296,No Finding,7,negative,An image with abnormal findings.
+biovil,297,No Finding,8,negative,Abnormal findings is seen in the image.
+biovil,298,No Finding,9,negative,The image is positive for abnormal findings.
+biovil,299,No Finding,10,negative,Abnormal findings is detected in the image.
