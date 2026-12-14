@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Original encoder cosine on exactly the same NIH test images and prompt choices."""
 from decomposition import *
+from utils import analysis_report as ar
 
 def run():
     ids=np.load(CACHE/'ids.npy');p=np.load(SOURCE/'pairs.npz');lookup={v:k for k,v in enumerate(ids)}
@@ -36,7 +37,7 @@ def run():
             a=df[(df.model==model)&(df.disease==n)].iloc[0];cells.append(f'{a.positive_choice*100:.2f}% ({a.positive_choice_rank})')
         lines.append('| '+n+' | '+' | '.join(cells)+' |')
     lines+=['','CARZero의 기존 폐부종 78.38%, 심비대 69.78%는 attention 이후 T2I·I2T 내적이다. 위 표의 CARZero 열은 attention 이전 영상·텍스트 코사인으로, 추출 위치를 맞춰 별도로 계산했다. MedKLIP 원문의 점수 경로는 decoder 이후 선형 분류기이며, 위 표는 요청한 attention 이전 코사인 진단이다.']
-    (OUT/'encoder_comparison.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+    ar.write(OUT, 'encoder_comparison', '\n'.join(lines)+'\n')
     print(df.to_string(index=False),flush=True)
 
 if __name__=='__main__':

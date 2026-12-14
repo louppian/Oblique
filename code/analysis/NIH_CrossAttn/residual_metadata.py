@@ -3,6 +3,7 @@ import numpy as np,pandas as pd,torch
 import torch.nn.functional as F
 from sklearn.model_selection import GroupShuffleSplit
 from decomposition import ROOT,OUT,CACHE
+from utils import analysis_report as ar
 
 torch.set_num_threads(8)
 with np.load(CACHE/'pairs.npz') as z:
@@ -47,4 +48,4 @@ with np.load(OUT/'train_weight9/weights9_CrossAttn/model.npz') as model:
 lines=['# 잔차 분산을 설명하는 메타데이터','',f'- 전체 출력 {len(meta):,}개; 학습 {len(train):,}개 / 평가 {len(test):,}개. 환자 단위 80:20 분할, seed 0.', '- T2I/I2T별 원래 평균–노이즈 평면을 제거한 768차원 잔차 전체를 평가. PCA·t-SNE 축약 없이 계산.', '- 각 메타데이터 그룹의 학습 잔차 평균으로 평가 잔차를 예측. 평가 R² = 1 − 예측 오차 제곱합 / 평가 잔차의 평균 중심 총 제곱합. 모든 차원을 합산.', '- 전체 그룹 설명분산은 그룹 간 제곱합 / 전체 제곱합. 순위는 환자 분리 평가 R² 기준.', '- 연속값은 학습 표본 분위수로 최대 10구간. 나이 120 초과는 별도 결측 그룹. 환자 ID와 이미지 ID는 분할·연결 용도로 사용.', '- 실제 라벨 쌍만 포함하므로 문장 질환과 영상 질환이 연관됨. 설명분산은 연관성 측정.', '']
 for name,table in results.items():
  lines += ['## '+name,'','| 메타데이터 | 그룹 수 | 전체 설명분산 (%) | 환자 분리 평가 R² (%) |','|---|---:|---:|---:|']+[f'| {a} | {b} | {c:.4f} | {d:.4f} |' for a,b,c,d in table]+['']
-(OUT/'residual_metadata.md').write_text('\n'.join(lines),encoding='utf-8')
+ar.write(OUT, 'residual_metadata', '\n'.join(lines))

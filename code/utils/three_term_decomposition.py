@@ -1,4 +1,5 @@
-"""COCO CLIP: train+val -> two tables, three figures, decompostion.md."""
+"""COCO CLIP: train+val -> two tables, three figures."""
+import re
 from pathlib import Path
 import json
 import numpy as np
@@ -13,6 +14,7 @@ from threadpoolctl import threadpool_limits
 ROOT = Path(__file__).resolve().parents[2]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import save_array,collect
 OUT = ROOT/'code/analysis'
 TITLE = ''
@@ -199,11 +201,10 @@ def report(data, metadata):
         f"잔차크기의 표준편차는 이미지 {stats[0]['residual'][1]:.4f}, 텍스트 {stats[1]['residual'][1]:.4f}이며, 잔차 전체의 분산은 각각 {stats[0]['variance']:.4f}, {stats[1]['variance']:.4f}이다. 전자는 길이의 변동을, 후자는 잔차 벡터 전체의 퍼짐을 나타낸다.", '',
         '## 재현', '',
         f'`python {OUT / "decomposition.py"}`', '', '같은 데이터의 평균·입력 노이즈 방향으로 3항을 분해하고 표 2개와 그림 3개를 생성한다. 입력 노이즈 캐시는 cache/ 아래에 저장한다.']
-    path = OUT/'decompostion.md'
-    previous = path.read_text(encoding='utf-8') if path.exists() else ''
-    marker = '\n## 선행연구와의 연결\n'
-    literature = marker + previous.split(marker, 1)[1] if marker in previous else ''
-    path.write_text('\n'.join(lines)+'\n'+literature, encoding='utf-8')
+    previous = ar.read(OUT, 'decomposition')
+    marker = '\n### 선행연구와의 연결\n'
+    literature = re.sub(r'^#', '', marker + previous.split(marker, 1)[1], flags=re.M) if marker in previous else ''
+    ar.write(OUT, 'decomposition', '\n'.join(lines)+'\n'+literature)
 
 
 def figure3(data):

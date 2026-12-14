@@ -9,6 +9,7 @@ from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];OUT=Path(__file__).parent
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import open_array,save_array,write_rows
 import sys
 sys.path.insert(0,str(ROOT/'code'))
@@ -104,7 +105,7 @@ def analyze():
     lines=['','## 질환별 결과','',r'원본 선택률: $P(i^Tt^+>i^Tt^-\mid y_d=1)$. 기존 CARZero test의 영상–라벨 항목·문장 선택을 그대로 사용.','',r'집단 차이: $E[i^T\hat w_d\mid y_d=1]-E[i^T\hat w_d\mid y_d=0]$, $w_d=\operatorname{mean}_{10}(t_d^+-t_d^-)$, $\hat w_d=w_d/\|w_d\|$. 양쪽 잔차에서는 $i$를 단위 잔차로, $w_d$를 정규화 전 문장 잔차의 평균 차이로 교체한다.','', '| 질환 | 양성 수 | 원본 있음 선택률 | 순위 | 양쪽 잔차 선택률 | 원본 집단 차이 | 양쪽 잔차 집단 차이 |','|---|---:|---:|---:|---:|---:|---:|']
     for a in df.to_dict('records'):lines.append(f"| {a['disease']} | {a['n_positive']} | {100*a['original_choice']:.2f}% | {a['original_choice_rank']} | {100*a['residual_choice']:.2f}% | {a['original_group_gap']:.6f} | {a['residual_group_gap']:.6f} |")
     lines+=['','전체 9항의 질환별 평균 긍정−부정 기여는 disease.csv의 mean_mean부터 residual_residual 열에 저장했다. 9항 합은 원본 코사인 차이를 복원하며, 잔차 재정규화 점수는 별도 열에 기록했다.','',f'9항 복원 최대 오차: {error:.3g}. 질환별 양성 표본 수는 기존 CARZero 결과와 전부 일치.']
-    with (OUT/'decompostion.md').open('a',encoding='utf-8') as f:f.write('\n'.join(lines)+'\n')
+    ar.write(OUT, 'decomposition', '\n'.join(lines)+'\n', append=True)
     print(df[['disease','original_choice','original_choice_rank','original_group_gap','original_group_gap_rank','residual_group_gap','residual_group_gap_rank']].to_string(index=False),flush=True)
 
 if __name__=='__main__':

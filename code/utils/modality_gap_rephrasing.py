@@ -11,6 +11,7 @@ from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[2]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.cache import save_arrays
 import sys
 sys.path.insert(0,str(ROOT/'code'))
@@ -54,8 +55,7 @@ def run(siglip=False):
     frame=pd.DataFrame(dict(step=steps,gap=[float((g.float()-float(step)*d).norm(dim=-1).mean()) for step in steps],accuracy=counts.sum(0)/(len(rows)*500)))
     frame.to_csv(out/'rephrasing.csv',index=False,float_format='%.4f')
     fig,ax=plt.subplots(figsize=(6,4),constrained_layout=True);ax.plot(frame.gap,frame.accuracy,'o-');ax.set(xlabel='Mean per-question gap norm',ylabel='Rephrased answer accuracy');ax.xaxis.set_major_formatter(FormatStrFormatter('%.4f'));ax.yaxis.set_major_formatter(FormatStrFormatter('%.4f'));fig.savefig(out/'figure2.png',dpi=180);plt.close(fig)
-    with (out/'report.md').open('a',encoding='utf-8') as f:
-        f.write('\n## Rephrasing (Fig. 10)\n\n500 answer sets per validation question. Correct option sampled from direct_answers, three distinct wrong options from the unique train+validation choices/direct_answers bank after excluding the question’s correct aliases. Answer-bank scope is an explicit implementation choice because the paper says entire answer bank without specifying splits. Clean four-option PCA and gap are retained for every rephrasing.\n\n```csv\n'+frame.to_csv(index=False,float_format='%.4f')+'```\n')
+    ar.write(out, 'report', '\n## Rephrasing (Fig. 10)\n\n500 answer sets per validation question. Correct option sampled from direct_answers, three distinct wrong options from the unique train+validation choices/direct_answers bank after excluding the question’s correct aliases. Answer-bank scope is an explicit implementation choice because the paper says entire answer bank without specifying splits. Clean four-option PCA and gap are retained for every rephrasing.\n\n```csv\n'+frame.to_csv(index=False,float_format='%.4f')+'```\n', append=True)
     print('Rephrasing complete',name,flush=True)
 
 if __name__=='__main__':

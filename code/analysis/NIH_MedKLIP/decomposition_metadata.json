@@ -69,7 +69,7 @@
   "residual_pc1_fraction": 0.21338981103247232,
   "orthogonality_max_error": 1.2988742026376343e-15,
   "outputs": [
-    "decompostion.md",
+    "../README.md",
     "figure1.png",
     "figure2.png",
     "figure3.png"

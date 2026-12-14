@@ -11,6 +11,7 @@ from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[4]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import collect,get_arrays
 from data.cache import save_arrays
 OUT=Path(__file__).resolve().parent
@@ -79,7 +80,7 @@ def main():
         for j in range(i+1,3):
             relationships.append(dict(pair=source[i][0]+' / '+source[j][0],mean_direction_angle=float(np.degrees(np.arccos(np.clip(results[i][2][0]@results[j][2][0],-1,1))))))
     report='# NIH와 자연영상: 동일 CLIP 비교\n\nOpenAI CLIP ViT-L/14, 224px, 동일 체크포인트·전처리·정규화. NIH 공식 test 25,596장, CIFAR-10 test 10,000장, COCO val2017 5,000장을 사용했다. NIH 회색조 영상을 RGB 세 채널로 변환한 뒤 동일 전처리를 적용했다. 이미지 노이즈 기준은 같은 모델의 균등 픽셀 노이즈 1,000개를 공유한다.\n\n'+markdown_table(frame)+'\n\n## 데이터 평균 방향 사이 각도\n\n'+markdown_table(pd.DataFrame(relationships))+'\n\n## 그림 1: 분포\n\n![분포](figure1.png)\n\n## 그림 2: 각 데이터의 평면\n\n![개별 평면](figure2.png)\n\n## 그림 3: 공통 COCO 평면\n\n![공통 평면](figure3.png)\n\n점선은 그림 2에서 각 데이터의 평균 방향, 그림 3에서 COCO 평균 방향이다. 공통 평면의 잔차는 데이터 자체의 퍼짐과 COCO 평면에서 벗어난 평균 방향을 함께 반영한다. 이 비교는 NIH 흉부 X-ray와 두 자연영상 데이터셋 사이의 관측이며, 의료영상 전체로 일반화할 때는 다른 영상 종류의 확인이 필요하다.\n'
-    (OUT/'decompostion.md').write_text(report,encoding='utf-8')
+    ar.write(OUT, 'decomposition', report)
     (cache/'metadata.json').write_text(json.dumps(dict(model='OpenAI ViT-L-14',resolution=224,split='official NIH test',images=len(ids),checkpoint_sha256='b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836'),indent=2),encoding='utf-8')
     print(frame.to_string(index=False,float_format=lambda x:f'{x:.4f}'),flush=True)
     print(relationships,flush=True)

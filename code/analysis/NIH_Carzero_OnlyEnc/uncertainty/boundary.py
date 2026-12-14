@@ -8,6 +8,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[4];OUT=Path(__file__).parent;CACHE=ROOT/"cache/carzero/nih/uncertainty"
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 threadpool_limits(8);torch.set_num_threads(8);torch.manual_seed(20261129)
 h=np.load(CACHE/"heads.npz");e=np.load(CACHE/"evaluation.npz");a=np.load(ROOT/"cache/carzero/nih/all_image.npz");lookup=dict(zip(a["ids"],range(len(a["ids"]))));x=a["unit"][[lookup[i] for i in e["ids"]]].astype(np.float32);x/=np.linalg.norm(x,axis=1,keepdims=True)
 X=torch.tensor(x,device="cuda");sd=torch.tensor(h["sd"],device="cuda");mu=torch.tensor(h["mu"],device="cuda");z=(X-mu)/sd;W=torch.tensor(h["W"],device="cuda");bias=torch.tensor(h["bias"],device="cuda")
@@ -69,6 +72,6 @@ MC dropout은 표본별 mask k를 적용하여 d=((z⊙k)ᵀw+b)/||(k⊙w)/σ||�
 
 ![경계 변동](boundary.png)
 
-항목별 결과는 boundary_metrics.csv, 표본별 결과는 cache/carzero/nih/uncertainty/boundary.npz에 저장했다. 학습 조건은 기존 report.md에 기록했다.
+항목별 결과는 boundary_metrics.csv, 표본별 결과는 cache/carzero/nih/uncertainty/boundary.npz에 저장했다. 학습 조건은 9개 가중치 학습 절에 기록했다.
 """
-(OUT/"boundary_report.md").write_text(report,encoding="utf-8")
+ar.write(OUT, 'boundary_report', report)

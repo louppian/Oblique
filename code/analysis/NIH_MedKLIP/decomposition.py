@@ -13,6 +13,7 @@ from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];OUT=Path(__file__).parent
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import open_array,save_array,write_rows
 import sys
 sys.path.insert(0,str(ROOT/'code'))
@@ -122,13 +123,13 @@ def analyze():
     ax.plot(np.cos(t),np.sin(t),np.zeros_like(t),color='#2767c4');t=np.linspace(0,theta,100);ax.plot(np.cos(t),np.sin(t),np.zeros_like(t),lw=6,color='#2767c4')
     for v,label in [(np.array([1,0,0]),'b_T2I'),(np.array([np.cos(theta),np.sin(theta),0]),'r_T2I')]:ax.quiver(0,0,0,*v,color='#2767c4');ax.text(*(v*1.15),label,fontsize=16)
     ax.set(xlim=(-1.4,1.4),ylim=(-1.4,1.4),zlim=(-1.4,1.4),title=f"MedKLIP T2I · 평균–노이즈 평면 · 호 {stats['theta']:.4f}°");ax.set_box_aspect((1,1,1));ax.set_axis_off();fig.savefig(OUT/'figure3.png',dpi=170);plt.close(fig)
-    metadata=json.loads((CACHE/'complete.json').read_text());metadata.update(statistics=stats,residual_pc1_fraction=pc1,orthogonality_max_error=err,outputs=['decompostion.md','figure1.png','figure2.png','figure3.png'])
+    metadata=json.loads((CACHE/'complete.json').read_text());metadata.update(statistics=stats,residual_pc1_fraction=pc1,orthogonality_max_error=err,outputs=['../README.md','figure1.png','figure2.png','figure3.png'])
     (OUT/'decomposition_metadata.json').write_text(json.dumps(metadata,indent=2),encoding='utf-8')
     lines=['# NIH · MedKLIP T2I 임베딩 3항분해','', '## 비교 조건','', '- CARZero의 pairs.npz를 그대로 재사용: NIH 112,120장, 실제 영상–라벨 141,537개, 긍정·부정 출력 총 283,074개. No Finding 포함.','- 각 영상–문장 쌍을 하나의 query로 decoder에 입력. 기존 CARZero와 같은 문장 내용·문형 선택·순서.','- 추출 위치: 마지막 multihead_attn의 출력. query 잔차 더하기·FFN·최종 정규화 이전. 각 출력 L2 단위정규화.','- MedKLIP의 원래 T2I만 추출. 사용자 선택에 따라 I2T와 양방향 내적 비교는 보류.','- 공식 체크포인트의 attention 출력을 사용하며 분류기 logit과 분류기 bias는 분석에서 제외. 평균·노이즈·잔차의 추가 재가중 계수는 (1, 1, 1).','- 노이즈: 기존 CARZero 캐시 메타데이터와 같은 224px 균등 그레이스케일 1,000장, seed 0, uint8 floor. 문장 선택은 원본 noise_tokens.npz 재사용. 토큰은 MedKLIP 어휘에서 본문 길이를 유지해 무작위화.','- 모델별 공식 영상 전처리와 텍스트 인코더를 유지. MedKLIP 256차원, CARZero 768차원.','',r'$$u=\alpha r+\beta b+v,\quad \alpha=\frac{u^Tr-\gamma u^Tb}{1-\gamma^2},\quad\beta=\frac{u^Tb-\gamma u^Tr}{1-\gamma^2},\quad\gamma=r^Tb.$$','', '## 추정량','', '| 항목 | 값 |','|---|---:|']
     for label,value in [('출력 수',stats['N']),('데이터 집중도 R',stats['R']),('노이즈 집중도',stats['noise_R']),('평균–노이즈 코사인',stats['gamma']),('평균–노이즈 각도 (°)',stats['theta']),('노이즈 방향 코사인의 평균',stats['noise_cos'][0]),('평균 잔차크기',stats['residual'][0]),('잔차크기 표준편차',stats['residual'][1]),('평균 alpha',stats['alpha'][0]),('평균 beta',stats['beta'][0]),('평균 h',stats['h'][0]),('잔차 전체 분산',stats['variance']),('전체 중심화 분산',1-stats['R']**2),('전체 중심화 분산 중 잔차 비율',stats['variance']/(1-stats['R']**2)),('잔차 PC1 설명분산',pc1),('직교성 최대 오차',err)]:lines.append(f'| {label} | {value:.8g} |')
     for i,title in [(1,'평면 방향각·잔차크기 분포'),(2,'긍정·부정 문장별 잔차 PC1과 평면 방향각'),(3,'T2I 평균–노이즈 평면')]:lines+=['',f'## 그림 {i}. {title}','',f'![그림 {i}](figure{i}.png)']
     lines+=['','그림 2의 PC1은 긍정·부정을 합쳐 계산하고 같은 부호와 원점을 사용한다. 그림 3은 측정한 한 평면의 각도를 그대로 표시한다. 양방향 내적·선택률 및 두 평면 간 각도는 I2T 비교 보류에 따라 계산 대상에서 제외했다.','',f'재현: `{OUT / "decomposition.py"}`']
-    (OUT/'decompostion.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');print(json.dumps(metadata,indent=2),flush=True)
+    ar.write(OUT, 'decomposition', '\n'.join(lines)+'\n');print(json.dumps(metadata,indent=2),flush=True)
 
 if __name__=='__main__':
     with threadpool_limits(limits=4):

@@ -19,6 +19,7 @@ from matplotlib.ticker import FormatStrFormatter
 ROOT = Path(__file__).resolve().parents[3]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 OUT = Path(__file__).resolve().parent
 CACHE = ROOT/'cache/clip/block_training'
 MODELS = [('B32','ViT-B-32.pt','40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af'),
@@ -65,7 +66,7 @@ def save(results):
     for r in results:
         lines.append(f"| {r['model']} | {r['encoder']} | {r['blocks']} | 10 | {r['mean_angle']:.3f} | {r['noise_angle']:.3f} | {r['losses'][-1]:.3f} |")
     lines+=['','![블록 수에 따른 변화](figure.png)','']
-    (OUT/'results.md').write_text('\n'.join(lines),encoding='utf-8')
+    ar.write(OUT, 'results', '\n'.join(lines))
 
 def main():
     torch.set_num_threads(4)

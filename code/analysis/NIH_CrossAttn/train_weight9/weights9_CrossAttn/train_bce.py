@@ -6,6 +6,9 @@ from scipy.optimize import minimize
 from scipy.special import expit
 from sklearn.metrics import roc_auc_score
 from train import ROOT,OUT,CACHE,NAMES,TERMS
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from threadpoolctl import threadpool_limits
 
 def run():
@@ -98,7 +101,7 @@ def run():
  for d,name in enumerate(NAMES):
   lines+=['','### '+name,'','| 항 | 가중치 | 있음 기여 | 없음 기여 |','|---|---:|---:|---:|']
   for k,term in enumerate(TERMS):lines.append(f"| {term} | {weights[d,k]:.4f} | {contributions[d]['present'][k]:.4f} | {contributions[d]['absent'][k]:.4f} |")
- (OUT/'bce_report.md').write_text('\n'.join(lines),encoding='utf-8')
+ ar.write(OUT, 'bce_report', '\n'.join(lines))
 
 if __name__=='__main__':
  with threadpool_limits(4):run()
@@ -137,5 +140,5 @@ def explain_terms():
    report += ['### '+name+' · '+label,'','| 항 | S+ 전 | S+ 후 | ΔS+ | S− 전 | S− 후 | ΔS− |','|---|---:|---:|---:|---:|---:|---:|']
    for k,term in enumerate(TERMS):report.append('| '+term+' | '+' | '.join(f'{v:.4f}' for v in [before[d,truth,0,k],after[d,truth,0,k],change[d,truth,0,k],before[d,truth,1,k],after[d,truth,1,k],change[d,truth,1,k]])+' |')
    report.append('| 합계 | '+' | '.join(f'{v:.4f}' for v in [before[d,truth,0].sum(),after[d,truth,0].sum(),change[d,truth,0].sum(),before[d,truth,1].sum(),after[d,truth,1].sum(),change[d,truth,1].sum()])+' |')
- with (OUT/'bce_report.md').open('a',encoding='utf-8') as f:f.write('\n'.join(report))
+ ar.write(OUT, 'bce_report', '\n'.join(report), append=True)
  print('Verified all score means against saved evaluation.',flush=True)

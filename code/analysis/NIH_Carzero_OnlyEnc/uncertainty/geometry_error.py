@@ -6,6 +6,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[4];OUT=Path(__file__).parent;CACHE=ROOT/"cache/carzero/nih/uncertainty"
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 torch.set_num_threads(8)
 e=np.load(CACHE/"evaluation.npz");h=np.load(CACHE/"heads.npz");a=np.load(ROOT/"cache/carzero/nih/all_image.npz");lookup=dict(zip(a["ids"],range(len(a["ids"]))));x=a["unit"][[lookup[i] for i in e["ids"]]].astype(np.float32);x/=np.linalg.norm(x,axis=1,keepdims=True)
 head=int(e["best_val_bce"][:5].argmin())
@@ -38,4 +41,4 @@ CARZero 기본 인코더 출력과 기존 A=1-h, E=학습 잔차 방향 20-NN �
 각 지표를 20개의 동일 표본 수 구간으로 나누고, 각 구간의 지표 평균과 실제 오류율을 표시했다. Spearman은 구간 평균이 아닌 개별 영상 25,596개에서 계산했다. 분류 임계값과 항목 빈도를 고정한 연관 분석이다. CSV에 구간별 FP·FN, FPR·FNR, 실제 양성 비율을 함께 기록했다.
 
 """+table(s)+"\n\n![기하와 오류율](geometry_error.png)\n"
-(OUT/"geometry_error.md").write_text(report,encoding="utf-8")
+ar.write(OUT, 'geometry_error', report)

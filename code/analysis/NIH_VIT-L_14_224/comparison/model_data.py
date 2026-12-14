@@ -5,13 +5,16 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[4]
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 OUT=Path(__file__).parent
 plt.rcParams.update({"font.family":"Malgun Gothic","axes.unicode_minus":False,"font.size":11})
 conditions=[("CIFAR10_VIT-L_14","CIFAR-10\nCLIP L/14"),("COCO_VIT-L_14_224","COCO\nCLIP L/14"),("NIH_VIT-L_14_224","NIH\nCLIP L/14"),("COCO_SigLIP_VIT-B_16","COCO\nSigLIP B/16"),("AOKVQA_VIT-B_16","A-OKVQA\nCLIP B/16"),("AOKVQA_SigLIP_VIT-B_16","A-OKVQA\nSigLIP B/16"),("CIFAR100_VIT-B_16","CIFAR-100\nCLIP B/16")]
 metrics=["데이터 집중도","평균–노이즈 방향 각도 (°)","개별 잔차크기의 평균"]
 values=[]
 for folder,label in conditions:
-    rows={parts[0]:[float(parts[-2]),float(parts[-1])] for line in (ROOT/"code/analysis"/folder/"decompostion.md").read_text(encoding="utf-8").splitlines() if line.startswith("| ") and len(parts:=[s.strip() for s in line.strip("|").split("|")])>=4 and parts[0] in metrics}
+    rows={parts[0]:[float(parts[-2]),float(parts[-1])] for line in ar.read(ROOT/"code/analysis"/folder,"decomposition").splitlines() if line.startswith("| ") and len(parts:=[s.strip() for s in line.strip("|").split("|")])>=4 and parts[0] in metrics}
     values.append([rows[key] for key in metrics])
 v=np.array(values)
 fig,axes=plt.subplots(2,3,figsize=(19,10))

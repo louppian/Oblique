@@ -5,6 +5,7 @@ os.environ['HF_HUB_OFFLINE']='1';os.environ['TRANSFORMERS_OFFLINE']='1'
 ROOT=Path(__file__).resolve().parents[3];OUT=Path(__file__).resolve().parent
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import open_array,save_array,write_rows
 import sys
 sys.path.insert(0,str(ROOT/'code'))
@@ -403,8 +404,7 @@ $$
 ''',f"T2I의 $\\sin\\hat\\theta$는 {np.sin(np.deg2rad(a['theta'])):.3f}, I2T는 {np.sin(np.deg2rad(b['theta'])):.3f}이다. 평균 방향 제거 후 남는 노이즈 방향 성분의 크기는 각각 $|\\beta|\\sin\\hat\\theta$다. 3항 분해는 이 성분과 평면 밖 잔차를 구분한다.",r'''
 현재 결과에서 T2I는 노이즈 방향과 데이터 평균이 거의 직교하면서 큰 잔차를 갖고, I2T는 두 방향이 더 가깝고 노이즈 코사인과 잔차 사이에 음의 상관을 보인다. 이 기하는 cross-attention 가중합에 해당한다. 최종 판단과 uncertainty의 연결은 이후 연산을 거친 실제 후보 점수와 함께 평가한다.
 ''']
-    path=OUT/'decompostion.md'
-    path.write_text('\n'.join(lines),encoding='utf-8')
+    ar.write(OUT, 'decomposition', '\n'.join(lines))
 
 
 if __name__=='__main__':

@@ -4,6 +4,7 @@ import pandas as pd
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'code/utils'))
 from modality_gap_reproduction import markdown_table
+from utils import analysis_report as ar
 
 def main():
     root=ROOT/'code/analysis'
@@ -38,20 +39,18 @@ def main():
                 report+='\n## 문장 변경\n\n질문당 500회. 정답은 direct_answers에서, 오답 세 개는 train·validation의 choices와 direct_answers를 합친 고유 답변 목록에서 정답 별칭을 제외하고 중복 없이 선택했다. 답변 목록의 분할 범위와 질문별 PCA는 명시적인 구현 선택이다.\n\n'+markdown_table(q)+'\n'
             else:report+='\n문장 변경 평가는 진행 중이다.\n'
         report+='\n논문의 잡음 범례 σ²와 본문의 σ 표기에 차이가 있어, 여기서는 실제 입력한 표준편차로 표기한다. COCO 부록의 원래 특이값 임계값과 본문에 서술된 분산 백분율의 대응은 저자 코드로 추가 확인할 항목이다.\n\n출처: https://arxiv.org/html/2603.29080v2\n'
-        (out/'report.md').write_text(report,encoding='utf-8')
+        ar.write(out, 'report', report)
     text='# Chowers et al. (CVPR 2026) 재현\n\nCIFAR-10·CIFAR-100·A-OKVQA 본문과 ImageNet·MS-COCO 부록을 대상으로 한다. 현재 완료한 계산과 데이터 접근이 필요한 항목을 구분해 기록했다.\n\n'
     text+='## 원문·모델·폴더\n\n원문: [Is the Modality Gap a Bug or a Feature? A Robustness Perspective](https://arxiv.org/html/2603.29080v2). 로컬 본문 PDF와 arXiv v2의 부록 19쪽을 대조했다. 논문은 CIFAR-10(ViT-L/14), CIFAR-100(ViT-B/16), A-OKVQA(ViT-B/16·SigLIP), ImageNet(ViT-B/16·ViT-L/14·SigLIP), MS-COCO(ViT-L/14·SigLIP)를 해당 강건성 실험에 사용한다.\n\n'
-    text+='산출물: `code/analysis/<데이터셋>_<모델>/modality_gap/`의 `reproduce.py`, `report.md`, `metrics.csv`, `figure*.png`. 임베딩은 `cache/clip/`, 원본 데이터는 `data/`, 체크포인트는 `ckpt/`에 저장한다. A-OKVQA 문장 변경 실행 코드는 `code/utils/modality_gap_rephrasing.py`이고 결과는 같은 모델 폴더에 모인다.\n\n'
-    text+='## 기존 형식의 3항 분해 산출물\n\n각 모델 폴더 최상위에 `decomposition.py`, `decompostion.md`, `figure1.png`, `figure2.png`, `figure3.png`를 생성했다. 기존 COCO와 같은 평균·입력 노이즈·잔차 분해, 추정량 표 2개, 히스토그램·산점도·두 평면 그림 3개이며 수치는 소수점 네 자리다.\n\n'
-    for name in names:
-        text+=f'- [{name} 3항 분해]({name}/decompostion.md)\n'
+    text+='산출물: `code/analysis/<데이터셋>_<모델>/modality_gap/`의 `reproduce.py`, `metrics.csv`, `figure*.png`. 임베딩은 `cache/clip/`, 원본 데이터는 `data/`, 체크포인트는 `ckpt/`에 저장한다. A-OKVQA 문장 변경 실행 코드는 `code/utils/modality_gap_rephrasing.py`이고 결과는 같은 모델 폴더에 모인다.\n\n'
+    text+='## 기존 형식의 3항 분해 산출물\n\n각 모델 폴더 최상위에 `decomposition.py`, `figure1.png`, `figure2.png`, `figure3.png`를 생성했다. 기존 COCO와 같은 평균·입력 노이즈·잔차 분해, 추정량 표 2개, 히스토그램·산점도·두 평면 그림 3개이며 수치는 소수점 네 자리다.\n\n'
     text+='\nCOCO 224px 결과는 `COCO_VIT-L_14_224`, 기존 336px 결과는 `COCO_VIT-L_14`에 저장한다. 입력 노이즈 인코딩과 원본 임베딩은 cache/에 저장하며 Git 업로드에서 제외한다.\n\n'
     text+='## Gaussian 결과\n\n아래 수치는 저장된 소수점 네 자리 비율을 백분율로 표시했다. 원본과 전체 gap 이동을 비교한다.\n\n'+markdown_table(pd.DataFrame(summary))+'\n\n'
     text+='## A-OKVQA 문장 변경\n\n'+(markdown_table(pd.DataFrame(rephrasing)) if rephrasing else '계산 중')+'\n\n'
     text+='## MS-COCO 부록\n\n잡음 표준편차 0.0100. threshold=0.0000은 전체 텍스트 공간에 직교하는 방향이며, full rank에서는 이동량이 수치 오차 수준이다. threshold를 키우면 더 많은 방향으로 이동하며 정확도와 강건성의 교환 관계가 생긴다.\n\n'+markdown_table(pd.DataFrame(retrieval))+'\n\n'
     text+='## 결과 해석\n\nCIFAR와 A-OKVQA의 Gaussian 실험에서는 정확한 직교 방향으로 이동할 때 잡음 없는 예측을 유지하면서 잡음 강건성이 증가했다. COCO에서는 특이값 임계값을 높여 이동량을 늘리면 강건성 상승과 함께 잡음 없는 검색 정확도가 낮아지는 구간이 나타났다. A-OKVQA 문장 변경은 전체 이동보다 중간 이동에서 정확도가 더 높을 수 있으므로, 전체 이동 결과와 전체 곡선을 함께 기록했다. 모든 실험은 인코더 가중치를 고정한 후처리 평가다.\n\n'
     text+='## 재현 조건과 남은 항목\n\n- OpenAI CLIP ViT-B/16·ViT-L/14는 224px, SigLIP은 ViT-B/16 WebLI 224px을 사용했다. 기존 COCO ViT-L/14@336px 캐시와 구분해 새로 추출했다. 저자의 정확한 pretrained 식별자는 본문에 생략되어 있다.\n- 최초 임베딩만 단위 정규화한다. 이동 후 점수는 `image·text − ||text||² / 2`이며, 후보 사이에 공통인 영상 제곱 노름을 생략한 제곱 유클리드 거리 순위다.\n- 본문 그림의 잡음 표기를 표준편차로 해석했다. 부록의 σ² 범례를 문자 그대로 해석하면 다른 조건이 되므로 저자 코드 확인 항목으로 남겼다.\n- A-OKVQA는 질문별 PCA 및 train·validation 답변 목록을 구현 선택으로 명시했다.\n- ImageNet 원본은 `data/imagenet`에 다운로드하도록 준비했다. 공식 서버 연결 시간초과, 공식 Hugging Face 저장소는 기존 계정에 403을 반환했다. 계정 접근 동의 후 `code/utils/prepare_imagenet_validation.py`로 50,000장을 받고 모델별 실행 코드에 연결한다.\n- ImageNet Fig. 13·18 및 Fig. 15의 400개 원문 프롬프트 실험은 대기 상태다. ImageNet의 분산 5% 임계값 정의도 원문 그림과 추가 대조할 항목이다. Fig. 15의 정확한 프롬프트 목록은 원문에 제공되지 않았다.\n- 따라서 현재 결과는 명시한 체크포인트·분할·잡음 해석에서 실행한 재현 결과다. ImageNet까지의 전체 완료 여부는 위 대기 항목과 함께 판단한다.\n'
-    (root/'modality_gap_reproduction.md').write_text(text,encoding='utf-8')
-    print('Report updated',root/'modality_gap_reproduction.md',flush=True)
+    ar.write(root, 'modality_gap_reproduction', text)
+    print('Report updated',ar.REPORT,flush=True)
 
 if __name__=='__main__':main()

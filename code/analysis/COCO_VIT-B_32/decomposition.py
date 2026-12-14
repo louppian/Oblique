@@ -1,4 +1,5 @@
-"""COCO CLIP: train+val -> two tables, three figures, decompostion.md."""
+"""COCO CLIP: train+val -> two tables, three figures."""
+import re
 from pathlib import Path
 import json
 import numpy as np
@@ -11,6 +12,7 @@ from threadpoolctl import threadpool_limits
 ROOT = Path(__file__).resolve().parents[3]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.cache import save_arrays
 OUT = Path(__file__).resolve().parent
 CACHE = ROOT / 'cache/clip/coco'
@@ -180,12 +182,11 @@ def report(data, metadata):
         f"잔차크기의 표준편차는 이미지 {stats[0]['residual'][1]:.3f}, 텍스트 {stats[1]['residual'][1]:.3f}이며, 잔차 전체의 분산은 각각 {stats[0]['variance']:.3f}, {stats[1]['variance']:.3f}이다. 전자는 길이의 변동을, 후자는 잔차 벡터 전체의 퍼짐을 나타낸다. 텍스트는 잔차 길이의 변동이 더 크고, 이미지는 잔차 전체의 분산이 더 크다.", '',
         '## 재현', '',
         '`C:/Users/USER/anaconda3/envs/torch_ev/python.exe D:/Oblique/code/analysis/COCO/decomposition.py`', '',
-        '기존 이미지·캡션 캐시를 읽고 Random token 출력을 메모리에서 생성하여 figure1.png, figure2.png, figure3.png, decompostion.md를 갱신한다. noise.npz의 이미지 노이즈를 사용하며 텍스트 노이즈는 이 코드에서 새로 생성한다.']
-    path = OUT/'decompostion.md'
-    previous = path.read_text(encoding='utf-8') if path.exists() else ''
-    marker = '\n## 선행연구와의 연결\n'
-    literature = marker + previous.split(marker, 1)[1] if marker in previous else ''
-    path.write_text('\n'.join(lines)+'\n'+literature, encoding='utf-8')
+        '기존 이미지·캡션 캐시를 읽고 Random token 출력을 메모리에서 생성하여 figure1.png, figure2.png, figure3.png를 갱신한다. noise.npz의 이미지 노이즈를 사용하며 텍스트 노이즈는 이 코드에서 새로 생성한다.']
+    previous = ar.read(OUT, 'decomposition')
+    marker = '\n### 선행연구와의 연결\n'
+    literature = re.sub(r'^#', '', marker + previous.split(marker, 1)[1], flags=re.M) if marker in previous else ''
+    ar.write(OUT, 'decomposition', '\n'.join(lines)+'\n'+literature)
 
 
 def random_token_noise(texts, cached, metadata):
@@ -329,7 +330,7 @@ def main():
     figures(data)
     metadata['figure3_cosine_rmse'] = figure3(data)
     report(data, metadata)
-    print(f'Saved {OUT}: figure1.png, figure2.png, figure3.png, decompostion.md')
+    print(f'Saved {OUT}: figure1.png, figure2.png, figure3.png')
 
 
 if __name__ == '__main__':

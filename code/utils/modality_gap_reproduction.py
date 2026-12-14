@@ -12,6 +12,7 @@ from matplotlib.ticker import FormatStrFormatter
 ROOT = Path(__file__).resolve().parents[2]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import collect,batches,get_arrays
 import sys
 sys.path.insert(0,str(ROOT/'code'))
@@ -78,7 +79,7 @@ def evaluate(images, texts, labels, out, threshold=0., draws=100, quantization=T
                 ax.set(xlabel='Gap norm', ylabel=metric.title()); ax.yaxis.set_major_formatter(FormatStrFormatter('%.4f')); ax.xaxis.set_major_formatter(FormatStrFormatter('%.4f'))
         axes[0].legend(title='Noise std' if kind=='gaussian' else 'Intervals')
         fig.savefig(out/f'figure{number}.png', dpi=180); plt.close(fig)
-    (out/'report.md').write_text(f'# Modality gap reproduction\n\nImages: {len(x)}; text candidates: {len(t)}; retained PCA rank: {rank}.\n\nFrozen normalized embeddings; text translation T − step × projected_gap; squared Euclidean nearest neighbor. Gaussian noise is added to text, with shared draws across translations, seed 2026, {draws} draws. Noise parameters are interpreted as standard deviations. Quantization uses uniform intervals on [−3, 3].\n\nPCA threshold is per-component explained variance > {threshold:.4f}. Exact projection uses numerical rank tolerance 0.0000 (internally 1e-12). Initial gap: {float(gap.norm()):.4f}; shift norm: {float(direction.norm()):.4f}.\n\nAccuracy is agreement with the data label; robustness is agreement with the original clean prediction.\n\n'+markdown_table(frame[frame.step.isin([0.,1.])])+'\n\nSource: https://arxiv.org/html/2603.29080v2\n', encoding='utf-8')
+    ar.write(out, 'report', f'# Modality gap reproduction\n\nImages: {len(x)}; text candidates: {len(t)}; retained PCA rank: {rank}.\n\nFrozen normalized embeddings; text translation T − step × projected_gap; squared Euclidean nearest neighbor. Gaussian noise is added to text, with shared draws across translations, seed 2026, {draws} draws. Noise parameters are interpreted as standard deviations. Quantization uses uniform intervals on [−3, 3].\n\nPCA threshold is per-component explained variance > {threshold:.4f}. Exact projection uses numerical rank tolerance 0.0000 (internally 1e-12). Initial gap: {float(gap.norm()):.4f}; shift norm: {float(direction.norm()):.4f}.\n\nAccuracy is agreement with the data label; robustness is agreement with the original clean prediction.\n\n'+markdown_table(frame[frame.step.isin([0.,1.])])+'\n\nSource: https://arxiv.org/html/2603.29080v2\n')
     return frame
 
 def cifar(dataset, model_name):

@@ -4,6 +4,9 @@ import numpy as np
 from threadpoolctl import threadpool_limits
 
 ROOT=Path(__file__).resolve().parents[3]
+import sys
+sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 OUT=Path(__file__).resolve().parent
 
 def unit(x):
@@ -64,7 +67,7 @@ def main():
         '집중도는 평균 밖에 남는 변동의 크기를, 평균–노이즈 각도는 두 방향의 정렬이 섞이는 정도를 설명한다. 실제 상관의 부호는 이 기준에 대한 표본 배치와 함께 해석한다.',
         'NIH 이미지는 β와 c의 음의 상관, 나머지 세 조건은 양의 상관을 보인다. 노이즈 방향 코사인과 잔차 크기의 상관은 NIH 이미지에서 양수, 나머지 세 조건에서 음수다. 이 표는 입력 노이즈 강도를 단계적으로 바꾼 결과와 구분되는 고정 표본의 기하 통계다.','',
         '## 실행','', '`C:/Users/USER/anaconda3/envs/torch_env/python.exe code/analysis/1_alignment/alignment.py`','']
-    (OUT/'alignement.md').write_text('\n'.join(lines),encoding='utf-8')
-    print(OUT/'alignement.md')
+    ar.write(OUT, 'alignement', '\n'.join(lines))
+    print(ar.REPORT)
 
 if __name__=='__main__':main()

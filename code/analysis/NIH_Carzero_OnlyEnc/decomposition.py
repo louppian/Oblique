@@ -1,4 +1,4 @@
-"""NIH CARZero: existing caches -> two tables, two figures, decompostion.md."""
+"""NIH CARZero: existing caches -> two tables, two figures."""
 from pathlib import Path
 import json
 import numpy as np
@@ -11,6 +11,7 @@ from threadpoolctl import threadpool_limits
 ROOT = Path(__file__).resolve().parents[3]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.cache import save_arrays
 OUT = Path(__file__).resolve().parent
 CACHE = ROOT / 'cache/carzero/nih'
@@ -312,7 +313,7 @@ $$
 [A4D]: </D:/Oblique/reference/Application/A Classifier-Agnostic Zero-Shot Adversarial Attack Dection via CLIP.pdf>
 [Whitened CLIP]: </D:/Oblique/reference/Application/Whitened CLIP as a Likelihood Surrogate of Images and Captions.pdf>
 ''']
-    (out/'decompostion.md').write_text('\n'.join(lines),encoding='utf-8')
+    ar.write(out, 'decomposition', '\n'.join(lines))
 
 
 def generate(texts, reference):
@@ -366,7 +367,7 @@ def main():
     figures(data)
     figure3(data)
     write(data,OUT)
-    print(f'Saved {OUT}: figure1.png, figure2.png, figure3.png, decompostion.md')
+    print(f'Saved {OUT}: figure1.png, figure2.png, figure3.png')
 
 
 if __name__ == '__main__':

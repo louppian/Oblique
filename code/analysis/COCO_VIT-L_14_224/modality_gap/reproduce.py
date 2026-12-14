@@ -12,6 +12,7 @@ from matplotlib.ticker import FormatStrFormatter
 ROOT=Path(__file__).resolve().parents[4]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import collect,batches,get_arrays
 import sys
 sys.path.insert(0,str(ROOT/'code'))
@@ -79,7 +80,7 @@ def main(siglip=False):
     for sigma,group in frame[frame.epsilon==5].groupby('sigma'):
         group=group.sort_values('gap');ax.plot(group.gap,group.robustness_exact_caption,label=f'Noise std {sigma:.4f}')
     ax.plot(group.gap,group.clean_accuracy,'k--',label='Clean R@1');ax.axvline(float(gap.norm()),color='gray',ls=':');ax.legend();ax.set(xlabel='Gap norm',ylabel='Accuracy / robustness');ax.xaxis.set_major_formatter(FormatStrFormatter('%.4f'));ax.yaxis.set_major_formatter(FormatStrFormatter('%.4f'));fig.savefig(out/'figure3.png',dpi=180);plt.close(fig)
-    (out/'report.md').write_text(f'# COCO {name}: appendix reproduction\n\nCOCO val2017, {len(x)} images, {len(t)} captions. I2T recall@1 counts any caption belonging to the query image as correct. Frozen 224 px model; normalized initial embeddings; shifted squared Euclidean distance. Gaussian standard deviation 0.0100 (variance 0.0001), 100 shared draws, seed 2026.\n\nAlgorithm 1 threshold is applied to raw singular values of centered text embeddings, matching the Fig. 19 horizontal-axis label. The paper labels its noise parameter as variance; this implementation treats the plotted values as standard deviations, as in the main experiments. This convention is explicit and remains a discrepancy requiring author-code confirmation. Exact-caption robustness and image-group robustness are both recorded. Model checkpoint choice and the val2017 split are explicit reproduction choices.\n\n```csv\n'+frame.to_csv(index=False,float_format='%.4f')+'```\n\nfigure1: threshold versus accuracy/robustness (Fig. 19 protocol). figure2: centered embedding/gap orthogonality (Fig. 13 protocol).\n\nSource: https://arxiv.org/html/2603.29080v2\n',encoding='utf-8')
+    ar.write(out, 'report', f'# COCO {name}: appendix reproduction\n\nCOCO val2017, {len(x)} images, {len(t)} captions. I2T recall@1 counts any caption belonging to the query image as correct. Frozen 224 px model; normalized initial embeddings; shifted squared Euclidean distance. Gaussian standard deviation 0.0100 (variance 0.0001), 100 shared draws, seed 2026.\n\nAlgorithm 1 threshold is applied to raw singular values of centered text embeddings, matching the Fig. 19 horizontal-axis label. The paper labels its noise parameter as variance; this implementation treats the plotted values as standard deviations, as in the main experiments. This convention is explicit and remains a discrepancy requiring author-code confirmation. Exact-caption robustness and image-group robustness are both recorded. Model checkpoint choice and the val2017 split are explicit reproduction choices.\n\n```csv\n'+frame.to_csv(index=False,float_format='%.4f')+'```\n\nfigure1: threshold versus accuracy/robustness (Fig. 19 protocol). figure2: centered embedding/gap orthogonality (Fig. 13 protocol).\n\nSource: https://arxiv.org/html/2603.29080v2\n')
     print('Complete',out,flush=True)
 
 if __name__=='__main__':main()

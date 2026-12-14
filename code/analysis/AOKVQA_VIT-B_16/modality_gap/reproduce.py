@@ -14,6 +14,7 @@ import pandas as pd
 ROOT=Path(__file__).resolve().parents[4]
 import sys
 sys.path.insert(0,str(ROOT/'code'))
+from utils import analysis_report as ar
 from data.embedding_cache import collect,batches,get_arrays
 import sys
 sys.path.insert(0,str(ROOT/'code'))
@@ -72,10 +73,9 @@ def main(siglip=False):
         for ax,key in zip(axes,['accuracy','robustness']):
             ax.plot(group.gap,group[key],'.-',label=f'{sigma:.4f}'); ax.set(xlabel='Mean per-question gap norm',ylabel=key.title()); ax.xaxis.set_major_formatter(FormatStrFormatter('%.4f')); ax.yaxis.set_major_formatter(FormatStrFormatter('%.4f'))
     axes[0].legend(title='Noise std'); fig.savefig(OUT/'figure1.png',dpi=180); plt.close(fig)
-    (OUT/'report.md').write_text('# A-OKVQA CLIP ViT-B/16\n\nValidation: 1,145 questions, 4 choices/question; frozen OpenAI CLIP ViT-B/16 (224 px). Prompt = question + space + answer. Initial embeddings are unit normalized. Candidate texts are translated, then evaluated by squared Euclidean distance.\n\nReproduction choices: PCA and gap are computed separately for each question using its four clean text candidates and its image. The paper specifies question–answer concatenation and the validation split; exact checkpoint identifier and PCA grouping are unspecified. Noise values are interpreted as standard deviations; 100 draws, seed 2026, shared noise across shift values. Clean prediction invariance is checked for every shift.\n\n'+markdown_table(frame[frame.step.isin([0.,1.])])+'\n\nCurrent result covers Gaussian noise (Fig. 8). Rephrasing (Fig. 10) remains pending.\n\nSource: https://arxiv.org/html/2603.29080v2\n',encoding='utf-8')
+    ar.write(OUT, 'report', '# A-OKVQA CLIP ViT-B/16\n\nValidation: 1,145 questions, 4 choices/question; frozen OpenAI CLIP ViT-B/16 (224 px). Prompt = question + space + answer. Initial embeddings are unit normalized. Candidate texts are translated, then evaluated by squared Euclidean distance.\n\nReproduction choices: PCA and gap are computed separately for each question using its four clean text candidates and its image. The paper specifies question–answer concatenation and the validation split; exact checkpoint identifier and PCA grouping are unspecified. Noise values are interpreted as standard deviations; 100 draws, seed 2026, shared noise across shift values. Clean prediction invariance is checked for every shift.\n\n'+markdown_table(frame[frame.step.isin([0.,1.])])+'\n\nCurrent result covers Gaussian noise (Fig. 8). Rephrasing (Fig. 10) remains pending.\n\nSource: https://arxiv.org/html/2603.29080v2\n')
     print(frame[frame.step.isin([0.,1.])].to_string(index=False),flush=True)
     if siglip:
-        path=OUT/'report.md'
-        path.write_text(path.read_text(encoding='utf-8').replace('CLIP ViT-B/16','SigLIP ViT-B/16').replace('OpenAI SigLIP','WebLI SigLIP'),encoding='utf-8')
+        ar.write(OUT,'report',ar.read(OUT,'report').replace('## ', '# ').replace('CLIP ViT-B/16','SigLIP ViT-B/16').replace('OpenAI SigLIP','WebLI SigLIP'))
 
 if __name__=='__main__': main()
