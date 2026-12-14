@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path
+from common_inputs import load,path,reference as noise_ref
 from utils.sample_geometry import unit,plane
 from data import nih
 threadpool_limits(8)
@@ -16,7 +16,7 @@ rows=[]
 for model in ['chexzero','biovil']:
     a=load(model);u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float));r=unit(u_I.mean(0));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1)
     for distribution in ['uniform','gaussian']:
-        b=unit(unit(np.load(path(model,distribution,1))[:1000].astype(float)).mean(0));Q=np.stack([r,unit(b-(b@r)*r)],1)
+        b=unit(unit(noise_ref(model,distribution)).mean(0));Q=np.stack([r,unit(b-(b@r)*r)],1)
         global_phi=angle(np.sqrt(np.clip(((w@Q)**2).sum(1)/(w*w).sum(1),0,1)))
         pa,pb=plane(u_I,u_I.mean(0),b);local_phi=angle(np.sqrt(np.clip(((pa@w.T)**2+(pb@w.T)**2)/(w*w).sum(1),0,1))).mean(0)
         for d,name in enumerate(nih.NIH_CLASSES+['No Finding']):rows.append(dict(model=model,distribution=distribution,disease=name,global_phi=global_phi[d],local_phi=local_phi[d]))

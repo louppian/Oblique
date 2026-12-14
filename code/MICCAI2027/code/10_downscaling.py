@@ -7,8 +7,8 @@ import torch.nn.functional as F
 from PIL import Image
 from sklearn.metrics import roc_auc_score
 from scipy.stats import spearmanr
-from common_inputs import ROOT, SIZES, SCALES, pixels, tensor
-from data import nih, noise
+from common_inputs import ROOT, SIZES, SCALES, pixels, tensor, draw_noise
+from data import nih
 from models import chexzero, biovil
 from utils.sample_geometry import unit, plane, decomposition
 
@@ -24,11 +24,13 @@ def read_batch(files):
             batch.append(np.asarray(im.convert('L')))
     return batch
 
-def projection_cos(moves, w):
+def projection_cos(moves, w, stats=False):
     # Each image has its own trajectory. Truncate below float32 input precision.
     _, singular, basis = np.linalg.svd(moves, full_matrices=False)
     keep = singular > singular[:,:1]*max(moves.shape[1:])*np.finfo(np.float32).eps
-    return np.sqrt((((basis @ unit(w).T)**2)*keep[:,:,None]).sum(1)).clip(0,1)
+    cos = np.sqrt((((basis @ unit(w).T)**2)*keep[:,:,None]).sum(1)).clip(0,1)
+
+    return (cos,keep.sum(1)) if stats else cos
 
 def compare(u, clean, previous, mu, r, b, w):
     delta = u-clean
@@ -62,12 +64,14 @@ def compare(u, clean, previous, mu, r, b, w):
                 keep=(margin>0)==(clean@w.T>0), mean_term=mean,noise_term=noise_term,
                 residual_term=residual,length_term=size,direction_term=direction,
                 inside_sq=(inside/norm)**2,outside_sq=((dm-inside)/norm)**2,
-                bound=bound,step_dot_sq=(step@w.T/norm)**2,
+                bound=bound,bound_sq=bound**2,delta_margin_sq=dm**2,alpha=alpha,beta=beta,
+                delta_alpha=alpha-a0,delta_beta=beta-b0,delta_noise_cos=delta@b,step_dot_sq=(step@w.T/norm)**2,
                 local_angle=np.degrees(np.arccos(cosphi)),noise_cos=u@b,
                 residual_length=length,residual_cos=(q*q0).sum(1),
                 inside_energy=(parallel**2).sum(1),move_energy=(delta**2).sum(1))
     for key in ('mean_term','noise_term','residual_term','length_term','direction_term'):
         sums[key+'_sq']=sums[key]**2
+        sums[key+'_normalized_sq']=(sums[key]/norm)**2
     return margin,{k:np.sum(val,axis=0,dtype=float) for k,val in sums.items()},np.array([error,length_error,max(0,excess)])
 
 @torch.inference_mode()
@@ -88,12 +92,11 @@ def run(model):
         return F.normalize(f.float(),dim=-1)
     clean=[]
     endpoints=[]
-    def gaussian(i):
-        return noise.gaussian(np.random.default_rng(np.random.SeedSequence([0,i,2026])),(1024,1024),'nih',high=255)[...,0]
     for start in range(0,len(ids),BATCH):
+        if start%512==0: print(model,"clean",start,len(ids),flush=True)
         clean.append(encode(read_batch(paths[start:start+BATCH]),start).cpu().numpy())
         if start<1000:
-            endpoints.append(encode([gaussian(i) for i in range(start,min(start+BATCH,1000))],start).cpu().numpy())
+            endpoints.append(encode([draw_noise(i,'gaussian',0) for i in range(start,min(start+BATCH,1000))],start).cpu().numpy())
     clean=unit(np.concatenate(clean).astype(float))
     mu=clean.mean(0)
     r,b=unit(mu),unit(unit(np.concatenate(endpoints).astype(float)).mean(0))
@@ -102,11 +105,22 @@ def run(model):
     scores={k:[] for k in modes}
     errors=np.zeros(3)
     projections=np.zeros((3,15))
+    squared=np.zeros_like(projections)
+    ranks=np.zeros(3)
+    pixel_error=embedding_error=joint_error=0.
+    clean_rms=np.sqrt(np.mean((clean@w.T)**2,axis=0))
     for start in range(0,len(ids),BATCH):
+        if start%128==0: print(model,"paths",start,len(ids),flush=True)
         raw=read_batch(paths[start:start+BATCH])
-        eps=[gaussian(start+j) for j in range(len(raw))]
+        eps=[draw_noise(start+j,'gaussian',1) for j in range(len(raw))]
         baseline=clean[start:start+len(raw)]
         trajectories=[]
+        for j,im in enumerate(raw):
+            direct=pixels(im,start+j,model)
+            duplicate=pixels(im,start+j,model,scale=SIZES[model])
+            pixel_error=max(pixel_error,np.max(abs(direct.astype(int)-duplicate)))
+        if pixel_error:
+            raise ArithmeticError("Duplicate input mismatch")
         for kind,values in [('scale',SCALES),('gaussian',LEVELS)]:
             prev=baseline
             moves=[]
@@ -118,6 +132,10 @@ def run(model):
                 features.append(encode(batch,start,v if kind=='scale' else 1024))
             arr=unit(torch.stack(features).cpu().numpy().astype(float))
             for v,u in zip(values,([baseline,*arr] if kind=='scale' else arr)):
+                if kind=="scale" and v==SIZES[model]:
+                    embedding_error=max(embedding_error,np.max(abs(u-baseline)))
+                    if embedding_error>1e-6:
+                        raise ArithmeticError("Duplicate embedding mismatch")
                 k=(kind,v)
                 m,part,err=compare(u,baseline,prev,mu,r,b,w)
                 errors=np.maximum(errors,err)
@@ -128,27 +146,54 @@ def run(model):
                     moves.append(u-prev)
                 prev=u
             trajectories.append(np.stack(moves,axis=1))
+        cosines=[]
         for j,moves in enumerate([*trajectories,np.concatenate(trajectories,axis=1)]):
-            projections[j]+=projection_cos(moves,w).sum(0)
+            cos,rank=projection_cos(moves,w,True)
+            projections[j]+=cos.sum(0)
+            squared[j]+=(cos**2).sum(0)
+            ranks[j]+=rank.sum()
+            cosines.append(cos)
+        joint_error=max(joint_error,np.max(np.maximum(*cosines[:2])-cosines[2]))
     rows=[]
     for (kind,v),total in totals.items():
         auc=roc_auc_score(labels,np.concatenate(scores[kind,v]),average=None)
         vals={k.removesuffix('_sq')+('_rms' if k.endswith('_sq') else ''):
               np.sqrt(a/len(ids)) if k.endswith('_sq') else a/len(ids) for k,a in total.items()}
+        vals['relative_change']=np.divide(vals['delta_margin_rms'],clean_rms,out=np.full(15,np.nan),where=clean_rms>0)
         vals['plane_energy_fraction']=total['inside_energy']/total['move_energy'] if total['move_energy'] else np.nan
         rows.extend(pd.DataFrame(dict(model=model,path=kind,level=v,item=NAMES,auroc=auc,
                                       macro_auc14=auc[:14].mean(),**vals)).to_dict('records'))
     frame=pd.DataFrame(rows)
+    dup=frame[(frame.path=='scale') & (frame.level==SIZES[model])]
+    base=frame[(frame.path=='scale') & (frame.level==1024)]
+    checks=dict(pixel_error=pixel_error,embedding_error=embedding_error,joint_max_violation=joint_error,
+                duplicate_change=dup.normalized_change_rms.max(),duplicate_keep=dup.keep.min(),
+                duplicate_cos_error=abs(dup.residual_cos-1).max(),duplicate_energy=dup.move_energy.max(),
+                duplicate_auc_error=np.max(abs(dup.auroc.values-base.auroc.values)))
+    if max(checks['duplicate_change'],1-checks['duplicate_keep'],checks['duplicate_cos_error'],
+           checks['duplicate_energy'],checks['duplicate_auc_error'])>1e-6:
+        raise ArithmeticError(checks)
     frame.to_csv(OUT/f'{model}_levels.csv',index=False)
     global_angle=np.degrees(np.arccos(projection_cos(np.stack([r,b])[None],w)[0]))
     corr=[]
     for (kind,v),g in frame.groupby(['path','level']):
-        if kind=='scale' and v!=1024:
-            for basis,ang in [('global',global_angle),('local',g.local_angle)]:
-                corr.append(dict(scale=v,basis=basis,rho=spearmanr(ang,g.normalized_change_rms).statistic))
+        if kind=='scale' and v in (1024,SIZES[model]):
+            continue
+        for basis,ang in [('global',global_angle),('local',g.local_angle)]:
+            for metric in ('normalized_change_rms','relative_change','keep'):
+                y=g[metric].values
+                rho,pval=(np.nan,np.nan) if np.ptp(ang)==0 or np.ptp(y)==0 else spearmanr(ang,y)
+                corr.append(dict(path=kind,level=v,basis=basis,metric=metric,rho=rho,p=pval))
     pd.DataFrame(corr).to_csv(OUT/f'{model}_correlations.csv',index=False)
-    pd.DataFrame(projections.T/len(ids),index=NAMES,columns=['scale','gaussian','joint']).rename_axis('item').to_csv(OUT/f'{model}_projection_cos.csv')
-    pd.DataFrame([errors],columns=['margin_identity_max_error','residual_identity_max_error','bound_max_excess']).to_csv(OUT/f'{model}_checks.csv',index=False)
+    proj=pd.DataFrame(index=NAMES)
+    for j,name in enumerate(('scale','gaussian','joint')):
+        proj[name]=projections[j]/len(ids)
+        proj[name+'_cos2']=squared[j]/len(ids)
+        proj[name+'_mean_rank']=ranks[j]/len(ids)
+        proj[name+'_rank_fraction']=ranks[j]/len(ids)/w.shape[1]
+    proj.rename_axis('item').to_csv(OUT/f'{model}_projection_cos.csv')
+    checks.update(zip(['margin_identity_max_error','residual_identity_max_error','bound_max_excess'],errors))
+    pd.DataFrame([checks]).to_csv(OUT/f'{model}_checks.csv',index=False)
     print(model, 'maximum errors:', errors,flush=True)
 
 if __name__=='__main__':

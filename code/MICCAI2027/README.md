@@ -30,3 +30,5 @@
 결과 위치는 outputs_common/10_downscaling이다. 모델별 levels 표에서 항목별 AUROC, 14질환 macro AUROC, 마진 변화의 정규화 RMS·부호 유지율, 세 항 및 잔차 길이·방향 항의 평균과 RMS를 확인한다. step_dot_rms는 바로 앞 단계 대비 차벡터 방향의 정규화 마진 변화이고, bound는 로컬 평면 안팎 이동으로 계산한 표본별 상한의 평균이다. plane_energy_fraction은 전체 이동 제곱합 중 로컬 평면 안의 비율이다. correlations는 해상도별 15항목의 직교각과 점수 변화 사이 Spearman 상관이다.
 
 projection_cos는 영상별 인접 이동들이 생성하는 공간에 투영된 단위 차벡터의 길이를 영상 전체에서 평균한다. scale·gaussian·joint 열은 각각 해상도 경로, 노이즈 경로, 두 공간의 합이다. 0이면 해당 공간과 직교하며 그 경로의 마진이 보존된다. checks는 표본별 3항 복원 오차, 잔차 길이·방향 복원 오차, 로컬 상한 초과량의 최댓값이다.
+
+10번에서 기준 노이즈 1,000개는 stream 0, 평가용 가우시안은 stream 1이다. checks의 중복 경로 검산은 CheXzero 224, BioViL 480과 1024를 비교한다. 상관 표는 중복 경로와 기준점을 제외하고 손상별 정규화·상대 마진 변화와 선택 유지율의 ρ와 p를 기록한다. 상수 입력은 NaN이다. levels의 normalized_rms는 각 성분을 차벡터 길이로 나눈 RMS이며 bound_rms는 표본별 로컬 상한의 RMS이다. projection_cos는 평균 투영 길이, 평균 제곱 길이, 평균 유효 차원과 차원 비율을 담는다. joint_max_violation은 두 개별 투영 길이 중 큰 값이 결합 투영 길이를 초과한 최대량이다.

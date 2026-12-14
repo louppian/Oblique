@@ -26,5 +26,10 @@ __pycache__/
 *.h5
 *.hdf5
 
-# Existing oversized four-component result
-/results/main/05_positive_score_decomposition.csv
+# Local references, scratch files and sample data
+/tmp/
+/ref/
+/reference/
+~$*
+events.out.tfevents.*
+data_sample/

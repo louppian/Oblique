@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path
+from common_inputs import load,path,reference as noise_ref
 from utils.sample_geometry import unit,plane
 from data import nih
 threadpool_limits(8)
@@ -18,7 +18,7 @@ sentences=[];directions=[]
 for model in ['chexzero','biovil']:
     a=load(model);u_T=unit(a['texts'].astype(float));clean=unit(a['images'].astype(float));r=unit(clean.mean(0))
     for distribution in ['uniform','gaussian']:
-        b=unit(unit(np.load(path(model,distribution,1)).astype(float))[:1000].mean(0))
+        b=unit(unit(noise_ref(model,distribution)).mean(0))
         for level in np.arange(21)/20:
             u_I=clean if level==0 else unit(np.load(path(model,distribution,level)).astype(float));mean=u_I.mean(0);scores=mean@u_T.T
             directions.append(dict(model=model,distribution=distribution,level=level,mean_to_noise_deg=angle(unit(mean)@b),mean_to_clean_mean_deg=angle(unit(mean)@r)))

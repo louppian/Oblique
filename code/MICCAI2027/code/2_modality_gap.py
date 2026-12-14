@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path
+from common_inputs import load,path,reference as noise_ref
 from utils.sample_geometry import unit,plane
 from data import nih
 threadpool_limits(8)
@@ -15,7 +15,7 @@ def angle(x):return np.degrees(np.arccos(np.clip(x,-1,1)))
 rows=[];global_rows=[]
 for model in ['chexzero','biovil']:
     a=load(model);u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float));endpoint=unit(a['endpoint'].astype(float))
-    b_I=unit(endpoint[:1000].mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0));ta,tb=plane(u_T,u_T.mean(0),b_T)
+    b_I=unit(unit(noise_ref(model,'uniform')).mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0));ta,tb=plane(u_T,u_T.mean(0),b_T)
     r_I=unit(u_I.mean(0));r_T=unit(u_T.mean(0))
     Q_I=np.stack([r_I,unit(b_I-(b_I@r_I)*r_I)],1);Q_T=np.stack([r_T,unit(b_T-(b_T@r_T)*r_T)],1)
     theta=angle(np.linalg.svd(Q_I.T@Q_T,compute_uv=False))

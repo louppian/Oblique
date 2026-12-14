@@ -1,0 +1,2 @@
+pixel_error,embedding_error,joint_max_violation,duplicate_change,duplicate_keep,duplicate_cos_error,duplicate_energy,duplicate_auc_error,margin_identity_max_error,residual_identity_max_error,bound_max_excess
+0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,5.551115123125783e-17,6.938893903907228e-17,0.0

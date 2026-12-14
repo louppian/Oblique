@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path
+from common_inputs import load,path,reference as noise_ref
 from utils.sample_geometry import unit,plane
 from data import nih
 threadpool_limits(8)
@@ -20,7 +20,7 @@ def rms(x):return np.sqrt(np.mean(x*x,axis=0))
 for model in ['chexzero','biovil']:
     bank=load(model);x0=unit(bank['images'].astype(float));u_T=unit(bank['texts'].astype(float));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1);length=np.linalg.norm(w,axis=1);s0=x0@w.T
     for distribution in ['uniform','gaussian']:
-        b=unit(unit(np.load(path(model,distribution,1))[:1000].astype(float)).mean(0));a,c=plane(x0,x0.mean(0),b);aw=a@w.T;cw=c@w.T
+        b=unit(unit(noise_ref(model,distribution)).mean(0));a,c=plane(x0,x0.mean(0),b);aw=a@w.T;cw=c@w.T
         phi=np.degrees(np.arccos(np.sqrt(np.clip((aw*aw+cw*cw)/length**2,0,1)))).mean(0)
         r=unit(x0.mean(0));Q=np.stack([r,unit(b-(b@r)*r)],1)
         global_phi=angle(np.sqrt(np.clip(((w@Q)**2).sum(1)/length**2,0,1)))

@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path
+from common_inputs import load,path,reference as noise_ref
 from utils.sample_geometry import unit,plane
 from data import nih
 threadpool_limits(8)
@@ -14,7 +14,7 @@ def angle(x):return np.degrees(np.arccos(np.clip(x,-1,1)))
 
 rows=[];angles=[]
 for model in ['chexzero','biovil']:
-    a=load(model);u_T=unit(a['texts'].astype(float));b=unit(unit(a['endpoint'][:1000].astype(float)).mean(0));reference=b@u_T.T
+    a=load(model);u_T=unit(a['texts'].astype(float));b=unit(unit(noise_ref(model,'uniform').astype(float)).mean(0));reference=b@u_T.T
     for distribution in ['uniform','gaussian']:
         endpoint=unit(np.load(path(model,distribution,1)).astype(float));scores=endpoint.mean(0)@u_T.T
         rank=np.empty(300,int);rank[np.argsort(-reference,kind='stable')]=np.arange(1,301)

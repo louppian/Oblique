@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path
+from common_inputs import load,path,reference as noise_ref
 from utils.sample_geometry import unit,plane
 from data import nih
 threadpool_limits(8)
@@ -16,7 +16,7 @@ conditions=[('original','원본 이미지–원본 텍스트 차벡터','theta(u
 save(pd.DataFrame(conditions,columns=['comparison','condition','angle','change']),'6_table1_conditions.csv')
 for model in ['chexzero','biovil']:
     a=load(model);u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float))
-    r_I=unit(u_I.mean(0));r_T=unit(u_T.mean(0));b_I=unit(unit(a['endpoint'][:1000].astype(float)).mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0))
+    r_I=unit(u_I.mean(0));r_T=unit(u_T.mean(0));b_I=unit(unit(noise_ref(model,'uniform').astype(float)).mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0))
     Q_I=np.stack([r_I,unit(b_I-(b_I@r_I)*r_I)],1);Q_T=np.stack([r_T,unit(b_T-(b_T@r_T)*r_T)],1)
     v_I=u_I-(u_I@Q_I)@Q_I.T;v_T=u_T-(u_T@Q_T)@Q_T.T
     w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1);dv=(v_T[:150]-v_T[150:]).reshape(15,10,-1).mean(1)

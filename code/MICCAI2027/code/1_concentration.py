@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path
+from common_inputs import load,path,reference as noise_ref
 from utils.sample_geometry import unit,plane
 from data import nih
 threadpool_limits(8)
@@ -15,5 +15,5 @@ def angle(x):return np.degrees(np.arccos(np.clip(x,-1,1)))
 rows=[]
 for model in ['chexzero','biovil']:
     a=load(model)
-    rows.append(dict(model=model,**{k:np.linalg.norm(unit(v.astype(float)).mean(0)) for k,v in [('image',a['images']),('image_noise',a['endpoint'][:1000]),('text',a['texts']),('text_noise',a['text_noise'])]}))
+    rows.append(dict(model=model,**{k:np.linalg.norm(unit(v.astype(float)).mean(0)) for k,v in [('image',a['images']),('image_noise',noise_ref(model,'uniform')),('text',a['texts']),('text_noise',a['text_noise'])]}))
 save(pd.DataFrame(rows),'1_table1_concentration.csv')
