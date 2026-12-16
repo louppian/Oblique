@@ -4,8 +4,9 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path,reference as noise_ref
-from utils.sample_geometry import unit,plane
+from utils.embedding_cache import load_cache,read_cache
+def unit(x):
+    return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
 from data import nih
 threadpool_limits(8)
 OUT=Path(__file__).resolve().parents[1]/'outputs_common'/'5_sentence_path';OUT.mkdir(parents=True,exist_ok=True)
@@ -16,11 +17,11 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 sentences=[];directions=[]
 for model in ['chexzero','biovil']:
-    a=load(model);u_T=unit(a['texts'].astype(float));clean=unit(a['images'].astype(float));r=unit(clean.mean(0))
+    a=load_cache(ROOT/'cache'/model/'nih_test', ('images','texts','prompts','text_noise','image_ids'), expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_T=unit(a['texts'].astype(float));clean=unit(a['images'].astype(float));r=unit(clean.mean(0))
     for distribution in ['uniform','gaussian']:
-        b=unit(unit(noise_ref(model,distribution)).mean(0))
+        b=unit(unit(read_cache(ROOT/'cache'/model/'nih_test/noise'/f'{distribution}_reference.npy').astype(float)).mean(0))
         for level in np.arange(21)/20:
-            u_I=clean if level==0 else unit(np.load(path(model,distribution,level)).astype(float));mean=u_I.mean(0);scores=mean@u_T.T
+            u_I=clean if level==0 else unit(read_cache(ROOT/'cache'/model/'nih_test/noise'/f'{distribution}_{level:.2f}.npy').astype(float));mean=u_I.mean(0);scores=mean@u_T.T
             directions.append(dict(model=model,distribution=distribution,level=level,mean_to_noise_deg=angle(unit(mean)@b),mean_to_clean_mean_deg=angle(unit(mean)@r)))
             rank=np.empty(300,int);rank[np.argsort(-scores,kind='stable')]=np.arange(1,301)
             for j,prompt in enumerate(a['prompts']):sentences.append(dict(model=model,distribution=distribution,level=level,prompt_id=j,prompt=str(prompt),mean_cosine=scores[j],rank=rank[j]))

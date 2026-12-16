@@ -1,7 +1,0 @@
-model,comparison,positive_angle,negative_angle,angle_gap
-chexzero,original,86.9307,90.1621,3.2315
-chexzero,image_residual,84.7003,90.3437,5.6434
-chexzero,both_residual,84.7148,90.3551,5.6403
-biovil,original,72.2050,87.8770,15.6720
-biovil,image_residual,77.0191,89.9372,12.9181
-biovil,both_residual,79.7617,90.1217,10.3600

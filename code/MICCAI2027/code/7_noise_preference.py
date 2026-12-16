@@ -4,8 +4,9 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from common_inputs import load,path,reference as noise_ref
-from utils.sample_geometry import unit,plane
+from utils.embedding_cache import load_cache,read_cache
+def unit(x):
+    return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
 from data import nih
 threadpool_limits(8)
 OUT=Path(__file__).resolve().parents[1]/'outputs_common'/'7_noise_preference';OUT.mkdir(parents=True,exist_ok=True)
@@ -16,12 +17,12 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 rows=[]
 for model in ['chexzero','biovil']:
-    a=load(model);u_T=unit(a['texts'].astype(float));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1)
+    a=load_cache(ROOT/'cache'/model/'nih_test', ('images','texts','prompts','text_noise','image_ids'), expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_T=unit(a['texts'].astype(float));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1)
     r_I=unit(unit(a['images'].astype(float)).mean(0))
     for distribution in ['uniform','gaussian']:
-        endpoint=unit(noise_ref(model,distribution));b_I=unit(endpoint.mean(0));g=r_I@b_I
+        endpoint=unit(read_cache(ROOT/'cache'/model/'nih_test/noise'/f'{distribution}_reference.npy').astype(float));b_I=unit(endpoint.mean(0));g=r_I@b_I
         for level in np.arange(21)/20:
-            u_I=unit((a['images'] if level==0 else np.load(path(model,distribution,level))).astype(float))
+            u_I=unit((a['images'] if level==0 else read_cache(ROOT/'cache'/model/'nih_test/noise'/f'{distribution}_{level:.2f}.npy')).astype(float))
             alpha=(u_I@r_I-g*(u_I@b_I))/(1-g*g);beta=(u_I@b_I-g*(u_I@r_I))/(1-g*g)
             margin=u_I@w.T;noise=beta[:,None]*(b_I@w.T)
             rows.append(dict(model=model,distribution=distribution,level=level,noise_preference_agreement=np.mean((margin>0)==((b_I@w.T)>0)),margin_rms=np.sqrt(np.mean(margin**2)),noise_term_rms=np.sqrt(np.mean(noise**2)),noise_reference_concentration=np.linalg.norm(endpoint[:1000].mean(0))))

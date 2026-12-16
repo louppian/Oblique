@@ -1,20 +1,38 @@
-"""Section 10. Open this file and run it once. No arguments or embedding-cache writes."""
+"""Section 10. Resolution reduction only; fixed cached reference directions."""
 from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
-import torch.nn.functional as F
 from PIL import Image
 from sklearn.metrics import roc_auc_score
 from scipy.stats import spearmanr
-from common_inputs import ROOT, SIZES, SCALES, pixels, tensor, draw_noise
+import sys
+ROOT=Path(__file__).resolve().parents[3]
+sys.path.insert(0,str(ROOT/'code'))
+from models.image_encoder import SIZES as MODEL_SIZES, canonical, load_encoder
+from utils.preprocess import pixels
+from utils.embedding_cache import read_cache
+SIZES={m:MODEL_SIZES[canonical(m)] for m in ('chexzero','biovil')}
+SCALES=(1024,896,768,640,512,480,448,384,320,256,224,192,160,128,96,64,32)
+
+def tensor(batch,device):
+    return torch.as_tensor(np.stack(batch),device=device).float().div_(255).unsqueeze(1).expand(-1,3,-1,-1)
 from data import nih
-from models import chexzero, biovil
-from utils.sample_geometry import unit, plane, decomposition
+def unit(x):
+    return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
+
+def plane(u,mu,b):
+    a=unit(u-mu);z=u-b;z=z-(z*a).sum(1)[:,None]*a
+    assert np.linalg.norm(z,axis=1).min()>1e-8
+    return a,unit(z)
+
+def decomposition(x,r,b):
+    g=r@b;c=x@r;n=x@b
+    alpha=(c-g*n)/(1-g*g);beta=(n-g*c)/(1-g*g)
+    return alpha,beta,x-alpha[:,None]*r-beta[:,None]*b
 
 OUT = Path(__file__).resolve().parents[1]/'outputs_common'/'10_downscaling'
 NAMES = nih.NIH_CLASSES + ['No Finding']
-LEVELS = np.arange(1,21)/20
 BATCH = 32
 
 def read_batch(files):
@@ -81,79 +99,61 @@ def run(model):
     paths=[files[i] for i in ids]
     labels=nih.labels(ids)
     folder=ROOT/'cache'/model/'nih_test'
-    with np.load(folder/('templates300.npz' if model=='chexzero' else 'text.npz')) as z:
-        assert np.array_equal(z['prompts'],nih.prompts300())
-        t=unit(z['texts' if model=='chexzero' else 'unit'].astype(float))
+    assert np.array_equal(read_cache(folder/'prompts.npy'),nih.prompts300())
+    t=unit(read_cache(folder/'texts.npy').astype(float))
     w=(t[:150]-t[150:]).reshape(15,10,-1).mean(1)
-    net=(chexzero.load() if model=='chexzero' else biovil.load_image()).float().eval()
+    net=load_encoder(model)
     def encode(raw,start,scale=1024):
         x=tensor([pixels(im,start+j,model,scale=scale) for j,im in enumerate(raw)],'cuda')
-        f=net.encode_image(x) if model=='chexzero' else net(x).projected_global_embedding
-        return F.normalize(f.float(),dim=-1)
+        return net(x)
     clean=[]
-    endpoints=[]
     for start in range(0,len(ids),BATCH):
         if start%512==0: print(model,"clean",start,len(ids),flush=True)
         clean.append(encode(read_batch(paths[start:start+BATCH]),start).cpu().numpy())
-        if start<1000:
-            endpoints.append(encode([draw_noise(i,'gaussian',0) for i in range(start,min(start+BATCH,1000))],start).cpu().numpy())
     clean=unit(np.concatenate(clean).astype(float))
     mu=clean.mean(0)
-    r,b=unit(mu),unit(unit(np.concatenate(endpoints).astype(float)).mean(0))
-    modes=[('scale',s) for s in SCALES]+[('gaussian',l) for l in LEVELS]
+    r,b=unit(mu),unit(unit(read_cache(folder/'noise/gaussian_reference.npy').astype(float)).mean(0))
+    modes=[('scale',s) for s in SCALES]
     totals={k:{} for k in modes}
     scores={k:[] for k in modes}
     errors=np.zeros(3)
-    projections=np.zeros((3,15))
+    projections=np.zeros(15)
     squared=np.zeros_like(projections)
-    ranks=np.zeros(3)
-    pixel_error=embedding_error=joint_error=0.
+    ranks=0.
+    pixel_error=embedding_error=0.
     clean_rms=np.sqrt(np.mean((clean@w.T)**2,axis=0))
     for start in range(0,len(ids),BATCH):
         if start%128==0: print(model,"paths",start,len(ids),flush=True)
         raw=read_batch(paths[start:start+BATCH])
-        eps=[draw_noise(start+j,'gaussian',1) for j in range(len(raw))]
         baseline=clean[start:start+len(raw)]
-        trajectories=[]
         for j,im in enumerate(raw):
             direct=pixels(im,start+j,model)
             duplicate=pixels(im,start+j,model,scale=SIZES[model])
             pixel_error=max(pixel_error,np.max(abs(direct.astype(int)-duplicate)))
         if pixel_error:
             raise ArithmeticError("Duplicate input mismatch")
-        for kind,values in [('scale',SCALES),('gaussian',LEVELS)]:
-            prev=baseline
-            moves=[]
-            features=[]
-            for v in values:
-                if kind=='scale' and v==1024:
-                    continue
-                batch=raw if kind=='scale' else [(1-v)*im.astype(np.float32)+v*e for im,e in zip(raw,eps)]
-                features.append(encode(batch,start,v if kind=='scale' else 1024))
-            arr=unit(torch.stack(features).cpu().numpy().astype(float))
-            for v,u in zip(values,([baseline,*arr] if kind=='scale' else arr)):
-                if kind=="scale" and v==SIZES[model]:
-                    embedding_error=max(embedding_error,np.max(abs(u-baseline)))
-                    if embedding_error>1e-6:
-                        raise ArithmeticError("Duplicate embedding mismatch")
-                k=(kind,v)
-                m,part,err=compare(u,baseline,prev,mu,r,b,w)
-                errors=np.maximum(errors,err)
-                for name,val in part.items():
-                    totals[k][name]=totals[k].get(name,0)+val
-                scores[k].append(m)
-                if kind!='scale' or v!=1024:
-                    moves.append(u-prev)
-                prev=u
-            trajectories.append(np.stack(moves,axis=1))
-        cosines=[]
-        for j,moves in enumerate([*trajectories,np.concatenate(trajectories,axis=1)]):
-            cos,rank=projection_cos(moves,w,True)
-            projections[j]+=cos.sum(0)
-            squared[j]+=(cos**2).sum(0)
-            ranks[j]+=rank.sum()
-            cosines.append(cos)
-        joint_error=max(joint_error,np.max(np.maximum(*cosines[:2])-cosines[2]))
+        prev=baseline
+        moves=[]
+        features=[encode(raw,start,scale) for scale in SCALES[1:]]
+        arr=unit(torch.stack(features).cpu().numpy().astype(float))
+        for scale,u in zip(SCALES,[baseline,*arr]):
+            if scale==SIZES[model]:
+                embedding_error=max(embedding_error,np.max(abs(u-baseline)))
+                if embedding_error>1e-6:
+                    raise ArithmeticError("Duplicate embedding mismatch")
+            k=('scale',scale)
+            m,part,err=compare(u,baseline,prev,mu,r,b,w)
+            errors=np.maximum(errors,err)
+            for name,val in part.items():
+                totals[k][name]=totals[k].get(name,0)+val
+            scores[k].append(m)
+            if scale!=1024:
+                moves.append(u-prev)
+            prev=u
+        cos,rank=projection_cos(np.stack(moves,axis=1),w,True)
+        projections+=cos.sum(0)
+        squared+=(cos**2).sum(0)
+        ranks+=rank.sum()
     rows=[]
     for (kind,v),total in totals.items():
         auc=roc_auc_score(labels,np.concatenate(scores[kind,v]),average=None)
@@ -166,7 +166,7 @@ def run(model):
     frame=pd.DataFrame(rows)
     dup=frame[(frame.path=='scale') & (frame.level==SIZES[model])]
     base=frame[(frame.path=='scale') & (frame.level==1024)]
-    checks=dict(pixel_error=pixel_error,embedding_error=embedding_error,joint_max_violation=joint_error,
+    checks=dict(pixel_error=pixel_error,embedding_error=embedding_error,
                 duplicate_change=dup.normalized_change_rms.max(),duplicate_keep=dup.keep.min(),
                 duplicate_cos_error=abs(dup.residual_cos-1).max(),duplicate_energy=dup.move_energy.max(),
                 duplicate_auc_error=np.max(abs(dup.auroc.values-base.auroc.values)))
@@ -186,11 +186,10 @@ def run(model):
                 corr.append(dict(path=kind,level=v,basis=basis,metric=metric,rho=rho,p=pval))
     pd.DataFrame(corr).to_csv(OUT/f'{model}_correlations.csv',index=False)
     proj=pd.DataFrame(index=NAMES)
-    for j,name in enumerate(('scale','gaussian','joint')):
-        proj[name]=projections[j]/len(ids)
-        proj[name+'_cos2']=squared[j]/len(ids)
-        proj[name+'_mean_rank']=ranks[j]/len(ids)
-        proj[name+'_rank_fraction']=ranks[j]/len(ids)/w.shape[1]
+    proj['scale']=projections/len(ids)
+    proj['scale_cos2']=squared/len(ids)
+    proj['scale_mean_rank']=ranks/len(ids)
+    proj['scale_rank_fraction']=ranks/len(ids)/w.shape[1]
     proj.rename_axis('item').to_csv(OUT/f'{model}_projection_cos.csv')
     checks.update(zip(['margin_identity_max_error','residual_identity_max_error','bound_max_excess'],errors))
     pd.DataFrame([checks]).to_csv(OUT/f'{model}_checks.csv',index=False)

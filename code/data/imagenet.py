@@ -1,8 +1,9 @@
 from . import ROOT
 
-def validation(transform):
+def validation(transform=None):
     from torchvision.datasets import ImageFolder
-    data=ImageFolder(ROOT/'data/imagenet/val',transform=transform)
-    assert len(data)==50000 and len(data.classes)==1000
-    assert all(c.startswith('n') and c[1:].isdigit() for c in data.classes) or data.classes==[f'{i:04d}' for i in range(1000)]
+    path=ROOT/'data/imagenet/val'
+    if not path.is_dir(): raise FileNotFoundError(path)
+    data=ImageFolder(path,transform=transform)
+    if len(data)!=50000 or len(data.classes)!=1000: raise ValueError('Expected ImageNet validation: 50,000 images, 1,000 classes')
     return data

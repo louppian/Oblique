@@ -924,7 +924,7 @@ COCO val2017 이미지 5,000장과 캡션 25,014개 전체를 후보로 사용�
 
 - 이미지 인코더: **CLIP ViT-B/32**, 모델 설정 `ViT-B-32-quickgelu`.
 - 텍스트 인코더: **CLIP text Transformer**, 같은 CLIP 체크포인트의 텍스트 인코더.
-- 캐시의 `settings.encoder`와 `code/utils/encoders.py`의 `ClipEncoder`를 기준으로 기록했다.
+- 캐시의 `settings.encoder`와 `code/models/encoders.py`의 `ClipEncoder`를 기준으로 기록했다.
 - 각 인코더의 512차원 출력을 단위벡터로 정규화했다.
 - COCO 2017 train+val: 이미지 123,287개(train 118,287 + val 5,000), 캡션 616,767개(train 591,753 + val 25,014). 두 분할을 합쳐 하나의 평균·노이즈 기준과 평면을 추정한다.
 - 이미지 노이즈: RGB 각 픽셀을 [0,1) 균등분포에서 생성한 224×224 이미지 1,000개. seed 0, SeedSequence([0,1101]).

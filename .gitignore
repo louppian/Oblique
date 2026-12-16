@@ -2,6 +2,9 @@
 cache/
 ckpt/
 data/
+!/code/data/
+/code/data/*
+!/code/data/*.py
 
 # Python runtime
 __pycache__/
