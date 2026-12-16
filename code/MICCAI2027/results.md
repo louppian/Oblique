@@ -1811,303 +1811,303 @@ $K_a$는 중간 19단계 중 전체 이동 에너지가 양수인 단계의 집�
 
 **Table 6d. 직교각과 강건성 (실험 17).**
 
-모델·지표·구간별로 유효한 경로와 평면의 원시 p값에 Benjamini–Hochberg 보정을 적용했다. 상수인 조건은 제외했다.
+Spearman 상관계수와 양측 검정의 원시 p값을 보고하고, 유의 기준은 $p<0.05$로 둔다. 상수인 조건은 제외했다.
 
 **CheXzero**
 
-| 평면 | 경로 | 구간 | 지표 | 항목 수 | Spearman ρ | 원시 p | 보정 p |
-|---|---|---|---|---|---|---|---|
-| global | Gaussian | intermediate | normalized_change | 15 | -0.035714 | 0.899447 | 0.979844 |
-| global | Gaussian | intermediate | keep | 15 | 0.246429 | 0.375951 | 0.483365 |
-| global | Gaussian | intermediate | auroc | 14 | 0.213187 | 0.464303 | 0.870023 |
-| global | Gaussian | intermediate | auc_drop | 14 | 0.292308 | 0.310526 | 0.684546 |
-| local | Gaussian | intermediate | normalized_change | 15 | -0.821429 | 0.000173 | 0.000445 |
-| local | Gaussian | intermediate | keep | 15 | 0.521429 | 0.046219 | 0.161075 |
-| local | Gaussian | intermediate | auroc | 14 | -0.024176 | 0.934619 | 0.994051 |
-| local | Gaussian | intermediate | auc_drop | 14 | 0.142857 | 0.626117 | 0.756033 |
-| global | Gaussian | endpoint | normalized_change | 15 | -0.367857 | 0.177342 | 0.212811 |
-| global | Gaussian | endpoint | keep | 15 | 0.250000 | 0.368846 | 0.650787 |
-| global | Gaussian | endpoint | auroc | 14 | 0.296703 | 0.302967 | 0.753280 |
-| global | Gaussian | endpoint | auc_drop | 14 | 0.283516 | 0.325966 | 0.659540 |
-| local | Gaussian | endpoint | normalized_change | 15 | -0.978571 | 2.645e-10 | 7.936e-10 |
-| local | Gaussian | endpoint | keep | 15 | 0.753571 | 0.001178 | 0.009057 |
-| local | Gaussian | endpoint | auroc | 14 | 0.265934 | 0.358113 | 0.753280 |
-| local | Gaussian | endpoint | auc_drop | 14 | 0.076923 | 0.793806 | 0.893032 |
-| global | Uniform | intermediate | normalized_change | 15 | -0.107143 | 0.703901 | 0.844681 |
-| global | Uniform | intermediate | keep | 15 | 0.200000 | 0.474814 | 0.569777 |
-| global | Uniform | intermediate | auroc | 14 | 0.116484 | 0.691691 | 0.994051 |
-| global | Uniform | intermediate | auc_drop | 14 | 0.239560 | 0.409430 | 0.684546 |
-| local | Uniform | intermediate | normalized_change | 15 | -0.853571 | 0.000052 | 0.000155 |
-| local | Uniform | intermediate | keep | 15 | 0.514286 | 0.049839 | 0.161075 |
-| local | Uniform | intermediate | auroc | 14 | -0.063736 | 0.828626 | 0.994051 |
-| local | Uniform | intermediate | auc_drop | 14 | 0.112088 | 0.702833 | 0.756033 |
-| global | Uniform | endpoint | normalized_change | 15 | -0.389286 | 0.151512 | 0.194801 |
-| global | Uniform | endpoint | keep | 15 | 0.235714 | 0.397703 | 0.650787 |
-| global | Uniform | endpoint | auroc | 14 | 0.015385 | 0.958370 | 0.958370 |
-| global | Uniform | endpoint | auc_drop | 14 | 0.270330 | 0.349919 | 0.659540 |
-| local | Uniform | endpoint | normalized_change | 15 | -0.978571 | 2.645e-10 | 7.936e-10 |
-| local | Uniform | endpoint | keep | 15 | 0.742857 | 0.001509 | 0.009057 |
-| local | Uniform | endpoint | auroc | 14 | -0.178022 | 0.542597 | 0.753280 |
-| local | Uniform | endpoint | auc_drop | 14 | 0.151648 | 0.604791 | 0.893032 |
-| global | Salt-and-pepper | intermediate | normalized_change | 15 | -0.007143 | 0.979844 | 0.979844 |
-| global | Salt-and-pepper | intermediate | keep | 15 | 0.121429 | 0.666401 | 0.705601 |
-| global | Salt-and-pepper | intermediate | auroc | 14 | 0.010989 | 0.970258 | 0.994051 |
-| global | Salt-and-pepper | intermediate | auc_drop | 14 | 0.200000 | 0.493004 | 0.739506 |
-| local | Salt-and-pepper | intermediate | normalized_change | 15 | -0.871429 | 2.324e-05 | 0.000105 |
-| local | Salt-and-pepper | intermediate | keep | 15 | 0.621429 | 0.013402 | 0.120618 |
-| local | Salt-and-pepper | intermediate | auroc | 14 | -0.208791 | 0.473779 | 0.870023 |
-| local | Salt-and-pepper | intermediate | auc_drop | 14 | 0.112088 | 0.702833 | 0.756033 |
-| global | Salt-and-pepper | endpoint | normalized_change | 15 | -0.321429 | 0.242719 | 0.273059 |
-| global | Salt-and-pepper | endpoint | keep | 15 | 0.192857 | 0.491049 | 0.736573 |
-| global | Salt-and-pepper | endpoint | auroc | 14 | -0.191209 | 0.512584 | 0.753280 |
-| global | Salt-and-pepper | endpoint | auc_drop | 14 | 0.287912 | 0.318193 | 0.659540 |
-| local | Salt-and-pepper | endpoint | normalized_change | 15 | -0.989286 | 2.999e-12 | 1.799e-11 |
-| local | Salt-and-pepper | endpoint | keep | 15 | 0.817857 | 0.000195 | 0.003512 |
-| local | Salt-and-pepper | endpoint | auroc | 14 | -0.371429 | 0.191021 | 0.753280 |
-| local | Salt-and-pepper | endpoint | auc_drop | 14 | 0.116484 | 0.691691 | 0.893032 |
-| global | Contrast 증가 | intermediate | normalized_change | 15 | 0.175000 | 0.532748 | 0.833035 |
-| global | Contrast 증가 | intermediate | keep | 15 | 0.121429 | 0.666401 | 0.705601 |
-| global | Contrast 증가 | intermediate | auroc | 14 | 0.274725 | 0.341830 | 0.870023 |
-| global | Contrast 증가 | intermediate | auc_drop | 14 | -0.406593 | 0.149102 | 0.572223 |
-| local | Contrast 증가 | intermediate | normalized_change | 15 | -0.278571 | 0.314709 | 0.566477 |
-| local | Contrast 증가 | intermediate | keep | 15 | -0.500000 | 0.057699 | 0.161075 |
-| local | Contrast 증가 | intermediate | auroc | 14 | -0.002198 | 0.994051 | 0.994051 |
-| local | Contrast 증가 | intermediate | auc_drop | 14 | 0.415385 | 0.139666 | 0.572223 |
-| global | Contrast 증가 | endpoint | normalized_change | 15 | 0.271429 | 0.327789 | 0.347071 |
-| global | Contrast 증가 | endpoint | keep | 15 | 0.078571 | 0.780755 | 0.889325 |
-| global | Contrast 증가 | endpoint | auroc | 14 | 0.239560 | 0.409430 | 0.753280 |
-| global | Contrast 증가 | endpoint | auc_drop | 14 | -0.094505 | 0.747938 | 0.893032 |
-| local | Contrast 증가 | endpoint | normalized_change | 15 | -0.460714 | 0.083933 | 0.116215 |
-| local | Contrast 증가 | endpoint | keep | 15 | 0.010714 | 0.969770 | 0.969770 |
-| local | Contrast 증가 | endpoint | auroc | 14 | -0.156044 | 0.594235 | 0.753280 |
-| local | Contrast 증가 | endpoint | auc_drop | 14 | 0.468132 | 0.091376 | 0.590514 |
-| global | Grid | intermediate | normalized_change | 15 | 0.007143 | 0.979844 | 0.979844 |
-| global | Grid | intermediate | keep | 15 | 0.092857 | 0.742045 | 0.742045 |
-| global | Grid | intermediate | auroc | 14 | 0.129670 | 0.658619 | 0.994051 |
-| global | Grid | intermediate | auc_drop | 14 | 0.235165 | 0.418334 | 0.684546 |
-| local | Grid | intermediate | normalized_change | 15 | -0.967857 | 3.597e-09 | 3.237e-08 |
-| local | Grid | intermediate | keep | 15 | 0.360714 | 0.186554 | 0.258306 |
-| local | Grid | intermediate | auroc | 14 | 0.257143 | 0.374812 | 0.870023 |
-| local | Grid | intermediate | auc_drop | 14 | -0.107692 | 0.714031 | 0.756033 |
-| global | Grid | endpoint | normalized_change | 15 | -0.110714 | 0.694463 | 0.694463 |
-| global | Grid | endpoint | keep | 15 | 0.075000 | 0.790511 | 0.889325 |
-| global | Grid | endpoint | auroc | 14 | -0.164835 | 0.573346 | 0.753280 |
-| global | Grid | endpoint | auc_drop | 14 | 0.393407 | 0.164032 | 0.590514 |
-| local | Grid | endpoint | normalized_change | 15 | -0.982143 | 8.157e-11 | 3.671e-10 |
-| local | Grid | endpoint | keep | 15 | 0.382143 | 0.159824 | 0.359603 |
-| local | Grid | endpoint | auroc | 14 | 0.481319 | 0.081418 | 0.732765 |
-| local | Grid | endpoint | auc_drop | 14 | -0.019780 | 0.946489 | 0.946489 |
-| global | Downscaling | intermediate | normalized_change | 15 | -0.142857 | 0.611522 | 0.833035 |
-| global | Downscaling | intermediate | keep | 15 | 0.464286 | 0.081251 | 0.161075 |
-| global | Downscaling | intermediate | auroc | 14 | 0.481319 | 0.081418 | 0.732765 |
-| global | Downscaling | intermediate | auc_drop | 14 | 0.481319 | 0.081418 | 0.572223 |
-| local | Downscaling | intermediate | normalized_change | 15 | -0.857143 | 4.446e-05 | 0.000155 |
-| local | Downscaling | intermediate | keep | 15 | 0.707143 | 0.003195 | 0.057519 |
-| local | Downscaling | intermediate | auroc | 14 | 0.204396 | 0.483346 | 0.870023 |
-| local | Downscaling | intermediate | auc_drop | 14 | 0.270330 | 0.349919 | 0.684546 |
-| global | Downscaling | endpoint | normalized_change | 15 | -0.460714 | 0.083933 | 0.116215 |
-| global | Downscaling | endpoint | keep | 15 | 0.085714 | 0.761334 | 0.889325 |
-| global | Downscaling | endpoint | auroc | 14 | -0.147253 | 0.615419 | 0.753280 |
-| global | Downscaling | endpoint | auc_drop | 14 | 0.358242 | 0.208498 | 0.625494 |
-| local | Downscaling | endpoint | normalized_change | 15 | -0.975000 | 7.144e-10 | 1.607e-09 |
-| local | Downscaling | endpoint | keep | 15 | 0.471429 | 0.076070 | 0.228211 |
-| local | Downscaling | endpoint | auroc | 14 | 0.129670 | 0.658619 | 0.753280 |
-| local | Downscaling | endpoint | auc_drop | 14 | -0.116484 | 0.691691 | 0.893032 |
-| global | Contrast 감소 | intermediate | normalized_change | 15 | -0.128571 | 0.647916 | 0.833035 |
-| global | Contrast 감소 | intermediate | keep | 15 | 0.457143 | 0.086678 | 0.161075 |
-| global | Contrast 감소 | intermediate | auroc | 14 | 0.498901 | 0.069364 | 0.732765 |
-| global | Contrast 감소 | intermediate | auc_drop | 14 | 0.309890 | 0.280933 | 0.684546 |
-| local | Contrast 감소 | intermediate | normalized_change | 15 | -0.778571 | 0.000627 | 0.001412 |
-| local | Contrast 감소 | intermediate | keep | 15 | 0.453571 | 0.089486 | 0.161075 |
-| local | Contrast 감소 | intermediate | auroc | 14 | 0.248352 | 0.391920 | 0.870023 |
-| local | Contrast 감소 | intermediate | auc_drop | 14 | 0.327473 | 0.253071 | 0.684546 |
-| global | Contrast 감소 | endpoint | normalized_change | 15 | -0.460714 | 0.083933 | 0.116215 |
-| global | Contrast 감소 | endpoint | keep | 15 | 0.085714 | 0.761334 | 0.889325 |
-| global | Contrast 감소 | endpoint | auroc | 14 | -0.191209 | 0.512584 | 0.753280 |
-| global | Contrast 감소 | endpoint | auc_drop | 14 | 0.393407 | 0.164032 | 0.590514 |
-| local | Contrast 감소 | endpoint | normalized_change | 15 | -0.975000 | 7.144e-10 | 1.607e-09 |
-| local | Contrast 감소 | endpoint | keep | 15 | 0.471429 | 0.076070 | 0.228211 |
-| local | Contrast 감소 | endpoint | auroc | 14 | 0.019780 | 0.946489 | 0.958370 |
-| local | Contrast 감소 | endpoint | auc_drop | 14 | 0.019780 | 0.946489 | 0.946489 |
-| global | Brightness 증가 | intermediate | normalized_change | 15 | -0.128571 | 0.647916 | 0.833035 |
-| global | Brightness 증가 | intermediate | keep | 15 | 0.360714 | 0.186554 | 0.258306 |
-| global | Brightness 증가 | intermediate | auroc | 14 | 0.428571 | 0.126274 | 0.757643 |
-| global | Brightness 증가 | intermediate | auc_drop | 14 | 0.397802 | 0.158951 | 0.572223 |
-| local | Brightness 증가 | intermediate | normalized_change | 15 | -0.889286 | 9.193e-06 | 0.000055 |
-| local | Brightness 증가 | intermediate | keep | 15 | 0.478571 | 0.071131 | 0.161075 |
-| local | Brightness 증가 | intermediate | auroc | 14 | 0.296703 | 0.302967 | 0.870023 |
-| local | Brightness 증가 | intermediate | auc_drop | 14 | 0.125275 | 0.669582 | 0.756033 |
-| global | Brightness 증가 | endpoint | normalized_change | 15 | -0.485714 | 0.066426 | 0.116215 |
-| global | Brightness 증가 | endpoint | keep | 15 | 0.035714 | 0.899447 | 0.952356 |
-| global | Brightness 증가 | endpoint | auroc | 14 | 0.560440 | 0.037104 | 0.667881 |
-| global | Brightness 증가 | endpoint | auc_drop | 14 | 0.507692 | 0.063839 | 0.590514 |
-| local | Brightness 증가 | endpoint | normalized_change | 15 | -0.992857 | 2.168e-13 | 1.951e-12 |
-| local | Brightness 증가 | endpoint | keep | 15 | 0.400000 | 0.139595 | 0.358959 |
-| local | Brightness 증가 | endpoint | auroc | 14 | 0.292308 | 0.310526 | 0.753280 |
-| local | Brightness 증가 | endpoint | auc_drop | 14 | 0.261538 | 0.366411 | 0.659540 |
-| global | Brightness 감소 | intermediate | normalized_change | 15 | -0.564286 | 0.028433 | 0.056865 |
-| global | Brightness 감소 | intermediate | keep | 15 | 0.371429 | 0.172850 | 0.258306 |
-| global | Brightness 감소 | intermediate | auroc | 14 | 0.094505 | 0.747938 | 0.994051 |
-| global | Brightness 감소 | intermediate | auc_drop | 14 | 0.472527 | 0.087967 | 0.572223 |
-| local | Brightness 감소 | intermediate | normalized_change | 15 | -0.982143 | 8.157e-11 | 1.468e-09 |
-| local | Brightness 감소 | intermediate | keep | 15 | 0.492857 | 0.061951 | 0.161075 |
-| local | Brightness 감소 | intermediate | auroc | 14 | -0.019780 | 0.946489 | 0.994051 |
-| local | Brightness 감소 | intermediate | auc_drop | 14 | 0.050549 | 0.863742 | 0.863742 |
-| global | Brightness 감소 | endpoint | normalized_change | 15 | -0.653571 | 0.008230 | 0.016461 |
-| global | Brightness 감소 | endpoint | keep | 15 | 0.321429 | 0.242719 | 0.485438 |
-| global | Brightness 감소 | endpoint | auroc | 14 | 0.125275 | 0.669582 | 0.753280 |
-| global | Brightness 감소 | endpoint | auc_drop | 14 | 0.419780 | 0.135101 | 0.590514 |
-| local | Brightness 감소 | endpoint | normalized_change | 15 | -0.992857 | 2.168e-13 | 1.951e-12 |
-| local | Brightness 감소 | endpoint | keep | 15 | 0.607143 | 0.016381 | 0.073716 |
-| local | Brightness 감소 | endpoint | auroc | 14 | 0.226374 | 0.436435 | 0.753280 |
-| local | Brightness 감소 | endpoint | auc_drop | 14 | 0.103297 | 0.725282 | 0.893032 |
+| 평면 | 경로 | 구간 | 지표 | 항목 수 | Spearman ρ | 원시 p |
+|---|---|---|---|---|---|---|
+| global | Gaussian | intermediate | normalized_change | 15 | -0.035714 | 0.899447 |
+| global | Gaussian | intermediate | keep | 15 | 0.246429 | 0.375951 |
+| global | Gaussian | intermediate | auroc | 14 | 0.213187 | 0.464303 |
+| global | Gaussian | intermediate | auc_drop | 14 | 0.292308 | 0.310526 |
+| local | Gaussian | intermediate | normalized_change | 15 | -0.821429 | 0.000173 |
+| local | Gaussian | intermediate | keep | 15 | 0.521429 | 0.046219 |
+| local | Gaussian | intermediate | auroc | 14 | -0.024176 | 0.934619 |
+| local | Gaussian | intermediate | auc_drop | 14 | 0.142857 | 0.626117 |
+| global | Gaussian | endpoint | normalized_change | 15 | -0.367857 | 0.177342 |
+| global | Gaussian | endpoint | keep | 15 | 0.250000 | 0.368846 |
+| global | Gaussian | endpoint | auroc | 14 | 0.296703 | 0.302967 |
+| global | Gaussian | endpoint | auc_drop | 14 | 0.283516 | 0.325966 |
+| local | Gaussian | endpoint | normalized_change | 15 | -0.978571 | 2.645e-10 |
+| local | Gaussian | endpoint | keep | 15 | 0.753571 | 0.001178 |
+| local | Gaussian | endpoint | auroc | 14 | 0.265934 | 0.358113 |
+| local | Gaussian | endpoint | auc_drop | 14 | 0.076923 | 0.793806 |
+| global | Uniform | intermediate | normalized_change | 15 | -0.107143 | 0.703901 |
+| global | Uniform | intermediate | keep | 15 | 0.200000 | 0.474814 |
+| global | Uniform | intermediate | auroc | 14 | 0.116484 | 0.691691 |
+| global | Uniform | intermediate | auc_drop | 14 | 0.239560 | 0.409430 |
+| local | Uniform | intermediate | normalized_change | 15 | -0.853571 | 0.000052 |
+| local | Uniform | intermediate | keep | 15 | 0.514286 | 0.049839 |
+| local | Uniform | intermediate | auroc | 14 | -0.063736 | 0.828626 |
+| local | Uniform | intermediate | auc_drop | 14 | 0.112088 | 0.702833 |
+| global | Uniform | endpoint | normalized_change | 15 | -0.389286 | 0.151512 |
+| global | Uniform | endpoint | keep | 15 | 0.235714 | 0.397703 |
+| global | Uniform | endpoint | auroc | 14 | 0.015385 | 0.958370 |
+| global | Uniform | endpoint | auc_drop | 14 | 0.270330 | 0.349919 |
+| local | Uniform | endpoint | normalized_change | 15 | -0.978571 | 2.645e-10 |
+| local | Uniform | endpoint | keep | 15 | 0.742857 | 0.001509 |
+| local | Uniform | endpoint | auroc | 14 | -0.178022 | 0.542597 |
+| local | Uniform | endpoint | auc_drop | 14 | 0.151648 | 0.604791 |
+| global | Salt-and-pepper | intermediate | normalized_change | 15 | -0.007143 | 0.979844 |
+| global | Salt-and-pepper | intermediate | keep | 15 | 0.121429 | 0.666401 |
+| global | Salt-and-pepper | intermediate | auroc | 14 | 0.010989 | 0.970258 |
+| global | Salt-and-pepper | intermediate | auc_drop | 14 | 0.200000 | 0.493004 |
+| local | Salt-and-pepper | intermediate | normalized_change | 15 | -0.871429 | 2.324e-05 |
+| local | Salt-and-pepper | intermediate | keep | 15 | 0.621429 | 0.013402 |
+| local | Salt-and-pepper | intermediate | auroc | 14 | -0.208791 | 0.473779 |
+| local | Salt-and-pepper | intermediate | auc_drop | 14 | 0.112088 | 0.702833 |
+| global | Salt-and-pepper | endpoint | normalized_change | 15 | -0.321429 | 0.242719 |
+| global | Salt-and-pepper | endpoint | keep | 15 | 0.192857 | 0.491049 |
+| global | Salt-and-pepper | endpoint | auroc | 14 | -0.191209 | 0.512584 |
+| global | Salt-and-pepper | endpoint | auc_drop | 14 | 0.287912 | 0.318193 |
+| local | Salt-and-pepper | endpoint | normalized_change | 15 | -0.989286 | 2.999e-12 |
+| local | Salt-and-pepper | endpoint | keep | 15 | 0.817857 | 0.000195 |
+| local | Salt-and-pepper | endpoint | auroc | 14 | -0.371429 | 0.191021 |
+| local | Salt-and-pepper | endpoint | auc_drop | 14 | 0.116484 | 0.691691 |
+| global | Contrast 증가 | intermediate | normalized_change | 15 | 0.175000 | 0.532748 |
+| global | Contrast 증가 | intermediate | keep | 15 | 0.121429 | 0.666401 |
+| global | Contrast 증가 | intermediate | auroc | 14 | 0.274725 | 0.341830 |
+| global | Contrast 증가 | intermediate | auc_drop | 14 | -0.406593 | 0.149102 |
+| local | Contrast 증가 | intermediate | normalized_change | 15 | -0.278571 | 0.314709 |
+| local | Contrast 증가 | intermediate | keep | 15 | -0.500000 | 0.057699 |
+| local | Contrast 증가 | intermediate | auroc | 14 | -0.002198 | 0.994051 |
+| local | Contrast 증가 | intermediate | auc_drop | 14 | 0.415385 | 0.139666 |
+| global | Contrast 증가 | endpoint | normalized_change | 15 | 0.271429 | 0.327789 |
+| global | Contrast 증가 | endpoint | keep | 15 | 0.078571 | 0.780755 |
+| global | Contrast 증가 | endpoint | auroc | 14 | 0.239560 | 0.409430 |
+| global | Contrast 증가 | endpoint | auc_drop | 14 | -0.094505 | 0.747938 |
+| local | Contrast 증가 | endpoint | normalized_change | 15 | -0.460714 | 0.083933 |
+| local | Contrast 증가 | endpoint | keep | 15 | 0.010714 | 0.969770 |
+| local | Contrast 증가 | endpoint | auroc | 14 | -0.156044 | 0.594235 |
+| local | Contrast 증가 | endpoint | auc_drop | 14 | 0.468132 | 0.091376 |
+| global | Grid | intermediate | normalized_change | 15 | 0.007143 | 0.979844 |
+| global | Grid | intermediate | keep | 15 | 0.092857 | 0.742045 |
+| global | Grid | intermediate | auroc | 14 | 0.129670 | 0.658619 |
+| global | Grid | intermediate | auc_drop | 14 | 0.235165 | 0.418334 |
+| local | Grid | intermediate | normalized_change | 15 | -0.967857 | 3.597e-09 |
+| local | Grid | intermediate | keep | 15 | 0.360714 | 0.186554 |
+| local | Grid | intermediate | auroc | 14 | 0.257143 | 0.374812 |
+| local | Grid | intermediate | auc_drop | 14 | -0.107692 | 0.714031 |
+| global | Grid | endpoint | normalized_change | 15 | -0.110714 | 0.694463 |
+| global | Grid | endpoint | keep | 15 | 0.075000 | 0.790511 |
+| global | Grid | endpoint | auroc | 14 | -0.164835 | 0.573346 |
+| global | Grid | endpoint | auc_drop | 14 | 0.393407 | 0.164032 |
+| local | Grid | endpoint | normalized_change | 15 | -0.982143 | 8.157e-11 |
+| local | Grid | endpoint | keep | 15 | 0.382143 | 0.159824 |
+| local | Grid | endpoint | auroc | 14 | 0.481319 | 0.081418 |
+| local | Grid | endpoint | auc_drop | 14 | -0.019780 | 0.946489 |
+| global | Downscaling | intermediate | normalized_change | 15 | -0.142857 | 0.611522 |
+| global | Downscaling | intermediate | keep | 15 | 0.464286 | 0.081251 |
+| global | Downscaling | intermediate | auroc | 14 | 0.481319 | 0.081418 |
+| global | Downscaling | intermediate | auc_drop | 14 | 0.481319 | 0.081418 |
+| local | Downscaling | intermediate | normalized_change | 15 | -0.857143 | 4.446e-05 |
+| local | Downscaling | intermediate | keep | 15 | 0.707143 | 0.003195 |
+| local | Downscaling | intermediate | auroc | 14 | 0.204396 | 0.483346 |
+| local | Downscaling | intermediate | auc_drop | 14 | 0.270330 | 0.349919 |
+| global | Downscaling | endpoint | normalized_change | 15 | -0.460714 | 0.083933 |
+| global | Downscaling | endpoint | keep | 15 | 0.085714 | 0.761334 |
+| global | Downscaling | endpoint | auroc | 14 | -0.147253 | 0.615419 |
+| global | Downscaling | endpoint | auc_drop | 14 | 0.358242 | 0.208498 |
+| local | Downscaling | endpoint | normalized_change | 15 | -0.975000 | 7.144e-10 |
+| local | Downscaling | endpoint | keep | 15 | 0.471429 | 0.076070 |
+| local | Downscaling | endpoint | auroc | 14 | 0.129670 | 0.658619 |
+| local | Downscaling | endpoint | auc_drop | 14 | -0.116484 | 0.691691 |
+| global | Contrast 감소 | intermediate | normalized_change | 15 | -0.128571 | 0.647916 |
+| global | Contrast 감소 | intermediate | keep | 15 | 0.457143 | 0.086678 |
+| global | Contrast 감소 | intermediate | auroc | 14 | 0.498901 | 0.069364 |
+| global | Contrast 감소 | intermediate | auc_drop | 14 | 0.309890 | 0.280933 |
+| local | Contrast 감소 | intermediate | normalized_change | 15 | -0.778571 | 0.000627 |
+| local | Contrast 감소 | intermediate | keep | 15 | 0.453571 | 0.089486 |
+| local | Contrast 감소 | intermediate | auroc | 14 | 0.248352 | 0.391920 |
+| local | Contrast 감소 | intermediate | auc_drop | 14 | 0.327473 | 0.253071 |
+| global | Contrast 감소 | endpoint | normalized_change | 15 | -0.460714 | 0.083933 |
+| global | Contrast 감소 | endpoint | keep | 15 | 0.085714 | 0.761334 |
+| global | Contrast 감소 | endpoint | auroc | 14 | -0.191209 | 0.512584 |
+| global | Contrast 감소 | endpoint | auc_drop | 14 | 0.393407 | 0.164032 |
+| local | Contrast 감소 | endpoint | normalized_change | 15 | -0.975000 | 7.144e-10 |
+| local | Contrast 감소 | endpoint | keep | 15 | 0.471429 | 0.076070 |
+| local | Contrast 감소 | endpoint | auroc | 14 | 0.019780 | 0.946489 |
+| local | Contrast 감소 | endpoint | auc_drop | 14 | 0.019780 | 0.946489 |
+| global | Brightness 증가 | intermediate | normalized_change | 15 | -0.128571 | 0.647916 |
+| global | Brightness 증가 | intermediate | keep | 15 | 0.360714 | 0.186554 |
+| global | Brightness 증가 | intermediate | auroc | 14 | 0.428571 | 0.126274 |
+| global | Brightness 증가 | intermediate | auc_drop | 14 | 0.397802 | 0.158951 |
+| local | Brightness 증가 | intermediate | normalized_change | 15 | -0.889286 | 9.193e-06 |
+| local | Brightness 증가 | intermediate | keep | 15 | 0.478571 | 0.071131 |
+| local | Brightness 증가 | intermediate | auroc | 14 | 0.296703 | 0.302967 |
+| local | Brightness 증가 | intermediate | auc_drop | 14 | 0.125275 | 0.669582 |
+| global | Brightness 증가 | endpoint | normalized_change | 15 | -0.485714 | 0.066426 |
+| global | Brightness 증가 | endpoint | keep | 15 | 0.035714 | 0.899447 |
+| global | Brightness 증가 | endpoint | auroc | 14 | 0.560440 | 0.037104 |
+| global | Brightness 증가 | endpoint | auc_drop | 14 | 0.507692 | 0.063839 |
+| local | Brightness 증가 | endpoint | normalized_change | 15 | -0.992857 | 2.168e-13 |
+| local | Brightness 증가 | endpoint | keep | 15 | 0.400000 | 0.139595 |
+| local | Brightness 증가 | endpoint | auroc | 14 | 0.292308 | 0.310526 |
+| local | Brightness 증가 | endpoint | auc_drop | 14 | 0.261538 | 0.366411 |
+| global | Brightness 감소 | intermediate | normalized_change | 15 | -0.564286 | 0.028433 |
+| global | Brightness 감소 | intermediate | keep | 15 | 0.371429 | 0.172850 |
+| global | Brightness 감소 | intermediate | auroc | 14 | 0.094505 | 0.747938 |
+| global | Brightness 감소 | intermediate | auc_drop | 14 | 0.472527 | 0.087967 |
+| local | Brightness 감소 | intermediate | normalized_change | 15 | -0.982143 | 8.157e-11 |
+| local | Brightness 감소 | intermediate | keep | 15 | 0.492857 | 0.061951 |
+| local | Brightness 감소 | intermediate | auroc | 14 | -0.019780 | 0.946489 |
+| local | Brightness 감소 | intermediate | auc_drop | 14 | 0.050549 | 0.863742 |
+| global | Brightness 감소 | endpoint | normalized_change | 15 | -0.653571 | 0.008230 |
+| global | Brightness 감소 | endpoint | keep | 15 | 0.321429 | 0.242719 |
+| global | Brightness 감소 | endpoint | auroc | 14 | 0.125275 | 0.669582 |
+| global | Brightness 감소 | endpoint | auc_drop | 14 | 0.419780 | 0.135101 |
+| local | Brightness 감소 | endpoint | normalized_change | 15 | -0.992857 | 2.168e-13 |
+| local | Brightness 감소 | endpoint | keep | 15 | 0.607143 | 0.016381 |
+| local | Brightness 감소 | endpoint | auroc | 14 | 0.226374 | 0.436435 |
+| local | Brightness 감소 | endpoint | auc_drop | 14 | 0.103297 | 0.725282 |
 
 **BioViL**
 
-| 평면 | 경로 | 구간 | 지표 | 항목 수 | Spearman ρ | 원시 p | 보정 p |
-|---|---|---|---|---|---|---|---|
-| global | Gaussian | intermediate | normalized_change | 15 | -0.585714 | 0.021777 | 0.039198 |
-| global | Gaussian | intermediate | keep | 15 | 0.014286 | 0.959700 | 0.959700 |
-| global | Gaussian | intermediate | auroc | 14 | -0.494505 | 0.072250 | 0.554308 |
-| global | Gaussian | intermediate | auc_drop | 14 | -0.046154 | 0.875503 | 0.875503 |
-| local | Gaussian | intermediate | normalized_change | 15 | -0.535714 | 0.039567 | 0.059350 |
-| local | Gaussian | intermediate | keep | 15 | 0.110714 | 0.694463 | 0.878349 |
-| local | Gaussian | intermediate | auroc | 14 | -0.441758 | 0.113778 | 0.554308 |
-| local | Gaussian | intermediate | auc_drop | 14 | -0.147253 | 0.615419 | 0.875503 |
-| global | Gaussian | endpoint | normalized_change | 15 | -0.850000 | 0.000060 | 0.000120 |
-| global | Gaussian | endpoint | keep | 15 | 0.250000 | 0.368846 | 0.413343 |
-| global | Gaussian | endpoint | auroc | 14 | -0.138462 | 0.636885 | 0.878807 |
-| global | Gaussian | endpoint | auc_drop | 14 | -0.556044 | 0.038944 | 0.587868 |
-| local | Gaussian | endpoint | normalized_change | 15 | -0.985714 | 1.929e-11 | 6.945e-11 |
-| local | Gaussian | endpoint | keep | 15 | 0.496429 | 0.059797 | 0.213392 |
-| local | Gaussian | endpoint | auroc | 14 | -0.441758 | 0.113778 | 0.364088 |
-| local | Gaussian | endpoint | auc_drop | 14 | -0.481319 | 0.081418 | 0.587868 |
-| global | Uniform | intermediate | normalized_change | 15 | -0.617857 | 0.014104 | 0.031186 |
-| global | Uniform | intermediate | keep | 15 | 0.028571 | 0.919490 | 0.959700 |
-| global | Uniform | intermediate | auroc | 14 | -0.406593 | 0.149102 | 0.554308 |
-| global | Uniform | intermediate | auc_drop | 14 | -0.063736 | 0.828626 | 0.875503 |
-| local | Uniform | intermediate | normalized_change | 15 | -0.571429 | 0.026063 | 0.042649 |
-| local | Uniform | intermediate | keep | 15 | 0.082143 | 0.771029 | 0.878349 |
-| local | Uniform | intermediate | auroc | 14 | -0.419780 | 0.135101 | 0.554308 |
-| local | Uniform | intermediate | auc_drop | 14 | -0.107692 | 0.714031 | 0.875503 |
-| global | Uniform | endpoint | normalized_change | 15 | -0.839286 | 0.000091 | 0.000164 |
-| global | Uniform | endpoint | keep | 15 | 0.282143 | 0.308284 | 0.377651 |
-| global | Uniform | endpoint | auroc | 14 | -0.019780 | 0.946489 | 0.946489 |
-| global | Uniform | endpoint | auc_drop | 14 | -0.446154 | 0.109807 | 0.587868 |
-| local | Uniform | endpoint | normalized_change | 15 | -0.996429 | 2.416e-15 | 2.174e-14 |
-| local | Uniform | endpoint | keep | 15 | 0.550000 | 0.033655 | 0.201932 |
-| local | Uniform | endpoint | auroc | 14 | -0.120879 | 0.680607 | 0.878807 |
-| local | Uniform | endpoint | auc_drop | 14 | -0.424176 | 0.130637 | 0.587868 |
-| global | Salt-and-pepper | intermediate | normalized_change | 15 | -0.664286 | 0.006911 | 0.020732 |
-| global | Salt-and-pepper | intermediate | keep | 15 | 0.389286 | 0.151512 | 0.272721 |
-| global | Salt-and-pepper | intermediate | auroc | 14 | -0.283516 | 0.325966 | 0.878991 |
-| global | Salt-and-pepper | intermediate | auc_drop | 14 | 0.129670 | 0.658619 | 0.875503 |
-| local | Salt-and-pepper | intermediate | normalized_change | 15 | -0.492857 | 0.061951 | 0.076992 |
-| local | Salt-and-pepper | intermediate | keep | 15 | 0.446429 | 0.095293 | 0.228061 |
-| local | Salt-and-pepper | intermediate | auroc | 14 | -0.072527 | 0.805376 | 0.977041 |
-| local | Salt-and-pepper | intermediate | auc_drop | 14 | 0.072527 | 0.805376 | 0.875503 |
-| global | Salt-and-pepper | endpoint | normalized_change | 15 | -0.389286 | 0.151512 | 0.170451 |
-| global | Salt-and-pepper | endpoint | keep | 15 | 0.489286 | 0.064160 | 0.213392 |
-| global | Salt-and-pepper | endpoint | auroc | 14 | -0.032967 | 0.910919 | 0.946489 |
-| global | Salt-and-pepper | endpoint | auc_drop | 14 | 0.054945 | 0.852008 | 0.946489 |
-| local | Salt-and-pepper | endpoint | normalized_change | 15 | -0.996429 | 2.416e-15 | 2.174e-14 |
-| local | Salt-and-pepper | endpoint | keep | 15 | 0.810714 | 0.000246 | 0.002214 |
-| local | Salt-and-pepper | endpoint | auroc | 14 | -0.305495 | 0.288170 | 0.576340 |
-| local | Salt-and-pepper | endpoint | auc_drop | 14 | 0.261538 | 0.366411 | 0.655568 |
-| global | Contrast 증가 | intermediate | normalized_change | 15 | -0.160714 | 0.567197 | 0.600561 |
-| global | Contrast 증가 | intermediate | keep | 15 | -0.178571 | 0.524284 | 0.786427 |
-| global | Contrast 증가 | intermediate | auroc | 14 | 0.173626 | 0.552767 | 0.977041 |
-| global | Contrast 증가 | intermediate | auc_drop | 14 | -0.204396 | 0.483346 | 0.875503 |
-| local | Contrast 증가 | intermediate | normalized_change | 15 | -0.489286 | 0.064160 | 0.076992 |
-| local | Contrast 증가 | intermediate | keep | 15 | 0.078571 | 0.780755 | 0.878349 |
-| local | Contrast 증가 | intermediate | auroc | 14 | 0.050549 | 0.863742 | 0.977041 |
-| local | Contrast 증가 | intermediate | auc_drop | 14 | 0.085714 | 0.770785 | 0.875503 |
-| global | Contrast 증가 | endpoint | normalized_change | 15 | -0.303571 | 0.271356 | 0.271356 |
-| global | Contrast 증가 | endpoint | keep | 15 | 0.478571 | 0.071131 | 0.213392 |
-| global | Contrast 증가 | endpoint | auroc | 14 | 0.186813 | 0.522504 | 0.836006 |
-| global | Contrast 증가 | endpoint | auc_drop | 14 | -0.090110 | 0.759339 | 0.938730 |
-| local | Contrast 증가 | endpoint | normalized_change | 15 | -0.621429 | 0.013402 | 0.017231 |
-| local | Contrast 증가 | endpoint | keep | 15 | 0.825000 | 0.000153 | 0.002214 |
-| local | Contrast 증가 | endpoint | auroc | 14 | -0.107692 | 0.714031 | 0.878807 |
-| local | Contrast 증가 | endpoint | auc_drop | 14 | 0.243956 | 0.400625 | 0.655568 |
-| global | Grid | intermediate | normalized_change | 15 | -0.507143 | 0.053664 | 0.074304 |
-| global | Grid | intermediate | keep | 15 | -0.278571 | 0.314709 | 0.514979 |
-| global | Grid | intermediate | auroc | 14 | -0.006593 | 0.982153 | 0.982153 |
-| global | Grid | intermediate | auc_drop | 14 | 0.098901 | 0.736585 | 0.875503 |
-| local | Grid | intermediate | normalized_change | 15 | -0.050000 | 0.859541 | 0.859541 |
-| local | Grid | intermediate | keep | 15 | -0.575000 | 0.024936 | 0.089770 |
-| local | Grid | intermediate | auroc | 14 | 0.402198 | 0.153974 | 0.554308 |
-| local | Grid | intermediate | auc_drop | 14 | 0.230769 | 0.427336 | 0.875503 |
-| global | Grid | endpoint | normalized_change | 15 | -0.339286 | 0.216029 | 0.228737 |
-| global | Grid | endpoint | keep | 15 | -0.428571 | 0.110960 | 0.249660 |
-| global | Grid | endpoint | auroc | 14 | 0.327473 | 0.253071 | 0.576340 |
-| global | Grid | endpoint | auc_drop | 14 | -0.019780 | 0.946489 | 0.946489 |
-| local | Grid | endpoint | normalized_change | 15 | -0.989286 | 2.999e-12 | 1.350e-11 |
-| local | Grid | endpoint | keep | 15 | -0.314286 | 0.253940 | 0.377651 |
-| local | Grid | endpoint | auroc | 14 | -0.081319 | 0.782275 | 0.894028 |
-| local | Grid | endpoint | auc_drop | 14 | 0.252747 | 0.383315 | 0.655568 |
-| global | Downscaling | intermediate | normalized_change | 15 | -0.610714 | 0.015593 | 0.031186 |
-| global | Downscaling | intermediate | keep | 15 | 0.703571 | 0.003424 | 0.015410 |
-| global | Downscaling | intermediate | auroc | 14 | 0.147253 | 0.615419 | 0.977041 |
-| global | Downscaling | intermediate | auc_drop | 14 | -0.327473 | 0.253071 | 0.875503 |
-| local | Downscaling | intermediate | normalized_change | 15 | -0.789286 | 0.000467 | 0.003418 |
-| local | Downscaling | intermediate | keep | 15 | 0.800000 | 0.000342 | 0.006161 |
-| local | Downscaling | intermediate | auroc | 14 | 0.107692 | 0.714031 | 0.977041 |
-| local | Downscaling | intermediate | auc_drop | 14 | -0.323077 | 0.259874 | 0.875503 |
-| global | Downscaling | endpoint | normalized_change | 15 | -0.778571 | 0.000627 | 0.000869 |
-| global | Downscaling | endpoint | keep | 15 | 0.285714 | 0.301936 | 0.377651 |
-| global | Downscaling | endpoint | auroc | 14 | -0.512088 | 0.061198 | 0.244794 |
-| global | Downscaling | endpoint | auc_drop | 14 | 0.362637 | 0.202565 | 0.655568 |
-| local | Downscaling | endpoint | normalized_change | 15 | -0.928571 | 5.868e-07 | 1.320e-06 |
-| local | Downscaling | endpoint | keep | 15 | 0.346429 | 0.205896 | 0.370613 |
-| local | Downscaling | endpoint | auroc | 14 | -0.573626 | 0.031971 | 0.244794 |
-| local | Downscaling | endpoint | auc_drop | 14 | 0.336264 | 0.239792 | 0.655568 |
-| global | Contrast 감소 | intermediate | normalized_change | 15 | -0.467857 | 0.078630 | 0.088459 |
-| global | Contrast 감소 | intermediate | keep | 15 | 0.553571 | 0.032287 | 0.096861 |
-| global | Contrast 감소 | intermediate | auroc | 14 | 0.059341 | 0.840302 | 0.977041 |
-| global | Contrast 감소 | intermediate | auc_drop | 14 | 0.226374 | 0.436435 | 0.875503 |
-| local | Contrast 감소 | intermediate | normalized_change | 15 | -0.614286 | 0.014834 | 0.031186 |
-| local | Contrast 감소 | intermediate | keep | 15 | 0.439286 | 0.101361 | 0.228061 |
-| local | Contrast 감소 | intermediate | auroc | 14 | -0.028571 | 0.922761 | 0.977041 |
-| local | Contrast 감소 | intermediate | auc_drop | 14 | 0.279121 | 0.333845 | 0.875503 |
-| global | Contrast 감소 | endpoint | normalized_change | 15 | -0.789286 | 0.000467 | 0.000701 |
-| global | Contrast 감소 | endpoint | keep | 15 | 0.285714 | 0.301936 | 0.377651 |
-| global | Contrast 감소 | endpoint | auroc | 14 | -0.265934 | 0.358113 | 0.636646 |
-| global | Contrast 감소 | endpoint | auc_drop | 14 | 0.287912 | 0.318193 | 0.655568 |
-| local | Contrast 감소 | endpoint | normalized_change | 15 | -0.928571 | 5.868e-07 | 1.320e-06 |
-| local | Contrast 감소 | endpoint | keep | 15 | 0.346429 | 0.205896 | 0.370613 |
-| local | Contrast 감소 | endpoint | auroc | 14 | -0.380220 | 0.179906 | 0.479750 |
-| local | Contrast 감소 | endpoint | auc_drop | 14 | 0.213187 | 0.464303 | 0.656001 |
-| global | Brightness 증가 | intermediate | normalized_change | 15 | -0.782143 | 0.000570 | 0.003418 |
-| global | Brightness 증가 | intermediate | keep | 15 | 0.750000 | 0.001281 | 0.008348 |
-| global | Brightness 증가 | intermediate | auroc | 14 | 0.274725 | 0.341830 | 0.878991 |
-| global | Brightness 증가 | intermediate | auc_drop | 14 | -0.327473 | 0.253071 | 0.875503 |
-| local | Brightness 증가 | intermediate | normalized_change | 15 | -0.921429 | 1.071e-06 | 1.928e-05 |
-| local | Brightness 증가 | intermediate | keep | 15 | 0.746429 | 0.001391 | 0.008348 |
-| local | Brightness 증가 | intermediate | auroc | 14 | 0.195604 | 0.502750 | 0.977041 |
-| local | Brightness 증가 | intermediate | auc_drop | 14 | -0.195604 | 0.502750 | 0.875503 |
-| global | Brightness 증가 | endpoint | normalized_change | 15 | -0.807143 | 0.000275 | 0.000450 |
-| global | Brightness 증가 | endpoint | keep | 15 | 0.278571 | 0.314709 | 0.377651 |
-| global | Brightness 증가 | endpoint | auroc | 14 | -0.525275 | 0.053748 | 0.244794 |
-| global | Brightness 증가 | endpoint | auc_drop | 14 | -0.081319 | 0.782275 | 0.938730 |
-| local | Brightness 증가 | endpoint | normalized_change | 15 | -0.989286 | 2.999e-12 | 1.350e-11 |
-| local | Brightness 증가 | endpoint | keep | 15 | 0.239286 | 0.390379 | 0.413343 |
-| local | Brightness 증가 | endpoint | auroc | 14 | -0.600000 | 0.023308 | 0.244794 |
-| local | Brightness 증가 | endpoint | auc_drop | 14 | -0.032967 | 0.910919 | 0.946489 |
-| global | Brightness 감소 | intermediate | normalized_change | 15 | -0.707143 | 0.003195 | 0.014380 |
-| global | Brightness 감소 | intermediate | keep | 15 | -0.389286 | 0.151512 | 0.272721 |
-| global | Brightness 감소 | intermediate | auroc | 14 | -0.046154 | 0.875503 | 0.977041 |
-| global | Brightness 감소 | intermediate | auc_drop | 14 | -0.327473 | 0.253071 | 0.875503 |
-| local | Brightness 감소 | intermediate | normalized_change | 15 | -0.685714 | 0.004772 | 0.017180 |
-| local | Brightness 감소 | intermediate | keep | 15 | -0.132143 | 0.638744 | 0.878349 |
-| local | Brightness 감소 | intermediate | auroc | 14 | -0.081319 | 0.782275 | 0.977041 |
-| local | Brightness 감소 | intermediate | auc_drop | 14 | -0.384615 | 0.174509 | 0.875503 |
-| global | Brightness 감소 | endpoint | normalized_change | 15 | -0.614286 | 0.014834 | 0.017801 |
-| global | Brightness 감소 | endpoint | keep | 15 | -0.450000 | 0.092357 | 0.237490 |
-| global | Brightness 감소 | endpoint | auc_drop | 14 | -0.243956 | 0.400625 | 0.655568 |
-| local | Brightness 감소 | endpoint | normalized_change | 15 | -0.953571 | 3.792e-08 | 1.138e-07 |
-| local | Brightness 감소 | endpoint | keep | 15 | -0.142857 | 0.611522 | 0.611522 |
-| local | Brightness 감소 | endpoint | auc_drop | 14 | -0.208791 | 0.473779 | 0.656001 |
+| 평면 | 경로 | 구간 | 지표 | 항목 수 | Spearman ρ | 원시 p |
+|---|---|---|---|---|---|---|
+| global | Gaussian | intermediate | normalized_change | 15 | -0.585714 | 0.021777 |
+| global | Gaussian | intermediate | keep | 15 | 0.014286 | 0.959700 |
+| global | Gaussian | intermediate | auroc | 14 | -0.494505 | 0.072250 |
+| global | Gaussian | intermediate | auc_drop | 14 | -0.046154 | 0.875503 |
+| local | Gaussian | intermediate | normalized_change | 15 | -0.535714 | 0.039567 |
+| local | Gaussian | intermediate | keep | 15 | 0.110714 | 0.694463 |
+| local | Gaussian | intermediate | auroc | 14 | -0.441758 | 0.113778 |
+| local | Gaussian | intermediate | auc_drop | 14 | -0.147253 | 0.615419 |
+| global | Gaussian | endpoint | normalized_change | 15 | -0.850000 | 0.000060 |
+| global | Gaussian | endpoint | keep | 15 | 0.250000 | 0.368846 |
+| global | Gaussian | endpoint | auroc | 14 | -0.138462 | 0.636885 |
+| global | Gaussian | endpoint | auc_drop | 14 | -0.556044 | 0.038944 |
+| local | Gaussian | endpoint | normalized_change | 15 | -0.985714 | 1.929e-11 |
+| local | Gaussian | endpoint | keep | 15 | 0.496429 | 0.059797 |
+| local | Gaussian | endpoint | auroc | 14 | -0.441758 | 0.113778 |
+| local | Gaussian | endpoint | auc_drop | 14 | -0.481319 | 0.081418 |
+| global | Uniform | intermediate | normalized_change | 15 | -0.617857 | 0.014104 |
+| global | Uniform | intermediate | keep | 15 | 0.028571 | 0.919490 |
+| global | Uniform | intermediate | auroc | 14 | -0.406593 | 0.149102 |
+| global | Uniform | intermediate | auc_drop | 14 | -0.063736 | 0.828626 |
+| local | Uniform | intermediate | normalized_change | 15 | -0.571429 | 0.026063 |
+| local | Uniform | intermediate | keep | 15 | 0.082143 | 0.771029 |
+| local | Uniform | intermediate | auroc | 14 | -0.419780 | 0.135101 |
+| local | Uniform | intermediate | auc_drop | 14 | -0.107692 | 0.714031 |
+| global | Uniform | endpoint | normalized_change | 15 | -0.839286 | 0.000091 |
+| global | Uniform | endpoint | keep | 15 | 0.282143 | 0.308284 |
+| global | Uniform | endpoint | auroc | 14 | -0.019780 | 0.946489 |
+| global | Uniform | endpoint | auc_drop | 14 | -0.446154 | 0.109807 |
+| local | Uniform | endpoint | normalized_change | 15 | -0.996429 | 2.416e-15 |
+| local | Uniform | endpoint | keep | 15 | 0.550000 | 0.033655 |
+| local | Uniform | endpoint | auroc | 14 | -0.120879 | 0.680607 |
+| local | Uniform | endpoint | auc_drop | 14 | -0.424176 | 0.130637 |
+| global | Salt-and-pepper | intermediate | normalized_change | 15 | -0.664286 | 0.006911 |
+| global | Salt-and-pepper | intermediate | keep | 15 | 0.389286 | 0.151512 |
+| global | Salt-and-pepper | intermediate | auroc | 14 | -0.283516 | 0.325966 |
+| global | Salt-and-pepper | intermediate | auc_drop | 14 | 0.129670 | 0.658619 |
+| local | Salt-and-pepper | intermediate | normalized_change | 15 | -0.492857 | 0.061951 |
+| local | Salt-and-pepper | intermediate | keep | 15 | 0.446429 | 0.095293 |
+| local | Salt-and-pepper | intermediate | auroc | 14 | -0.072527 | 0.805376 |
+| local | Salt-and-pepper | intermediate | auc_drop | 14 | 0.072527 | 0.805376 |
+| global | Salt-and-pepper | endpoint | normalized_change | 15 | -0.389286 | 0.151512 |
+| global | Salt-and-pepper | endpoint | keep | 15 | 0.489286 | 0.064160 |
+| global | Salt-and-pepper | endpoint | auroc | 14 | -0.032967 | 0.910919 |
+| global | Salt-and-pepper | endpoint | auc_drop | 14 | 0.054945 | 0.852008 |
+| local | Salt-and-pepper | endpoint | normalized_change | 15 | -0.996429 | 2.416e-15 |
+| local | Salt-and-pepper | endpoint | keep | 15 | 0.810714 | 0.000246 |
+| local | Salt-and-pepper | endpoint | auroc | 14 | -0.305495 | 0.288170 |
+| local | Salt-and-pepper | endpoint | auc_drop | 14 | 0.261538 | 0.366411 |
+| global | Contrast 증가 | intermediate | normalized_change | 15 | -0.160714 | 0.567197 |
+| global | Contrast 증가 | intermediate | keep | 15 | -0.178571 | 0.524284 |
+| global | Contrast 증가 | intermediate | auroc | 14 | 0.173626 | 0.552767 |
+| global | Contrast 증가 | intermediate | auc_drop | 14 | -0.204396 | 0.483346 |
+| local | Contrast 증가 | intermediate | normalized_change | 15 | -0.489286 | 0.064160 |
+| local | Contrast 증가 | intermediate | keep | 15 | 0.078571 | 0.780755 |
+| local | Contrast 증가 | intermediate | auroc | 14 | 0.050549 | 0.863742 |
+| local | Contrast 증가 | intermediate | auc_drop | 14 | 0.085714 | 0.770785 |
+| global | Contrast 증가 | endpoint | normalized_change | 15 | -0.303571 | 0.271356 |
+| global | Contrast 증가 | endpoint | keep | 15 | 0.478571 | 0.071131 |
+| global | Contrast 증가 | endpoint | auroc | 14 | 0.186813 | 0.522504 |
+| global | Contrast 증가 | endpoint | auc_drop | 14 | -0.090110 | 0.759339 |
+| local | Contrast 증가 | endpoint | normalized_change | 15 | -0.621429 | 0.013402 |
+| local | Contrast 증가 | endpoint | keep | 15 | 0.825000 | 0.000153 |
+| local | Contrast 증가 | endpoint | auroc | 14 | -0.107692 | 0.714031 |
+| local | Contrast 증가 | endpoint | auc_drop | 14 | 0.243956 | 0.400625 |
+| global | Grid | intermediate | normalized_change | 15 | -0.507143 | 0.053664 |
+| global | Grid | intermediate | keep | 15 | -0.278571 | 0.314709 |
+| global | Grid | intermediate | auroc | 14 | -0.006593 | 0.982153 |
+| global | Grid | intermediate | auc_drop | 14 | 0.098901 | 0.736585 |
+| local | Grid | intermediate | normalized_change | 15 | -0.050000 | 0.859541 |
+| local | Grid | intermediate | keep | 15 | -0.575000 | 0.024936 |
+| local | Grid | intermediate | auroc | 14 | 0.402198 | 0.153974 |
+| local | Grid | intermediate | auc_drop | 14 | 0.230769 | 0.427336 |
+| global | Grid | endpoint | normalized_change | 15 | -0.339286 | 0.216029 |
+| global | Grid | endpoint | keep | 15 | -0.428571 | 0.110960 |
+| global | Grid | endpoint | auroc | 14 | 0.327473 | 0.253071 |
+| global | Grid | endpoint | auc_drop | 14 | -0.019780 | 0.946489 |
+| local | Grid | endpoint | normalized_change | 15 | -0.989286 | 2.999e-12 |
+| local | Grid | endpoint | keep | 15 | -0.314286 | 0.253940 |
+| local | Grid | endpoint | auroc | 14 | -0.081319 | 0.782275 |
+| local | Grid | endpoint | auc_drop | 14 | 0.252747 | 0.383315 |
+| global | Downscaling | intermediate | normalized_change | 15 | -0.610714 | 0.015593 |
+| global | Downscaling | intermediate | keep | 15 | 0.703571 | 0.003424 |
+| global | Downscaling | intermediate | auroc | 14 | 0.147253 | 0.615419 |
+| global | Downscaling | intermediate | auc_drop | 14 | -0.327473 | 0.253071 |
+| local | Downscaling | intermediate | normalized_change | 15 | -0.789286 | 0.000467 |
+| local | Downscaling | intermediate | keep | 15 | 0.800000 | 0.000342 |
+| local | Downscaling | intermediate | auroc | 14 | 0.107692 | 0.714031 |
+| local | Downscaling | intermediate | auc_drop | 14 | -0.323077 | 0.259874 |
+| global | Downscaling | endpoint | normalized_change | 15 | -0.778571 | 0.000627 |
+| global | Downscaling | endpoint | keep | 15 | 0.285714 | 0.301936 |
+| global | Downscaling | endpoint | auroc | 14 | -0.512088 | 0.061198 |
+| global | Downscaling | endpoint | auc_drop | 14 | 0.362637 | 0.202565 |
+| local | Downscaling | endpoint | normalized_change | 15 | -0.928571 | 5.868e-07 |
+| local | Downscaling | endpoint | keep | 15 | 0.346429 | 0.205896 |
+| local | Downscaling | endpoint | auroc | 14 | -0.573626 | 0.031971 |
+| local | Downscaling | endpoint | auc_drop | 14 | 0.336264 | 0.239792 |
+| global | Contrast 감소 | intermediate | normalized_change | 15 | -0.467857 | 0.078630 |
+| global | Contrast 감소 | intermediate | keep | 15 | 0.553571 | 0.032287 |
+| global | Contrast 감소 | intermediate | auroc | 14 | 0.059341 | 0.840302 |
+| global | Contrast 감소 | intermediate | auc_drop | 14 | 0.226374 | 0.436435 |
+| local | Contrast 감소 | intermediate | normalized_change | 15 | -0.614286 | 0.014834 |
+| local | Contrast 감소 | intermediate | keep | 15 | 0.439286 | 0.101361 |
+| local | Contrast 감소 | intermediate | auroc | 14 | -0.028571 | 0.922761 |
+| local | Contrast 감소 | intermediate | auc_drop | 14 | 0.279121 | 0.333845 |
+| global | Contrast 감소 | endpoint | normalized_change | 15 | -0.789286 | 0.000467 |
+| global | Contrast 감소 | endpoint | keep | 15 | 0.285714 | 0.301936 |
+| global | Contrast 감소 | endpoint | auroc | 14 | -0.265934 | 0.358113 |
+| global | Contrast 감소 | endpoint | auc_drop | 14 | 0.287912 | 0.318193 |
+| local | Contrast 감소 | endpoint | normalized_change | 15 | -0.928571 | 5.868e-07 |
+| local | Contrast 감소 | endpoint | keep | 15 | 0.346429 | 0.205896 |
+| local | Contrast 감소 | endpoint | auroc | 14 | -0.380220 | 0.179906 |
+| local | Contrast 감소 | endpoint | auc_drop | 14 | 0.213187 | 0.464303 |
+| global | Brightness 증가 | intermediate | normalized_change | 15 | -0.782143 | 0.000570 |
+| global | Brightness 증가 | intermediate | keep | 15 | 0.750000 | 0.001281 |
+| global | Brightness 증가 | intermediate | auroc | 14 | 0.274725 | 0.341830 |
+| global | Brightness 증가 | intermediate | auc_drop | 14 | -0.327473 | 0.253071 |
+| local | Brightness 증가 | intermediate | normalized_change | 15 | -0.921429 | 1.071e-06 |
+| local | Brightness 증가 | intermediate | keep | 15 | 0.746429 | 0.001391 |
+| local | Brightness 증가 | intermediate | auroc | 14 | 0.195604 | 0.502750 |
+| local | Brightness 증가 | intermediate | auc_drop | 14 | -0.195604 | 0.502750 |
+| global | Brightness 증가 | endpoint | normalized_change | 15 | -0.807143 | 0.000275 |
+| global | Brightness 증가 | endpoint | keep | 15 | 0.278571 | 0.314709 |
+| global | Brightness 증가 | endpoint | auroc | 14 | -0.525275 | 0.053748 |
+| global | Brightness 증가 | endpoint | auc_drop | 14 | -0.081319 | 0.782275 |
+| local | Brightness 증가 | endpoint | normalized_change | 15 | -0.989286 | 2.999e-12 |
+| local | Brightness 증가 | endpoint | keep | 15 | 0.239286 | 0.390379 |
+| local | Brightness 증가 | endpoint | auroc | 14 | -0.600000 | 0.023308 |
+| local | Brightness 증가 | endpoint | auc_drop | 14 | -0.032967 | 0.910919 |
+| global | Brightness 감소 | intermediate | normalized_change | 15 | -0.707143 | 0.003195 |
+| global | Brightness 감소 | intermediate | keep | 15 | -0.389286 | 0.151512 |
+| global | Brightness 감소 | intermediate | auroc | 14 | -0.046154 | 0.875503 |
+| global | Brightness 감소 | intermediate | auc_drop | 14 | -0.327473 | 0.253071 |
+| local | Brightness 감소 | intermediate | normalized_change | 15 | -0.685714 | 0.004772 |
+| local | Brightness 감소 | intermediate | keep | 15 | -0.132143 | 0.638744 |
+| local | Brightness 감소 | intermediate | auroc | 14 | -0.081319 | 0.782275 |
+| local | Brightness 감소 | intermediate | auc_drop | 14 | -0.384615 | 0.174509 |
+| global | Brightness 감소 | endpoint | normalized_change | 15 | -0.614286 | 0.014834 |
+| global | Brightness 감소 | endpoint | keep | 15 | -0.450000 | 0.092357 |
+| global | Brightness 감소 | endpoint | auc_drop | 14 | -0.243956 | 0.400625 |
+| local | Brightness 감소 | endpoint | normalized_change | 15 | -0.953571 | 3.792e-08 |
+| local | Brightness 감소 | endpoint | keep | 15 | -0.142857 | 0.611522 |
+| local | Brightness 감소 | endpoint | auc_drop | 14 | -0.208791 | 0.473779 |
 
 실험 17 로컬 원자료 `outputs/paper/17_correlations/`
 
