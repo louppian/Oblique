@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from utils.embedding_cache import load_cache,read_cache
+from utils.embedding_cache import EmbeddingCache
 def unit(x):
     return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
 
@@ -20,8 +20,9 @@ def angle(x):return np.degrees(np.arccos(np.clip(x,-1,1)))
 
 rows=[];global_rows=[]
 for model in ['chexzero','biovil']:
-    a=load_cache(ROOT/'cache'/model/'nih_test', ('images','texts','prompts','text_noise','image_ids'), expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float));endpoint=unit(read_cache(ROOT/'cache'/model/'nih_test/noise/uniform_1.00.npy').astype(float))
-    b_I=unit(unit(read_cache(ROOT/'cache'/model/'nih_test/noise/uniform_reference.npy').astype(float)).mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0));ta,tb=plane(u_T,u_T.mean(0),b_T)
+    cache=EmbeddingCache(model)
+    a=cache.load('nih_test',expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float));endpoint=unit(cache.image_noise('nih_test','uniform',1).astype(float))
+    b_I=unit(unit(cache.image_only_noise('uniform').astype(float)).mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0));ta,tb=plane(u_T,u_T.mean(0),b_T)
     r_I=unit(u_I.mean(0));r_T=unit(u_T.mean(0))
     Q_I=np.stack([r_I,unit(b_I-(b_I@r_I)*r_I)],1);Q_T=np.stack([r_T,unit(b_T-(b_T@r_T)*r_T)],1)
     theta=angle(np.linalg.svd(Q_I.T@Q_T,compute_uv=False))

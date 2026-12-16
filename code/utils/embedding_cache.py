@@ -19,6 +19,59 @@ def load_cache(folder,names,expected=None):
     return result
 
 
+class EmbeddingCache:
+    def __init__(self,model):
+        self.model=model
+        self.root=Path(__file__).resolve().parents[2]/'cache'/model.lower()
+
+    def image(self,dataset):
+        return read_cache(self.root/'image'/dataset/'embeddings.npy')
+
+    def text(self,dataset):
+        return read_cache(self.root/'text'/dataset/'embeddings.npy')
+
+    def text_only_noise(self,dataset):
+        return read_cache(self.root/'text_only_noise'/dataset/'embeddings.npy')
+
+    def image_only_noise(self,kind):
+        folder=self.root/'image_only_noise'
+        if kind in ('white','black'):
+            gray=read_cache(folder/'solid_gray/all_256.npy')
+            return gray[255:256] if kind=='white' else gray[:1]
+        return read_cache(folder/kind/'embeddings.npy')
+
+    def image_noise(self,dataset,kind,level):
+        if level==0: return self.image(dataset)
+        return read_cache(self.root/'image_noise'/dataset/kind/f'{level:.2f}.npy')
+
+    def load(self,dataset,expected):
+        result=dict(images=self.image(dataset),texts=self.text(dataset),text_noise=self.text_only_noise(dataset),
+                    image_ids=read_cache(self.root/'image'/dataset/'image_ids.npy'),
+                    prompts=read_cache(self.root/'text'/dataset/'prompts.npy'))
+        for name,values in expected.items():
+            if not np.array_equal(result[name],values): raise ValueError(f'Cache order mismatch: {name}')
+        return result
+
+    def build_sweep(self,dataset,paths,kind):
+        build_image_sweep(self.model,paths,self.root/'image_noise'/dataset,kind,[i/20 for i in range(1,21)])
+
+    def build_references(self):
+        from .noise import grid_phases
+        folder=self.root/'image_only_noise'
+        conditions=[(folder/k/'embeddings.npy',k,1,None,0,1000) for k in ('gaussian','uniform','salt_and_pepper','grid_pattern')]
+        gray=folder/'solid_gray'
+        conditions.append((gray/'all_256.npy','all_256',1,None,0,256))
+        build_images(self.model,None,conditions,batch_size=4,workers=4)
+        np.save(folder/'grid_pattern/phases.npy',[grid_phases(i,0) for i in range(1000)])
+        self.build_gray_reference()
+
+    def build_gray_reference(self):
+        gray=self.root/'image_only_noise/solid_gray'
+        brightness=np.random.default_rng(0).integers(0,256,size=1000,dtype=np.uint8)
+        np.save(gray/'brightness.npy',brightness)
+        np.save(gray/'embeddings.npy',read_cache(gray/'all_256.npy')[brightness])
+
+
 def as_array(value,normalize=False):
     if hasattr(value,'detach'):
         value=value.detach()
@@ -75,7 +128,7 @@ def build_images(model, paths, conditions, mode=None, batch_size=32, workers=8):
     encode = None
     with torch.inference_mode():
         for target, distribution, level, scale, seed, count in conditions:
-            if count > len(paths): raise ValueError('Fewer images than requested')
+            if paths is not None and count > len(paths): raise ValueError('Fewer images than requested')
             target=Path(target)
             if target.exists():
                 result=np.load(target,mmap_mode='r')
@@ -87,7 +140,13 @@ def build_images(model, paths, conditions, mode=None, batch_size=32, workers=8):
             from collections import deque
             from time import monotonic
             def read(row):
-                raw=read_batch([paths[row]],mode)[0]
+                if paths is None:
+                    raw=np.zeros((1024,1024),dtype=np.uint8)
+                    if distribution=='all_256':
+                        raw.fill(row)
+                        return np.repeat(pixels(raw,row,model)[...,None],3,axis=2)
+                else:
+                    raw=read_batch([paths[row]],mode)[0]
                 image=pixels(raw,row,model,distribution,level,scale,seed)
                 return np.repeat(image[...,None],3,axis=2) if image.ndim==2 else image
             temporary=target.with_name(target.stem+'.partial.npy')
@@ -128,11 +187,12 @@ def build_image_sweep(model,paths,folder,distribution,levels,batch_size=32,worke
     import torch
     from models.image_encoder import load_encoder,DIMS,canonical
     from .preprocess import read_batch,pixels
-    from .noise import draw_noise
-    folder=Path(folder)
-    levels=[float(level) for level in levels if not (folder/f'{distribution}_{level:.2f}.npy').exists()]
+    from .noise import DAMAGE_TYPES, draw_noise
+    if distribution not in DAMAGE_TYPES: raise ValueError(distribution)
+    folder=Path(folder)/distribution
+    levels=[float(level) for level in levels if level and not (folder/f'{level:.2f}.npy').exists()]
     if not levels: return
-    targets=[folder/f'{distribution}_{level:.2f}.npy' for level in levels]
+    targets=[folder/f'{level:.2f}.npy' for level in levels]
     temporary=[p.with_name(p.stem+'.partial.npy') for p in targets]
     outputs=[open_array(p,(len(paths),DIMS[canonical(model)])) for p in temporary]
     def read(row):
@@ -183,7 +243,8 @@ def build_texts(model,prompts,target,batch_size=64,noise=False):
         if not np.array_equal(random[~body],original[~body]) or not np.array_equal(body.sum(1),lengths): raise ValueError('Noise token positions changed')
         if np.isin(random[body],special_ids).any(): raise ValueError('Special token sampled in body')
         target_path=Path(target);target_path.parent.mkdir(parents=True,exist_ok=True)
-        np.savez(target_path.with_name(target_path.stem+'_tokens.npz'),input_ids=original,noise_ids=random,attention_mask=mask,body_lengths=lengths,prompts=np.asarray(prompts),special_ids=np.asarray(special_ids),seed=np.array(0))
+        token_file='tokens.npz' if target_path.name=='embeddings.npy' else target_path.stem+'_tokens.npz'
+        np.savez(target_path.with_name(token_file),input_ids=original,noise_ids=random,attention_mask=mask,body_lengths=lengths,prompts=np.asarray(prompts),special_ids=np.asarray(special_ids),seed=np.array(0))
         return torch.from_numpy(random).pin_memory()
     if model=='CheXzero':
         net=CheXzero.load().float().eval().requires_grad_(False)

@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from utils.embedding_cache import load_cache,read_cache
+from utils.embedding_cache import EmbeddingCache
 def unit(x):
     return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
 from data import nih
@@ -16,8 +16,9 @@ Y=nih.labels(nih.ids());cosine_rows=[];angle_rows=[];details=[];directions=[]
 conditions=[('original','원본 이미지–원본 텍스트 차벡터','theta(u_I,w_d)','원본 기준'),('image_residual','이미지 잔차–원본 텍스트 차벡터','theta(v_I,w_d)','텍스트 기준을 유지하고 이미지 평면 성분 제거 후 단위화'),('both_residual','이미지 잔차–텍스트 잔차 차벡터','theta(v_I,Delta_v_T_d)','같은 이미지 잔차에서 텍스트 평면 성분도 제거 후 단위화')]
 save(pd.DataFrame(conditions,columns=['comparison','condition','angle','change']),'6_table1_conditions.csv')
 for model in ['chexzero','biovil']:
-    a=load_cache(ROOT/'cache'/model/'nih_test', ('images','texts','prompts','text_noise','image_ids'), expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float))
-    r_I=unit(u_I.mean(0));r_T=unit(u_T.mean(0));b_I=unit(unit(read_cache(ROOT/'cache'/model/'nih_test/noise/uniform_reference.npy').astype(float)).mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0))
+    cache=EmbeddingCache(model)
+    a=cache.load('nih_test',expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float))
+    r_I=unit(u_I.mean(0));r_T=unit(u_T.mean(0));b_I=unit(unit(cache.image_only_noise('uniform').astype(float)).mean(0));b_T=unit(unit(a['text_noise'].astype(float)).mean(0))
     Q_I=np.stack([r_I,unit(b_I-(b_I@r_I)*r_I)],1);Q_T=np.stack([r_T,unit(b_T-(b_T@r_T)*r_T)],1)
     v_I=u_I-(u_I@Q_I)@Q_I.T;v_T=u_T-(u_T@Q_T)@Q_T.T
     w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1);dv=(v_T[:150]-v_T[150:]).reshape(15,10,-1).mean(1)

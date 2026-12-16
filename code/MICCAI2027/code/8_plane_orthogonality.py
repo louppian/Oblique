@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from utils.embedding_cache import load_cache,read_cache
+from utils.embedding_cache import EmbeddingCache
 def unit(x):
     return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
 
@@ -20,9 +20,10 @@ def angle(x):return np.degrees(np.arccos(np.clip(x,-1,1)))
 
 rows=[]
 for model in ['chexzero','biovil']:
-    a=load_cache(ROOT/'cache'/model/'nih_test', ('images','texts','prompts','text_noise','image_ids'), expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float));r=unit(u_I.mean(0));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1)
+    cache=EmbeddingCache(model)
+    a=cache.load('nih_test',expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});u_I=unit(a['images'].astype(float));u_T=unit(a['texts'].astype(float));r=unit(u_I.mean(0));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1)
     for distribution in ['uniform','gaussian']:
-        b=unit(unit(read_cache(ROOT/'cache'/model/'nih_test/noise'/f'{distribution}_reference.npy').astype(float)).mean(0));Q=np.stack([r,unit(b-(b@r)*r)],1)
+        b=unit(unit(cache.image_only_noise(distribution).astype(float)).mean(0));Q=np.stack([r,unit(b-(b@r)*r)],1)
         global_phi=angle(np.sqrt(np.clip(((w@Q)**2).sum(1)/(w*w).sum(1),0,1)))
         pa,pb=plane(u_I,u_I.mean(0),b);local_phi=angle(np.sqrt(np.clip(((pa@w.T)**2+(pb@w.T)**2)/(w*w).sum(1),0,1))).mean(0)
         for d,name in enumerate(nih.NIH_CLASSES+['No Finding']):rows.append(dict(model=model,distribution=distribution,disease=name,global_phi=global_phi[d],local_phi=local_phi[d]))

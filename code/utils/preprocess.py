@@ -1,6 +1,6 @@
 import numpy as np
 from PIL import Image
-from .noise import draw_noise
+from .noise import draw_noise, mix_noise
 from models.image_encoder import SIZES, canonical
 
 
@@ -16,8 +16,7 @@ def pixels(raw, row, model, distribution='uniform', level=0, scale=None, seed=1,
         level = float(level)
         if eps is None:
             eps = draw_noise(row,distribution,seed,raw.shape)
-        if eps.shape != raw.shape: raise ValueError("Noise and image shapes differ")
-        raw = np.float32(1-level)*raw + np.float32(level)*eps
+        raw = mix_noise(raw,distribution,level,eps)
     im = Image.fromarray(raw.astype(np.uint8, copy=False))
     for side in (scale, SIZES[canonical(model)]):
         if side is not None and im.size != (side, side):

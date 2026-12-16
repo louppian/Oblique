@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'code'))
-from utils.embedding_cache import load_cache,read_cache
+from utils.embedding_cache import EmbeddingCache
 def unit(x):
     return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
 
@@ -24,14 +24,15 @@ import matplotlib.pyplot as plt
 names=nih.NIH_CLASSES+['No Finding'];rows=[]
 def rms(x):return np.sqrt(np.mean(x*x,axis=0))
 for model in ['chexzero','biovil']:
-    bank=load_cache(ROOT/'cache'/model/'nih_test', ('images','texts','prompts','text_noise','image_ids'), expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});x0=unit(bank['images'].astype(float));u_T=unit(bank['texts'].astype(float));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1);length=np.linalg.norm(w,axis=1);s0=x0@w.T
+    cache=EmbeddingCache(model)
+    bank=cache.load('nih_test',expected={'image_ids':nih.ids(),'prompts':nih.prompts300()});x0=unit(bank['images'].astype(float));u_T=unit(bank['texts'].astype(float));w=(u_T[:150]-u_T[150:]).reshape(15,10,-1).mean(1);length=np.linalg.norm(w,axis=1);s0=x0@w.T
     for distribution in ['uniform','gaussian']:
-        b=unit(unit(read_cache(ROOT/'cache'/model/'nih_test/noise'/f'{distribution}_reference.npy').astype(float)).mean(0));a,c=plane(x0,x0.mean(0),b);aw=a@w.T;cw=c@w.T
+        b=unit(unit(cache.image_only_noise(distribution).astype(float)).mean(0));a,c=plane(x0,x0.mean(0),b);aw=a@w.T;cw=c@w.T
         phi=np.degrees(np.arccos(np.sqrt(np.clip((aw*aw+cw*cw)/length**2,0,1)))).mean(0)
         r=unit(x0.mean(0));Q=np.stack([r,unit(b-(b@r)*r)],1)
         global_phi=angle(np.sqrt(np.clip(((w@Q)**2).sum(1)/length**2,0,1)))
         for level in np.arange(1,21)/20:
-            x=unit(read_cache(ROOT/'cache'/model/'nih_test/noise'/f'{distribution}_{level:.2f}.npy').astype(float));delta=x-x0;s=x@w.T;change=s-s0
+            x=unit(cache.image_noise('nih_test',distribution,level).astype(float));delta=x-x0;s=x@w.T;change=s-s0
             projected=np.sum(delta*a,axis=1)[:,None]*aw+np.sum(delta*c,axis=1)[:,None]*cw;outside=change-projected
             metrics=dict(margin_change_rms=rms(change),normalized_change=rms(change)/length,relative_change=rms(change)/rms(s0),sign_keep=((s>0)==(s0>0)).mean(0),plane_change=rms(projected)/length,outside_plane_change=rms(outside)/length)
             for d,name in enumerate(names):rows.append(dict(model=model,distribution=distribution,level=level,disease=name,local_phi=phi[d],global_phi=global_phi[d],**{key:val[d] for key,val in metrics.items()}))

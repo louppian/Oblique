@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[3]
 sys.path.insert(0,str(ROOT/'code'))
 from models.image_encoder import SIZES as MODEL_SIZES, canonical, load_encoder
 from utils.preprocess import pixels
-from utils.embedding_cache import read_cache
+from utils.embedding_cache import EmbeddingCache
 SIZES={m:MODEL_SIZES[canonical(m)] for m in ('chexzero','biovil')}
 SCALES=(1024,896,768,640,512,480,448,384,320,256,224,192,160,128,96,64,32)
 
@@ -98,9 +98,9 @@ def run(model):
     files=nih.paths()
     paths=[files[i] for i in ids]
     labels=nih.labels(ids)
-    folder=ROOT/'cache'/model/'nih_test'
-    assert np.array_equal(read_cache(folder/'prompts.npy'),nih.prompts300())
-    t=unit(read_cache(folder/'texts.npy').astype(float))
+    cache=EmbeddingCache(model)
+    bank=cache.load('nih_test',expected={'image_ids':ids,'prompts':nih.prompts300()})
+    t=unit(bank['texts'].astype(float))
     w=(t[:150]-t[150:]).reshape(15,10,-1).mean(1)
     net=load_encoder(model)
     def encode(raw,start,scale=1024):
@@ -112,7 +112,7 @@ def run(model):
         clean.append(encode(read_batch(paths[start:start+BATCH]),start).cpu().numpy())
     clean=unit(np.concatenate(clean).astype(float))
     mu=clean.mean(0)
-    r,b=unit(mu),unit(unit(read_cache(folder/'noise/gaussian_reference.npy').astype(float)).mean(0))
+    r,b=unit(mu),unit(unit(cache.image_only_noise('gaussian').astype(float)).mean(0))
     modes=[('scale',s) for s in SCALES]
     totals={k:{} for k in modes}
     scores={k:[] for k in modes}
