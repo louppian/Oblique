@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+chexzero,contrast_decrease,intermediate,global,normalized_change,15,-0.12857142857142856,0.6479163294665075
+chexzero,contrast_decrease,intermediate,global,keep,15,0.457142857142857,0.08667812662416977
+chexzero,contrast_decrease,intermediate,global,auroc,14,0.49890109890109896,0.0693635273971548
+chexzero,contrast_decrease,intermediate,global,auc_drop,14,0.3098901098901099,0.2809332808692584
+chexzero,contrast_decrease,intermediate,local,normalized_change,15,-0.7785714285714285,0.0006273501294803567
+chexzero,contrast_decrease,intermediate,local,keep,15,0.4535714285714285,0.08948590014302728
+chexzero,contrast_decrease,intermediate,local,auroc,14,0.24835164835164836,0.3919195389384575
+chexzero,contrast_decrease,intermediate,local,auc_drop,14,0.3274725274725274,0.25307100077194056
+chexzero,contrast_decrease,endpoint,global,normalized_change,15,-0.46071428571428563,0.08393338135031418
+chexzero,contrast_decrease,endpoint,global,keep,15,0.0857142857142857,0.7613341261907666
+chexzero,contrast_decrease,endpoint,global,auroc,14,-0.1912087912087912,0.5125839704707786
+chexzero,contrast_decrease,endpoint,global,auc_drop,14,0.3934065934065934,0.16403157340077779
+chexzero,contrast_decrease,endpoint,local,normalized_change,15,-0.9749999999999999,7.143705965229259e-10
+chexzero,contrast_decrease,endpoint,local,keep,15,0.47142857142857136,0.07607042915033116
+chexzero,contrast_decrease,endpoint,local,auroc,14,0.01978021978021978,0.9464892274080116
+chexzero,contrast_decrease,endpoint,local,auc_drop,14,0.01978021978021978,0.9464892274080116

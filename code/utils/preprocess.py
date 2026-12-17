@@ -12,7 +12,9 @@ def read_batch(files, mode=None):
     return batch
 
 def pixels(raw, row, model, distribution='uniform', level=0, scale=None, seed=1, eps=None):
-    if level:
+    if distribution=='downscaling':
+        scale=int(level) if level else scale
+    elif level:
         level = float(level)
         if eps is None:
             eps = draw_noise(row,distribution,seed,raw.shape)

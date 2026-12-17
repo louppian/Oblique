@@ -1,0 +1,8 @@
+model,path,k,level,reference,candidate,angle,sample_angle
+chexzero,contrast_decrease,20,1.0,solid_gray,gaussian,14.20940664582746,14.307668496165698
+chexzero,contrast_decrease,20,1.0,solid_gray,uniform,14.78585632913168,14.880111637500201
+chexzero,contrast_decrease,20,1.0,solid_gray,salt_and_pepper,18.786201384558847,18.85992148843379
+chexzero,contrast_decrease,20,1.0,solid_gray,grid_pattern,21.817514602841054,21.876890395888488
+chexzero,contrast_decrease,20,1.0,solid_gray,solid_gray,3.701311652422256,4.058881335699478
+chexzero,contrast_decrease,20,1.0,solid_gray,white,8.044329546589916,8.112797064707204
+chexzero,contrast_decrease,20,1.0,solid_gray,black,38.39516543102855,38.427319419417124

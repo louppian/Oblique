@@ -17,7 +17,22 @@ def gaussian(rng,shape,mean=.5,std=1/np.sqrt(12),high=1.):
     """Clipped Gaussian grayscale pixels; pre-clipping variance is 1/12."""
     return np.clip(rng.normal(mean,std,shape),0,1).astype(np.float32)*high
 
-DAMAGE_TYPES = ('gaussian','uniform','salt_and_pepper','grid_pattern','solid_gray','white','black')
+REFERENCE = dict(gaussian='gaussian',uniform='uniform',salt_and_pepper='salt_and_pepper',
+                 contrast_increase='salt_and_pepper',grid_pattern='grid_pattern',downscaling='solid_gray',
+                 contrast_decrease='solid_gray',brightness_increase='white',brightness_decrease='black')
+DAMAGE_TYPES=tuple(REFERENCE)
+SCALES=(1024,768,640,512,480,448,384,320,256,224,192,160,128,96,64,32,16,8,4,2,1)
+
+
+def intensity_map(kind,level,mean):
+    x=np.arange(256,dtype=float)
+    if kind=='contrast_increase':
+        y=np.where(x==mean,mean,255*(x>mean)) if level==1 else (x-mean)/(1-level)+mean
+    elif kind=='contrast_decrease': y=(1-level)*(x-mean)+mean
+    elif kind=='brightness_increase': y=x+255*level
+    elif kind=='brightness_decrease': y=x-255*level
+    else: raise ValueError(kind)
+    return np.clip(y,0,255).astype(np.uint8)
 
 
 def grid_phases(row,seed):
@@ -36,6 +51,7 @@ def draw_noise(row,distribution,seed,shape):
         x=np.cos(2*np.pi*np.arange(shape[1])/32+px)
         y=np.cos(2*np.pi*np.arange(shape[0])/32+py)
         return 255*(.5+.25*(x+y[:,None]))
+    if distribution.startswith(('contrast_','brightness_')): return None
     if distribution=='solid_gray': return np.random.default_rng([seed,int(row),4]).uniform(0,255)
     if distribution=='white': return 255.
     if distribution=='black': return 0.
@@ -47,7 +63,9 @@ def mix_noise(raw,distribution,level,draw):
     if distribution=='salt_and_pepper':
         a,b=draw
         return np.where(a<level,b,raw)
-    if distribution not in DAMAGE_TYPES: raise ValueError(distribution)
+    if distribution.startswith(('contrast_','brightness_')):
+        return intensity_map(distribution,level,raw.mean() if draw is None else draw)[raw]
+    if distribution not in ('gaussian','uniform','grid_pattern'): raise ValueError(distribution)
     if np.ndim(draw) and draw.shape!=raw.shape: raise ValueError('Noise and image shapes differ')
     return np.float32(1-level)*raw+np.float32(level)*draw
 

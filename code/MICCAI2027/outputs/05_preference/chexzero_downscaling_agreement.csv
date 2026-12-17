@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+chexzero,downscaling,0,1024,solid_gray,Atelectasis,-0.01635917721175585,0.736404125644632
+chexzero,downscaling,0,1024,solid_gray,Cardiomegaly,-0.01270721702391529,0.6996796374433505
+chexzero,downscaling,0,1024,solid_gray,Effusion,-0.00529622190309207,0.3357165182059697
+chexzero,downscaling,0,1024,solid_gray,Infiltration,-0.013731825691104867,0.4742147210501641
+chexzero,downscaling,0,1024,solid_gray,Mass,-0.015177254329995286,0.35978277855914986
+chexzero,downscaling,0,1024,solid_gray,Nodule,-0.008013081765002759,0.47265197687138616
+chexzero,downscaling,0,1024,solid_gray,Pneumonia,-0.0023474260191549273,0.4091264260040631
+chexzero,downscaling,0,1024,solid_gray,Pneumothorax,-0.020006294859965277,0.8189560868885764
+chexzero,downscaling,0,1024,solid_gray,Consolidation,-0.004948628383124676,0.37205032036255664
+chexzero,downscaling,0,1024,solid_gray,Edema,-0.00400753103959902,0.5561415846225973
+chexzero,downscaling,0,1024,solid_gray,Emphysema,-0.020376167230521554,0.5908345053914674
+chexzero,downscaling,0,1024,solid_gray,Fibrosis,-0.013065778543859374,0.6414283481794031
+chexzero,downscaling,0,1024,solid_gray,Pleural Thickening,-0.0005781763212258931,0.27660571964369435
+chexzero,downscaling,0,1024,solid_gray,Hernia,-0.011047936259042527,0.9345210189092046
+chexzero,downscaling,0,1024,solid_gray,No Finding,0.007861677078995986,0.3708001250195343
+chexzero,downscaling,1,768,solid_gray,Atelectasis,-0.01635917721175585,0.7396077512111268
+chexzero,downscaling,1,768,solid_gray,Cardiomegaly,-0.01270721702391529,0.7006563525550867
+chexzero,downscaling,1,768,solid_gray,Effusion,-0.00529622190309207,0.33583372401937805
+chexzero,downscaling,1,768,solid_gray,Infiltration,-0.013731825691104867,0.47417565244569465
+chexzero,downscaling,1,768,solid_gray,Mass,-0.015177254329995286,0.36060321925300826
+chexzero,downscaling,1,768,solid_gray,Nodule,-0.008013081765002759,0.47288638849820286
+chexzero,downscaling,1,768,solid_gray,Pneumonia,-0.0023474260191549273,0.4098687294889827
+chexzero,downscaling,1,768,solid_gray,Pneumothorax,-0.020006294859965277,0.8195811845600876
+chexzero,downscaling,1,768,solid_gray,Consolidation,-0.004948628383124676,0.37259728082512894
+chexzero,downscaling,1,768,solid_gray,Edema,-0.00400753103959902,0.5571182997343335
+chexzero,downscaling,1,768,solid_gray,Emphysema,-0.020376167230521554,0.5929832786372871
+chexzero,downscaling,1,768,solid_gray,Fibrosis,-0.013065778543859374,0.6416627598062197
+chexzero,downscaling,1,768,solid_gray,Pleural Thickening,-0.0005781763212258931,0.27590248476324425
+chexzero,downscaling,1,768,solid_gray,Hernia,-0.011047936259042527,0.9347163619315518
+chexzero,downscaling,1,768,solid_gray,No Finding,0.007861677078995986,0.3717768401312705
+chexzero,downscaling,2,640,solid_gray,Atelectasis,-0.01635917721175585,0.741717455852477
+chexzero,downscaling,2,640,solid_gray,Cardiomegaly,-0.01270721702391529,0.7013205188310674
+chexzero,downscaling,2,640,solid_gray,Effusion,-0.00529622190309207,0.33610720425066415
+chexzero,downscaling,2,640,solid_gray,Infiltration,-0.013731825691104867,0.47362869198312235
+chexzero,downscaling,2,640,solid_gray,Mass,-0.015177254329995286,0.3618143459915612
+chexzero,downscaling,2,640,solid_gray,Nodule,-0.008013081765002759,0.4737458977965307
+chexzero,downscaling,2,640,solid_gray,Pneumonia,-0.0023474260191549273,0.41053289576496327
+chexzero,downscaling,2,640,solid_gray,Pneumothorax,-0.020006294859965277,0.8199328020003126
+chexzero,downscaling,2,640,solid_gray,Consolidation,-0.004948628383124676,0.37267541803406784
+chexzero,downscaling,2,640,solid_gray,Edema,-0.00400753103959902,0.5573527113611502
+chexzero,downscaling,2,640,solid_gray,Emphysema,-0.020376167230521554,0.5945460228160651
+chexzero,downscaling,2,640,solid_gray,Fibrosis,-0.013065778543859374,0.6420143772464447
+chexzero,downscaling,2,640,solid_gray,Pleural Thickening,-0.0005781763212258931,0.27574621034536645
+chexzero,downscaling,2,640,solid_gray,Hernia,-0.011047936259042527,0.9347944991404907
+chexzero,downscaling,2,640,solid_gray,No Finding,0.007861677078995986,0.3727144866385373
+chexzero,downscaling,3,512,solid_gray,Atelectasis,-0.01635917721175585,0.7442959837474605
+chexzero,downscaling,3,512,solid_gray,Cardiomegaly,-0.01270721702391529,0.7019456165025785
+chexzero,downscaling,3,512,solid_gray,Effusion,-0.00529622190309207,0.33618534145960305
+chexzero,downscaling,3,512,solid_gray,Infiltration,-0.013731825691104867,0.4738240350054696
+chexzero,downscaling,3,512,solid_gray,Mass,-0.015177254329995286,0.36259571808095015
+chexzero,downscaling,3,512,solid_gray,Nodule,-0.008013081765002759,0.4740584466322863
+chexzero,downscaling,3,512,solid_gray,Pneumonia,-0.0023474260191549273,0.41092358180965777
+chexzero,downscaling,3,512,solid_gray,Pneumothorax,-0.020006294859965277,0.8202844194405375
+chexzero,downscaling,3,512,solid_gray,Consolidation,-0.004948628383124676,0.3729879668698234
+chexzero,downscaling,3,512,solid_gray,Edema,-0.00400753103959902,0.5576652601969058
+chexzero,downscaling,3,512,solid_gray,Emphysema,-0.020376167230521554,0.5956399437412095
+chexzero,downscaling,3,512,solid_gray,Fibrosis,-0.013065778543859374,0.6426004063134865
+chexzero,downscaling,3,512,solid_gray,Pleural Thickening,-0.0005781763212258931,0.27402719174871076
+chexzero,downscaling,3,512,solid_gray,Hernia,-0.011047936259042527,0.9349117049538991
+chexzero,downscaling,3,512,solid_gray,No Finding,0.007861677078995986,0.3745507110486013
+chexzero,downscaling,4,480,solid_gray,Atelectasis,-0.01635917721175585,0.7445694639787467
+chexzero,downscaling,4,480,solid_gray,Cardiomegaly,-0.01270721702391529,0.7025316455696202
+chexzero,downscaling,4,480,solid_gray,Effusion,-0.00529622190309207,0.33587279262384745
+chexzero,downscaling,4,480,solid_gray,Infiltration,-0.013731825691104867,0.47417565244569465
+chexzero,downscaling,4,480,solid_gray,Mass,-0.015177254329995286,0.36275199249882795
+chexzero,downscaling,4,480,solid_gray,Nodule,-0.008013081765002759,0.47409751523675575
+chexzero,downscaling,4,480,solid_gray,Pneumonia,-0.0023474260191549273,0.4113533364588217
+chexzero,downscaling,4,480,solid_gray,Pneumothorax,-0.020006294859965277,0.8201281450226597
+chexzero,downscaling,4,480,solid_gray,Consolidation,-0.004948628383124676,0.3731442412877012
+chexzero,downscaling,4,480,solid_gray,Edema,-0.00400753103959902,0.5575480543834974
+chexzero,downscaling,4,480,solid_gray,Emphysema,-0.020376167230521554,0.5956008751367401
+chexzero,downscaling,4,480,solid_gray,Fibrosis,-0.013065778543859374,0.6421706516643225
+chexzero,downscaling,4,480,solid_gray,Pleural Thickening,-0.0005781763212258931,0.2748867010470386
+chexzero,downscaling,4,480,solid_gray,Hernia,-0.011047936259042527,0.9348335677449602
+chexzero,downscaling,4,480,solid_gray,No Finding,0.007861677078995986,0.37427723081731523
+chexzero,downscaling,5,448,solid_gray,Atelectasis,-0.01635917721175585,0.744686669792155
+chexzero,downscaling,5,448,solid_gray,Cardiomegaly,-0.01270721702391529,0.7024925769651508
+chexzero,downscaling,5,448,solid_gray,Effusion,-0.00529622190309207,0.33618534145960305
+chexzero,downscaling,5,448,solid_gray,Infiltration,-0.013731825691104867,0.47386310360993905
+chexzero,downscaling,5,448,solid_gray,Mass,-0.015177254329995286,0.3628691983122363
+chexzero,downscaling,5,448,solid_gray,Nodule,-0.008013081765002759,0.47394124081887795
+chexzero,downscaling,5,448,solid_gray,Pneumonia,-0.0023474260191549273,0.41100171901859667
+chexzero,downscaling,5,448,solid_gray,Pneumothorax,-0.020006294859965277,0.8195030473511487
+chexzero,downscaling,5,448,solid_gray,Consolidation,-0.004948628383124676,0.3731442412877012
+chexzero,downscaling,5,448,solid_gray,Edema,-0.00400753103959902,0.5578215346147836
+chexzero,downscaling,5,448,solid_gray,Emphysema,-0.020376167230521554,0.5958743553680262
+chexzero,downscaling,5,448,solid_gray,Fibrosis,-0.013065778543859374,0.6423269260822003
+chexzero,downscaling,5,448,solid_gray,Pleural Thickening,-0.0005781763212258931,0.2748085638380997
+chexzero,downscaling,5,448,solid_gray,Hernia,-0.011047936259042527,0.9348335677449602
+chexzero,downscaling,5,448,solid_gray,No Finding,0.007861677078995986,0.3743162994217846
+chexzero,downscaling,6,384,solid_gray,Atelectasis,-0.01635917721175585,0.7437880918893577
+chexzero,downscaling,6,384,solid_gray,Cardiomegaly,-0.01270721702391529,0.7027660571964369
+chexzero,downscaling,6,384,solid_gray,Effusion,-0.00529622190309207,0.33657602750429755
+chexzero,downscaling,6,384,solid_gray,Infiltration,-0.013731825691104867,0.47331614314736675
+chexzero,downscaling,6,384,solid_gray,Mass,-0.015177254329995286,0.36251758087201125
+chexzero,downscaling,6,384,solid_gray,Nodule,-0.008013081765002759,0.4726910454758556
+chexzero,downscaling,6,384,solid_gray,Pneumonia,-0.0023474260191549273,0.4108845132051883
+chexzero,downscaling,6,384,solid_gray,Pneumothorax,-0.020006294859965277,0.8199328020003126
+chexzero,downscaling,6,384,solid_gray,Consolidation,-0.004948628383124676,0.37326144710110953
+chexzero,downscaling,6,384,solid_gray,Edema,-0.00400753103959902,0.5574699171745585
+chexzero,downscaling,6,384,solid_gray,Emphysema,-0.020376167230521554,0.5953273949054539
+chexzero,downscaling,6,384,solid_gray,Fibrosis,-0.013065778543859374,0.6424832005000781
+chexzero,downscaling,6,384,solid_gray,Pleural Thickening,-0.0005781763212258931,0.274574152211283
+chexzero,downscaling,6,384,solid_gray,Hernia,-0.011047936259042527,0.9351070479762463
+chexzero,downscaling,6,384,solid_gray,No Finding,0.007861677078995986,0.3734567901234568
+chexzero,downscaling,7,320,solid_gray,Atelectasis,-0.01635917721175585,0.740506329113924
+chexzero,downscaling,7,320,solid_gray,Cardiomegaly,-0.01270721702391529,0.7024144397562119
+chexzero,downscaling,7,320,solid_gray,Effusion,-0.00529622190309207,0.33657602750429755
+chexzero,downscaling,7,320,solid_gray,Infiltration,-0.013731825691104867,0.47296452570714176
+chexzero,downscaling,7,320,solid_gray,Mass,-0.015177254329995286,0.36193155180496955
+chexzero,downscaling,7,320,solid_gray,Nodule,-0.008013081765002759,0.4717924675730583
+chexzero,downscaling,7,320,solid_gray,Pneumonia,-0.0023474260191549273,0.4101812783247382
+chexzero,downscaling,7,320,solid_gray,Pneumothorax,-0.020006294859965277,0.8191123613064542
+chexzero,downscaling,7,320,solid_gray,Consolidation,-0.004948628383124676,0.37326144710110953
+chexzero,downscaling,7,320,solid_gray,Edema,-0.00400753103959902,0.5571182997343335
+chexzero,downscaling,7,320,solid_gray,Emphysema,-0.020376167230521554,0.5935693077043288
+chexzero,downscaling,7,320,solid_gray,Fibrosis,-0.013065778543859374,0.6414674167838725
+chexzero,downscaling,7,320,solid_gray,Pleural Thickening,-0.0005781763212258931,0.2751992498827942
+chexzero,downscaling,7,320,solid_gray,Hernia,-0.011047936259042527,0.9352633223941241
+chexzero,downscaling,7,320,solid_gray,No Finding,0.007861677078995986,0.37154242850445385
+chexzero,downscaling,8,256,solid_gray,Atelectasis,-0.01635917721175585,0.7351539303016096
+chexzero,downscaling,8,256,solid_gray,Cardiomegaly,-0.01270721702391529,0.7007344897640256
+chexzero,downscaling,8,256,solid_gray,Effusion,-0.00529622190309207,0.3363806844819503
+chexzero,downscaling,8,256,solid_gray,Infiltration,-0.013731825691104867,0.4726129082669167
+chexzero,downscaling,8,256,solid_gray,Mass,-0.015177254329995286,0.3604469448351305
+chexzero,downscaling,8,256,solid_gray,Nodule,-0.008013081765002759,0.4716361931551805
+chexzero,downscaling,8,256,solid_gray,Pneumonia,-0.0023474260191549273,0.4087748085638381
+chexzero,downscaling,8,256,solid_gray,Pneumothorax,-0.020006294859965277,0.817627754336615
+chexzero,downscaling,8,256,solid_gray,Consolidation,-0.004948628383124676,0.37236286919831224
+chexzero,downscaling,8,256,solid_gray,Edema,-0.00400753103959902,0.5560634474136584
+chexzero,downscaling,8,256,solid_gray,Emphysema,-0.020376167230521554,0.5907563681825285
+chexzero,downscaling,8,256,solid_gray,Fibrosis,-0.013065778543859374,0.6406469760900141
+chexzero,downscaling,8,256,solid_gray,Pleural Thickening,-0.0005781763212258931,0.27629317080793875
+chexzero,downscaling,8,256,solid_gray,Hernia,-0.011047936259042527,0.935693077043288
+chexzero,downscaling,8,256,solid_gray,No Finding,0.007861677078995986,0.36915924363181746
+chexzero,downscaling,9,224,solid_gray,Atelectasis,-0.01635917721175585,0.736404125644632
+chexzero,downscaling,9,224,solid_gray,Cardiomegaly,-0.01270721702391529,0.6996796374433505
+chexzero,downscaling,9,224,solid_gray,Effusion,-0.00529622190309207,0.3357165182059697
+chexzero,downscaling,9,224,solid_gray,Infiltration,-0.013731825691104867,0.4742147210501641
+chexzero,downscaling,9,224,solid_gray,Mass,-0.015177254329995286,0.35978277855914986
+chexzero,downscaling,9,224,solid_gray,Nodule,-0.008013081765002759,0.47265197687138616
+chexzero,downscaling,9,224,solid_gray,Pneumonia,-0.0023474260191549273,0.4091264260040631
+chexzero,downscaling,9,224,solid_gray,Pneumothorax,-0.020006294859965277,0.8189560868885764
+chexzero,downscaling,9,224,solid_gray,Consolidation,-0.004948628383124676,0.37205032036255664
+chexzero,downscaling,9,224,solid_gray,Edema,-0.00400753103959902,0.5561415846225973
+chexzero,downscaling,9,224,solid_gray,Emphysema,-0.020376167230521554,0.5908345053914674
+chexzero,downscaling,9,224,solid_gray,Fibrosis,-0.013065778543859374,0.6414283481794031
+chexzero,downscaling,9,224,solid_gray,Pleural Thickening,-0.0005781763212258931,0.27660571964369435
+chexzero,downscaling,9,224,solid_gray,Hernia,-0.011047936259042527,0.9345210189092046
+chexzero,downscaling,9,224,solid_gray,No Finding,0.007861677078995986,0.3708001250195343
+chexzero,downscaling,10,192,solid_gray,Atelectasis,-0.01635917721175585,0.7360915768088764
+chexzero,downscaling,10,192,solid_gray,Cardiomegaly,-0.01270721702391529,0.6917877793405219
+chexzero,downscaling,10,192,solid_gray,Effusion,-0.00529622190309207,0.3344272542584779
+chexzero,downscaling,10,192,solid_gray,Infiltration,-0.013731825691104867,0.47226129082669166
+chexzero,downscaling,10,192,solid_gray,Mass,-0.015177254329995286,0.36107204250664166
+chexzero,downscaling,10,192,solid_gray,Nodule,-0.008013081765002759,0.4811689326457259
+chexzero,downscaling,10,192,solid_gray,Pneumonia,-0.0023474260191549273,0.4074855446163463
+chexzero,downscaling,10,192,solid_gray,Pneumothorax,-0.020006294859965277,0.8258321612751992
+chexzero,downscaling,10,192,solid_gray,Consolidation,-0.004948628383124676,0.3680653227066729
+chexzero,downscaling,10,192,solid_gray,Edema,-0.00400753103959902,0.5468432567588686
+chexzero,downscaling,10,192,solid_gray,Emphysema,-0.020376167230521554,0.5945850914205345
+chexzero,downscaling,10,192,solid_gray,Fibrosis,-0.013065778543859374,0.6411157993436475
+chexzero,downscaling,10,192,solid_gray,Pleural Thickening,-0.0005781763212258931,0.2748085638380997
+chexzero,downscaling,10,192,solid_gray,Hernia,-0.011047936259042527,0.9361619002969214
+chexzero,downscaling,10,192,solid_gray,No Finding,0.007861677078995986,0.3722456633849039
+chexzero,downscaling,11,160,solid_gray,Atelectasis,-0.01635917721175585,0.7353883419284263
+chexzero,downscaling,11,160,solid_gray,Cardiomegaly,-0.01270721702391529,0.6706907329270199
+chexzero,downscaling,11,160,solid_gray,Effusion,-0.00529622190309207,0.3322003438037193
+chexzero,downscaling,11,160,solid_gray,Infiltration,-0.013731825691104867,0.4651117362087826
+chexzero,downscaling,11,160,solid_gray,Mass,-0.015177254329995286,0.35786841694014687
+chexzero,downscaling,11,160,solid_gray,Nodule,-0.008013081765002759,0.4880450070323488
+chexzero,downscaling,11,160,solid_gray,Pneumonia,-0.0023474260191549273,0.39920300046882323
+chexzero,downscaling,11,160,solid_gray,Pneumothorax,-0.020006294859965277,0.8386075949367089
+chexzero,downscaling,11,160,solid_gray,Consolidation,-0.004948628383124676,0.3572042506641663
+chexzero,downscaling,11,160,solid_gray,Edema,-0.00400753103959902,0.5325441475230505
+chexzero,downscaling,11,160,solid_gray,Emphysema,-0.020376167230521554,0.6021644006876075
+chexzero,downscaling,11,160,solid_gray,Fibrosis,-0.013065778543859374,0.6343959993749023
+chexzero,downscaling,11,160,solid_gray,Pleural Thickening,-0.0005781763212258931,0.27277699640568837
+chexzero,downscaling,11,160,solid_gray,Hernia,-0.011047936259042527,0.9351461165807158
+chexzero,downscaling,11,160,solid_gray,No Finding,0.007861677078995986,0.37658227848101267
+chexzero,downscaling,12,128,solid_gray,Atelectasis,-0.01635917721175585,0.7509767151117362
+chexzero,downscaling,12,128,solid_gray,Cardiomegaly,-0.01270721702391529,0.6208391936240037
+chexzero,downscaling,12,128,solid_gray,Effusion,-0.00529622190309207,0.32743397405844665
+chexzero,downscaling,12,128,solid_gray,Infiltration,-0.013731825691104867,0.4477262072198781
+chexzero,downscaling,12,128,solid_gray,Mass,-0.015177254329995286,0.35532895764963274
+chexzero,downscaling,12,128,solid_gray,Nodule,-0.008013081765002759,0.49195186747929365
+chexzero,downscaling,12,128,solid_gray,Pneumonia,-0.0023474260191549273,0.38119237380840754
+chexzero,downscaling,12,128,solid_gray,Pneumothorax,-0.020006294859965277,0.8637677762150336
+chexzero,downscaling,12,128,solid_gray,Consolidation,-0.004948628383124676,0.334349117049539
+chexzero,downscaling,12,128,solid_gray,Edema,-0.00400753103959902,0.508282544147523
+chexzero,downscaling,12,128,solid_gray,Emphysema,-0.020376167230521554,0.6183778715424285
+chexzero,downscaling,12,128,solid_gray,Fibrosis,-0.013065778543859374,0.6208001250195343
+chexzero,downscaling,12,128,solid_gray,Pleural Thickening,-0.0005781763212258931,0.26363494295983747
+chexzero,downscaling,12,128,solid_gray,Hernia,-0.011047936259042527,0.9279965619628067
+chexzero,downscaling,12,128,solid_gray,No Finding,0.007861677078995986,0.3894749179559306
+chexzero,downscaling,13,96,solid_gray,Atelectasis,-0.01635917721175585,0.784419440537584
+chexzero,downscaling,13,96,solid_gray,Cardiomegaly,-0.01270721702391529,0.5395764963275512
+chexzero,downscaling,13,96,solid_gray,Effusion,-0.00529622190309207,0.3327473042662916
+chexzero,downscaling,13,96,solid_gray,Infiltration,-0.013731825691104867,0.43037974683544306
+chexzero,downscaling,13,96,solid_gray,Mass,-0.015177254329995286,0.3597437099546804
+chexzero,downscaling,13,96,solid_gray,Nodule,-0.008013081765002759,0.5231286138459135
+chexzero,downscaling,13,96,solid_gray,Pneumonia,-0.0023474260191549273,0.35517268323175494
+chexzero,downscaling,13,96,solid_gray,Pneumothorax,-0.020006294859965277,0.8985388341928426
+chexzero,downscaling,13,96,solid_gray,Consolidation,-0.004948628383124676,0.30231286138459135
+chexzero,downscaling,13,96,solid_gray,Edema,-0.00400753103959902,0.4766369745272699
+chexzero,downscaling,13,96,solid_gray,Emphysema,-0.020376167230521554,0.65014064697609
+chexzero,downscaling,13,96,solid_gray,Fibrosis,-0.013065778543859374,0.6140412564463197
+chexzero,downscaling,13,96,solid_gray,Pleural Thickening,-0.0005781763212258931,0.25285200812626973
+chexzero,downscaling,13,96,solid_gray,Hernia,-0.011047936259042527,0.9074464760118769
+chexzero,downscaling,13,96,solid_gray,No Finding,0.007861677078995986,0.4253398968588842
+chexzero,downscaling,14,64,solid_gray,Atelectasis,-0.01635917721175585,0.9150648538834193
+chexzero,downscaling,14,64,solid_gray,Cardiomegaly,-0.01270721702391529,0.47780903266135333
+chexzero,downscaling,14,64,solid_gray,Effusion,-0.00529622190309207,0.3708001250195343
+chexzero,downscaling,14,64,solid_gray,Infiltration,-0.013731825691104867,0.5127363650570401
+chexzero,downscaling,14,64,solid_gray,Mass,-0.015177254329995286,0.45761056415064855
+chexzero,downscaling,14,64,solid_gray,Nodule,-0.008013081765002759,0.701633067666823
+chexzero,downscaling,14,64,solid_gray,Pneumonia,-0.0023474260191549273,0.3661509610876699
+chexzero,downscaling,14,64,solid_gray,Pneumothorax,-0.020006294859965277,0.9400687607438662
+chexzero,downscaling,14,64,solid_gray,Consolidation,-0.004948628383124676,0.29989060790748556
+chexzero,downscaling,14,64,solid_gray,Edema,-0.00400753103959902,0.4953899046726051
+chexzero,downscaling,14,64,solid_gray,Emphysema,-0.020376167230521554,0.8573995936865135
+chexzero,downscaling,14,64,solid_gray,Fibrosis,-0.013065778543859374,0.7120253164556962
+chexzero,downscaling,14,64,solid_gray,Pleural Thickening,-0.0005781763212258931,0.25836068135646195
+chexzero,downscaling,14,64,solid_gray,Hernia,-0.011047936259042527,0.8614627285513361
+chexzero,downscaling,14,64,solid_gray,No Finding,0.007861677078995986,0.6224410064072511
+chexzero,downscaling,15,32,solid_gray,Atelectasis,-0.01635917721175585,1.0
+chexzero,downscaling,15,32,solid_gray,Cardiomegaly,-0.01270721702391529,0.9101812783247383
+chexzero,downscaling,15,32,solid_gray,Effusion,-0.00529622190309207,0.8491170495389905
+chexzero,downscaling,15,32,solid_gray,Infiltration,-0.013731825691104867,0.9798796686982341
+chexzero,downscaling,15,32,solid_gray,Mass,-0.015177254329995286,0.9562040943897484
+chexzero,downscaling,15,32,solid_gray,Nodule,-0.008013081765002759,0.977691826847945
+chexzero,downscaling,15,32,solid_gray,Pneumonia,-0.0023474260191549273,0.48523206751054854
+chexzero,downscaling,15,32,solid_gray,Pneumothorax,-0.020006294859965277,0.9998827941865917
+chexzero,downscaling,15,32,solid_gray,Consolidation,-0.004948628383124676,0.7028051258009064
+chexzero,downscaling,15,32,solid_gray,Edema,-0.00400753103959902,0.8971323644319424
+chexzero,downscaling,15,32,solid_gray,Emphysema,-0.020376167230521554,1.0
+chexzero,downscaling,15,32,solid_gray,Fibrosis,-0.013065778543859374,0.9947648070010939
+chexzero,downscaling,15,32,solid_gray,Pleural Thickening,-0.0005781763212258931,0.6453352086263479
+chexzero,downscaling,15,32,solid_gray,Hernia,-0.011047936259042527,0.9739412408188779
+chexzero,downscaling,15,32,solid_gray,No Finding,0.007861677078995986,0.9999218627910611
+chexzero,downscaling,16,16,solid_gray,Atelectasis,-0.01635917721175585,1.0
+chexzero,downscaling,16,16,solid_gray,Cardiomegaly,-0.01270721702391529,1.0
+chexzero,downscaling,16,16,solid_gray,Effusion,-0.00529622190309207,0.8896311923738084
+chexzero,downscaling,16,16,solid_gray,Infiltration,-0.013731825691104867,1.0
+chexzero,downscaling,16,16,solid_gray,Mass,-0.015177254329995286,0.9989060790748554
+chexzero,downscaling,16,16,solid_gray,Nodule,-0.008013081765002759,0.9999609313955306
+chexzero,downscaling,16,16,solid_gray,Pneumonia,-0.0023474260191549273,0.12158149710892327
+chexzero,downscaling,16,16,solid_gray,Pneumothorax,-0.020006294859965277,1.0
+chexzero,downscaling,16,16,solid_gray,Consolidation,-0.004948628383124676,0.6799109235818097
+chexzero,downscaling,16,16,solid_gray,Edema,-0.00400753103959902,0.9969917174558525
+chexzero,downscaling,16,16,solid_gray,Emphysema,-0.020376167230521554,1.0
+chexzero,downscaling,16,16,solid_gray,Fibrosis,-0.013065778543859374,1.0
+chexzero,downscaling,16,16,solid_gray,Pleural Thickening,-0.0005781763212258931,0.08763087982497265
+chexzero,downscaling,16,16,solid_gray,Hernia,-0.011047936259042527,0.999570245350836
+chexzero,downscaling,16,16,solid_gray,No Finding,0.007861677078995986,1.0
+chexzero,downscaling,17,8,solid_gray,Atelectasis,-0.01635917721175585,1.0
+chexzero,downscaling,17,8,solid_gray,Cardiomegaly,-0.01270721702391529,1.0
+chexzero,downscaling,17,8,solid_gray,Effusion,-0.00529622190309207,0.8329426472886389
+chexzero,downscaling,17,8,solid_gray,Infiltration,-0.013731825691104867,1.0
+chexzero,downscaling,17,8,solid_gray,Mass,-0.015177254329995286,1.0
+chexzero,downscaling,17,8,solid_gray,Nodule,-0.008013081765002759,1.0
+chexzero,downscaling,17,8,solid_gray,Pneumonia,-0.0023474260191549273,0.04809345210189092
+chexzero,downscaling,17,8,solid_gray,Pneumothorax,-0.020006294859965277,1.0
+chexzero,downscaling,17,8,solid_gray,Consolidation,-0.004948628383124676,0.2751992498827942
+chexzero,downscaling,17,8,solid_gray,Edema,-0.00400753103959902,0.999570245350836
+chexzero,downscaling,17,8,solid_gray,Emphysema,-0.020376167230521554,1.0
+chexzero,downscaling,17,8,solid_gray,Fibrosis,-0.013065778543859374,1.0
+chexzero,downscaling,17,8,solid_gray,Pleural Thickening,-0.0005781763212258931,0.1267776215033599
+chexzero,downscaling,17,8,solid_gray,Hernia,-0.011047936259042527,1.0
+chexzero,downscaling,17,8,solid_gray,No Finding,0.007861677078995986,1.0
+chexzero,downscaling,18,4,solid_gray,Atelectasis,-0.01635917721175585,1.0
+chexzero,downscaling,18,4,solid_gray,Cardiomegaly,-0.01270721702391529,1.0
+chexzero,downscaling,18,4,solid_gray,Effusion,-0.00529622190309207,0.9978512267541804
+chexzero,downscaling,18,4,solid_gray,Infiltration,-0.013731825691104867,1.0
+chexzero,downscaling,18,4,solid_gray,Mass,-0.015177254329995286,1.0
+chexzero,downscaling,18,4,solid_gray,Nodule,-0.008013081765002759,1.0
+chexzero,downscaling,18,4,solid_gray,Pneumonia,-0.0023474260191549273,0.9363963119237381
+chexzero,downscaling,18,4,solid_gray,Pneumothorax,-0.020006294859965277,1.0
+chexzero,downscaling,18,4,solid_gray,Consolidation,-0.004948628383124676,0.5058993592748867
+chexzero,downscaling,18,4,solid_gray,Edema,-0.00400753103959902,0.9998046569776528
+chexzero,downscaling,18,4,solid_gray,Emphysema,-0.020376167230521554,1.0
+chexzero,downscaling,18,4,solid_gray,Fibrosis,-0.013065778543859374,1.0
+chexzero,downscaling,18,4,solid_gray,Pleural Thickening,-0.0005781763212258931,0.3315752461322082
+chexzero,downscaling,18,4,solid_gray,Hernia,-0.011047936259042527,1.0
+chexzero,downscaling,18,4,solid_gray,No Finding,0.007861677078995986,1.0
+chexzero,downscaling,19,2,solid_gray,Atelectasis,-0.01635917721175585,1.0
+chexzero,downscaling,19,2,solid_gray,Cardiomegaly,-0.01270721702391529,1.0
+chexzero,downscaling,19,2,solid_gray,Effusion,-0.00529622190309207,1.0
+chexzero,downscaling,19,2,solid_gray,Infiltration,-0.013731825691104867,1.0
+chexzero,downscaling,19,2,solid_gray,Mass,-0.015177254329995286,1.0
+chexzero,downscaling,19,2,solid_gray,Nodule,-0.008013081765002759,1.0
+chexzero,downscaling,19,2,solid_gray,Pneumonia,-0.0023474260191549273,0.9998827941865917
+chexzero,downscaling,19,2,solid_gray,Pneumothorax,-0.020006294859965277,1.0
+chexzero,downscaling,19,2,solid_gray,Consolidation,-0.004948628383124676,0.9999609313955306
+chexzero,downscaling,19,2,solid_gray,Edema,-0.00400753103959902,0.9982028441944054
+chexzero,downscaling,19,2,solid_gray,Emphysema,-0.020376167230521554,1.0
+chexzero,downscaling,19,2,solid_gray,Fibrosis,-0.013065778543859374,1.0
+chexzero,downscaling,19,2,solid_gray,Pleural Thickening,-0.0005781763212258931,0.9665182059696827
+chexzero,downscaling,19,2,solid_gray,Hernia,-0.011047936259042527,1.0
+chexzero,downscaling,19,2,solid_gray,No Finding,0.007861677078995986,1.0
+chexzero,downscaling,20,1,solid_gray,Atelectasis,-0.01635917721175585,1.0
+chexzero,downscaling,20,1,solid_gray,Cardiomegaly,-0.01270721702391529,1.0
+chexzero,downscaling,20,1,solid_gray,Effusion,-0.00529622190309207,1.0
+chexzero,downscaling,20,1,solid_gray,Infiltration,-0.013731825691104867,1.0
+chexzero,downscaling,20,1,solid_gray,Mass,-0.015177254329995286,1.0
+chexzero,downscaling,20,1,solid_gray,Nodule,-0.008013081765002759,1.0
+chexzero,downscaling,20,1,solid_gray,Pneumonia,-0.0023474260191549273,1.0
+chexzero,downscaling,20,1,solid_gray,Pneumothorax,-0.020006294859965277,1.0
+chexzero,downscaling,20,1,solid_gray,Consolidation,-0.004948628383124676,1.0
+chexzero,downscaling,20,1,solid_gray,Edema,-0.00400753103959902,1.0
+chexzero,downscaling,20,1,solid_gray,Emphysema,-0.020376167230521554,1.0
+chexzero,downscaling,20,1,solid_gray,Fibrosis,-0.013065778543859374,1.0
+chexzero,downscaling,20,1,solid_gray,Pleural Thickening,-0.0005781763212258931,1.0
+chexzero,downscaling,20,1,solid_gray,Hernia,-0.011047936259042527,1.0
+chexzero,downscaling,20,1,solid_gray,No Finding,0.007861677078995986,1.0

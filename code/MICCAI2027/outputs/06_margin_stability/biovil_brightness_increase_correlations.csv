@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+biovil,brightness_increase,intermediate,global,normalized_change,15,-0.782142857142857,0.0005697096277734964
+biovil,brightness_increase,intermediate,global,keep,15,0.7499999999999999,0.0012808984509355365
+biovil,brightness_increase,intermediate,global,auroc,14,0.27472527472527475,0.34182974371948144
+biovil,brightness_increase,intermediate,global,auc_drop,14,-0.3274725274725274,0.25307100077194056
+biovil,brightness_increase,intermediate,local,normalized_change,15,-0.9214285714285713,1.0713172981620735e-06
+biovil,brightness_increase,intermediate,local,keep,15,0.7464285714285712,0.0013914110890630542
+biovil,brightness_increase,intermediate,local,auroc,14,0.1956043956043956,0.5027500912969567
+biovil,brightness_increase,intermediate,local,auc_drop,14,-0.1956043956043956,0.5027500912969567
+biovil,brightness_increase,endpoint,global,normalized_change,15,-0.807142857142857,0.00027524427069541943
+biovil,brightness_increase,endpoint,global,keep,15,0.2785714285714285,0.3147094732307908
+biovil,brightness_increase,endpoint,global,auroc,14,-0.5252747252747253,0.05374750176788302
+biovil,brightness_increase,endpoint,global,auc_drop,14,-0.08131868131868132,0.7822747512440957
+biovil,brightness_increase,endpoint,local,normalized_change,15,-0.9892857142857142,2.998934257155075e-12
+biovil,brightness_increase,endpoint,local,keep,15,0.23928571428571427,0.3903793119202355
+biovil,brightness_increase,endpoint,local,auroc,14,-0.6,0.023308410879999998
+biovil,brightness_increase,endpoint,local,auc_drop,14,-0.032967032967032975,0.9109186530718452

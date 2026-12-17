@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Atelectasis,-0.6163083534186407,0.3640803250507892
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.5194952336302547
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Effusion,-0.5114373754758683,0.3950617283950617
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Infiltration,-0.3823330509303805,0.3704875761837787
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Mass,-0.544974055074488,0.2980934521018909
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Nodule,-0.06885526980722852,0.455735271136115
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Pneumonia,-0.47749892034840385,0.3096968276293171
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.30231286138459135
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Consolidation,-0.5290488020763178,0.4013517737146429
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Edema,-0.5119515503136459,0.5543444288170026
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Emphysema,-0.3105398261758143,0.4087357399593686
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Fibrosis,-0.8306771182747889,0.34579621815908734
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.40768088763869353
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,Hernia,-0.7138400421692424,0.48034849195186746
+biovil,salt_and_pepper,0,0.0,salt_and_pepper,No Finding,0.29271908103338606,0.27414439756211906
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Atelectasis,-0.6163083534186407,0.6623691201750274
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.18756837005782154
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Effusion,-0.5114373754758683,0.4854274105328958
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Infiltration,-0.3823330509303805,0.8788873261447101
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Mass,-0.544974055074488,0.9005704016252539
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Nodule,-0.06885526980722852,0.7728551336146273
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Pneumonia,-0.47749892034840385,0.9260822003438037
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.8716205657133927
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Consolidation,-0.5290488020763178,0.826418190342241
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Edema,-0.5119515503136459,0.7459368651351773
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Emphysema,-0.3105398261758143,0.44006876074386625
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Fibrosis,-0.8306771182747889,0.9082669167057352
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.4296374433505235
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,Hernia,-0.7138400421692424,0.26308798249726517
+biovil,salt_and_pepper,1,0.05,salt_and_pepper,No Finding,0.29271908103338606,0.8313408345053914
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Atelectasis,-0.6163083534186407,0.7085091420534458
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.029535864978902954
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Effusion,-0.5114373754758683,0.47210501640881386
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Infiltration,-0.3823330509303805,0.6999140490701672
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Mass,-0.544974055074488,0.9778481012658228
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Nodule,-0.06885526980722852,0.819971870604782
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Pneumonia,-0.47749892034840385,0.9519456165025785
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9472573839662447
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Consolidation,-0.5290488020763178,0.7484763244256916
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Edema,-0.5119515503136459,0.6354508516955775
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Emphysema,-0.3105398261758143,0.5615721206438506
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Fibrosis,-0.8306771182747889,0.8441553367713706
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.5666901078293484
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,Hernia,-0.7138400421692424,0.13638849820284418
+biovil,salt_and_pepper,2,0.1,salt_and_pepper,No Finding,0.29271908103338606,0.7317158931082982
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Atelectasis,-0.6163083534186407,0.7446085325832161
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.0025785278949835913
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Effusion,-0.5114373754758683,0.5335208626347867
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Infiltration,-0.3823330509303805,0.45432880137521486
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Mass,-0.544974055074488,0.9932411314267854
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Nodule,-0.06885526980722852,0.8391936240037506
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Pneumonia,-0.47749892034840385,0.9144788248163775
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9553055164869511
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Consolidation,-0.5290488020763178,0.6360759493670886
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Edema,-0.5119515503136459,0.5078137208938897
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Emphysema,-0.3105398261758143,0.6453742772308173
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Fibrosis,-0.8306771182747889,0.6980778246601032
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.687255821222066
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,Hernia,-0.7138400421692424,0.13037193311454914
+biovil,salt_and_pepper,3,0.15,salt_and_pepper,No Finding,0.29271908103338606,0.5315674324113143
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Atelectasis,-0.6163083534186407,0.7666041568995156
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.00027348023128613845
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Effusion,-0.5114373754758683,0.612751992498828
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Infiltration,-0.3823330509303805,0.2593764650726676
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Mass,-0.544974055074488,0.9945303953742772
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Nodule,-0.06885526980722852,0.8229020159399906
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Pneumonia,-0.47749892034840385,0.8482575402406626
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9614783559931239
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Consolidation,-0.5290488020763178,0.5247304266291608
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Edema,-0.5119515503136459,0.37884825754024065
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Emphysema,-0.3105398261758143,0.6461947179246758
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Fibrosis,-0.8306771182747889,0.5268791998749804
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.7481247069854665
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,Hernia,-0.7138400421692424,0.13181747147991874
+biovil,salt_and_pepper,4,0.2,salt_and_pepper,No Finding,0.29271908103338606,0.3438037193311455
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Atelectasis,-0.6163083534186407,0.7747304266291608
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Cardiomegaly,-0.6809094422629467,3.906860446944835e-05
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Effusion,-0.5114373754758683,0.6764728863884982
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Infiltration,-0.3823330509303805,0.13666197843413033
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Mass,-0.544974055074488,0.9933192686357243
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Nodule,-0.06885526980722852,0.7781684638224723
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Pneumonia,-0.47749892034840385,0.7790279731208001
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9701906547898109
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Consolidation,-0.5290488020763178,0.44585091420534456
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Edema,-0.5119515503136459,0.2793795905610252
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Emphysema,-0.3105398261758143,0.6325207063603688
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Fibrosis,-0.8306771182747889,0.38650570401625256
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.7841459603062979
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,Hernia,-0.7138400421692424,0.1305672761368964
+biovil,salt_and_pepper,5,0.25,salt_and_pepper,No Finding,0.29271908103338606,0.20991561181434598
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Atelectasis,-0.6163083534186407,0.774222534771058
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Cardiomegaly,-0.6809094422629467,7.81372089388967e-05
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Effusion,-0.5114373754758683,0.7389045163306767
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Infiltration,-0.3823330509303805,0.08005157055789967
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Mass,-0.544974055074488,0.9937099546804188
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Nodule,-0.06885526980722852,0.7152680106266605
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Pneumonia,-0.47749892034840385,0.7334349117049539
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9811298640412565
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Consolidation,-0.5290488020763178,0.4100250039068605
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Edema,-0.5119515503136459,0.22046413502109705
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Emphysema,-0.3105398261758143,0.6164244413189561
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Fibrosis,-0.8306771182747889,0.3062197218315362
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.812744178777934
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,Hernia,-0.7138400421692424,0.1390451633067667
+biovil,salt_and_pepper,6,0.3,salt_and_pepper,No Finding,0.29271908103338606,0.13826379121737772
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Atelectasis,-0.6163083534186407,0.7838724800750118
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.00011720581340834506
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Effusion,-0.5114373754758683,0.795046100953274
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Infiltration,-0.3823330509303805,0.06758868573214565
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Mass,-0.544974055074488,0.9948820128145023
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Nodule,-0.06885526980722852,0.6346694796061885
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Pneumonia,-0.47749892034840385,0.7192139396780747
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9910142209720268
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Consolidation,-0.5290488020763178,0.4200265666510392
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Edema,-0.5119515503136459,0.21186904203781842
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Emphysema,-0.3105398261758143,0.6045085169557743
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Fibrosis,-0.8306771182747889,0.2856305672761369
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.8307548054383498
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,Hernia,-0.7138400421692424,0.16010314111579935
+biovil,salt_and_pepper,7,0.35,salt_and_pepper,No Finding,0.29271908103338606,0.11849507735583685
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Atelectasis,-0.6163083534186407,0.8091889357712142
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.00046882325363338024
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Effusion,-0.5114373754758683,0.8475152367557431
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Infiltration,-0.3823330509303805,0.09403813095796218
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Mass,-0.544974055074488,0.9965228942022191
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Nodule,-0.06885526980722852,0.535904047507423
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Pneumonia,-0.47749892034840385,0.7327707454289732
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9972261290826692
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Consolidation,-0.5290488020763178,0.462181590873574
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Edema,-0.5119515503136459,0.25019534302234725
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Emphysema,-0.3105398261758143,0.5959915611814346
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Fibrosis,-0.8306771182747889,0.3132520706360369
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.8469682762931708
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,Hernia,-0.7138400421692424,0.21018909204563213
+biovil,salt_and_pepper,8,0.4,salt_and_pepper,No Finding,0.29271908103338606,0.1457649632755118
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Atelectasis,-0.6163083534186407,0.8462650414127207
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.0012501953430223472
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Effusion,-0.5114373754758683,0.8943194249101422
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Infiltration,-0.3823330509303805,0.1528754492889514
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Mass,-0.544974055074488,0.9975777465228942
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Nodule,-0.06885526980722852,0.44565557118299737
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Pneumonia,-0.47749892034840385,0.7744178777934052
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9993358337240194
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Consolidation,-0.5290488020763178,0.5477027660571965
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Edema,-0.5119515503136459,0.32153461478355994
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Emphysema,-0.3105398261758143,0.5979840600093764
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Fibrosis,-0.8306771182747889,0.3752930145335209
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.863533364588217
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,Hernia,-0.7138400421692424,0.2865291451789342
+biovil,salt_and_pepper,9,0.45,salt_and_pepper,No Finding,0.29271908103338606,0.21292389435849352
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Atelectasis,-0.6163083534186407,0.8975621190811064
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.005899359274886701
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Effusion,-0.5114373754758683,0.9401468979528051
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Infiltration,-0.3823330509303805,0.23445069542115957
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Mass,-0.544974055074488,0.9989842162837943
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Nodule,-0.06885526980722852,0.39006094702297234
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Pneumonia,-0.47749892034840385,0.8393498984216283
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Pneumothorax,-0.14805593030924155,0.9999218627910611
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Consolidation,-0.5290488020763178,0.6671745585247695
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Edema,-0.5119515503136459,0.43416940146897953
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Emphysema,-0.3105398261758143,0.6201359587435537
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Fibrosis,-0.8306771182747889,0.46401781528363806
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.8816611970620409
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,Hernia,-0.7138400421692424,0.39345991561181437
+biovil,salt_and_pepper,10,0.5,salt_and_pepper,No Finding,0.29271908103338606,0.30719643694327237
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Atelectasis,-0.6163083534186407,0.9481168932645726
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.03055164869510861
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Effusion,-0.5114373754758683,0.9749570245350836
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Infiltration,-0.3823330509303805,0.34993749023284887
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Mass,-0.544974055074488,0.9994921081418972
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Nodule,-0.06885526980722852,0.3965072667604313
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Pneumonia,-0.47749892034840385,0.9111970620409439
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Consolidation,-0.5290488020763178,0.8042662916080637
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Edema,-0.5119515503136459,0.5830598531020472
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Emphysema,-0.3105398261758143,0.6699484294421003
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Fibrosis,-0.8306771182747889,0.5850132833255196
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.9140100015627441
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,Hernia,-0.7138400421692424,0.5252383184872637
+biovil,salt_and_pepper,11,0.55,salt_and_pepper,No Finding,0.29271908103338606,0.4441318956086889
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Atelectasis,-0.6163083534186407,0.982223784966401
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.0898577902797312
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Effusion,-0.5114373754758683,0.9937099546804188
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Infiltration,-0.3823330509303805,0.5114471011095484
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Mass,-0.544974055074488,0.9998046569776528
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Nodule,-0.06885526980722852,0.4447569932802
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Pneumonia,-0.47749892034840385,0.966283794342866
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Consolidation,-0.5290488020763178,0.9231911236130645
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Edema,-0.5119515503136459,0.7525003906860447
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Emphysema,-0.3105398261758143,0.7490232848882638
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Fibrosis,-0.8306771182747889,0.7288638849820285
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.9527269885919675
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,Hernia,-0.7138400421692424,0.677332395686826
+biovil,salt_and_pepper,12,0.6,salt_and_pepper,No Finding,0.29271908103338606,0.6189248320050008
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Atelectasis,-0.6163083534186407,0.9967573058290358
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.16373652133145805
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Effusion,-0.5114373754758683,0.9994921081418972
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Infiltration,-0.3823330509303805,0.7164791373652133
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Nodule,-0.06885526980722852,0.5382090951711205
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Pneumonia,-0.47749892034840385,0.9935927488670104
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Consolidation,-0.5290488020763178,0.9838255977496484
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Edema,-0.5119515503136459,0.9052195655571184
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Emphysema,-0.3105398261758143,0.8456008751367401
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Fibrosis,-0.8306771182747889,0.8752539459290514
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.9848804500703235
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,Hernia,-0.7138400421692424,0.8332942647288639
+biovil,salt_and_pepper,13,0.65,salt_and_pepper,No Finding,0.29271908103338606,0.818838881075168
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Atelectasis,-0.6163083534186407,0.9999218627910611
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.30305516486951084
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Effusion,-0.5114373754758683,0.9999218627910611
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Infiltration,-0.3823330509303805,0.9060400062509767
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Nodule,-0.06885526980722852,0.6835052351929989
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Pneumonia,-0.47749892034840385,0.999648382559775
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Consolidation,-0.5290488020763178,0.998867010470386
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Edema,-0.5119515503136459,0.984138146585404
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Emphysema,-0.3105398261758143,0.9375683700578216
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Fibrosis,-0.8306771182747889,0.9696046257227692
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.9980856383809971
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,Hernia,-0.7138400421692424,0.948585716518206
+biovil,salt_and_pepper,14,0.7,salt_and_pepper,No Finding,0.29271908103338606,0.9583137990310986
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Atelectasis,-0.6163083534186407,1.0
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.546530707923113
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Effusion,-0.5114373754758683,1.0
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Infiltration,-0.3823330509303805,0.9896077512111268
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Nodule,-0.06885526980722852,0.8539224878887326
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Pneumonia,-0.47749892034840385,1.0
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Consolidation,-0.5290488020763178,1.0
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Edema,-0.5119515503136459,0.9991795593061416
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Emphysema,-0.3105398261758143,0.9890998593530239
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Fibrosis,-0.8306771182747889,0.9975777465228942
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Pleural Thickening,-0.5581899724569581,0.9999609313955306
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,Hernia,-0.7138400421692424,0.995116424441319
+biovil,salt_and_pepper,15,0.75,salt_and_pepper,No Finding,0.29271908103338606,0.9976558837318331
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Atelectasis,-0.6163083534186407,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.8631817471479919
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Effusion,-0.5114373754758683,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Infiltration,-0.3823330509303805,0.9998437255821222
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Nodule,-0.06885526980722852,0.9731208001250196
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Pneumonia,-0.47749892034840385,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Consolidation,-0.5290488020763178,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Edema,-0.5119515503136459,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Emphysema,-0.3105398261758143,0.999648382559775
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Fibrosis,-0.8306771182747889,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Pleural Thickening,-0.5581899724569581,1.0
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,Hernia,-0.7138400421692424,0.9998827941865917
+biovil,salt_and_pepper,16,0.8,salt_and_pepper,No Finding,0.29271908103338606,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Atelectasis,-0.6163083534186407,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Cardiomegaly,-0.6809094422629467,0.9952726988591968
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Effusion,-0.5114373754758683,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Infiltration,-0.3823330509303805,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Nodule,-0.06885526980722852,0.9992576965150805
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Pneumonia,-0.47749892034840385,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Consolidation,-0.5290488020763178,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Edema,-0.5119515503136459,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Emphysema,-0.3105398261758143,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Fibrosis,-0.8306771182747889,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Pleural Thickening,-0.5581899724569581,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,Hernia,-0.7138400421692424,1.0
+biovil,salt_and_pepper,17,0.85,salt_and_pepper,No Finding,0.29271908103338606,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Atelectasis,-0.6163083534186407,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Cardiomegaly,-0.6809094422629467,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Effusion,-0.5114373754758683,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Infiltration,-0.3823330509303805,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Nodule,-0.06885526980722852,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Pneumonia,-0.47749892034840385,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Consolidation,-0.5290488020763178,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Edema,-0.5119515503136459,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Emphysema,-0.3105398261758143,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Fibrosis,-0.8306771182747889,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Pleural Thickening,-0.5581899724569581,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,Hernia,-0.7138400421692424,1.0
+biovil,salt_and_pepper,18,0.9,salt_and_pepper,No Finding,0.29271908103338606,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Atelectasis,-0.6163083534186407,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Cardiomegaly,-0.6809094422629467,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Effusion,-0.5114373754758683,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Infiltration,-0.3823330509303805,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Nodule,-0.06885526980722852,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Pneumonia,-0.47749892034840385,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Consolidation,-0.5290488020763178,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Edema,-0.5119515503136459,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Emphysema,-0.3105398261758143,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Fibrosis,-0.8306771182747889,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Pleural Thickening,-0.5581899724569581,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,Hernia,-0.7138400421692424,1.0
+biovil,salt_and_pepper,19,0.95,salt_and_pepper,No Finding,0.29271908103338606,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Atelectasis,-0.6163083534186407,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Cardiomegaly,-0.6809094422629467,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Effusion,-0.5114373754758683,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Infiltration,-0.3823330509303805,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Mass,-0.544974055074488,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Nodule,-0.06885526980722852,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Pneumonia,-0.47749892034840385,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Pneumothorax,-0.14805593030924155,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Consolidation,-0.5290488020763178,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Edema,-0.5119515503136459,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Emphysema,-0.3105398261758143,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Fibrosis,-0.8306771182747889,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Pleural Thickening,-0.5581899724569581,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,Hernia,-0.7138400421692424,1.0
+biovil,salt_and_pepper,20,1.0,salt_and_pepper,No Finding,0.29271908103338606,1.0

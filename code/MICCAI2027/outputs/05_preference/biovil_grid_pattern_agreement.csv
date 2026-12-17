@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+biovil,grid_pattern,0,0.0,grid_pattern,Atelectasis,0.37792999019444673,0.6359196749492109
+biovil,grid_pattern,0,0.0,grid_pattern,Cardiomegaly,0.5310658659725682,0.48050476636974526
+biovil,grid_pattern,0,0.0,grid_pattern,Effusion,0.04959191207558504,0.6049382716049383
+biovil,grid_pattern,0,0.0,grid_pattern,Infiltration,0.3327056381202766,0.6295124238162213
+biovil,grid_pattern,0,0.0,grid_pattern,Mass,0.3616943225785947,0.7019065478981091
+biovil,grid_pattern,0,0.0,grid_pattern,Nodule,0.08989978255921607,0.544264728863885
+biovil,grid_pattern,0,0.0,grid_pattern,Pneumonia,0.3589876063872103,0.690303172370683
+biovil,grid_pattern,0,0.0,grid_pattern,Pneumothorax,-0.030382647610506366,0.30231286138459135
+biovil,grid_pattern,0,0.0,grid_pattern,Consolidation,0.3618644293816772,0.5986482262853571
+biovil,grid_pattern,0,0.0,grid_pattern,Edema,0.5311947886514266,0.44565557118299737
+biovil,grid_pattern,0,0.0,grid_pattern,Emphysema,0.31397738216198223,0.5912642600406314
+biovil,grid_pattern,0,0.0,grid_pattern,Fibrosis,0.7975485900509083,0.6542037818409127
+biovil,grid_pattern,0,0.0,grid_pattern,Pleural Thickening,0.3441770272311648,0.5923191123613064
+biovil,grid_pattern,0,0.0,grid_pattern,Hernia,0.3187030681728714,0.5196515080481325
+biovil,grid_pattern,0,0.0,grid_pattern,No Finding,-0.17934404767836054,0.7258556024378809
+biovil,grid_pattern,1,0.05,grid_pattern,Atelectasis,0.37792999019444673,0.8694327238631037
+biovil,grid_pattern,1,0.05,grid_pattern,Cardiomegaly,0.5310658659725682,0.28672448820128144
+biovil,grid_pattern,1,0.05,grid_pattern,Effusion,0.04959191207558504,0.8541959681200187
+biovil,grid_pattern,1,0.05,grid_pattern,Infiltration,0.3327056381202766,0.9905453977183934
+biovil,grid_pattern,1,0.05,grid_pattern,Mass,0.3616943225785947,0.9963666197843413
+biovil,grid_pattern,1,0.05,grid_pattern,Nodule,0.08989978255921607,0.8000468823253634
+biovil,grid_pattern,1,0.05,grid_pattern,Pneumonia,0.3589876063872103,0.990857946554149
+biovil,grid_pattern,1,0.05,grid_pattern,Pneumothorax,-0.030382647610506366,0.01398656040006251
+biovil,grid_pattern,1,0.05,grid_pattern,Consolidation,0.3618644293816772,0.9594467885607126
+biovil,grid_pattern,1,0.05,grid_pattern,Edema,0.5311947886514266,0.7033520862634787
+biovil,grid_pattern,1,0.05,grid_pattern,Emphysema,0.31397738216198223,0.9838646663541178
+biovil,grid_pattern,1,0.05,grid_pattern,Fibrosis,0.7975485900509083,0.9901547116736991
+biovil,grid_pattern,1,0.05,grid_pattern,Pleural Thickening,0.3441770272311648,0.930731364275668
+biovil,grid_pattern,1,0.05,grid_pattern,Hernia,0.3187030681728714,0.6677996561962807
+biovil,grid_pattern,1,0.05,grid_pattern,No Finding,-0.17934404767836054,0.9932802000312548
+biovil,grid_pattern,2,0.1,grid_pattern,Atelectasis,0.37792999019444673,0.9358884200656352
+biovil,grid_pattern,2,0.1,grid_pattern,Cardiomegaly,0.5310658659725682,0.4800359431161119
+biovil,grid_pattern,2,0.1,grid_pattern,Effusion,0.04959191207558504,0.9115486794811689
+biovil,grid_pattern,2,0.1,grid_pattern,Infiltration,0.3327056381202766,0.997382403500547
+biovil,grid_pattern,2,0.1,grid_pattern,Mass,0.3616943225785947,0.9992576965150805
+biovil,grid_pattern,2,0.1,grid_pattern,Nodule,0.08989978255921607,0.6731911236130645
+biovil,grid_pattern,2,0.1,grid_pattern,Pneumonia,0.3589876063872103,0.9976949523363026
+biovil,grid_pattern,2,0.1,grid_pattern,Pneumothorax,-0.030382647610506366,0.037115174245975935
+biovil,grid_pattern,2,0.1,grid_pattern,Consolidation,0.3618644293816772,0.9962103453664635
+biovil,grid_pattern,2,0.1,grid_pattern,Edema,0.5311947886514266,0.9036177527738709
+biovil,grid_pattern,2,0.1,grid_pattern,Emphysema,0.31397738216198223,0.9868338802937959
+biovil,grid_pattern,2,0.1,grid_pattern,Fibrosis,0.7975485900509083,0.999218627910611
+biovil,grid_pattern,2,0.1,grid_pattern,Pleural Thickening,0.3441770272311648,0.8588842006563525
+biovil,grid_pattern,2,0.1,grid_pattern,Hernia,0.3187030681728714,0.5213705266447882
+biovil,grid_pattern,2,0.1,grid_pattern,No Finding,-0.17934404767836054,0.9719096733864666
+biovil,grid_pattern,3,0.15,grid_pattern,Atelectasis,0.37792999019444673,0.9514377246444757
+biovil,grid_pattern,3,0.15,grid_pattern,Cardiomegaly,0.5310658659725682,0.8143850601656509
+biovil,grid_pattern,3,0.15,grid_pattern,Effusion,0.04959191207558504,0.5735661822159712
+biovil,grid_pattern,3,0.15,grid_pattern,Infiltration,0.3327056381202766,0.993553680262541
+biovil,grid_pattern,3,0.15,grid_pattern,Mass,0.3616943225785947,0.974214721050164
+biovil,grid_pattern,3,0.15,grid_pattern,Nodule,0.08989978255921607,0.723589623378653
+biovil,grid_pattern,3,0.15,grid_pattern,Pneumonia,0.3589876063872103,0.9333880293795905
+biovil,grid_pattern,3,0.15,grid_pattern,Pneumothorax,-0.030382647610506366,0.26691670573527115
+biovil,grid_pattern,3,0.15,grid_pattern,Consolidation,0.3618644293816772,0.9288560712611346
+biovil,grid_pattern,3,0.15,grid_pattern,Edema,0.5311947886514266,0.8898265353961556
+biovil,grid_pattern,3,0.15,grid_pattern,Emphysema,0.31397738216198223,0.9552273792780122
+biovil,grid_pattern,3,0.15,grid_pattern,Fibrosis,0.7975485900509083,0.9962103453664635
+biovil,grid_pattern,3,0.15,grid_pattern,Pleural Thickening,0.3441770272311648,0.6436943272386311
+biovil,grid_pattern,3,0.15,grid_pattern,Hernia,0.3187030681728714,0.5398499765588373
+biovil,grid_pattern,3,0.15,grid_pattern,No Finding,-0.17934404767836054,0.9377637130801688
+biovil,grid_pattern,4,0.2,grid_pattern,Atelectasis,0.37792999019444673,0.9620253164556962
+biovil,grid_pattern,4,0.2,grid_pattern,Cardiomegaly,0.5310658659725682,0.8529848413814659
+biovil,grid_pattern,4,0.2,grid_pattern,Effusion,0.04959191207558504,0.16494764807001094
+biovil,grid_pattern,4,0.2,grid_pattern,Infiltration,0.3327056381202766,0.9676902641037662
+biovil,grid_pattern,4,0.2,grid_pattern,Mass,0.3616943225785947,0.9028363806844819
+biovil,grid_pattern,4,0.2,grid_pattern,Nodule,0.08989978255921607,0.8696280668854508
+biovil,grid_pattern,4,0.2,grid_pattern,Pneumonia,0.3589876063872103,0.8148148148148148
+biovil,grid_pattern,4,0.2,grid_pattern,Pneumothorax,-0.030382647610506366,0.651703391154868
+biovil,grid_pattern,4,0.2,grid_pattern,Consolidation,0.3618644293816772,0.8093842787935615
+biovil,grid_pattern,4,0.2,grid_pattern,Edema,0.5311947886514266,0.8659556180653227
+biovil,grid_pattern,4,0.2,grid_pattern,Emphysema,0.31397738216198223,0.8887326144710112
+biovil,grid_pattern,4,0.2,grid_pattern,Fibrosis,0.7975485900509083,0.9858962337865291
+biovil,grid_pattern,4,0.2,grid_pattern,Pleural Thickening,0.3441770272311648,0.4755821222065948
+biovil,grid_pattern,4,0.2,grid_pattern,Hernia,0.3187030681728714,0.5440693858415377
+biovil,grid_pattern,4,0.2,grid_pattern,No Finding,-0.17934404767836054,0.8655649320206282
+biovil,grid_pattern,5,0.25,grid_pattern,Atelectasis,0.37792999019444673,0.9765197687138616
+biovil,grid_pattern,5,0.25,grid_pattern,Cardiomegaly,0.5310658659725682,0.7928973277074542
+biovil,grid_pattern,5,0.25,grid_pattern,Effusion,0.04959191207558504,0.026644788248163777
+biovil,grid_pattern,5,0.25,grid_pattern,Infiltration,0.3327056381202766,0.95608688857634
+biovil,grid_pattern,5,0.25,grid_pattern,Mass,0.3616943225785947,0.8390373495858728
+biovil,grid_pattern,5,0.25,grid_pattern,Nodule,0.08989978255921607,0.9505391467416784
+biovil,grid_pattern,5,0.25,grid_pattern,Pneumonia,0.3589876063872103,0.6785825910298484
+biovil,grid_pattern,5,0.25,grid_pattern,Pneumothorax,-0.030382647610506366,0.8951789342084701
+biovil,grid_pattern,5,0.25,grid_pattern,Consolidation,0.3618644293816772,0.6957727769964057
+biovil,grid_pattern,5,0.25,grid_pattern,Edema,0.5311947886514266,0.9343256758868573
+biovil,grid_pattern,5,0.25,grid_pattern,Emphysema,0.31397738216198223,0.8945147679324894
+biovil,grid_pattern,5,0.25,grid_pattern,Fibrosis,0.7975485900509083,0.9912486325988435
+biovil,grid_pattern,5,0.25,grid_pattern,Pleural Thickening,0.3441770272311648,0.3604469448351305
+biovil,grid_pattern,5,0.25,grid_pattern,Hernia,0.3187030681728714,0.44768713861540865
+biovil,grid_pattern,5,0.25,grid_pattern,No Finding,-0.17934404767836054,0.7087435536802625
+biovil,grid_pattern,6,0.3,grid_pattern,Atelectasis,0.37792999019444673,0.9913658384122519
+biovil,grid_pattern,6,0.3,grid_pattern,Cardiomegaly,0.5310658659725682,0.6622128457571496
+biovil,grid_pattern,6,0.3,grid_pattern,Effusion,0.04959191207558504,0.00378965463353649
+biovil,grid_pattern,6,0.3,grid_pattern,Infiltration,0.3327056381202766,0.956165025785279
+biovil,grid_pattern,6,0.3,grid_pattern,Mass,0.3616943225785947,0.8162603531801844
+biovil,grid_pattern,6,0.3,grid_pattern,Nodule,0.08989978255921607,0.9802312861384591
+biovil,grid_pattern,6,0.3,grid_pattern,Pneumonia,0.3589876063872103,0.591928426316612
+biovil,grid_pattern,6,0.3,grid_pattern,Pneumothorax,-0.030382647610506366,0.971597124550711
+biovil,grid_pattern,6,0.3,grid_pattern,Consolidation,0.3618644293816772,0.6567432411314268
+biovil,grid_pattern,6,0.3,grid_pattern,Edema,0.5311947886514266,0.9906626035318018
+biovil,grid_pattern,6,0.3,grid_pattern,Emphysema,0.31397738216198223,0.948937333958431
+biovil,grid_pattern,6,0.3,grid_pattern,Fibrosis,0.7975485900509083,0.9974605407094859
+biovil,grid_pattern,6,0.3,grid_pattern,Pleural Thickening,0.3441770272311648,0.2838724800750117
+biovil,grid_pattern,6,0.3,grid_pattern,Hernia,0.3187030681728714,0.3139553055164869
+biovil,grid_pattern,6,0.3,grid_pattern,No Finding,-0.17934404767836054,0.45553992811376776
+biovil,grid_pattern,7,0.35,grid_pattern,Atelectasis,0.37792999019444673,0.9992576965150805
+biovil,grid_pattern,7,0.35,grid_pattern,Cardiomegaly,0.5310658659725682,0.4564385060165651
+biovil,grid_pattern,7,0.35,grid_pattern,Effusion,0.04959191207558504,0.0007423034849195186
+biovil,grid_pattern,7,0.35,grid_pattern,Infiltration,0.3327056381202766,0.9575324269417096
+biovil,grid_pattern,7,0.35,grid_pattern,Mass,0.3616943225785947,0.8302859821847164
+biovil,grid_pattern,7,0.35,grid_pattern,Nodule,0.08989978255921607,0.9944131895608689
+biovil,grid_pattern,7,0.35,grid_pattern,Pneumonia,0.3589876063872103,0.5466088451320519
+biovil,grid_pattern,7,0.35,grid_pattern,Pneumothorax,-0.030382647610506366,0.9939834349117049
+biovil,grid_pattern,7,0.35,grid_pattern,Consolidation,0.3618644293816772,0.6894827316768245
+biovil,grid_pattern,7,0.35,grid_pattern,Edema,0.5311947886514266,0.999218627910611
+biovil,grid_pattern,7,0.35,grid_pattern,Emphysema,0.31397738216198223,0.9839428035630567
+biovil,grid_pattern,7,0.35,grid_pattern,Fibrosis,0.7975485900509083,0.9992967651195499
+biovil,grid_pattern,7,0.35,grid_pattern,Pleural Thickening,0.3441770272311648,0.2484763244256915
+biovil,grid_pattern,7,0.35,grid_pattern,Hernia,0.3187030681728714,0.17588685732145648
+biovil,grid_pattern,7,0.35,grid_pattern,No Finding,-0.17934404767836054,0.20350836068135647
+biovil,grid_pattern,8,0.4,grid_pattern,Atelectasis,0.37792999019444673,0.9997265197687139
+biovil,grid_pattern,8,0.4,grid_pattern,Cardiomegaly,0.5310658659725682,0.19557743397405844
+biovil,grid_pattern,8,0.4,grid_pattern,Effusion,0.04959191207558504,7.81372089388967e-05
+biovil,grid_pattern,8,0.4,grid_pattern,Infiltration,0.3327056381202766,0.9438584153774027
+biovil,grid_pattern,8,0.4,grid_pattern,Mass,0.3616943225785947,0.8355993123925614
+biovil,grid_pattern,8,0.4,grid_pattern,Nodule,0.08989978255921607,0.9980075011720582
+biovil,grid_pattern,8,0.4,grid_pattern,Pneumonia,0.3589876063872103,0.4983200500078137
+biovil,grid_pattern,8,0.4,grid_pattern,Pneumothorax,-0.030382647610506366,0.999570245350836
+biovil,grid_pattern,8,0.4,grid_pattern,Consolidation,0.3618644293816772,0.7340990779809345
+biovil,grid_pattern,8,0.4,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,8,0.4,grid_pattern,Emphysema,0.31397738216198223,0.9968745116424441
+biovil,grid_pattern,8,0.4,grid_pattern,Fibrosis,0.7975485900509083,0.9999609313955306
+biovil,grid_pattern,8,0.4,grid_pattern,Pleural Thickening,0.3441770272311648,0.1964369432723863
+biovil,grid_pattern,8,0.4,grid_pattern,Hernia,0.3187030681728714,0.046374433505235194
+biovil,grid_pattern,8,0.4,grid_pattern,No Finding,-0.17934404767836054,0.04805438349742147
+biovil,grid_pattern,9,0.45,grid_pattern,Atelectasis,0.37792999019444673,0.9994139709329583
+biovil,grid_pattern,9,0.45,grid_pattern,Cardiomegaly,0.5310658659725682,0.024496015002344117
+biovil,grid_pattern,9,0.45,grid_pattern,Effusion,0.04959191207558504,7.81372089388967e-05
+biovil,grid_pattern,9,0.45,grid_pattern,Infiltration,0.3327056381202766,0.8850992342553524
+biovil,grid_pattern,9,0.45,grid_pattern,Mass,0.3616943225785947,0.8042662916080637
+biovil,grid_pattern,9,0.45,grid_pattern,Nodule,0.08989978255921607,0.9979293639631193
+biovil,grid_pattern,9,0.45,grid_pattern,Pneumonia,0.3589876063872103,0.4099077980934521
+biovil,grid_pattern,9,0.45,grid_pattern,Pneumothorax,-0.030382647610506366,0.9998827941865917
+biovil,grid_pattern,9,0.45,grid_pattern,Consolidation,0.3618644293816772,0.7268713861540865
+biovil,grid_pattern,9,0.45,grid_pattern,Edema,0.5311947886514266,0.9999609313955306
+biovil,grid_pattern,9,0.45,grid_pattern,Emphysema,0.31397738216198223,0.9997265197687139
+biovil,grid_pattern,9,0.45,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,9,0.45,grid_pattern,Pleural Thickening,0.3441770272311648,0.11615096108766995
+biovil,grid_pattern,9,0.45,grid_pattern,Hernia,0.3187030681728714,0.0021878418502891076
+biovil,grid_pattern,9,0.45,grid_pattern,No Finding,-0.17934404767836054,0.004024066260353181
+biovil,grid_pattern,10,0.5,grid_pattern,Atelectasis,0.37792999019444673,0.9969917174558525
+biovil,grid_pattern,10,0.5,grid_pattern,Cardiomegaly,0.5310658659725682,0.0012892639474917957
+biovil,grid_pattern,10,0.5,grid_pattern,Effusion,0.04959191207558504,3.906860446944835e-05
+biovil,grid_pattern,10,0.5,grid_pattern,Infiltration,0.3327056381202766,0.7959446788560712
+biovil,grid_pattern,10,0.5,grid_pattern,Mass,0.3616943225785947,0.767776215033599
+biovil,grid_pattern,10,0.5,grid_pattern,Nodule,0.08989978255921607,0.9982419127988749
+biovil,grid_pattern,10,0.5,grid_pattern,Pneumonia,0.3589876063872103,0.31079074855446165
+biovil,grid_pattern,10,0.5,grid_pattern,Pneumothorax,-0.030382647610506366,0.9999218627910611
+biovil,grid_pattern,10,0.5,grid_pattern,Consolidation,0.3618644293816772,0.6956946397874668
+biovil,grid_pattern,10,0.5,grid_pattern,Edema,0.5311947886514266,0.9999609313955306
+biovil,grid_pattern,10,0.5,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,10,0.5,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,10,0.5,grid_pattern,Pleural Thickening,0.3441770272311648,0.05524300671979997
+biovil,grid_pattern,10,0.5,grid_pattern,Hernia,0.3187030681728714,3.906860446944835e-05
+biovil,grid_pattern,10,0.5,grid_pattern,No Finding,-0.17934404767836054,0.00035161744022503517
+biovil,grid_pattern,11,0.55,grid_pattern,Atelectasis,0.37792999019444673,0.9907407407407407
+biovil,grid_pattern,11,0.55,grid_pattern,Cardiomegaly,0.5310658659725682,0.00011720581340834506
+biovil,grid_pattern,11,0.55,grid_pattern,Effusion,0.04959191207558504,3.906860446944835e-05
+biovil,grid_pattern,11,0.55,grid_pattern,Infiltration,0.3327056381202766,0.7366385372714487
+biovil,grid_pattern,11,0.55,grid_pattern,Mass,0.3616943225785947,0.7698077824660103
+biovil,grid_pattern,11,0.55,grid_pattern,Nodule,0.08989978255921607,0.998867010470386
+biovil,grid_pattern,11,0.55,grid_pattern,Pneumonia,0.3589876063872103,0.2770745428973277
+biovil,grid_pattern,11,0.55,grid_pattern,Pneumothorax,-0.030382647610506366,0.9999218627910611
+biovil,grid_pattern,11,0.55,grid_pattern,Consolidation,0.3618644293816772,0.6825675886857322
+biovil,grid_pattern,11,0.55,grid_pattern,Edema,0.5311947886514266,0.9999609313955306
+biovil,grid_pattern,11,0.55,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,11,0.55,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,11,0.55,grid_pattern,Pleural Thickening,0.3441770272311648,0.04367869979684326
+biovil,grid_pattern,11,0.55,grid_pattern,Hernia,0.3187030681728714,0.0
+biovil,grid_pattern,11,0.55,grid_pattern,No Finding,-0.17934404767836054,7.81372089388967e-05
+biovil,grid_pattern,12,0.6,grid_pattern,Atelectasis,0.37792999019444673,0.986755743084857
+biovil,grid_pattern,12,0.6,grid_pattern,Cardiomegaly,0.5310658659725682,7.81372089388967e-05
+biovil,grid_pattern,12,0.6,grid_pattern,Effusion,0.04959191207558504,0.0
+biovil,grid_pattern,12,0.6,grid_pattern,Infiltration,0.3327056381202766,0.6884669479606188
+biovil,grid_pattern,12,0.6,grid_pattern,Mass,0.3616943225785947,0.7857868416940147
+biovil,grid_pattern,12,0.6,grid_pattern,Nodule,0.08989978255921607,0.9998827941865917
+biovil,grid_pattern,12,0.6,grid_pattern,Pneumonia,0.3589876063872103,0.29180340678230976
+biovil,grid_pattern,12,0.6,grid_pattern,Pneumothorax,-0.030382647610506366,1.0
+biovil,grid_pattern,12,0.6,grid_pattern,Consolidation,0.3618644293816772,0.6411939365525864
+biovil,grid_pattern,12,0.6,grid_pattern,Edema,0.5311947886514266,0.9999609313955306
+biovil,grid_pattern,12,0.6,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,12,0.6,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,12,0.6,grid_pattern,Pleural Thickening,0.3441770272311648,0.0627051101734646
+biovil,grid_pattern,12,0.6,grid_pattern,Hernia,0.3187030681728714,0.0
+biovil,grid_pattern,12,0.6,grid_pattern,No Finding,-0.17934404767836054,7.81372089388967e-05
+biovil,grid_pattern,13,0.65,grid_pattern,Atelectasis,0.37792999019444673,0.9907407407407407
+biovil,grid_pattern,13,0.65,grid_pattern,Cardiomegaly,0.5310658659725682,7.81372089388967e-05
+biovil,grid_pattern,13,0.65,grid_pattern,Effusion,0.04959191207558504,0.0
+biovil,grid_pattern,13,0.65,grid_pattern,Infiltration,0.3327056381202766,0.6304110017190186
+biovil,grid_pattern,13,0.65,grid_pattern,Mass,0.3616943225785947,0.8174714799187373
+biovil,grid_pattern,13,0.65,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,13,0.65,grid_pattern,Pneumonia,0.3589876063872103,0.2805125800906392
+biovil,grid_pattern,13,0.65,grid_pattern,Pneumothorax,-0.030382647610506366,1.0
+biovil,grid_pattern,13,0.65,grid_pattern,Consolidation,0.3618644293816772,0.5232067510548524
+biovil,grid_pattern,13,0.65,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,13,0.65,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,13,0.65,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,13,0.65,grid_pattern,Pleural Thickening,0.3441770272311648,0.10048445069542115
+biovil,grid_pattern,13,0.65,grid_pattern,Hernia,0.3187030681728714,0.0
+biovil,grid_pattern,13,0.65,grid_pattern,No Finding,-0.17934404767836054,0.0
+biovil,grid_pattern,14,0.7,grid_pattern,Atelectasis,0.37792999019444673,0.9989060790748554
+biovil,grid_pattern,14,0.7,grid_pattern,Cardiomegaly,0.5310658659725682,0.0
+biovil,grid_pattern,14,0.7,grid_pattern,Effusion,0.04959191207558504,0.0
+biovil,grid_pattern,14,0.7,grid_pattern,Infiltration,0.3327056381202766,0.7142131583059853
+biovil,grid_pattern,14,0.7,grid_pattern,Mass,0.3616943225785947,0.9418268479449914
+biovil,grid_pattern,14,0.7,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,14,0.7,grid_pattern,Pneumonia,0.3589876063872103,0.343413033286451
+biovil,grid_pattern,14,0.7,grid_pattern,Pneumothorax,-0.030382647610506366,1.0
+biovil,grid_pattern,14,0.7,grid_pattern,Consolidation,0.3618644293816772,0.4481950304735115
+biovil,grid_pattern,14,0.7,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,14,0.7,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,14,0.7,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,14,0.7,grid_pattern,Pleural Thickening,0.3441770272311648,0.24769495233630254
+biovil,grid_pattern,14,0.7,grid_pattern,Hernia,0.3187030681728714,0.00035161744022503517
+biovil,grid_pattern,14,0.7,grid_pattern,No Finding,-0.17934404767836054,0.0
+biovil,grid_pattern,15,0.75,grid_pattern,Atelectasis,0.37792999019444673,1.0
+biovil,grid_pattern,15,0.75,grid_pattern,Cardiomegaly,0.5310658659725682,0.0010939209251445538
+biovil,grid_pattern,15,0.75,grid_pattern,Effusion,0.04959191207558504,0.0
+biovil,grid_pattern,15,0.75,grid_pattern,Infiltration,0.3327056381202766,0.9546022816065011
+biovil,grid_pattern,15,0.75,grid_pattern,Mass,0.3616943225785947,0.9994921081418972
+biovil,grid_pattern,15,0.75,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,15,0.75,grid_pattern,Pneumonia,0.3589876063872103,0.7128066885450852
+biovil,grid_pattern,15,0.75,grid_pattern,Pneumothorax,-0.030382647610506366,1.0
+biovil,grid_pattern,15,0.75,grid_pattern,Consolidation,0.3618644293816772,0.6601422097202688
+biovil,grid_pattern,15,0.75,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,15,0.75,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,15,0.75,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,15,0.75,grid_pattern,Pleural Thickening,0.3441770272311648,0.7200343803719331
+biovil,grid_pattern,15,0.75,grid_pattern,Hernia,0.3187030681728714,0.016916705735271136
+biovil,grid_pattern,15,0.75,grid_pattern,No Finding,-0.17934404767836054,0.00019534302234724176
+biovil,grid_pattern,16,0.8,grid_pattern,Atelectasis,0.37792999019444673,1.0
+biovil,grid_pattern,16,0.8,grid_pattern,Cardiomegaly,0.5310658659725682,0.05071104860134396
+biovil,grid_pattern,16,0.8,grid_pattern,Effusion,0.04959191207558504,0.0
+biovil,grid_pattern,16,0.8,grid_pattern,Infiltration,0.3327056381202766,0.9998827941865917
+biovil,grid_pattern,16,0.8,grid_pattern,Mass,0.3616943225785947,1.0
+biovil,grid_pattern,16,0.8,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,16,0.8,grid_pattern,Pneumonia,0.3589876063872103,0.9918346616658853
+biovil,grid_pattern,16,0.8,grid_pattern,Pneumothorax,-0.030382647610506366,1.0
+biovil,grid_pattern,16,0.8,grid_pattern,Consolidation,0.3618644293816772,0.9422956711986248
+biovil,grid_pattern,16,0.8,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,16,0.8,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,16,0.8,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,16,0.8,grid_pattern,Pleural Thickening,0.3441770272311648,0.9986716674480387
+biovil,grid_pattern,16,0.8,grid_pattern,Hernia,0.3187030681728714,0.259845288326301
+biovil,grid_pattern,16,0.8,grid_pattern,No Finding,-0.17934404767836054,0.019534302234724174
+biovil,grid_pattern,17,0.85,grid_pattern,Atelectasis,0.37792999019444673,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Cardiomegaly,0.5310658659725682,0.47210501640881386
+biovil,grid_pattern,17,0.85,grid_pattern,Effusion,0.04959191207558504,0.0
+biovil,grid_pattern,17,0.85,grid_pattern,Infiltration,0.3327056381202766,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Mass,0.3616943225785947,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Pneumonia,0.3589876063872103,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Pneumothorax,-0.030382647610506366,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Consolidation,0.3618644293816772,0.9997265197687139
+biovil,grid_pattern,17,0.85,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Pleural Thickening,0.3441770272311648,1.0
+biovil,grid_pattern,17,0.85,grid_pattern,Hernia,0.3187030681728714,0.8800593842787936
+biovil,grid_pattern,17,0.85,grid_pattern,No Finding,-0.17934404767836054,0.33931082981715893
+biovil,grid_pattern,18,0.9,grid_pattern,Atelectasis,0.37792999019444673,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Cardiomegaly,0.5310658659725682,0.9936708860759493
+biovil,grid_pattern,18,0.9,grid_pattern,Effusion,0.04959191207558504,0.00011720581340834506
+biovil,grid_pattern,18,0.9,grid_pattern,Infiltration,0.3327056381202766,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Mass,0.3616943225785947,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Pneumonia,0.3589876063872103,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Pneumothorax,-0.030382647610506366,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Consolidation,0.3618644293816772,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Pleural Thickening,0.3441770272311648,1.0
+biovil,grid_pattern,18,0.9,grid_pattern,Hernia,0.3187030681728714,0.9999609313955306
+biovil,grid_pattern,18,0.9,grid_pattern,No Finding,-0.17934404767836054,0.9762853570870449
+biovil,grid_pattern,19,0.95,grid_pattern,Atelectasis,0.37792999019444673,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Cardiomegaly,0.5310658659725682,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Effusion,0.04959191207558504,0.1748710736052508
+biovil,grid_pattern,19,0.95,grid_pattern,Infiltration,0.3327056381202766,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Mass,0.3616943225785947,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Pneumonia,0.3589876063872103,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Pneumothorax,-0.030382647610506366,0.9458899828098141
+biovil,grid_pattern,19,0.95,grid_pattern,Consolidation,0.3618644293816772,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Pleural Thickening,0.3441770272311648,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,Hernia,0.3187030681728714,1.0
+biovil,grid_pattern,19,0.95,grid_pattern,No Finding,-0.17934404767836054,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Atelectasis,0.37792999019444673,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Cardiomegaly,0.5310658659725682,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Effusion,0.04959191207558504,0.8845522737927801
+biovil,grid_pattern,20,1.0,grid_pattern,Infiltration,0.3327056381202766,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Mass,0.3616943225785947,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Nodule,0.08989978255921607,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Pneumonia,0.3589876063872103,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Pneumothorax,-0.030382647610506366,0.8532973902172214
+biovil,grid_pattern,20,1.0,grid_pattern,Consolidation,0.3618644293816772,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Edema,0.5311947886514266,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Emphysema,0.31397738216198223,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Fibrosis,0.7975485900509083,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Pleural Thickening,0.3441770272311648,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,Hernia,0.3187030681728714,1.0
+biovil,grid_pattern,20,1.0,grid_pattern,No Finding,-0.17934404767836054,1.0

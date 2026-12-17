@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+chexzero,salt_and_pepper,intermediate,global,normalized_change,15,-0.007142857142857141,0.9798442277615982
+chexzero,salt_and_pepper,intermediate,global,keep,15,0.12142857142857141,0.6664011137233892
+chexzero,salt_and_pepper,intermediate,global,auroc,14,0.01098901098901099,0.970258390096969
+chexzero,salt_and_pepper,intermediate,global,auc_drop,14,0.2,0.49300373504
+chexzero,salt_and_pepper,intermediate,local,normalized_change,15,-0.8714285714285712,2.3236477821632632e-05
+chexzero,salt_and_pepper,intermediate,local,keep,15,0.6214285714285712,0.013402006712181815
+chexzero,salt_and_pepper,intermediate,local,auroc,14,-0.2087912087912088,0.473778837309814
+chexzero,salt_and_pepper,intermediate,local,auc_drop,14,0.11208791208791209,0.7028331631967695
+chexzero,salt_and_pepper,endpoint,global,normalized_change,15,-0.3214285714285714,0.24271904680166828
+chexzero,salt_and_pepper,endpoint,global,keep,15,0.1928571428571428,0.49104870160522307
+chexzero,salt_and_pepper,endpoint,global,auroc,14,-0.1912087912087912,0.5125839704707786
+chexzero,salt_and_pepper,endpoint,global,auc_drop,14,0.2879120879120879,0.31819287102579996
+chexzero,salt_and_pepper,endpoint,local,normalized_change,15,-0.9892857142857142,2.998934257155075e-12
+chexzero,salt_and_pepper,endpoint,local,keep,15,0.8178571428571428,0.0001951365470631986
+chexzero,salt_and_pepper,endpoint,local,auroc,14,-0.37142857142857144,0.1910208120436163
+chexzero,salt_and_pepper,endpoint,local,auc_drop,14,0.1164835164835165,0.6916912502331575

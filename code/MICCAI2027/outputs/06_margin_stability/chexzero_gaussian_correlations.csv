@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+chexzero,gaussian,intermediate,global,normalized_change,15,-0.035714285714285705,0.8994469934720875
+chexzero,gaussian,intermediate,global,keep,15,0.24642857142857136,0.375950515973805
+chexzero,gaussian,intermediate,global,auroc,14,0.21318681318681318,0.46430282003974443
+chexzero,gaussian,intermediate,global,auc_drop,14,0.2923076923076923,0.310526320385882
+chexzero,gaussian,intermediate,local,normalized_change,15,-0.8214285714285712,0.0001731477175071704
+chexzero,gaussian,intermediate,local,keep,15,0.5214285714285714,0.04621923447857304
+chexzero,gaussian,intermediate,local,auroc,14,-0.02417582417582418,0.9346189946036425
+chexzero,gaussian,intermediate,local,auc_drop,14,0.14285714285714285,0.6261174762253241
+chexzero,gaussian,endpoint,global,normalized_change,15,-0.36785714285714277,0.17734214689349131
+chexzero,gaussian,endpoint,global,keep,15,0.25,0.36884629178393047
+chexzero,gaussian,endpoint,global,auroc,14,0.2967032967032967,0.302966723838702
+chexzero,gaussian,endpoint,global,auc_drop,14,0.2835164835164835,0.32596594744177293
+chexzero,gaussian,endpoint,local,normalized_change,15,-0.9785714285714284,2.6454560123987506e-10
+chexzero,gaussian,endpoint,local,keep,15,0.7535714285714286,0.001177583023488827
+chexzero,gaussian,endpoint,local,auroc,14,0.26593406593406593,0.3581134003647862
+chexzero,gaussian,endpoint,local,auc_drop,14,0.07692307692307693,0.7938058883554534

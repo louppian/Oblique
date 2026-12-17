@@ -41,6 +41,10 @@ class EmbeddingCache:
         return read_cache(folder/kind/'embeddings.npy')
 
     def image_noise(self,dataset,kind,level):
+        if kind=='downscaling':
+            from models.image_encoder import SIZES,canonical
+            if level in (1024,SIZES[canonical(self.model)]):return self.image(dataset)
+            return read_cache(self.root/'image_noise'/dataset/kind/f'{level}.npy')
         if level==0: return self.image(dataset)
         return read_cache(self.root/'image_noise'/dataset/kind/f'{level:.2f}.npy')
 
@@ -188,7 +192,7 @@ def build_image_sweep(model,paths,folder,distribution,levels,batch_size=32,worke
     from models.image_encoder import load_encoder,DIMS,canonical
     from .preprocess import read_batch,pixels
     from .noise import DAMAGE_TYPES, draw_noise
-    if distribution not in DAMAGE_TYPES: raise ValueError(distribution)
+    if distribution=='downscaling' or distribution not in DAMAGE_TYPES: raise ValueError(distribution)
     folder=Path(folder)/distribution
     levels=[float(level) for level in levels if level and not (folder/f'{level:.2f}.npy').exists()]
     if not levels: return
@@ -197,6 +201,7 @@ def build_image_sweep(model,paths,folder,distribution,levels,batch_size=32,worke
     outputs=[open_array(p,(len(paths),DIMS[canonical(model)])) for p in temporary]
     def read(row):
         raw=read_batch([paths[row]],'L')[0];eps=draw_noise(row,distribution,1,raw.shape)
+        if eps is None:eps=raw.mean()
         return np.stack([pixels(raw,row,model,distribution,level,eps=eps) for level in levels])
     def write(start,values,event):
         event.synchronize()

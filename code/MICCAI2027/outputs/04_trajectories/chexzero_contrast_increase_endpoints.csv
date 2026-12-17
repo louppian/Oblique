@@ -1,0 +1,8 @@
+model,path,k,level,reference,alpha_gain,candidate,angle,sample_angle
+chexzero,contrast_increase,20,1.0,salt_and_pepper,inf,gaussian,41.12847954181214,47.04386164565107
+chexzero,contrast_increase,20,1.0,salt_and_pepper,inf,uniform,41.224103019807266,47.121454930339524
+chexzero,contrast_increase,20,1.0,salt_and_pepper,inf,salt_and_pepper,41.94921571773118,47.7183132620239
+chexzero,contrast_increase,20,1.0,salt_and_pepper,inf,grid_pattern,42.63856918851525,48.29483550010138
+chexzero,contrast_increase,20,1.0,salt_and_pepper,inf,solid_gray,40.17844748553257,46.269979158378916
+chexzero,contrast_increase,20,1.0,salt_and_pepper,inf,white,41.662130332792934,47.4808273614133
+chexzero,contrast_increase,20,1.0,salt_and_pepper,inf,black,44.56550769749949,49.82538116524547

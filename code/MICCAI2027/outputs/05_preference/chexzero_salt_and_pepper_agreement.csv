@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Atelectasis,-0.01549450220652308,0.736404125644632
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6996796374433505
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Effusion,-0.0033576915713738617,0.3357165182059697
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Infiltration,-0.006765605006815584,0.4742147210501641
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Mass,-0.014115211595675636,0.35978277855914986
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Nodule,-0.007064875600166787,0.47265197687138616
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Pneumonia,0.0023950117129269604,0.5908735739959369
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.8189560868885764
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Consolidation,-0.0006223045955771819,0.37205032036255664
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Edema,0.001142768635588598,0.4438584153774027
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Emphysema,-0.019817589596497726,0.5908345053914674
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Fibrosis,-0.00799668367614174,0.6414283481794031
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.7233942803563057
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,Hernia,-0.011314987426763389,0.9345210189092046
+chexzero,salt_and_pepper,0,0.0,salt_and_pepper,No Finding,0.007000135727397168,0.3708001250195343
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Atelectasis,-0.01549450220652308,0.863533364588217
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.678895139865604
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Effusion,-0.0033576915713738617,0.376699484294421
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Infiltration,-0.006765605006815584,0.36329895296140025
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Mass,-0.014115211595675636,0.3322394124081888
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Nodule,-0.007064875600166787,0.3494686669792155
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Pneumonia,0.0023950117129269604,0.61685419596812
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.8675183622441006
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Consolidation,-0.0006223045955771819,0.33520862634786686
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Edema,0.001142768635588598,0.5836849507735584
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Emphysema,-0.019817589596497726,0.5151586185341459
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Fibrosis,-0.00799668367614174,0.4739803094233474
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.730739177996562
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,Hernia,-0.011314987426763389,0.9406157212064385
+chexzero,salt_and_pepper,1,0.05,salt_and_pepper,No Finding,0.007000135727397168,0.34521018909204565
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9161978434130333
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6840912642600406
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Effusion,-0.0033576915713738617,0.40029692139396783
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Infiltration,-0.006765605006815584,0.2688310673542741
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Mass,-0.014115211595675636,0.30973589623378656
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Nodule,-0.007064875600166787,0.27910611032973903
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Pneumonia,0.0023950117129269604,0.6897171433036412
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9084622597280825
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Consolidation,-0.0006223045955771819,0.2782075324269417
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Edema,0.001142768635588598,0.7219878105954055
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Emphysema,-0.019817589596497726,0.4484294421003282
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Fibrosis,-0.00799668367614174,0.3203625566494765
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.7321065791529927
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,Hernia,-0.011314987426763389,0.9520237537115174
+chexzero,salt_and_pepper,2,0.1,salt_and_pepper,No Finding,0.007000135727397168,0.30805594624160026
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9434286607282388
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6808485700890764
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Effusion,-0.0033576915713738617,0.41608063759962494
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Infiltration,-0.006765605006815584,0.2304656977652758
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Mass,-0.014115211595675636,0.3066885450851696
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Nodule,-0.007064875600166787,0.2803172370682919
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Pneumonia,0.0023950117129269604,0.7495311767463666
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9369823409907798
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Consolidation,-0.0006223045955771819,0.22788716987029223
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Edema,0.001142768635588598,0.8205969682762931
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Emphysema,-0.019817589596497726,0.4215502422253477
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Fibrosis,-0.00799668367614174,0.23378652914517895
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.7161665885294577
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,Hernia,-0.011314987426763389,0.9630801687763713
+chexzero,salt_and_pepper,3,0.15,salt_and_pepper,No Finding,0.007000135727397168,0.2901625253945929
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9591733083294265
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6672136271292389
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Effusion,-0.0033576915713738617,0.4272933270823566
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Infiltration,-0.006765605006815584,0.23437255821222067
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Mass,-0.014115211595675636,0.32368338802937957
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Nodule,-0.007064875600166787,0.3205969682762932
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Pneumonia,0.0023950117129269604,0.7898109079543679
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9588216908892014
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Consolidation,-0.0006223045955771819,0.1858493514611658
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Edema,0.001142768635588598,0.8850992342553524
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Emphysema,-0.019817589596497726,0.4310829817158931
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Fibrosis,-0.00799668367614174,0.20343022347241757
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.6887794967963744
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,Hernia,-0.011314987426763389,0.9739412408188779
+chexzero,salt_and_pepper,4,0.2,salt_and_pepper,No Finding,0.007000135727397168,0.2916080637599625
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9706985466479138
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6444366307235505
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Effusion,-0.0033576915713738617,0.4354195968120019
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Infiltration,-0.006765605006815584,0.26629160806375995
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Mass,-0.014115211595675636,0.35700890764181903
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Nodule,-0.007064875600166787,0.383927176121269
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Pneumonia,0.0023950117129269604,0.8148538834192842
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9762462884825754
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Consolidation,-0.0006223045955771819,0.1505313330207845
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Edema,0.001142768635588598,0.9275277387091733
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Emphysema,-0.019817589596497726,0.4690185966557275
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Fibrosis,-0.00799668367614174,0.21245507110486014
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.6424832005000781
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,Hernia,-0.011314987426763389,0.9826926082200343
+chexzero,salt_and_pepper,5,0.25,salt_and_pepper,No Finding,0.007000135727397168,0.3144631973745898
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Atelectasis,-0.01549450220652308,0.979528051258009
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6202140959524926
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Effusion,-0.0033576915713738617,0.4451476793248945
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Infiltration,-0.006765605006815584,0.3191514299109236
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Mass,-0.014115211595675636,0.4036958899828098
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Nodule,-0.007064875600166787,0.4604625722769183
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Pneumonia,0.0023950117129269604,0.8214955461790905
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9887873105172683
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Consolidation,-0.0006223045955771819,0.12455071104860134
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Edema,0.001142768635588598,0.9524144397562119
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Emphysema,-0.019817589596497726,0.5276215033599
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Fibrosis,-0.00799668367614174,0.2566416627598062
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.5788404438193467
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,Hernia,-0.011314987426763389,0.9892952023753712
+chexzero,salt_and_pepper,6,0.3,salt_and_pepper,No Finding,0.007000135727397168,0.35372714486638535
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9846851070479763
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6060321925300828
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Effusion,-0.0033576915713738617,0.46370526644788246
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Infiltration,-0.006765605006815584,0.3879903109860916
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Mass,-0.014115211595675636,0.4745272698859197
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Nodule,-0.007064875600166787,0.5511017346460384
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Pneumonia,0.0023950117129269604,0.816221284575715
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9949210814189717
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Consolidation,-0.0006223045955771819,0.10419596812001876
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Edema,0.001142768635588598,0.9670260978277856
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Emphysema,-0.019817589596497726,0.6023988123144242
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Fibrosis,-0.00799668367614174,0.3229410845444601
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.5021097046413502
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,Hernia,-0.011314987426763389,0.9932802000312548
+chexzero,salt_and_pepper,7,0.35,salt_and_pepper,No Finding,0.007000135727397168,0.4087748085638381
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9903500546960463
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.5939990623534928
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Effusion,-0.0033576915713738617,0.48652133145804033
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Infiltration,-0.006765605006815584,0.4696046257227692
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Mass,-0.014115211595675636,0.5489529614002188
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Nodule,-0.007064875600166787,0.6564306922956712
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Pneumonia,0.0023950117129269604,0.8078215346147836
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.998515393030161
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Consolidation,-0.0006223045955771819,0.08927176121268948
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Edema,0.001142768635588598,0.977691826847945
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Emphysema,-0.019817589596497726,0.695968120018753
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Fibrosis,-0.00799668367614174,0.4033052039381153
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.42756680731364277
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,Hernia,-0.011314987426763389,0.9960150023441162
+chexzero,salt_and_pepper,8,0.4,salt_and_pepper,No Finding,0.007000135727397168,0.47628535708704484
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9946476011876856
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.5929832786372871
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Effusion,-0.0033576915713738617,0.5186747929363963
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Infiltration,-0.006765605006815584,0.5618065322706673
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Mass,-0.014115211595675636,0.6411939365525864
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Nodule,-0.007064875600166787,0.7689482731676824
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Pneumonia,0.0023950117129269604,0.7965697765275824
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9994921081418972
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Consolidation,-0.0006223045955771819,0.07794186591654946
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Edema,0.001142768635588598,0.9845679012345679
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Emphysema,-0.019817589596497726,0.8018831067354274
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Fibrosis,-0.00799668367614174,0.4983200500078137
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.3535708704485076
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,Hernia,-0.011314987426763389,0.9978512267541804
+chexzero,salt_and_pepper,9,0.45,salt_and_pepper,No Finding,0.007000135727397168,0.5546569776527582
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9975386779184248
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6113064541334583
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Effusion,-0.0033576915713738617,0.5616502578527895
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Infiltration,-0.006765605006815584,0.6594780434442882
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Mass,-0.014115211595675636,0.7412095639943741
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Nodule,-0.007064875600166787,0.8784966401000156
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Pneumonia,0.0023950117129269604,0.7880137521487732
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Pneumothorax,-0.017860724314892516,0.9998827941865917
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Consolidation,-0.0006223045955771819,0.06622128457571495
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Edema,0.001142768635588598,0.990857946554149
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Emphysema,-0.019817589596497726,0.8972105016408813
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Fibrosis,-0.00799668367614174,0.6011095483669323
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.2845757149554618
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,Hernia,-0.011314987426763389,0.9989842162837943
+chexzero,salt_and_pepper,10,0.5,salt_and_pepper,No Finding,0.007000135727397168,0.6493592748867011
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9991404907016721
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.6523284888263792
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Effusion,-0.0033576915713738617,0.6208001250195343
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Infiltration,-0.006765605006815584,0.7556258790436006
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Mass,-0.014115211595675636,0.8401312705110173
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Nodule,-0.007064875600166787,0.9581965932176902
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Pneumonia,0.0023950117129269604,0.7863728707610564
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Consolidation,-0.0006223045955771819,0.05719643694327239
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Edema,0.001142768635588598,0.9945694639787467
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Emphysema,-0.019817589596497726,0.9639787466791686
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Fibrosis,-0.00799668367614174,0.7069854664791374
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.23284888263791217
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,Hernia,-0.011314987426763389,0.9994921081418972
+chexzero,salt_and_pepper,11,0.55,salt_and_pepper,No Finding,0.007000135727397168,0.7610954836693233
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9995311767463666
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.7146429129551493
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Effusion,-0.0033576915713738617,0.6956555711829974
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Infiltration,-0.006765605006815584,0.8538834192842631
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Mass,-0.014115211595675636,0.919401468979528
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Nodule,-0.007064875600166787,0.9921862791061103
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Pneumonia,0.0023950117129269604,0.8006719799968746
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Consolidation,-0.0006223045955771819,0.05071104860134396
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Edema,0.001142768635588598,0.9966401000156274
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Emphysema,-0.019817589596497726,0.9936708860759493
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Fibrosis,-0.00799668367614174,0.8192295671198625
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.20991561181434598
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,Hernia,-0.011314987426763389,0.999648382559775
+chexzero,salt_and_pepper,12,0.6,salt_and_pepper,No Finding,0.007000135727397168,0.8682997343334896
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9999218627910611
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.8063759962494139
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Effusion,-0.0033576915713738617,0.7871933114549148
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Infiltration,-0.006765605006815584,0.9400296921393968
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Mass,-0.014115211595675636,0.9679637443350524
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Nodule,-0.007064875600166787,0.9994530395374277
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Pneumonia,0.0023950117129269604,0.8284106891701828
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Consolidation,-0.0006223045955771819,0.05360212533208314
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Edema,0.001142768635588598,0.9984763244256916
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Emphysema,-0.019817589596497726,0.9994139709329583
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Fibrosis,-0.00799668367614174,0.9245585247694952
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.2336693233317706
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,13,0.65,salt_and_pepper,No Finding,0.007000135727397168,0.9357712142522269
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9999218627910611
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.9100640725113299
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Effusion,-0.0033576915713738617,0.8819737458977965
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Infiltration,-0.006765605006815584,0.9889045163306767
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Mass,-0.014115211595675636,0.9908188779496796
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Nodule,-0.007064875600166787,1.0
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Pneumonia,0.0023950117129269604,0.8824035005469605
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Consolidation,-0.0006223045955771819,0.06934677293327082
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Edema,0.001142768635588598,0.9990623534927332
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Emphysema,-0.019817589596497726,0.9999218627910611
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Fibrosis,-0.00799668367614174,0.9880059384278793
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.31735427410532896
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,14,0.7,salt_and_pepper,No Finding,0.007000135727397168,0.9714408501328332
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Atelectasis,-0.01549450220652308,0.9999609313955306
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.9790982966088452
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Effusion,-0.0033576915713738617,0.95042194092827
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Infiltration,-0.006765605006815584,0.9996874511642444
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Mass,-0.014115211595675636,0.9994139709329583
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Nodule,-0.007064875600166787,1.0
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Pneumonia,0.0023950117129269604,0.941709642131583
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Consolidation,-0.0006223045955771819,0.0948585716518206
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Edema,0.001142768635588598,0.9993749023284888
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Emphysema,-0.019817589596497726,1.0
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Fibrosis,-0.00799668367614174,0.999648382559775
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.47370682919206125
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,15,0.75,salt_and_pepper,No Finding,0.007000135727397168,0.9931239256133771
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Atelectasis,-0.01549450220652308,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.998867010470386
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Effusion,-0.0033576915713738617,0.9848413814658541
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Infiltration,-0.006765605006815584,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Mass,-0.014115211595675636,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Nodule,-0.007064875600166787,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Pneumonia,0.0023950117129269604,0.9840600093764651
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Consolidation,-0.0006223045955771819,0.13916236912017502
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Edema,0.001142768635588598,0.999570245350836
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Emphysema,-0.019817589596497726,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Fibrosis,-0.00799668367614174,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.6854586654164713
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,16,0.8,salt_and_pepper,No Finding,0.007000135727397168,0.999648382559775
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Atelectasis,-0.01549450220652308,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Cardiomegaly,-0.01280098920968607,0.9999609313955306
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Effusion,-0.0033576915713738617,0.997734020940772
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Infiltration,-0.006765605006815584,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Mass,-0.014115211595675636,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Nodule,-0.007064875600166787,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Pneumonia,0.0023950117129269604,0.9985935302390999
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Consolidation,-0.0006223045955771819,0.2189013908423191
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Edema,0.001142768635588598,0.9996874511642444
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Emphysema,-0.019817589596497726,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Fibrosis,-0.00799668367614174,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.8983825597749648
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,17,0.85,salt_and_pepper,No Finding,0.007000135727397168,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Atelectasis,-0.01549450220652308,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Cardiomegaly,-0.01280098920968607,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Effusion,-0.0033576915713738617,0.9997655883731833
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Infiltration,-0.006765605006815584,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Mass,-0.014115211595675636,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Nodule,-0.007064875600166787,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Pneumonia,0.0023950117129269604,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Consolidation,-0.0006223045955771819,0.376699484294421
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Edema,0.001142768635588598,0.9994530395374277
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Emphysema,-0.019817589596497726,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Fibrosis,-0.00799668367614174,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.9902719174871074
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,18,0.9,salt_and_pepper,No Finding,0.007000135727397168,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Atelectasis,-0.01549450220652308,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Cardiomegaly,-0.01280098920968607,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Effusion,-0.0033576915713738617,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Infiltration,-0.006765605006815584,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Mass,-0.014115211595675636,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Nodule,-0.007064875600166787,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Pneumonia,0.0023950117129269604,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Consolidation,-0.0006223045955771819,0.6297077668385686
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Edema,0.001142768635588598,0.996601031411158
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Emphysema,-0.019817589596497726,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Fibrosis,-0.00799668367614174,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Pleural Thickening,0.0017283070689474082,0.9998827941865917
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,19,0.95,salt_and_pepper,No Finding,0.007000135727397168,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Atelectasis,-0.01549450220652308,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Cardiomegaly,-0.01280098920968607,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Effusion,-0.0033576915713738617,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Infiltration,-0.006765605006815584,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Mass,-0.014115211595675636,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Nodule,-0.007064875600166787,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Pneumonia,0.0023950117129269604,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Pneumothorax,-0.017860724314892516,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Consolidation,-0.0006223045955771819,0.8334896077512112
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Edema,0.001142768635588598,0.9774964838255977
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Emphysema,-0.019817589596497726,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Fibrosis,-0.00799668367614174,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Pleural Thickening,0.0017283070689474082,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,Hernia,-0.011314987426763389,1.0
+chexzero,salt_and_pepper,20,1.0,salt_and_pepper,No Finding,0.007000135727397168,1.0
