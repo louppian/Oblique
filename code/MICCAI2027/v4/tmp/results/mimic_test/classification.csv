@@ -1,0 +1,946 @@
+model,path,method,outcome,rho,p
+chexzero,gaussian,Clean Margin,flip,-0.35714285714285715,0.23092986230203402
+chexzero,gaussian,Clean Margin,correct_to_wrong,0.25274725274725274,0.40477407127094656
+chexzero,gaussian,Clean Margin,auc_drop,0.23626373626373626,0.4370835438311814
+chexzero,gaussian,Image Component,flip,-0.11538461538461539,0.7073898735142602
+chexzero,gaussian,Image Component,correct_to_wrong,0.38461538461538464,0.19441291997748622
+chexzero,gaussian,Image Component,auc_drop,0.3186813186813187,0.2885831614447202
+chexzero,gaussian,Reference Projection,flip,-0.24725274725274726,0.4154051197255382
+chexzero,gaussian,Reference Projection,correct_to_wrong,-0.8021978021978022,0.0009687789139250084
+chexzero,gaussian,Reference Projection,auc_drop,-0.1758241758241758,0.5655798619595345
+chexzero,gaussian,Direct Displacement,flip,0.10989010989010989,0.7208097995138618
+chexzero,gaussian,Direct Displacement,correct_to_wrong,0.049450549450549455,0.8725444288811492
+chexzero,gaussian,Direct Displacement,auc_drop,-0.3021978021978022,0.3156083662499549
+chexzero,gaussian,Global Plane,flip,-0.054945054945054944,0.8585042942308735
+chexzero,gaussian,Global Plane,correct_to_wrong,-0.6428571428571429,0.017792450692375696
+chexzero,gaussian,Global Plane,auc_drop,-0.45604395604395603,0.11728306543614495
+chexzero,gaussian,Local Plane,flip,0.12637362637362637,0.680785475070949
+chexzero,gaussian,Local Plane,correct_to_wrong,0.08241758241758242,0.788950927847518
+chexzero,gaussian,Local Plane,auc_drop,-0.22527472527472525,0.4593051427250058
+chexzero,gaussian,Observed,flip,0.19780219780219782,0.51713091148483
+chexzero,gaussian,Observed,correct_to_wrong,0.30769230769230765,0.3064470525125291
+chexzero,gaussian,Observed,auc_drop,-0.08241758241758242,0.788950927847518
+chexzero,uniform,Clean Margin,flip,-0.32417582417582413,0.2798818688931399
+chexzero,uniform,Clean Margin,correct_to_wrong,0.2087912087912088,0.493621819356885
+chexzero,uniform,Clean Margin,auc_drop,0.20329670329670327,0.5053147342962486
+chexzero,uniform,Image Component,flip,-0.0879120879120879,0.7751954088891221
+chexzero,uniform,Image Component,correct_to_wrong,0.35714285714285715,0.23092986230203402
+chexzero,uniform,Image Component,auc_drop,0.2692307692307692,0.37373304228189164
+chexzero,uniform,Reference Projection,flip,-0.23076923076923078,0.44812738231536575
+chexzero,uniform,Reference Projection,correct_to_wrong,-0.7802197802197801,0.001652500657442955
+chexzero,uniform,Reference Projection,auc_drop,-0.12637362637362637,0.680785475070949
+chexzero,uniform,Direct Displacement,flip,0.14285714285714285,0.6415164215860882
+chexzero,uniform,Direct Displacement,correct_to_wrong,0.016483516483516484,0.9573761750901849
+chexzero,uniform,Direct Displacement,auc_drop,-0.3516483516483516,0.2386997053420337
+chexzero,uniform,Global Plane,flip,-0.005494505494505494,0.9857869107140623
+chexzero,uniform,Global Plane,correct_to_wrong,-0.6813186813186813,0.010340409451492895
+chexzero,uniform,Global Plane,auc_drop,-0.43956043956043955,0.13286024415692976
+chexzero,uniform,Local Plane,flip,0.17032967032967034,0.5779754288392673
+chexzero,uniform,Local Plane,correct_to_wrong,0.049450549450549455,0.8725444288811492
+chexzero,uniform,Local Plane,auc_drop,-0.2692307692307692,0.37373304228189164
+chexzero,uniform,Observed,flip,0.23626373626373626,0.4370835438311814
+chexzero,uniform,Observed,correct_to_wrong,0.2857142857142857,0.34400021825867
+chexzero,uniform,Observed,auc_drop,-0.13736263736263735,0.6545168402947126
+chexzero,salt_and_pepper,Clean Margin,flip,-0.2747252747252747,0.3636749816401784
+chexzero,salt_and_pepper,Clean Margin,correct_to_wrong,0.21428571428571427,0.4820544547023683
+chexzero,salt_and_pepper,Clean Margin,auc_drop,0.35714285714285715,0.23092986230203402
+chexzero,salt_and_pepper,Image Component,flip,-0.016483516483516484,0.9573761750901849
+chexzero,salt_and_pepper,Image Component,correct_to_wrong,0.4010989010989011,0.17435746494503282
+chexzero,salt_and_pepper,Image Component,auc_drop,0.3021978021978022,0.3156083662499549
+chexzero,salt_and_pepper,Reference Projection,flip,-0.37912087912087916,0.20140608996104353
+chexzero,salt_and_pepper,Reference Projection,correct_to_wrong,-0.7692307692307693,0.0021122295993498776
+chexzero,salt_and_pepper,Reference Projection,auc_drop,-0.049450549450549455,0.8725444288811492
+chexzero,salt_and_pepper,Direct Displacement,flip,0.13186813186813187,0.6676075762175147
+chexzero,salt_and_pepper,Direct Displacement,correct_to_wrong,0.054945054945054944,0.8585042942308735
+chexzero,salt_and_pepper,Direct Displacement,auc_drop,-0.26373626373626374,0.3839365166506743
+chexzero,salt_and_pepper,Global Plane,flip,-0.2582417582417582,0.39428401739736163
+chexzero,salt_and_pepper,Global Plane,correct_to_wrong,-0.7362637362637362,0.004107709360574612
+chexzero,salt_and_pepper,Global Plane,auc_drop,-0.3516483516483516,0.2386997053420337
+chexzero,salt_and_pepper,Local Plane,flip,0.15384615384615383,0.6157988686488814
+chexzero,salt_and_pepper,Local Plane,correct_to_wrong,0.16483516483516483,0.590478988652005
+chexzero,salt_and_pepper,Local Plane,auc_drop,-0.13186813186813187,0.6676075762175147
+chexzero,salt_and_pepper,Observed,flip,0.21978021978021978,0.47061485147214255
+chexzero,salt_and_pepper,Observed,correct_to_wrong,0.3186813186813187,0.2885831614447202
+chexzero,salt_and_pepper,Observed,auc_drop,0.1758241758241758,0.5655798619595345
+chexzero,grid_pattern,Clean Margin,flip,0.03846153846153846,0.9007243023389337
+chexzero,grid_pattern,Clean Margin,correct_to_wrong,0.21428571428571427,0.4820544547023683
+chexzero,grid_pattern,Clean Margin,auc_drop,0.4505494505494505,0.12233188767803571
+chexzero,grid_pattern,Image Component,flip,0.25274725274725274,0.40477407127094656
+chexzero,grid_pattern,Image Component,correct_to_wrong,0.4010989010989011,0.17435746494503282
+chexzero,grid_pattern,Image Component,auc_drop,0.45604395604395603,0.11728306543614495
+chexzero,grid_pattern,Reference Projection,flip,-0.39010989010989006,0.1875741161338378
+chexzero,grid_pattern,Reference Projection,correct_to_wrong,-0.7417582417582418,0.003701313735752625
+chexzero,grid_pattern,Reference Projection,auc_drop,-0.1758241758241758,0.5655798619595345
+chexzero,grid_pattern,Direct Displacement,flip,0.510989010989011,0.07432891414402144
+chexzero,grid_pattern,Direct Displacement,correct_to_wrong,0.14285714285714285,0.6415164215860882
+chexzero,grid_pattern,Direct Displacement,auc_drop,-0.0879120879120879,0.7751954088891221
+chexzero,grid_pattern,Global Plane,flip,-0.027472527472527472,0.929011729160351
+chexzero,grid_pattern,Global Plane,correct_to_wrong,-0.7197802197802198,0.005536115775787642
+chexzero,grid_pattern,Global Plane,auc_drop,-0.1868131868131868,0.5411235235098939
+chexzero,grid_pattern,Local Plane,flip,0.5494505494505494,0.05177062555916269
+chexzero,grid_pattern,Local Plane,correct_to_wrong,0.3186813186813187,0.2885831614447202
+chexzero,grid_pattern,Local Plane,auc_drop,0.13736263736263735,0.6545168402947126
+chexzero,grid_pattern,Observed,flip,0.576923076923077,0.03899262343244829
+chexzero,grid_pattern,Observed,correct_to_wrong,0.45604395604395603,0.11728306543614495
+chexzero,grid_pattern,Observed,auc_drop,0.08241758241758242,0.788950927847518
+chexzero,downscaling,Clean Margin,flip,0.03296703296703297,0.9148564744875125
+chexzero,downscaling,Clean Margin,correct_to_wrong,0.03296703296703297,0.9148564744875125
+chexzero,downscaling,Clean Margin,auc_drop,0.5494505494505494,0.05177062555916269
+chexzero,downscaling,Image Component,flip,0.35714285714285715,0.23092986230203402
+chexzero,downscaling,Image Component,correct_to_wrong,0.2747252747252747,0.3636749816401784
+chexzero,downscaling,Image Component,auc_drop,0.4175824175824176,0.1556747536334745
+chexzero,downscaling,Reference Projection,flip,-0.24725274725274726,0.4154051197255382
+chexzero,downscaling,Reference Projection,correct_to_wrong,-0.5164835164835164,0.07074904067496371
+chexzero,downscaling,Reference Projection,auc_drop,0.18131868131868134,0.5532950092839335
+chexzero,downscaling,Direct Displacement,flip,0.5054945054945055,0.07803332731018388
+chexzero,downscaling,Direct Displacement,correct_to_wrong,-0.15934065934065936,0.6030877531318972
+chexzero,downscaling,Direct Displacement,auc_drop,-0.016483516483516484,0.9573761750901849
+chexzero,downscaling,Global Plane,flip,0.1758241758241758,0.5655798619595345
+chexzero,downscaling,Global Plane,correct_to_wrong,-0.5384615384615384,0.057634433470466075
+chexzero,downscaling,Global Plane,auc_drop,-0.0934065934065934,0.7615000227827016
+chexzero,downscaling,Local Plane,flip,0.5549450549450549,0.04900449559833098
+chexzero,downscaling,Local Plane,correct_to_wrong,-0.13186813186813187,0.6676075762175147
+chexzero,downscaling,Local Plane,auc_drop,-0.03296703296703297,0.9148564744875125
+chexzero,downscaling,Observed,flip,0.4340659340659341,0.1383423778882127
+chexzero,downscaling,Observed,correct_to_wrong,-0.16483516483516483,0.590478988652005
+chexzero,downscaling,Observed,auc_drop,0.14285714285714285,0.6415164215860882
+chexzero,contrast_increase,Clean Margin,flip,-0.5,0.08186423116569437
+chexzero,contrast_increase,Clean Margin,correct_to_wrong,-0.3131868131868132,0.2974384220710292
+chexzero,contrast_increase,Clean Margin,auc_drop,0.23076923076923078,0.44812738231536575
+chexzero,contrast_increase,Image Component,flip,-0.26373626373626374,0.3839365166506743
+chexzero,contrast_increase,Image Component,correct_to_wrong,-0.23076923076923078,0.44812738231536575
+chexzero,contrast_increase,Image Component,auc_drop,0.18131868131868134,0.5532950092839335
+chexzero,contrast_increase,Reference Projection,flip,-0.13186813186813187,0.6676075762175147
+chexzero,contrast_increase,Reference Projection,correct_to_wrong,-0.2857142857142857,0.34400021825867
+chexzero,contrast_increase,Reference Projection,auc_drop,-0.3021978021978022,0.3156083662499549
+chexzero,contrast_increase,Direct Displacement,flip,-0.2967032967032967,0.3249215884859752
+chexzero,contrast_increase,Direct Displacement,correct_to_wrong,-0.10989010989010989,0.7208097995138618
+chexzero,contrast_increase,Direct Displacement,auc_drop,-0.1043956043956044,0.7343037452877026
+chexzero,contrast_increase,Global Plane,flip,-0.39560439560439564,0.1808891631049407
+chexzero,contrast_increase,Global Plane,correct_to_wrong,-0.13736263736263735,0.6545168402947126
+chexzero,contrast_increase,Global Plane,auc_drop,-0.16483516483516483,0.590478988652005
+chexzero,contrast_increase,Local Plane,flip,-0.25274725274725274,0.40477407127094656
+chexzero,contrast_increase,Local Plane,correct_to_wrong,-0.16483516483516483,0.590478988652005
+chexzero,contrast_increase,Local Plane,auc_drop,-0.07142857142857142,0.816628040676086
+chexzero,contrast_increase,Observed,flip,0.41208791208791207,0.16175105277252633
+chexzero,contrast_increase,Observed,correct_to_wrong,-0.010989010989010988,0.971577682777073
+chexzero,contrast_increase,Observed,auc_drop,0.09890109890109891,0.7478683035983906
+chexzero,contrast_decrease,Clean Margin,flip,-0.5549450549450549,0.04900449559833098
+chexzero,contrast_decrease,Clean Margin,correct_to_wrong,0.10989010989010989,0.7208097995138618
+chexzero,contrast_decrease,Clean Margin,auc_drop,0.17032967032967034,0.5779754288392673
+chexzero,contrast_decrease,Image Component,flip,-0.3626373626373627,0.22331572029248162
+chexzero,contrast_decrease,Image Component,correct_to_wrong,0.13186813186813187,0.6676075762175147
+chexzero,contrast_decrease,Image Component,auc_drop,0.4010989010989011,0.17435746494503282
+chexzero,contrast_decrease,Reference Projection,flip,-0.1043956043956044,0.7343037452877026
+chexzero,contrast_decrease,Reference Projection,correct_to_wrong,-0.4505494505494505,0.12233188767803571
+chexzero,contrast_decrease,Reference Projection,auc_drop,-0.0934065934065934,0.7615000227827016
+chexzero,contrast_decrease,Direct Displacement,flip,-0.1043956043956044,0.7343037452877026
+chexzero,contrast_decrease,Direct Displacement,correct_to_wrong,-0.2582417582417582,0.39428401739736163
+chexzero,contrast_decrease,Direct Displacement,auc_drop,-0.19230769230769232,0.5290679872349875
+chexzero,contrast_decrease,Global Plane,flip,-0.06043956043956044,0.8445023706449684
+chexzero,contrast_decrease,Global Plane,correct_to_wrong,-0.5934065934065934,0.03252444027009699
+chexzero,contrast_decrease,Global Plane,auc_drop,-0.5604395604395606,0.04634590589406461
+chexzero,contrast_decrease,Local Plane,flip,-0.03846153846153846,0.9007243023389337
+chexzero,contrast_decrease,Local Plane,correct_to_wrong,-0.21428571428571427,0.4820544547023683
+chexzero,contrast_decrease,Local Plane,auc_drop,-0.16483516483516483,0.590478988652005
+chexzero,contrast_decrease,Observed,flip,0.11538461538461539,0.7073898735142602
+chexzero,contrast_decrease,Observed,correct_to_wrong,-0.07692307692307691,0.8027630076692551
+chexzero,contrast_decrease,Observed,auc_drop,-0.07692307692307691,0.8027630076692551
+chexzero,brightness_increase,Clean Margin,flip,-0.40659340659340654,0.16797834614789645
+chexzero,brightness_increase,Clean Margin,correct_to_wrong,0.07142857142857142,0.816628040676086
+chexzero,brightness_increase,Clean Margin,auc_drop,0.30769230769230765,0.3064470525125291
+chexzero,brightness_increase,Image Component,flip,-0.17032967032967034,0.5779754288392673
+chexzero,brightness_increase,Image Component,correct_to_wrong,0.20329670329670327,0.5053147342962486
+chexzero,brightness_increase,Image Component,auc_drop,0.42857142857142855,0.14397143468783608
+chexzero,brightness_increase,Reference Projection,flip,-0.25274725274725274,0.40477407127094656
+chexzero,brightness_increase,Reference Projection,correct_to_wrong,-0.7362637362637362,0.004107709360574612
+chexzero,brightness_increase,Reference Projection,auc_drop,-0.016483516483516484,0.9573761750901849
+chexzero,brightness_increase,Direct Displacement,flip,-0.06043956043956044,0.8445023706449684
+chexzero,brightness_increase,Direct Displacement,correct_to_wrong,-0.13186813186813187,0.6676075762175147
+chexzero,brightness_increase,Direct Displacement,auc_drop,-0.13736263736263735,0.6545168402947126
+chexzero,brightness_increase,Global Plane,flip,-0.15934065934065936,0.6030877531318972
+chexzero,brightness_increase,Global Plane,correct_to_wrong,-0.6648351648351648,0.013165575845550252
+chexzero,brightness_increase,Global Plane,auc_drop,-0.34065934065934067,0.2547064607541252
+chexzero,brightness_increase,Local Plane,flip,-0.027472527472527472,0.929011729160351
+chexzero,brightness_increase,Local Plane,correct_to_wrong,-0.08241758241758242,0.788950927847518
+chexzero,brightness_increase,Local Plane,auc_drop,-0.07142857142857142,0.816628040676086
+chexzero,brightness_increase,Observed,flip,-0.06043956043956044,0.8445023706449684
+chexzero,brightness_increase,Observed,correct_to_wrong,0.26373626373626374,0.3839365166506743
+chexzero,brightness_increase,Observed,auc_drop,0.18131868131868134,0.5532950092839335
+chexzero,brightness_decrease,Clean Margin,flip,-0.21978021978021978,0.47061485147214255
+chexzero,brightness_decrease,Clean Margin,correct_to_wrong,0.09890109890109891,0.7478683035983906
+chexzero,brightness_decrease,Clean Margin,auc_drop,0.5,0.08186423116569437
+chexzero,brightness_decrease,Image Component,flip,-0.054945054945054944,0.8585042942308735
+chexzero,brightness_decrease,Image Component,correct_to_wrong,0.17032967032967034,0.5779754288392673
+chexzero,brightness_decrease,Image Component,auc_drop,0.39010989010989006,0.1875741161338378
+chexzero,brightness_decrease,Reference Projection,flip,-0.3131868131868132,0.2974384220710292
+chexzero,brightness_decrease,Reference Projection,correct_to_wrong,-0.5,0.08186423116569437
+chexzero,brightness_decrease,Reference Projection,auc_drop,0.07142857142857142,0.816628040676086
+chexzero,brightness_decrease,Direct Displacement,flip,0.005494505494505494,0.9857869107140623
+chexzero,brightness_decrease,Direct Displacement,correct_to_wrong,-0.6098901098901099,0.026877834421252016
+chexzero,brightness_decrease,Direct Displacement,auc_drop,-0.2087912087912088,0.493621819356885
+chexzero,brightness_decrease,Global Plane,flip,-0.19230769230769232,0.5290679872349875
+chexzero,brightness_decrease,Global Plane,correct_to_wrong,-0.6758241758241759,0.011225245577668611
+chexzero,brightness_decrease,Global Plane,auc_drop,-0.32417582417582413,0.2798818688931399
+chexzero,brightness_decrease,Local Plane,flip,-0.06593406593406594,0.8305423857560938
+chexzero,brightness_decrease,Local Plane,correct_to_wrong,-0.4725274725274725,0.10298105029992852
+chexzero,brightness_decrease,Local Plane,auc_drop,-0.03846153846153846,0.9007243023389337
+chexzero,brightness_decrease,Observed,flip,0.24725274725274726,0.4154051197255382
+chexzero,brightness_decrease,Observed,correct_to_wrong,-0.10989010989010989,0.7208097995138618
+chexzero,brightness_decrease,Observed,auc_drop,-0.2692307692307692,0.37373304228189164
+biovil,gaussian,Clean Margin,flip,0.3131868131868132,0.2974384220710292
+biovil,gaussian,Clean Margin,correct_to_wrong,-0.08241758241758242,0.788950927847518
+biovil,gaussian,Clean Margin,auc_drop,0.6153846153846153,0.02516711655189929
+biovil,gaussian,Image Component,flip,0.2967032967032967,0.3249215884859752
+biovil,gaussian,Image Component,correct_to_wrong,-0.03846153846153846,0.9007243023389337
+biovil,gaussian,Image Component,auc_drop,0.5659340659340659,0.04379259223545482
+biovil,gaussian,Reference Projection,flip,0.2967032967032967,0.3249215884859752
+biovil,gaussian,Reference Projection,correct_to_wrong,-0.15934065934065936,0.6030877531318972
+biovil,gaussian,Reference Projection,auc_drop,0.4835164835164835,0.0941346925969393
+biovil,gaussian,Direct Displacement,flip,0.3186813186813187,0.2885831614447202
+biovil,gaussian,Direct Displacement,correct_to_wrong,-0.25274725274725274,0.40477407127094656
+biovil,gaussian,Direct Displacement,auc_drop,0.5934065934065934,0.03252444027009699
+biovil,gaussian,Global Plane,flip,0.39010989010989006,0.1875741161338378
+biovil,gaussian,Global Plane,correct_to_wrong,0.0,1.0
+biovil,gaussian,Global Plane,auc_drop,0.6428571428571429,0.017792450692375696
+biovil,gaussian,Local Plane,flip,0.38461538461538464,0.19441291997748622
+biovil,gaussian,Local Plane,correct_to_wrong,-0.17032967032967034,0.5779754288392673
+biovil,gaussian,Local Plane,auc_drop,0.6538461538461539,0.015348516732105476
+biovil,gaussian,Observed,flip,0.34615384615384615,0.24662526251007164
+biovil,gaussian,Observed,correct_to_wrong,0.15384615384615383,0.6157988686488814
+biovil,gaussian,Observed,auc_drop,0.521978021978022,0.06729171199351018
+biovil,uniform,Clean Margin,flip,0.2747252747252747,0.3636749816401784
+biovil,uniform,Clean Margin,correct_to_wrong,-0.1043956043956044,0.7343037452877026
+biovil,uniform,Clean Margin,auc_drop,0.6153846153846153,0.02516711655189929
+biovil,uniform,Image Component,flip,0.2582417582417582,0.39428401739736163
+biovil,uniform,Image Component,correct_to_wrong,-0.054945054945054944,0.8585042942308735
+biovil,uniform,Image Component,auc_drop,0.5659340659340659,0.04379259223545482
+biovil,uniform,Reference Projection,flip,0.2912087912087912,0.3343858561975295
+biovil,uniform,Reference Projection,correct_to_wrong,-0.054945054945054944,0.8585042942308735
+biovil,uniform,Reference Projection,auc_drop,0.532967032967033,0.06073650306561792
+biovil,uniform,Direct Displacement,flip,0.38461538461538464,0.19441291997748622
+biovil,uniform,Direct Displacement,correct_to_wrong,-0.14835164835164835,0.6286094178894162
+biovil,uniform,Direct Displacement,auc_drop,0.6483516483516483,0.016536698804267252
+biovil,uniform,Global Plane,flip,0.40659340659340654,0.16797834614789645
+biovil,uniform,Global Plane,correct_to_wrong,-0.010989010989010988,0.971577682777073
+biovil,uniform,Global Plane,auc_drop,0.6263736263736264,0.02198860240988966
+biovil,uniform,Local Plane,flip,0.40659340659340654,0.16797834614789645
+biovil,uniform,Local Plane,correct_to_wrong,-0.07692307692307691,0.8027630076692551
+biovil,uniform,Local Plane,auc_drop,0.6373626373626374,0.0191181137774633
+biovil,uniform,Observed,flip,0.30769230769230765,0.3064470525125291
+biovil,uniform,Observed,correct_to_wrong,0.12087912087912088,0.6940473279966857
+biovil,uniform,Observed,auc_drop,0.5384615384615384,0.057634433470466075
+biovil,salt_and_pepper,Clean Margin,flip,0.42857142857142855,0.14397143468783608
+biovil,salt_and_pepper,Clean Margin,correct_to_wrong,-0.07142857142857142,0.816628040676086
+biovil,salt_and_pepper,Clean Margin,auc_drop,0.46153846153846156,0.11237597055825145
+biovil,salt_and_pepper,Image Component,flip,0.39560439560439564,0.1808891631049407
+biovil,salt_and_pepper,Image Component,correct_to_wrong,0.021978021978021976,0.9431862416608072
+biovil,salt_and_pepper,Image Component,auc_drop,0.38461538461538464,0.19441291997748622
+biovil,salt_and_pepper,Reference Projection,flip,0.521978021978022,0.06729171199351018
+biovil,salt_and_pepper,Reference Projection,correct_to_wrong,0.0,1.0
+biovil,salt_and_pepper,Reference Projection,auc_drop,0.03296703296703297,0.9148564744875125
+biovil,salt_and_pepper,Direct Displacement,flip,0.6923076923076923,0.008730317796749324
+biovil,salt_and_pepper,Direct Displacement,correct_to_wrong,-0.22527472527472525,0.4593051427250058
+biovil,salt_and_pepper,Direct Displacement,auc_drop,0.18131868131868134,0.5532950092839335
+biovil,salt_and_pepper,Global Plane,flip,0.3681318681318681,0.21585718064938147
+biovil,salt_and_pepper,Global Plane,correct_to_wrong,0.016483516483516484,0.9573761750901849
+biovil,salt_and_pepper,Global Plane,auc_drop,0.24175824175824176,0.42617551959450883
+biovil,salt_and_pepper,Local Plane,flip,0.7087912087912087,0.006681784135857957
+biovil,salt_and_pepper,Local Plane,correct_to_wrong,-0.23626373626373626,0.4370835438311814
+biovil,salt_and_pepper,Local Plane,auc_drop,0.1868131868131868,0.5411235235098939
+biovil,salt_and_pepper,Observed,flip,0.35714285714285715,0.23092986230203402
+biovil,salt_and_pepper,Observed,correct_to_wrong,0.07142857142857142,0.816628040676086
+biovil,salt_and_pepper,Observed,auc_drop,0.26373626373626374,0.3839365166506743
+biovil,grid_pattern,Clean Margin,flip,-0.23076923076923078,0.44812738231536575
+biovil,grid_pattern,Clean Margin,correct_to_wrong,0.12087912087912088,0.6940473279966857
+biovil,grid_pattern,Clean Margin,auc_drop,0.521978021978022,0.06729171199351018
+biovil,grid_pattern,Image Component,flip,-0.30769230769230765,0.3064470525125291
+biovil,grid_pattern,Image Component,correct_to_wrong,0.2912087912087912,0.3343858561975295
+biovil,grid_pattern,Image Component,auc_drop,0.42857142857142855,0.14397143468783608
+biovil,grid_pattern,Reference Projection,flip,-0.6318681318681317,0.020516042572872466
+biovil,grid_pattern,Reference Projection,correct_to_wrong,-0.07692307692307691,0.8027630076692551
+biovil,grid_pattern,Reference Projection,auc_drop,-0.010989010989010988,0.971577682777073
+biovil,grid_pattern,Direct Displacement,flip,-0.5,0.08186423116569437
+biovil,grid_pattern,Direct Displacement,correct_to_wrong,-0.005494505494505494,0.9857869107140623
+biovil,grid_pattern,Direct Displacement,auc_drop,0.43956043956043955,0.13286024415692976
+biovil,grid_pattern,Global Plane,flip,-0.4175824175824176,0.1556747536334745
+biovil,grid_pattern,Global Plane,correct_to_wrong,-0.3131868131868132,0.2974384220710292
+biovil,grid_pattern,Global Plane,auc_drop,0.18131868131868134,0.5532950092839335
+biovil,grid_pattern,Local Plane,flip,-0.510989010989011,0.07432891414402144
+biovil,grid_pattern,Local Plane,correct_to_wrong,0.054945054945054944,0.8585042942308735
+biovil,grid_pattern,Local Plane,auc_drop,0.43956043956043955,0.13286024415692976
+biovil,grid_pattern,Observed,flip,0.6373626373626374,0.0191181137774633
+biovil,grid_pattern,Observed,correct_to_wrong,-0.3626373626373627,0.22331572029248162
+biovil,grid_pattern,Observed,auc_drop,-0.005494505494505494,0.9857869107140623
+biovil,downscaling,Clean Margin,flip,-0.16483516483516483,0.590478988652005
+biovil,downscaling,Clean Margin,correct_to_wrong,-0.14285714285714285,0.6415164215860882
+biovil,downscaling,Clean Margin,auc_drop,0.7417582417582418,0.003701313735752625
+biovil,downscaling,Image Component,flip,-0.3186813186813187,0.2885831614447202
+biovil,downscaling,Image Component,correct_to_wrong,-0.14285714285714285,0.6415164215860882
+biovil,downscaling,Image Component,auc_drop,0.6648351648351648,0.013165575845550252
+biovil,downscaling,Reference Projection,flip,0.4340659340659341,0.1383423778882127
+biovil,downscaling,Reference Projection,correct_to_wrong,0.06593406593406594,0.8305423857560938
+biovil,downscaling,Reference Projection,auc_drop,-0.13736263736263735,0.6545168402947126
+biovil,downscaling,Direct Displacement,flip,0.41208791208791207,0.16175105277252633
+biovil,downscaling,Direct Displacement,correct_to_wrong,0.22527472527472525,0.4593051427250058
+biovil,downscaling,Direct Displacement,auc_drop,0.48901098901098894,0.08991308230865638
+biovil,downscaling,Global Plane,flip,0.6703296703296703,0.012166220319952023
+biovil,downscaling,Global Plane,correct_to_wrong,0.12637362637362637,0.680785475070949
+biovil,downscaling,Global Plane,auc_drop,0.005494505494505494,0.9857869107140623
+biovil,downscaling,Local Plane,flip,0.34615384615384615,0.24662526251007164
+biovil,downscaling,Local Plane,correct_to_wrong,0.20329670329670327,0.5053147342962486
+biovil,downscaling,Local Plane,auc_drop,0.5384615384615384,0.057634433470466075
+biovil,downscaling,Observed,flip,0.47802197802197804,0.0984901154163899
+biovil,downscaling,Observed,correct_to_wrong,0.5989010989010989,0.030554114172937866
+biovil,downscaling,Observed,auc_drop,0.6153846153846153,0.02516711655189929
+biovil,contrast_increase,Clean Margin,flip,-0.4175824175824176,0.1556747536334745
+biovil,contrast_increase,Clean Margin,correct_to_wrong,-0.1758241758241758,0.5655798619595345
+biovil,contrast_increase,Clean Margin,auc_drop,0.06593406593406594,0.8305423857560938
+biovil,contrast_increase,Image Component,flip,-0.5714285714285714,0.04134226737172355
+biovil,contrast_increase,Image Component,correct_to_wrong,-0.21428571428571427,0.4820544547023683
+biovil,contrast_increase,Image Component,auc_drop,0.054945054945054944,0.8585042942308735
+biovil,contrast_increase,Reference Projection,flip,-0.12087912087912088,0.6940473279966857
+biovil,contrast_increase,Reference Projection,correct_to_wrong,-0.41208791208791207,0.16175105277252633
+biovil,contrast_increase,Reference Projection,auc_drop,-0.2912087912087912,0.3343858561975295
+biovil,contrast_increase,Direct Displacement,flip,-0.15384615384615383,0.6157988686488814
+biovil,contrast_increase,Direct Displacement,correct_to_wrong,-0.2692307692307692,0.37373304228189164
+biovil,contrast_increase,Direct Displacement,auc_drop,-0.12087912087912088,0.6940473279966857
+biovil,contrast_increase,Global Plane,flip,0.2967032967032967,0.3249215884859752
+biovil,contrast_increase,Global Plane,correct_to_wrong,-0.4230769230769231,0.14974854155496814
+biovil,contrast_increase,Global Plane,auc_drop,-0.33516483516483514,0.2629431403593601
+biovil,contrast_increase,Local Plane,flip,-0.20329670329670327,0.5053147342962486
+biovil,contrast_increase,Local Plane,correct_to_wrong,-0.2857142857142857,0.34400021825867
+biovil,contrast_increase,Local Plane,auc_drop,-0.0934065934065934,0.7615000227827016
+biovil,contrast_increase,Observed,flip,0.47802197802197804,0.0984901154163899
+biovil,contrast_increase,Observed,correct_to_wrong,-0.16483516483516483,0.590478988652005
+biovil,contrast_increase,Observed,auc_drop,0.1043956043956044,0.7343037452877026
+biovil,contrast_decrease,Clean Margin,flip,-0.5164835164835164,0.07074904067496371
+biovil,contrast_decrease,Clean Margin,correct_to_wrong,-0.06043956043956044,0.8445023706449684
+biovil,contrast_decrease,Clean Margin,auc_drop,0.4450549450549451,0.12752383613843676
+biovil,contrast_decrease,Image Component,flip,-0.6208791208791209,0.02353816709643306
+biovil,contrast_decrease,Image Component,correct_to_wrong,-0.15934065934065936,0.6030877531318972
+biovil,contrast_decrease,Image Component,auc_drop,0.34065934065934067,0.2547064607541252
+biovil,contrast_decrease,Reference Projection,flip,0.23626373626373626,0.4370835438311814
+biovil,contrast_decrease,Reference Projection,correct_to_wrong,0.0934065934065934,0.7615000227827016
+biovil,contrast_decrease,Reference Projection,auc_drop,0.2692307692307692,0.37373304228189164
+biovil,contrast_decrease,Direct Displacement,flip,0.04395604395604395,0.8866190227890784
+biovil,contrast_decrease,Direct Displacement,correct_to_wrong,0.34065934065934067,0.2547064607541252
+biovil,contrast_decrease,Direct Displacement,auc_drop,0.5439560439560439,0.05464653454086549
+biovil,contrast_decrease,Global Plane,flip,0.34065934065934067,0.2547064607541252
+biovil,contrast_decrease,Global Plane,correct_to_wrong,0.3626373626373627,0.22331572029248162
+biovil,contrast_decrease,Global Plane,auc_drop,0.39010989010989006,0.1875741161338378
+biovil,contrast_decrease,Local Plane,flip,-0.027472527472527472,0.929011729160351
+biovil,contrast_decrease,Local Plane,correct_to_wrong,0.37912087912087916,0.20140608996104353
+biovil,contrast_decrease,Local Plane,auc_drop,0.5989010989010989,0.030554114172937866
+biovil,contrast_decrease,Observed,flip,0.5384615384615384,0.057634433470466075
+biovil,contrast_decrease,Observed,correct_to_wrong,0.6263736263736264,0.02198860240988966
+biovil,contrast_decrease,Observed,auc_drop,-0.23076923076923078,0.44812738231536575
+biovil,brightness_increase,Clean Margin,flip,-0.34615384615384615,0.24662526251007164
+biovil,brightness_increase,Clean Margin,correct_to_wrong,-0.4450549450549451,0.12752383613843676
+biovil,brightness_increase,Clean Margin,auc_drop,0.5659340659340659,0.04379259223545482
+biovil,brightness_increase,Image Component,flip,-0.4725274725274725,0.10298105029992852
+biovil,brightness_increase,Image Component,correct_to_wrong,-0.38461538461538464,0.19441291997748622
+biovil,brightness_increase,Image Component,auc_drop,0.5,0.08186423116569437
+biovil,brightness_increase,Reference Projection,flip,0.6758241758241759,0.011225245577668611
+biovil,brightness_increase,Reference Projection,correct_to_wrong,0.17032967032967034,0.5779754288392673
+biovil,brightness_increase,Reference Projection,auc_drop,-0.1043956043956044,0.7343037452877026
+biovil,brightness_increase,Direct Displacement,flip,0.3186813186813187,0.2885831614447202
+biovil,brightness_increase,Direct Displacement,correct_to_wrong,-0.08241758241758242,0.788950927847518
+biovil,brightness_increase,Direct Displacement,auc_drop,0.3626373626373627,0.22331572029248162
+biovil,brightness_increase,Global Plane,flip,0.6098901098901099,0.026877834421252016
+biovil,brightness_increase,Global Plane,correct_to_wrong,-0.03846153846153846,0.9007243023389337
+biovil,brightness_increase,Global Plane,auc_drop,-0.03846153846153846,0.9007243023389337
+biovil,brightness_increase,Local Plane,flip,0.13186813186813187,0.6676075762175147
+biovil,brightness_increase,Local Plane,correct_to_wrong,-0.21428571428571427,0.4820544547023683
+biovil,brightness_increase,Local Plane,auc_drop,0.4175824175824176,0.1556747536334745
+biovil,brightness_increase,Observed,flip,0.7967032967032966,0.0011136526522685867
+biovil,brightness_increase,Observed,correct_to_wrong,0.39010989010989006,0.1875741161338378
+biovil,brightness_increase,Observed,auc_drop,0.3186813186813187,0.2885831614447202
+biovil,brightness_decrease,Clean Margin,flip,0.25274725274725274,0.40477407127094656
+biovil,brightness_decrease,Clean Margin,correct_to_wrong,0.6208791208791209,0.02353816709643306
+biovil,brightness_decrease,Clean Margin,auc_drop,0.7747252747252747,0.0018713615028719075
+biovil,brightness_decrease,Image Component,flip,0.13736263736263735,0.6545168402947126
+biovil,brightness_decrease,Image Component,correct_to_wrong,0.5439560439560439,0.05464653454086549
+biovil,brightness_decrease,Image Component,auc_drop,0.7527472527472527,0.0029822333891698486
+biovil,brightness_decrease,Reference Projection,flip,0.34065934065934067,0.2547064607541252
+biovil,brightness_decrease,Reference Projection,correct_to_wrong,0.2967032967032967,0.3249215884859752
+biovil,brightness_decrease,Reference Projection,auc_drop,0.5659340659340659,0.04379259223545482
+biovil,brightness_decrease,Direct Displacement,flip,0.23626373626373626,0.4370835438311814
+biovil,brightness_decrease,Direct Displacement,correct_to_wrong,0.576923076923077,0.03899262343244829
+biovil,brightness_decrease,Direct Displacement,auc_drop,0.8131868131868131,0.0007236077236996977
+biovil,brightness_decrease,Global Plane,flip,0.37912087912087916,0.20140608996104353
+biovil,brightness_decrease,Global Plane,correct_to_wrong,0.43956043956043955,0.13286024415692976
+biovil,brightness_decrease,Global Plane,auc_drop,0.4340659340659341,0.1383423778882127
+biovil,brightness_decrease,Local Plane,flip,0.3681318681318681,0.21585718064938147
+biovil,brightness_decrease,Local Plane,correct_to_wrong,0.5934065934065934,0.03252444027009699
+biovil,brightness_decrease,Local Plane,auc_drop,0.8626373626373626,0.00014744785947619764
+biovil,brightness_decrease,Observed,flip,0.45604395604395603,0.11728306543614495
+biovil,brightness_decrease,Observed,correct_to_wrong,0.7692307692307693,0.0021122295993498776
+biovil,brightness_decrease,Observed,auc_drop,0.7582417582417583,0.0026660786121372876
+biovil-t,gaussian,Clean Margin,flip,0.7912087912087913,0.0012750239017411194
+biovil-t,gaussian,Clean Margin,correct_to_wrong,-0.06043956043956044,0.8445023706449684
+biovil-t,gaussian,Clean Margin,auc_drop,0.23076923076923078,0.44812738231536575
+biovil-t,gaussian,Image Component,flip,0.7692307692307693,0.0021122295993498776
+biovil-t,gaussian,Image Component,correct_to_wrong,0.0,1.0
+biovil-t,gaussian,Image Component,auc_drop,0.09890109890109891,0.7478683035983906
+biovil-t,gaussian,Reference Projection,flip,0.45604395604395603,0.11728306543614495
+biovil-t,gaussian,Reference Projection,correct_to_wrong,0.3131868131868132,0.2974384220710292
+biovil-t,gaussian,Reference Projection,auc_drop,0.22527472527472525,0.4593051427250058
+biovil-t,gaussian,Direct Displacement,flip,0.7692307692307693,0.0021122295993498776
+biovil-t,gaussian,Direct Displacement,correct_to_wrong,0.21428571428571427,0.4820544547023683
+biovil-t,gaussian,Direct Displacement,auc_drop,0.20329670329670327,0.5053147342962486
+biovil-t,gaussian,Global Plane,flip,0.6648351648351648,0.013165575845550252
+biovil-t,gaussian,Global Plane,correct_to_wrong,-0.07692307692307691,0.8027630076692551
+biovil-t,gaussian,Global Plane,auc_drop,0.4505494505494505,0.12233188767803571
+biovil-t,gaussian,Local Plane,flip,0.7857142857142857,0.0014541896038438224
+biovil-t,gaussian,Local Plane,correct_to_wrong,0.14285714285714285,0.6415164215860882
+biovil-t,gaussian,Local Plane,auc_drop,0.25274725274725274,0.40477407127094656
+biovil-t,gaussian,Observed,flip,0.9065934065934067,1.9296152005272254e-05
+biovil-t,gaussian,Observed,correct_to_wrong,-0.21978021978021978,0.47061485147214255
+biovil-t,gaussian,Observed,auc_drop,0.34065934065934067,0.2547064607541252
+biovil-t,uniform,Clean Margin,flip,0.8021978021978022,0.0009687789139250084
+biovil-t,uniform,Clean Margin,correct_to_wrong,-0.14835164835164835,0.6286094178894162
+biovil-t,uniform,Clean Margin,auc_drop,0.2912087912087912,0.3343858561975295
+biovil-t,uniform,Image Component,flip,0.7802197802197801,0.001652500657442955
+biovil-t,uniform,Image Component,correct_to_wrong,-0.1043956043956044,0.7343037452877026
+biovil-t,uniform,Image Component,auc_drop,0.15934065934065936,0.6030877531318972
+biovil-t,uniform,Reference Projection,flip,0.4340659340659341,0.1383423778882127
+biovil-t,uniform,Reference Projection,correct_to_wrong,0.3516483516483516,0.2386997053420337
+biovil-t,uniform,Reference Projection,auc_drop,0.19230769230769232,0.5290679872349875
+biovil-t,uniform,Direct Displacement,flip,0.7802197802197801,0.001652500657442955
+biovil-t,uniform,Direct Displacement,correct_to_wrong,0.13186813186813187,0.6676075762175147
+biovil-t,uniform,Direct Displacement,auc_drop,0.23626373626373626,0.4370835438311814
+biovil-t,uniform,Global Plane,flip,0.7142857142857143,0.006088305245824148
+biovil-t,uniform,Global Plane,correct_to_wrong,-0.15934065934065936,0.6030877531318972
+biovil-t,uniform,Global Plane,auc_drop,0.39010989010989006,0.1875741161338378
+biovil-t,uniform,Local Plane,flip,0.7472527472527472,0.003326741383429984
+biovil-t,uniform,Local Plane,correct_to_wrong,0.14285714285714285,0.6415164215860882
+biovil-t,uniform,Local Plane,auc_drop,0.2692307692307692,0.37373304228189164
+biovil-t,uniform,Observed,flip,0.945054945054945,1.1239312789557584e-06
+biovil-t,uniform,Observed,correct_to_wrong,-0.26373626373626374,0.3839365166506743
+biovil-t,uniform,Observed,auc_drop,0.30769230769230765,0.3064470525125291
+biovil-t,salt_and_pepper,Clean Margin,flip,0.2582417582417582,0.39428401739736163
+biovil-t,salt_and_pepper,Clean Margin,correct_to_wrong,-0.04395604395604395,0.8866190227890784
+biovil-t,salt_and_pepper,Clean Margin,auc_drop,0.5714285714285714,0.04134226737172355
+biovil-t,salt_and_pepper,Image Component,flip,0.13186813186813187,0.6676075762175147
+biovil-t,salt_and_pepper,Image Component,correct_to_wrong,0.0,1.0
+biovil-t,salt_and_pepper,Image Component,auc_drop,0.532967032967033,0.06073650306561792
+biovil-t,salt_and_pepper,Reference Projection,flip,-0.18131868131868134,0.5532950092839335
+biovil-t,salt_and_pepper,Reference Projection,correct_to_wrong,0.6923076923076923,0.008730317796749324
+biovil-t,salt_and_pepper,Reference Projection,auc_drop,0.42857142857142855,0.14397143468783608
+biovil-t,salt_and_pepper,Direct Displacement,flip,0.16483516483516483,0.590478988652005
+biovil-t,salt_and_pepper,Direct Displacement,correct_to_wrong,0.4230769230769231,0.14974854155496814
+biovil-t,salt_and_pepper,Direct Displacement,auc_drop,0.5054945054945055,0.07803332731018388
+biovil-t,salt_and_pepper,Global Plane,flip,0.0934065934065934,0.7615000227827016
+biovil-t,salt_and_pepper,Global Plane,correct_to_wrong,0.4230769230769231,0.14974854155496814
+biovil-t,salt_and_pepper,Global Plane,auc_drop,0.5879120879120878,0.03458605834210788
+biovil-t,salt_and_pepper,Local Plane,flip,0.16483516483516483,0.590478988652005
+biovil-t,salt_and_pepper,Local Plane,correct_to_wrong,0.4230769230769231,0.14974854155496814
+biovil-t,salt_and_pepper,Local Plane,auc_drop,0.5054945054945055,0.07803332731018388
+biovil-t,salt_and_pepper,Observed,flip,0.5,0.08186423116569437
+biovil-t,salt_and_pepper,Observed,correct_to_wrong,0.3021978021978022,0.3156083662499549
+biovil-t,salt_and_pepper,Observed,auc_drop,0.4010989010989011,0.17435746494503282
+biovil-t,grid_pattern,Clean Margin,flip,-0.4230769230769231,0.14974854155496814
+biovil-t,grid_pattern,Clean Margin,correct_to_wrong,0.6593406593406593,0.014225578511456706
+biovil-t,grid_pattern,Clean Margin,auc_drop,0.5384615384615384,0.057634433470466075
+biovil-t,grid_pattern,Image Component,flip,-0.4450549450549451,0.12752383613843676
+biovil-t,grid_pattern,Image Component,correct_to_wrong,0.7637362637362637,0.002376614797908445
+biovil-t,grid_pattern,Image Component,auc_drop,0.532967032967033,0.06073650306561792
+biovil-t,grid_pattern,Reference Projection,flip,-0.510989010989011,0.07432891414402144
+biovil-t,grid_pattern,Reference Projection,correct_to_wrong,0.25274725274725274,0.40477407127094656
+biovil-t,grid_pattern,Reference Projection,auc_drop,0.1758241758241758,0.5655798619595345
+biovil-t,grid_pattern,Direct Displacement,flip,-0.4835164835164835,0.0941346925969393
+biovil-t,grid_pattern,Direct Displacement,correct_to_wrong,0.8076923076923077,0.0008391600097274243
+biovil-t,grid_pattern,Direct Displacement,auc_drop,0.6208791208791209,0.02353816709643306
+biovil-t,grid_pattern,Global Plane,flip,-0.16483516483516483,0.590478988652005
+biovil-t,grid_pattern,Global Plane,correct_to_wrong,-0.2857142857142857,0.34400021825867
+biovil-t,grid_pattern,Global Plane,auc_drop,-0.18131868131868134,0.5532950092839335
+biovil-t,grid_pattern,Local Plane,flip,-0.4505494505494505,0.12233188767803571
+biovil-t,grid_pattern,Local Plane,correct_to_wrong,0.8186813186813187,0.0006209883849300375
+biovil-t,grid_pattern,Local Plane,auc_drop,0.6098901098901099,0.026877834421252016
+biovil-t,grid_pattern,Observed,flip,0.6263736263736264,0.02198860240988966
+biovil-t,grid_pattern,Observed,correct_to_wrong,-0.34615384615384615,0.24662526251007164
+biovil-t,grid_pattern,Observed,auc_drop,-0.3021978021978022,0.3156083662499549
+biovil-t,downscaling,Clean Margin,flip,-0.41208791208791207,0.16175105277252633
+biovil-t,downscaling,Clean Margin,correct_to_wrong,0.6318681318681317,0.020516042572872466
+biovil-t,downscaling,Clean Margin,auc_drop,0.5989010989010989,0.030554114172937866
+biovil-t,downscaling,Image Component,flip,-0.4835164835164835,0.0941346925969393
+biovil-t,downscaling,Image Component,correct_to_wrong,0.7582417582417583,0.0026660786121372876
+biovil-t,downscaling,Image Component,auc_drop,0.5824175824175823,0.036741334358654267
+biovil-t,downscaling,Reference Projection,flip,0.14285714285714285,0.6415164215860882
+biovil-t,downscaling,Reference Projection,correct_to_wrong,-0.16483516483516483,0.590478988652005
+biovil-t,downscaling,Reference Projection,auc_drop,-0.12637362637362637,0.680785475070949
+biovil-t,downscaling,Direct Displacement,flip,-0.24725274725274726,0.4154051197255382
+biovil-t,downscaling,Direct Displacement,correct_to_wrong,0.45604395604395603,0.11728306543614495
+biovil-t,downscaling,Direct Displacement,auc_drop,0.39560439560439564,0.1808891631049407
+biovil-t,downscaling,Global Plane,flip,0.10989010989010989,0.7208097995138618
+biovil-t,downscaling,Global Plane,correct_to_wrong,-0.34065934065934067,0.2547064607541252
+biovil-t,downscaling,Global Plane,auc_drop,0.005494505494505494,0.9857869107140623
+biovil-t,downscaling,Local Plane,flip,-0.4175824175824176,0.1556747536334745
+biovil-t,downscaling,Local Plane,correct_to_wrong,0.6098901098901099,0.026877834421252016
+biovil-t,downscaling,Local Plane,auc_drop,0.4835164835164835,0.0941346925969393
+biovil-t,downscaling,Observed,flip,0.8021978021978022,0.0009687789139250084
+biovil-t,downscaling,Observed,correct_to_wrong,-0.47802197802197804,0.0984901154163899
+biovil-t,downscaling,Observed,auc_drop,0.049450549450549455,0.8725444288811492
+biovil-t,contrast_increase,Clean Margin,flip,-0.5274725274725275,0.06395489148355482
+biovil-t,contrast_increase,Clean Margin,correct_to_wrong,0.23626373626373626,0.4370835438311814
+biovil-t,contrast_increase,Clean Margin,auc_drop,-0.049450549450549455,0.8725444288811492
+biovil-t,contrast_increase,Image Component,flip,-0.6758241758241759,0.011225245577668611
+biovil-t,contrast_increase,Image Component,correct_to_wrong,0.3021978021978022,0.3156083662499549
+biovil-t,contrast_increase,Image Component,auc_drop,-0.11538461538461539,0.7073898735142602
+biovil-t,contrast_increase,Reference Projection,flip,-0.7582417582417583,0.0026660786121372876
+biovil-t,contrast_increase,Reference Projection,correct_to_wrong,0.6868131868131868,0.009509496050393583
+biovil-t,contrast_increase,Reference Projection,auc_drop,-0.20329670329670327,0.5053147342962486
+biovil-t,contrast_increase,Direct Displacement,flip,-0.7417582417582418,0.003701313735752625
+biovil-t,contrast_increase,Direct Displacement,correct_to_wrong,0.5714285714285714,0.04134226737172355
+biovil-t,contrast_increase,Direct Displacement,auc_drop,-0.19780219780219782,0.51713091148483
+biovil-t,contrast_increase,Global Plane,flip,-0.6208791208791209,0.02353816709643306
+biovil-t,contrast_increase,Global Plane,correct_to_wrong,0.6593406593406593,0.014225578511456706
+biovil-t,contrast_increase,Global Plane,auc_drop,0.15934065934065936,0.6030877531318972
+biovil-t,contrast_increase,Local Plane,flip,-0.7417582417582418,0.003701313735752625
+biovil-t,contrast_increase,Local Plane,correct_to_wrong,0.5714285714285714,0.04134226737172355
+biovil-t,contrast_increase,Local Plane,auc_drop,-0.19780219780219782,0.51713091148483
+biovil-t,contrast_increase,Observed,flip,0.8516483516483516,0.00022021941625366222
+biovil-t,contrast_increase,Observed,correct_to_wrong,-0.6703296703296703,0.012166220319952023
+biovil-t,contrast_increase,Observed,auc_drop,0.3131868131868132,0.2974384220710292
+biovil-t,contrast_decrease,Clean Margin,flip,-0.4869330603744456,0.09149400020329165
+biovil-t,contrast_decrease,Clean Margin,correct_to_wrong,-0.24725274725274726,0.4154051197255382
+biovil-t,contrast_decrease,Clean Margin,auc_drop,0.6208791208791209,0.02353816709643306
+biovil-t,contrast_decrease,Image Component,flip,-0.4594227179804091,0.11424883467389672
+biovil-t,contrast_decrease,Image Component,correct_to_wrong,-0.2747252747252747,0.3636749816401784
+biovil-t,contrast_decrease,Image Component,auc_drop,0.5989010989010989,0.030554114172937866
+biovil-t,contrast_decrease,Reference Projection,flip,-0.17881722556123708,0.5588739726206042
+biovil-t,contrast_decrease,Reference Projection,correct_to_wrong,-0.3131868131868132,0.2974384220710292
+biovil-t,contrast_decrease,Reference Projection,auc_drop,-0.14835164835164835,0.6286094178894162
+biovil-t,contrast_decrease,Direct Displacement,flip,-0.5557089163595367,0.04862850622485102
+biovil-t,contrast_decrease,Direct Displacement,correct_to_wrong,-0.21428571428571427,0.4820544547023683
+biovil-t,contrast_decrease,Direct Displacement,auc_drop,0.42857142857142855,0.14397143468783608
+biovil-t,contrast_decrease,Global Plane,flip,0.187070328279448,0.5405567214203664
+biovil-t,contrast_decrease,Global Plane,correct_to_wrong,0.32417582417582413,0.2798818688931399
+biovil-t,contrast_decrease,Global Plane,auc_drop,-0.42857142857142855,0.14397143468783608
+biovil-t,contrast_decrease,Local Plane,flip,-0.4869330603744456,0.09149400020329165
+biovil-t,contrast_decrease,Local Plane,correct_to_wrong,-0.2857142857142857,0.34400021825867
+biovil-t,contrast_decrease,Local Plane,auc_drop,0.4945054945054945,0.08582353060960755
+biovil-t,contrast_decrease,Observed,flip,0.7070157995267373,0.006882710891462818
+biovil-t,contrast_decrease,Observed,correct_to_wrong,0.7747252747252747,0.0018713615028719075
+biovil-t,contrast_decrease,Observed,auc_drop,-0.34065934065934067,0.2547064607541252
+biovil-t,brightness_increase,Clean Margin,flip,0.07692307692307691,0.8027630076692551
+biovil-t,brightness_increase,Clean Margin,correct_to_wrong,0.18131868131868134,0.5532950092839335
+biovil-t,brightness_increase,Clean Margin,auc_drop,0.6428571428571429,0.017792450692375696
+biovil-t,brightness_increase,Image Component,flip,-0.021978021978021976,0.9431862416608072
+biovil-t,brightness_increase,Image Component,correct_to_wrong,0.2692307692307692,0.37373304228189164
+biovil-t,brightness_increase,Image Component,auc_drop,0.6098901098901099,0.026877834421252016
+biovil-t,brightness_increase,Reference Projection,flip,0.7912087912087913,0.0012750239017411194
+biovil-t,brightness_increase,Reference Projection,correct_to_wrong,0.14835164835164835,0.6286094178894162
+biovil-t,brightness_increase,Reference Projection,auc_drop,0.010989010989010988,0.971577682777073
+biovil-t,brightness_increase,Direct Displacement,flip,0.4175824175824176,0.1556747536334745
+biovil-t,brightness_increase,Direct Displacement,correct_to_wrong,0.14285714285714285,0.6415164215860882
+biovil-t,brightness_increase,Direct Displacement,auc_drop,0.4725274725274725,0.10298105029992852
+biovil-t,brightness_increase,Global Plane,flip,0.016483516483516484,0.9573761750901849
+biovil-t,brightness_increase,Global Plane,correct_to_wrong,-0.532967032967033,0.06073650306561792
+biovil-t,brightness_increase,Global Plane,auc_drop,-0.30769230769230765,0.3064470525125291
+biovil-t,brightness_increase,Local Plane,flip,0.24725274725274726,0.4154051197255382
+biovil-t,brightness_increase,Local Plane,correct_to_wrong,0.16483516483516483,0.590478988652005
+biovil-t,brightness_increase,Local Plane,auc_drop,0.48901098901098894,0.08991308230865638
+biovil-t,brightness_increase,Observed,flip,0.7857142857142857,0.0014541896038438224
+biovil-t,brightness_increase,Observed,correct_to_wrong,-0.07142857142857142,0.816628040676086
+biovil-t,brightness_increase,Observed,auc_drop,0.24175824175824176,0.42617551959450883
+biovil-t,brightness_decrease,Clean Margin,flip,0.46703296703296704,0.1076091403991392
+biovil-t,brightness_decrease,Clean Margin,correct_to_wrong,0.2582417582417582,0.39428401739736163
+biovil-t,brightness_decrease,Clean Margin,auc_drop,0.4945054945054945,0.08582353060960755
+biovil-t,brightness_decrease,Image Component,flip,0.5604395604395606,0.04634590589406461
+biovil-t,brightness_decrease,Image Component,correct_to_wrong,0.2912087912087912,0.3343858561975295
+biovil-t,brightness_decrease,Image Component,auc_drop,0.4835164835164835,0.0941346925969393
+biovil-t,brightness_decrease,Reference Projection,flip,0.2582417582417582,0.39428401739736163
+biovil-t,brightness_decrease,Reference Projection,correct_to_wrong,-0.13186813186813187,0.6676075762175147
+biovil-t,brightness_decrease,Reference Projection,auc_drop,-0.6703296703296703,0.012166220319952023
+biovil-t,brightness_decrease,Direct Displacement,flip,0.5824175824175823,0.036741334358654267
+biovil-t,brightness_decrease,Direct Displacement,correct_to_wrong,0.1868131868131868,0.5411235235098939
+biovil-t,brightness_decrease,Direct Displacement,auc_drop,0.11538461538461539,0.7073898735142602
+biovil-t,brightness_decrease,Global Plane,flip,-0.532967032967033,0.06073650306561792
+biovil-t,brightness_decrease,Global Plane,correct_to_wrong,-0.10989010989010989,0.7208097995138618
+biovil-t,brightness_decrease,Global Plane,auc_drop,0.07142857142857142,0.816628040676086
+biovil-t,brightness_decrease,Local Plane,flip,0.576923076923077,0.03899262343244829
+biovil-t,brightness_decrease,Local Plane,correct_to_wrong,0.24725274725274726,0.4154051197255382
+biovil-t,brightness_decrease,Local Plane,auc_drop,0.2857142857142857,0.34400021825867
+biovil-t,brightness_decrease,Observed,flip,0.7582417582417583,0.0026660786121372876
+biovil-t,brightness_decrease,Observed,correct_to_wrong,0.15384615384615383,0.6157988686488814
+biovil-t,brightness_decrease,Observed,auc_drop,0.17032967032967034,0.5779754288392673
+cxr-clip-r50,gaussian,Clean Margin,flip,-0.6538461538461539,0.015348516732105476
+cxr-clip-r50,gaussian,Clean Margin,correct_to_wrong,0.39010989010989006,0.1875741161338378
+cxr-clip-r50,gaussian,Clean Margin,auc_drop,0.2802197802197803,0.35376363563367896
+cxr-clip-r50,gaussian,Image Component,flip,-0.7032967032967032,0.007318569842104322
+cxr-clip-r50,gaussian,Image Component,correct_to_wrong,0.2967032967032967,0.3249215884859752
+cxr-clip-r50,gaussian,Image Component,auc_drop,0.32967032967032966,0.27133505450523554
+cxr-clip-r50,gaussian,Reference Projection,flip,-0.7527472527472527,0.0029822333891698486
+cxr-clip-r50,gaussian,Reference Projection,correct_to_wrong,0.016483516483516484,0.9573761750901849
+cxr-clip-r50,gaussian,Reference Projection,auc_drop,0.15934065934065936,0.6030877531318972
+cxr-clip-r50,gaussian,Direct Displacement,flip,-0.6978021978021978,0.008000717411226549
+cxr-clip-r50,gaussian,Direct Displacement,correct_to_wrong,0.021978021978021976,0.9431862416608072
+cxr-clip-r50,gaussian,Direct Displacement,auc_drop,0.18131868131868134,0.5532950092839335
+cxr-clip-r50,gaussian,Global Plane,flip,-0.20329670329670327,0.5053147342962486
+cxr-clip-r50,gaussian,Global Plane,correct_to_wrong,-0.21428571428571427,0.4820544547023683
+cxr-clip-r50,gaussian,Global Plane,auc_drop,-0.1868131868131868,0.5411235235098939
+cxr-clip-r50,gaussian,Local Plane,flip,-0.7857142857142857,0.0014541896038438224
+cxr-clip-r50,gaussian,Local Plane,correct_to_wrong,0.04395604395604395,0.8866190227890784
+cxr-clip-r50,gaussian,Local Plane,auc_drop,0.32967032967032966,0.27133505450523554
+cxr-clip-r50,gaussian,Observed,flip,-0.38461538461538464,0.19441291997748622
+cxr-clip-r50,gaussian,Observed,correct_to_wrong,0.5054945054945055,0.07803332731018388
+cxr-clip-r50,gaussian,Observed,auc_drop,0.24725274725274726,0.4154051197255382
+cxr-clip-r50,uniform,Clean Margin,flip,-0.6538461538461539,0.015348516732105476
+cxr-clip-r50,uniform,Clean Margin,correct_to_wrong,0.34615384615384615,0.24662526251007164
+cxr-clip-r50,uniform,Clean Margin,auc_drop,0.2802197802197803,0.35376363563367896
+cxr-clip-r50,uniform,Image Component,flip,-0.7032967032967032,0.007318569842104322
+cxr-clip-r50,uniform,Image Component,correct_to_wrong,0.24725274725274726,0.4154051197255382
+cxr-clip-r50,uniform,Image Component,auc_drop,0.32417582417582413,0.2798818688931399
+cxr-clip-r50,uniform,Reference Projection,flip,-0.7527472527472527,0.0029822333891698486
+cxr-clip-r50,uniform,Reference Projection,correct_to_wrong,-0.06593406593406594,0.8305423857560938
+cxr-clip-r50,uniform,Reference Projection,auc_drop,0.12637362637362637,0.680785475070949
+cxr-clip-r50,uniform,Direct Displacement,flip,-0.6978021978021978,0.008000717411226549
+cxr-clip-r50,uniform,Direct Displacement,correct_to_wrong,-0.08241758241758242,0.788950927847518
+cxr-clip-r50,uniform,Direct Displacement,auc_drop,0.19780219780219782,0.51713091148483
+cxr-clip-r50,uniform,Global Plane,flip,-0.20329670329670327,0.5053147342962486
+cxr-clip-r50,uniform,Global Plane,correct_to_wrong,-0.2692307692307692,0.37373304228189164
+cxr-clip-r50,uniform,Global Plane,auc_drop,-0.21978021978021978,0.47061485147214255
+cxr-clip-r50,uniform,Local Plane,flip,-0.7582417582417583,0.0026660786121372876
+cxr-clip-r50,uniform,Local Plane,correct_to_wrong,0.021978021978021976,0.9431862416608072
+cxr-clip-r50,uniform,Local Plane,auc_drop,0.2802197802197803,0.35376363563367896
+cxr-clip-r50,uniform,Observed,flip,-0.40659340659340654,0.16797834614789645
+cxr-clip-r50,uniform,Observed,correct_to_wrong,0.510989010989011,0.07432891414402144
+cxr-clip-r50,uniform,Observed,auc_drop,0.2087912087912088,0.493621819356885
+cxr-clip-r50,salt_and_pepper,Clean Margin,flip,-0.11538461538461539,0.7073898735142602
+cxr-clip-r50,salt_and_pepper,Clean Margin,correct_to_wrong,0.25274725274725274,0.40477407127094656
+cxr-clip-r50,salt_and_pepper,Clean Margin,auc_drop,0.24725274725274726,0.4154051197255382
+cxr-clip-r50,salt_and_pepper,Image Component,flip,-0.23076923076923078,0.44812738231536575
+cxr-clip-r50,salt_and_pepper,Image Component,correct_to_wrong,0.15934065934065936,0.6030877531318972
+cxr-clip-r50,salt_and_pepper,Image Component,auc_drop,0.3021978021978022,0.3156083662499549
+cxr-clip-r50,salt_and_pepper,Reference Projection,flip,-0.510989010989011,0.07432891414402144
+cxr-clip-r50,salt_and_pepper,Reference Projection,correct_to_wrong,-0.12637362637362637,0.680785475070949
+cxr-clip-r50,salt_and_pepper,Reference Projection,auc_drop,0.2967032967032967,0.3249215884859752
+cxr-clip-r50,salt_and_pepper,Direct Displacement,flip,-0.42857142857142855,0.14397143468783608
+cxr-clip-r50,salt_and_pepper,Direct Displacement,correct_to_wrong,-0.12087912087912088,0.6940473279966857
+cxr-clip-r50,salt_and_pepper,Direct Displacement,auc_drop,0.3131868131868132,0.2974384220710292
+cxr-clip-r50,salt_and_pepper,Global Plane,flip,-0.1758241758241758,0.5655798619595345
+cxr-clip-r50,salt_and_pepper,Global Plane,correct_to_wrong,-0.4010989010989011,0.17435746494503282
+cxr-clip-r50,salt_and_pepper,Global Plane,auc_drop,-0.21428571428571427,0.4820544547023683
+cxr-clip-r50,salt_and_pepper,Local Plane,flip,-0.47802197802197804,0.0984901154163899
+cxr-clip-r50,salt_and_pepper,Local Plane,correct_to_wrong,-0.19230769230769232,0.5290679872349875
+cxr-clip-r50,salt_and_pepper,Local Plane,auc_drop,0.3626373626373627,0.22331572029248162
+cxr-clip-r50,salt_and_pepper,Observed,flip,-0.12087912087912088,0.6940473279966857
+cxr-clip-r50,salt_and_pepper,Observed,correct_to_wrong,0.2967032967032967,0.3249215884859752
+cxr-clip-r50,salt_and_pepper,Observed,auc_drop,0.22527472527472525,0.4593051427250058
+cxr-clip-r50,grid_pattern,Clean Margin,flip,0.47802197802197804,0.0984901154163899
+cxr-clip-r50,grid_pattern,Clean Margin,correct_to_wrong,0.12637362637362637,0.680785475070949
+cxr-clip-r50,grid_pattern,Clean Margin,auc_drop,0.5439560439560439,0.05464653454086549
+cxr-clip-r50,grid_pattern,Image Component,flip,0.47802197802197804,0.0984901154163899
+cxr-clip-r50,grid_pattern,Image Component,correct_to_wrong,0.06043956043956044,0.8445023706449684
+cxr-clip-r50,grid_pattern,Image Component,auc_drop,0.5824175824175823,0.036741334358654267
+cxr-clip-r50,grid_pattern,Reference Projection,flip,-0.16483516483516483,0.590478988652005
+cxr-clip-r50,grid_pattern,Reference Projection,correct_to_wrong,0.3131868131868132,0.2974384220710292
+cxr-clip-r50,grid_pattern,Reference Projection,auc_drop,0.005494505494505494,0.9857869107140623
+cxr-clip-r50,grid_pattern,Direct Displacement,flip,-0.005494505494505494,0.9857869107140623
+cxr-clip-r50,grid_pattern,Direct Displacement,correct_to_wrong,-0.054945054945054944,0.8585042942308735
+cxr-clip-r50,grid_pattern,Direct Displacement,auc_drop,0.4835164835164835,0.0941346925969393
+cxr-clip-r50,grid_pattern,Global Plane,flip,-0.47802197802197804,0.0984901154163899
+cxr-clip-r50,grid_pattern,Global Plane,correct_to_wrong,0.03296703296703297,0.9148564744875125
+cxr-clip-r50,grid_pattern,Global Plane,auc_drop,-0.3131868131868132,0.2974384220710292
+cxr-clip-r50,grid_pattern,Local Plane,flip,0.16483516483516483,0.590478988652005
+cxr-clip-r50,grid_pattern,Local Plane,correct_to_wrong,0.04395604395604395,0.8866190227890784
+cxr-clip-r50,grid_pattern,Local Plane,auc_drop,0.5604395604395606,0.04634590589406461
+cxr-clip-r50,grid_pattern,Observed,flip,0.6483516483516483,0.016536698804267252
+cxr-clip-r50,grid_pattern,Observed,correct_to_wrong,0.6813186813186813,0.010340409451492895
+cxr-clip-r50,grid_pattern,Observed,auc_drop,0.3131868131868132,0.2974384220710292
+cxr-clip-r50,downscaling,Clean Margin,flip,-0.35714285714285715,0.23092986230203402
+cxr-clip-r50,downscaling,Clean Margin,correct_to_wrong,0.04395604395604395,0.8866190227890784
+cxr-clip-r50,downscaling,Clean Margin,auc_drop,0.4450549450549451,0.12752383613843676
+cxr-clip-r50,downscaling,Image Component,flip,-0.2582417582417582,0.39428401739736163
+cxr-clip-r50,downscaling,Image Component,correct_to_wrong,-0.08241758241758242,0.788950927847518
+cxr-clip-r50,downscaling,Image Component,auc_drop,0.5659340659340659,0.04379259223545482
+cxr-clip-r50,downscaling,Reference Projection,flip,0.027472527472527472,0.929011729160351
+cxr-clip-r50,downscaling,Reference Projection,correct_to_wrong,0.0879120879120879,0.7751954088891221
+cxr-clip-r50,downscaling,Reference Projection,auc_drop,0.2582417582417582,0.39428401739736163
+cxr-clip-r50,downscaling,Direct Displacement,flip,0.054945054945054944,0.8585042942308735
+cxr-clip-r50,downscaling,Direct Displacement,correct_to_wrong,0.5439560439560439,0.05464653454086549
+cxr-clip-r50,downscaling,Direct Displacement,auc_drop,0.22527472527472525,0.4593051427250058
+cxr-clip-r50,downscaling,Global Plane,flip,0.03846153846153846,0.9007243023389337
+cxr-clip-r50,downscaling,Global Plane,correct_to_wrong,0.10989010989010989,0.7208097995138618
+cxr-clip-r50,downscaling,Global Plane,auc_drop,-0.38461538461538464,0.19441291997748622
+cxr-clip-r50,downscaling,Local Plane,flip,0.049450549450549455,0.8725444288811492
+cxr-clip-r50,downscaling,Local Plane,correct_to_wrong,0.521978021978022,0.06729171199351018
+cxr-clip-r50,downscaling,Local Plane,auc_drop,0.25274725274725274,0.40477407127094656
+cxr-clip-r50,downscaling,Observed,flip,0.3516483516483516,0.2386997053420337
+cxr-clip-r50,downscaling,Observed,correct_to_wrong,0.13186813186813187,0.6676075762175147
+cxr-clip-r50,downscaling,Observed,auc_drop,0.14835164835164835,0.6286094178894162
+cxr-clip-r50,contrast_increase,Clean Margin,flip,-0.12087912087912088,0.6940473279966857
+cxr-clip-r50,contrast_increase,Clean Margin,correct_to_wrong,0.45604395604395603,0.11728306543614495
+cxr-clip-r50,contrast_increase,Clean Margin,auc_drop,0.35714285714285715,0.23092986230203402
+cxr-clip-r50,contrast_increase,Image Component,flip,-0.24175824175824176,0.42617551959450883
+cxr-clip-r50,contrast_increase,Image Component,correct_to_wrong,0.37912087912087916,0.20140608996104353
+cxr-clip-r50,contrast_increase,Image Component,auc_drop,0.39560439560439564,0.1808891631049407
+cxr-clip-r50,contrast_increase,Reference Projection,flip,-0.4230769230769231,0.14974854155496814
+cxr-clip-r50,contrast_increase,Reference Projection,correct_to_wrong,0.049450549450549455,0.8725444288811492
+cxr-clip-r50,contrast_increase,Reference Projection,auc_drop,-0.06593406593406594,0.8305423857560938
+cxr-clip-r50,contrast_increase,Direct Displacement,flip,-0.43956043956043955,0.13286024415692976
+cxr-clip-r50,contrast_increase,Direct Displacement,correct_to_wrong,0.005494505494505494,0.9857869107140623
+cxr-clip-r50,contrast_increase,Direct Displacement,auc_drop,0.19230769230769232,0.5290679872349875
+cxr-clip-r50,contrast_increase,Global Plane,flip,-0.1043956043956044,0.7343037452877026
+cxr-clip-r50,contrast_increase,Global Plane,correct_to_wrong,-0.38461538461538464,0.19441291997748622
+cxr-clip-r50,contrast_increase,Global Plane,auc_drop,-0.2582417582417582,0.39428401739736163
+cxr-clip-r50,contrast_increase,Local Plane,flip,-0.4835164835164835,0.0941346925969393
+cxr-clip-r50,contrast_increase,Local Plane,correct_to_wrong,-0.016483516483516484,0.9573761750901849
+cxr-clip-r50,contrast_increase,Local Plane,auc_drop,0.19780219780219782,0.51713091148483
+cxr-clip-r50,contrast_increase,Observed,flip,0.5934065934065934,0.03252444027009699
+cxr-clip-r50,contrast_increase,Observed,correct_to_wrong,0.8956043956043955,3.480972994482087e-05
+cxr-clip-r50,contrast_increase,Observed,auc_drop,0.005494505494505494,0.9857869107140623
+cxr-clip-r50,contrast_decrease,Clean Margin,flip,-0.5879120879120878,0.03458605834210788
+cxr-clip-r50,contrast_decrease,Clean Margin,correct_to_wrong,0.06593406593406594,0.8305423857560938
+cxr-clip-r50,contrast_decrease,Clean Margin,auc_drop,0.4835164835164835,0.0941346925969393
+cxr-clip-r50,contrast_decrease,Image Component,flip,-0.5,0.08186423116569437
+cxr-clip-r50,contrast_decrease,Image Component,correct_to_wrong,0.15384615384615383,0.6157988686488814
+cxr-clip-r50,contrast_decrease,Image Component,auc_drop,0.521978021978022,0.06729171199351018
+cxr-clip-r50,contrast_decrease,Reference Projection,flip,-0.37912087912087916,0.20140608996104353
+cxr-clip-r50,contrast_decrease,Reference Projection,correct_to_wrong,0.1043956043956044,0.7343037452877026
+cxr-clip-r50,contrast_decrease,Reference Projection,auc_drop,0.1868131868131868,0.5411235235098939
+cxr-clip-r50,contrast_decrease,Direct Displacement,flip,-0.32417582417582413,0.2798818688931399
+cxr-clip-r50,contrast_decrease,Direct Displacement,correct_to_wrong,0.3131868131868132,0.2974384220710292
+cxr-clip-r50,contrast_decrease,Direct Displacement,auc_drop,0.2802197802197803,0.35376363563367896
+cxr-clip-r50,contrast_decrease,Global Plane,flip,-0.2692307692307692,0.37373304228189164
+cxr-clip-r50,contrast_decrease,Global Plane,correct_to_wrong,-0.32417582417582413,0.2798818688931399
+cxr-clip-r50,contrast_decrease,Global Plane,auc_drop,-0.41208791208791207,0.16175105277252633
+cxr-clip-r50,contrast_decrease,Local Plane,flip,-0.30769230769230765,0.3064470525125291
+cxr-clip-r50,contrast_decrease,Local Plane,correct_to_wrong,0.3516483516483516,0.2386997053420337
+cxr-clip-r50,contrast_decrease,Local Plane,auc_drop,0.3021978021978022,0.3156083662499549
+cxr-clip-r50,contrast_decrease,Observed,flip,-0.04395604395604395,0.8866190227890784
+cxr-clip-r50,contrast_decrease,Observed,correct_to_wrong,0.34065934065934067,0.2547064607541252
+cxr-clip-r50,contrast_decrease,Observed,auc_drop,0.25274725274725274,0.40477407127094656
+cxr-clip-r50,brightness_increase,Clean Margin,flip,0.005494505494505494,0.9857869107140623
+cxr-clip-r50,brightness_increase,Clean Margin,correct_to_wrong,0.5659340659340659,0.04379259223545482
+cxr-clip-r50,brightness_increase,Clean Margin,auc_drop,0.4725274725274725,0.10298105029992852
+cxr-clip-r50,brightness_increase,Image Component,flip,0.04395604395604395,0.8866190227890784
+cxr-clip-r50,brightness_increase,Image Component,correct_to_wrong,0.5164835164835164,0.07074904067496371
+cxr-clip-r50,brightness_increase,Image Component,auc_drop,0.45604395604395603,0.11728306543614495
+cxr-clip-r50,brightness_increase,Reference Projection,flip,0.33516483516483514,0.2629431403593601
+cxr-clip-r50,brightness_increase,Reference Projection,correct_to_wrong,0.5879120879120878,0.03458605834210788
+cxr-clip-r50,brightness_increase,Reference Projection,auc_drop,0.12087912087912088,0.6940473279966857
+cxr-clip-r50,brightness_increase,Direct Displacement,flip,0.2747252747252747,0.3636749816401784
+cxr-clip-r50,brightness_increase,Direct Displacement,correct_to_wrong,0.5714285714285714,0.04134226737172355
+cxr-clip-r50,brightness_increase,Direct Displacement,auc_drop,0.2857142857142857,0.34400021825867
+cxr-clip-r50,brightness_increase,Global Plane,flip,0.07692307692307691,0.8027630076692551
+cxr-clip-r50,brightness_increase,Global Plane,correct_to_wrong,0.027472527472527472,0.929011729160351
+cxr-clip-r50,brightness_increase,Global Plane,auc_drop,-0.13186813186813187,0.6676075762175147
+cxr-clip-r50,brightness_increase,Local Plane,flip,0.2692307692307692,0.37373304228189164
+cxr-clip-r50,brightness_increase,Local Plane,correct_to_wrong,0.6318681318681317,0.020516042572872466
+cxr-clip-r50,brightness_increase,Local Plane,auc_drop,0.3681318681318681,0.21585718064938147
+cxr-clip-r50,brightness_increase,Observed,flip,0.22527472527472525,0.4593051427250058
+cxr-clip-r50,brightness_increase,Observed,correct_to_wrong,0.8021978021978022,0.0009687789139250084
+cxr-clip-r50,brightness_increase,Observed,auc_drop,0.15934065934065936,0.6030877531318972
+cxr-clip-r50,brightness_decrease,Clean Margin,flip,-0.34615384615384615,0.24662526251007164
+cxr-clip-r50,brightness_decrease,Clean Margin,correct_to_wrong,0.34065934065934067,0.2547064607541252
+cxr-clip-r50,brightness_decrease,Clean Margin,auc_drop,0.5054945054945055,0.07803332731018388
+cxr-clip-r50,brightness_decrease,Image Component,flip,-0.4450549450549451,0.12752383613843676
+cxr-clip-r50,brightness_decrease,Image Component,correct_to_wrong,0.24175824175824176,0.42617551959450883
+cxr-clip-r50,brightness_decrease,Image Component,auc_drop,0.521978021978022,0.06729171199351018
+cxr-clip-r50,brightness_decrease,Reference Projection,flip,-0.0934065934065934,0.7615000227827016
+cxr-clip-r50,brightness_decrease,Reference Projection,correct_to_wrong,0.521978021978022,0.06729171199351018
+cxr-clip-r50,brightness_decrease,Reference Projection,auc_drop,0.04395604395604395,0.8866190227890784
+cxr-clip-r50,brightness_decrease,Direct Displacement,flip,0.2087912087912088,0.493621819356885
+cxr-clip-r50,brightness_decrease,Direct Displacement,correct_to_wrong,0.6593406593406593,0.014225578511456706
+cxr-clip-r50,brightness_decrease,Direct Displacement,auc_drop,0.4340659340659341,0.1383423778882127
+cxr-clip-r50,brightness_decrease,Global Plane,flip,0.43956043956043955,0.13286024415692976
+cxr-clip-r50,brightness_decrease,Global Plane,correct_to_wrong,0.0879120879120879,0.7751954088891221
+cxr-clip-r50,brightness_decrease,Global Plane,auc_drop,-0.576923076923077,0.03899262343244829
+cxr-clip-r50,brightness_decrease,Local Plane,flip,0.14835164835164835,0.6286094178894162
+cxr-clip-r50,brightness_decrease,Local Plane,correct_to_wrong,0.6648351648351648,0.013165575845550252
+cxr-clip-r50,brightness_decrease,Local Plane,auc_drop,0.39560439560439564,0.1808891631049407
+cxr-clip-r50,brightness_decrease,Observed,flip,0.6373626373626374,0.0191181137774633
+cxr-clip-r50,brightness_decrease,Observed,correct_to_wrong,0.7197802197802198,0.005536115775787642
+cxr-clip-r50,brightness_decrease,Observed,auc_drop,0.30769230769230765,0.3064470525125291
+cxr-clip-swint,gaussian,Clean Margin,flip,-0.5549450549450549,0.04900449559833098
+cxr-clip-swint,gaussian,Clean Margin,correct_to_wrong,0.12637362637362637,0.680785475070949
+cxr-clip-swint,gaussian,Clean Margin,auc_drop,0.13186813186813187,0.6676075762175147
+cxr-clip-swint,gaussian,Image Component,flip,-0.6813186813186813,0.010340409451492895
+cxr-clip-swint,gaussian,Image Component,correct_to_wrong,0.34065934065934067,0.2547064607541252
+cxr-clip-swint,gaussian,Image Component,auc_drop,0.2912087912087912,0.3343858561975295
+cxr-clip-swint,gaussian,Reference Projection,flip,-0.4175824175824176,0.1556747536334745
+cxr-clip-swint,gaussian,Reference Projection,correct_to_wrong,0.005494505494505494,0.9857869107140623
+cxr-clip-swint,gaussian,Reference Projection,auc_drop,-0.0879120879120879,0.7751954088891221
+cxr-clip-swint,gaussian,Direct Displacement,flip,-0.5879120879120878,0.03458605834210788
+cxr-clip-swint,gaussian,Direct Displacement,correct_to_wrong,0.12637362637362637,0.680785475070949
+cxr-clip-swint,gaussian,Direct Displacement,auc_drop,0.13736263736263735,0.6545168402947126
+cxr-clip-swint,gaussian,Global Plane,flip,-0.26373626373626374,0.3839365166506743
+cxr-clip-swint,gaussian,Global Plane,correct_to_wrong,-0.3516483516483516,0.2386997053420337
+cxr-clip-swint,gaussian,Global Plane,auc_drop,-0.3186813186813187,0.2885831614447202
+cxr-clip-swint,gaussian,Local Plane,flip,-0.6318681318681317,0.020516042572872466
+cxr-clip-swint,gaussian,Local Plane,correct_to_wrong,0.19230769230769232,0.5290679872349875
+cxr-clip-swint,gaussian,Local Plane,auc_drop,0.2087912087912088,0.493621819356885
+cxr-clip-swint,gaussian,Observed,flip,0.049450549450549455,0.8725444288811492
+cxr-clip-swint,gaussian,Observed,correct_to_wrong,0.14285714285714285,0.6415164215860882
+cxr-clip-swint,gaussian,Observed,auc_drop,-0.37912087912087916,0.20140608996104353
+cxr-clip-swint,uniform,Clean Margin,flip,-0.521978021978022,0.06729171199351018
+cxr-clip-swint,uniform,Clean Margin,correct_to_wrong,0.12637362637362637,0.680785475070949
+cxr-clip-swint,uniform,Clean Margin,auc_drop,0.07692307692307691,0.8027630076692551
+cxr-clip-swint,uniform,Image Component,flip,-0.6538461538461539,0.015348516732105476
+cxr-clip-swint,uniform,Image Component,correct_to_wrong,0.34065934065934067,0.2547064607541252
+cxr-clip-swint,uniform,Image Component,auc_drop,0.24725274725274726,0.4154051197255382
+cxr-clip-swint,uniform,Reference Projection,flip,-0.34065934065934067,0.2547064607541252
+cxr-clip-swint,uniform,Reference Projection,correct_to_wrong,-0.09890109890109891,0.7478683035983906
+cxr-clip-swint,uniform,Reference Projection,auc_drop,-0.13186813186813187,0.6676075762175147
+cxr-clip-swint,uniform,Direct Displacement,flip,-0.5494505494505494,0.05177062555916269
+cxr-clip-swint,uniform,Direct Displacement,correct_to_wrong,0.12637362637362637,0.680785475070949
+cxr-clip-swint,uniform,Direct Displacement,auc_drop,0.06043956043956044,0.8445023706449684
+cxr-clip-swint,uniform,Global Plane,flip,-0.18131868131868134,0.5532950092839335
+cxr-clip-swint,uniform,Global Plane,correct_to_wrong,-0.35714285714285715,0.23092986230203402
+cxr-clip-swint,uniform,Global Plane,auc_drop,-0.39560439560439564,0.1808891631049407
+cxr-clip-swint,uniform,Local Plane,flip,-0.576923076923077,0.03899262343244829
+cxr-clip-swint,uniform,Local Plane,correct_to_wrong,0.14835164835164835,0.6286094178894162
+cxr-clip-swint,uniform,Local Plane,auc_drop,0.1043956043956044,0.7343037452877026
+cxr-clip-swint,uniform,Observed,flip,0.07692307692307691,0.8027630076692551
+cxr-clip-swint,uniform,Observed,correct_to_wrong,0.14285714285714285,0.6415164215860882
+cxr-clip-swint,uniform,Observed,auc_drop,-0.33516483516483514,0.2629431403593601
+cxr-clip-swint,salt_and_pepper,Clean Margin,flip,-0.48901098901098894,0.08991308230865638
+cxr-clip-swint,salt_and_pepper,Clean Margin,correct_to_wrong,0.17032967032967034,0.5779754288392673
+cxr-clip-swint,salt_and_pepper,Clean Margin,auc_drop,0.0934065934065934,0.7615000227827016
+cxr-clip-swint,salt_and_pepper,Image Component,flip,-0.5274725274725275,0.06395489148355482
+cxr-clip-swint,salt_and_pepper,Image Component,correct_to_wrong,0.4010989010989011,0.17435746494503282
+cxr-clip-swint,salt_and_pepper,Image Component,auc_drop,0.3021978021978022,0.3156083662499549
+cxr-clip-swint,salt_and_pepper,Reference Projection,flip,-0.03296703296703297,0.9148564744875125
+cxr-clip-swint,salt_and_pepper,Reference Projection,correct_to_wrong,-0.17032967032967034,0.5779754288392673
+cxr-clip-swint,salt_and_pepper,Reference Projection,auc_drop,-0.2692307692307692,0.37373304228189164
+cxr-clip-swint,salt_and_pepper,Direct Displacement,flip,-0.3516483516483516,0.2386997053420337
+cxr-clip-swint,salt_and_pepper,Direct Displacement,correct_to_wrong,0.13736263736263735,0.6545168402947126
+cxr-clip-swint,salt_and_pepper,Direct Displacement,auc_drop,0.14835164835164835,0.6286094178894162
+cxr-clip-swint,salt_and_pepper,Global Plane,flip,-0.13186813186813187,0.6676075762175147
+cxr-clip-swint,salt_and_pepper,Global Plane,correct_to_wrong,-0.3131868131868132,0.2974384220710292
+cxr-clip-swint,salt_and_pepper,Global Plane,auc_drop,-0.3681318681318681,0.21585718064938147
+cxr-clip-swint,salt_and_pepper,Local Plane,flip,-0.3516483516483516,0.2386997053420337
+cxr-clip-swint,salt_and_pepper,Local Plane,correct_to_wrong,0.13736263736263735,0.6545168402947126
+cxr-clip-swint,salt_and_pepper,Local Plane,auc_drop,0.14835164835164835,0.6286094178894162
+cxr-clip-swint,salt_and_pepper,Observed,flip,0.0934065934065934,0.7615000227827016
+cxr-clip-swint,salt_and_pepper,Observed,correct_to_wrong,0.0934065934065934,0.7615000227827016
+cxr-clip-swint,salt_and_pepper,Observed,auc_drop,-0.1868131868131868,0.5411235235098939
+cxr-clip-swint,grid_pattern,Clean Margin,flip,0.021978021978021976,0.9431862416608072
+cxr-clip-swint,grid_pattern,Clean Margin,correct_to_wrong,-0.016483516483516484,0.9573761750901849
+cxr-clip-swint,grid_pattern,Clean Margin,auc_drop,0.19230769230769232,0.5290679872349875
+cxr-clip-swint,grid_pattern,Image Component,flip,-0.1868131868131868,0.5411235235098939
+cxr-clip-swint,grid_pattern,Image Component,correct_to_wrong,-0.09890109890109891,0.7478683035983906
+cxr-clip-swint,grid_pattern,Image Component,auc_drop,0.41208791208791207,0.16175105277252633
+cxr-clip-swint,grid_pattern,Reference Projection,flip,-0.5879120879120878,0.03458605834210788
+cxr-clip-swint,grid_pattern,Reference Projection,correct_to_wrong,-0.26373626373626374,0.3839365166506743
+cxr-clip-swint,grid_pattern,Reference Projection,auc_drop,0.11538461538461539,0.7073898735142602
+cxr-clip-swint,grid_pattern,Direct Displacement,flip,-0.10989010989010989,0.7208097995138618
+cxr-clip-swint,grid_pattern,Direct Displacement,correct_to_wrong,-0.11538461538461539,0.7073898735142602
+cxr-clip-swint,grid_pattern,Direct Displacement,auc_drop,0.34615384615384615,0.24662526251007164
+cxr-clip-swint,grid_pattern,Global Plane,flip,-0.4725274725274725,0.10298105029992852
+cxr-clip-swint,grid_pattern,Global Plane,correct_to_wrong,-0.32417582417582413,0.2798818688931399
+cxr-clip-swint,grid_pattern,Global Plane,auc_drop,-0.054945054945054944,0.8585042942308735
+cxr-clip-swint,grid_pattern,Local Plane,flip,-0.07142857142857142,0.816628040676086
+cxr-clip-swint,grid_pattern,Local Plane,correct_to_wrong,-0.09890109890109891,0.7478683035983906
+cxr-clip-swint,grid_pattern,Local Plane,auc_drop,0.2967032967032967,0.3249215884859752
+cxr-clip-swint,grid_pattern,Observed,flip,-0.04395604395604395,0.8866190227890784
+cxr-clip-swint,grid_pattern,Observed,correct_to_wrong,0.12637362637362637,0.680785475070949
+cxr-clip-swint,grid_pattern,Observed,auc_drop,0.2857142857142857,0.34400021825867
+cxr-clip-swint,downscaling,Clean Margin,flip,-0.6868131868131868,0.009509496050393583
+cxr-clip-swint,downscaling,Clean Margin,correct_to_wrong,0.0879120879120879,0.7751954088891221
+cxr-clip-swint,downscaling,Clean Margin,auc_drop,0.32417582417582413,0.2798818688931399
+cxr-clip-swint,downscaling,Image Component,flip,-0.6923076923076923,0.008730317796749324
+cxr-clip-swint,downscaling,Image Component,correct_to_wrong,0.19780219780219782,0.51713091148483
+cxr-clip-swint,downscaling,Image Component,auc_drop,0.4175824175824176,0.1556747536334745
+cxr-clip-swint,downscaling,Reference Projection,flip,0.6043956043956044,0.02867270567140696
+cxr-clip-swint,downscaling,Reference Projection,correct_to_wrong,0.1868131868131868,0.5411235235098939
+cxr-clip-swint,downscaling,Reference Projection,auc_drop,-0.4450549450549451,0.12752383613843676
+cxr-clip-swint,downscaling,Direct Displacement,flip,-0.03846153846153846,0.9007243023389337
+cxr-clip-swint,downscaling,Direct Displacement,correct_to_wrong,0.4450549450549451,0.12752383613843676
+cxr-clip-swint,downscaling,Direct Displacement,auc_drop,0.1043956043956044,0.7343037452877026
+cxr-clip-swint,downscaling,Global Plane,flip,0.4835164835164835,0.0941346925969393
+cxr-clip-swint,downscaling,Global Plane,correct_to_wrong,-0.005494505494505494,0.9857869107140623
+cxr-clip-swint,downscaling,Global Plane,auc_drop,-0.46153846153846156,0.11237597055825145
+cxr-clip-swint,downscaling,Local Plane,flip,-0.2087912087912088,0.493621819356885
+cxr-clip-swint,downscaling,Local Plane,correct_to_wrong,0.34065934065934067,0.2547064607541252
+cxr-clip-swint,downscaling,Local Plane,auc_drop,0.18131868131868134,0.5532950092839335
+cxr-clip-swint,downscaling,Observed,flip,0.07142857142857142,0.816628040676086
+cxr-clip-swint,downscaling,Observed,correct_to_wrong,0.3131868131868132,0.2974384220710292
+cxr-clip-swint,downscaling,Observed,auc_drop,0.3131868131868132,0.2974384220710292
+cxr-clip-swint,contrast_increase,Clean Margin,flip,-0.2967032967032967,0.3249215884859752
+cxr-clip-swint,contrast_increase,Clean Margin,correct_to_wrong,0.13736263736263735,0.6545168402947126
+cxr-clip-swint,contrast_increase,Clean Margin,auc_drop,-0.021978021978021976,0.9431862416608072
+cxr-clip-swint,contrast_increase,Image Component,flip,-0.4505494505494505,0.12233188767803571
+cxr-clip-swint,contrast_increase,Image Component,correct_to_wrong,0.14285714285714285,0.6415164215860882
+cxr-clip-swint,contrast_increase,Image Component,auc_drop,0.03846153846153846,0.9007243023389337
+cxr-clip-swint,contrast_increase,Reference Projection,flip,-0.47802197802197804,0.0984901154163899
+cxr-clip-swint,contrast_increase,Reference Projection,correct_to_wrong,-0.04395604395604395,0.8866190227890784
+cxr-clip-swint,contrast_increase,Reference Projection,auc_drop,-0.32417582417582413,0.2798818688931399
+cxr-clip-swint,contrast_increase,Direct Displacement,flip,-0.5989010989010989,0.030554114172937866
+cxr-clip-swint,contrast_increase,Direct Displacement,correct_to_wrong,0.005494505494505494,0.9857869107140623
+cxr-clip-swint,contrast_increase,Direct Displacement,auc_drop,-0.23076923076923078,0.44812738231536575
+cxr-clip-swint,contrast_increase,Global Plane,flip,-0.3736263736263736,0.20855405979520905
+cxr-clip-swint,contrast_increase,Global Plane,correct_to_wrong,-0.08241758241758242,0.788950927847518
+cxr-clip-swint,contrast_increase,Global Plane,auc_drop,-0.48901098901098894,0.08991308230865638
+cxr-clip-swint,contrast_increase,Local Plane,flip,-0.5989010989010989,0.030554114172937866
+cxr-clip-swint,contrast_increase,Local Plane,correct_to_wrong,0.005494505494505494,0.9857869107140623
+cxr-clip-swint,contrast_increase,Local Plane,auc_drop,-0.23076923076923078,0.44812738231536575
+cxr-clip-swint,contrast_increase,Observed,flip,0.5274725274725275,0.06395489148355482
+cxr-clip-swint,contrast_increase,Observed,correct_to_wrong,0.5604395604395606,0.04634590589406461
+cxr-clip-swint,contrast_increase,Observed,auc_drop,-0.07142857142857142,0.816628040676086
+cxr-clip-swint,contrast_decrease,Clean Margin,flip,-0.576923076923077,0.03899262343244829
+cxr-clip-swint,contrast_decrease,Clean Margin,correct_to_wrong,-0.45604395604395603,0.11728306543614495
+cxr-clip-swint,contrast_decrease,Clean Margin,auc_drop,-0.049450549450549455,0.8725444288811492
+cxr-clip-swint,contrast_decrease,Image Component,flip,-0.7857142857142857,0.0014541896038438224
+cxr-clip-swint,contrast_decrease,Image Component,correct_to_wrong,-0.532967032967033,0.06073650306561792
+cxr-clip-swint,contrast_decrease,Image Component,auc_drop,0.016483516483516484,0.9573761750901849
+cxr-clip-swint,contrast_decrease,Reference Projection,flip,0.4010989010989011,0.17435746494503282
+cxr-clip-swint,contrast_decrease,Reference Projection,correct_to_wrong,0.4450549450549451,0.12752383613843676
+cxr-clip-swint,contrast_decrease,Reference Projection,auc_drop,-0.021978021978021976,0.9431862416608072
+cxr-clip-swint,contrast_decrease,Direct Displacement,flip,-0.3021978021978022,0.3156083662499549
+cxr-clip-swint,contrast_decrease,Direct Displacement,correct_to_wrong,-0.09890109890109891,0.7478683035983906
+cxr-clip-swint,contrast_decrease,Direct Displacement,auc_drop,-0.13186813186813187,0.6676075762175147
+cxr-clip-swint,contrast_decrease,Global Plane,flip,0.3736263736263736,0.20855405979520905
+cxr-clip-swint,contrast_decrease,Global Plane,correct_to_wrong,0.37912087912087916,0.20140608996104353
+cxr-clip-swint,contrast_decrease,Global Plane,auc_drop,-0.11538461538461539,0.7073898735142602
+cxr-clip-swint,contrast_decrease,Local Plane,flip,-0.4835164835164835,0.0941346925969393
+cxr-clip-swint,contrast_decrease,Local Plane,correct_to_wrong,-0.25274725274725274,0.40477407127094656
+cxr-clip-swint,contrast_decrease,Local Plane,auc_drop,-0.07142857142857142,0.816628040676086
+cxr-clip-swint,contrast_decrease,Observed,flip,0.2967032967032967,0.3249215884859752
+cxr-clip-swint,contrast_decrease,Observed,correct_to_wrong,0.6098901098901099,0.026877834421252016
+cxr-clip-swint,contrast_decrease,Observed,auc_drop,-0.4340659340659341,0.1383423778882127
+cxr-clip-swint,brightness_increase,Clean Margin,flip,-0.39560439560439564,0.1808891631049407
+cxr-clip-swint,brightness_increase,Clean Margin,correct_to_wrong,0.07142857142857142,0.816628040676086
+cxr-clip-swint,brightness_increase,Clean Margin,auc_drop,0.24175824175824176,0.42617551959450883
+cxr-clip-swint,brightness_increase,Image Component,flip,-0.6538461538461539,0.015348516732105476
+cxr-clip-swint,brightness_increase,Image Component,correct_to_wrong,-0.049450549450549455,0.8725444288811492
+cxr-clip-swint,brightness_increase,Image Component,auc_drop,0.39560439560439564,0.1808891631049407
+cxr-clip-swint,brightness_increase,Reference Projection,flip,0.005494505494505494,0.9857869107140623
+cxr-clip-swint,brightness_increase,Reference Projection,correct_to_wrong,0.3131868131868132,0.2974384220710292
+cxr-clip-swint,brightness_increase,Reference Projection,auc_drop,-0.3516483516483516,0.2386997053420337
+cxr-clip-swint,brightness_increase,Direct Displacement,flip,-0.1868131868131868,0.5411235235098939
+cxr-clip-swint,brightness_increase,Direct Displacement,correct_to_wrong,0.0879120879120879,0.7751954088891221
+cxr-clip-swint,brightness_increase,Direct Displacement,auc_drop,-0.16483516483516483,0.590478988652005
+cxr-clip-swint,brightness_increase,Global Plane,flip,0.3021978021978022,0.3156083662499549
+cxr-clip-swint,brightness_increase,Global Plane,correct_to_wrong,0.521978021978022,0.06729171199351018
+cxr-clip-swint,brightness_increase,Global Plane,auc_drop,-0.5549450549450549,0.04900449559833098
+cxr-clip-swint,brightness_increase,Local Plane,flip,-0.22527472527472525,0.4593051427250058
+cxr-clip-swint,brightness_increase,Local Plane,correct_to_wrong,0.15384615384615383,0.6157988686488814
+cxr-clip-swint,brightness_increase,Local Plane,auc_drop,-0.09890109890109891,0.7478683035983906
+cxr-clip-swint,brightness_increase,Observed,flip,-0.5,0.08186423116569437
+cxr-clip-swint,brightness_increase,Observed,correct_to_wrong,0.049450549450549455,0.8725444288811492
+cxr-clip-swint,brightness_increase,Observed,auc_drop,0.2747252747252747,0.3636749816401784
+cxr-clip-swint,brightness_decrease,Clean Margin,flip,-0.14285714285714285,0.6415164215860882
+cxr-clip-swint,brightness_decrease,Clean Margin,correct_to_wrong,0.2857142857142857,0.34400021825867
+cxr-clip-swint,brightness_decrease,Clean Margin,auc_drop,0.054945054945054944,0.8585042942308735
+cxr-clip-swint,brightness_decrease,Image Component,flip,-0.23076923076923078,0.44812738231536575
+cxr-clip-swint,brightness_decrease,Image Component,correct_to_wrong,0.39010989010989006,0.1875741161338378
+cxr-clip-swint,brightness_decrease,Image Component,auc_drop,0.25274725274725274,0.40477407127094656
+cxr-clip-swint,brightness_decrease,Reference Projection,flip,-0.16483516483516483,0.590478988652005
+cxr-clip-swint,brightness_decrease,Reference Projection,correct_to_wrong,0.39560439560439564,0.1808891631049407
+cxr-clip-swint,brightness_decrease,Reference Projection,auc_drop,-0.11538461538461539,0.7073898735142602
+cxr-clip-swint,brightness_decrease,Direct Displacement,flip,-0.03846153846153846,0.9007243023389337
+cxr-clip-swint,brightness_decrease,Direct Displacement,correct_to_wrong,0.7912087912087913,0.0012750239017411194
+cxr-clip-swint,brightness_decrease,Direct Displacement,auc_drop,0.2087912087912088,0.493621819356885
+cxr-clip-swint,brightness_decrease,Global Plane,flip,-0.03296703296703297,0.9148564744875125
+cxr-clip-swint,brightness_decrease,Global Plane,correct_to_wrong,0.4230769230769231,0.14974854155496814
+cxr-clip-swint,brightness_decrease,Global Plane,auc_drop,-0.4010989010989011,0.17435746494503282
+cxr-clip-swint,brightness_decrease,Local Plane,flip,-0.054945054945054944,0.8585042942308735
+cxr-clip-swint,brightness_decrease,Local Plane,correct_to_wrong,0.7857142857142857,0.0014541896038438224
+cxr-clip-swint,brightness_decrease,Local Plane,auc_drop,0.24725274725274726,0.4154051197255382
+cxr-clip-swint,brightness_decrease,Observed,flip,0.35714285714285715,0.23092986230203402
+cxr-clip-swint,brightness_decrease,Observed,correct_to_wrong,0.6318681318681317,0.020516042572872466
+cxr-clip-swint,brightness_decrease,Observed,auc_drop,0.42857142857142855,0.14397143468783608

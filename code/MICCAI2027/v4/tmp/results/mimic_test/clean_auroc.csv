@@ -1,0 +1,66 @@
+model,path,k,level,reference,item,normalized_change,mean_change,variance,auroc,auc_drop,flip,correct_to_wrong,positive,negative
+chexzero,gaussian,0,0.0,gaussian,Atelectasis,0.0,0.0,0.0,0.6820646405408999,0.0,0.0,0.0,764,2639
+chexzero,gaussian,0,0.0,gaussian,Cardiomegaly,0.0,0.0,0.0,0.7341141233118695,0.0,0.0,0.0,896,2507
+chexzero,gaussian,0,0.0,gaussian,Consolidation,0.0,0.0,0.0,0.7080616232524439,0.0,0.0,0.0,211,3192
+chexzero,gaussian,0,0.0,gaussian,Edema,0.0,0.0,0.0,0.7781237168780892,0.0,0.0,0.0,726,2677
+chexzero,gaussian,0,0.0,gaussian,Enlarged Cardiomediastinum,0.0,0.0,0.0,0.5622763739328156,0.0,0.0,0.0,143,3260
+chexzero,gaussian,0,0.0,gaussian,Fracture,0.0,0.0,0.0,0.4846581534323308,0.0,0.0,0.0,87,3316
+chexzero,gaussian,0,0.0,gaussian,Lung Lesion,0.0,0.0,0.0,0.5566903873368889,0.0,0.0,0.0,121,3282
+chexzero,gaussian,0,0.0,gaussian,Lung Opacity,0.0,0.0,0.0,0.6355531058244334,0.0,0.0,0.0,1098,2305
+chexzero,gaussian,0,0.0,gaussian,Pleural Effusion,0.0,0.0,0.0,0.8225908691626503,0.0,0.0,0.0,1095,2308
+chexzero,gaussian,0,0.0,gaussian,Pleural Other,0.0,0.0,0.0,0.547276874821785,0.0,0.0,0.0,63,3340
+chexzero,gaussian,0,0.0,gaussian,Pneumonia,0.0,0.0,0.0,0.6082520905334228,0.0,0.0,0.0,342,3061
+chexzero,gaussian,0,0.0,gaussian,Pneumothorax,0.0,0.0,0.0,0.7151801270162425,0.0,0.0,0.0,108,3295
+chexzero,gaussian,0,0.0,gaussian,Support Devices,0.0,0.0,0.0,0.829709566202752,0.0,0.0,0.0,1211,2192
+biovil,gaussian,0,0.0,gaussian,Atelectasis,0.0,0.0,0.0,0.6538144109005275,0.0,0.0,0.0,764,2639
+biovil,gaussian,0,0.0,gaussian,Cardiomegaly,0.0,0.0,0.0,0.7057720525386062,0.0,0.0,0.0,896,2507
+biovil,gaussian,0,0.0,gaussian,Consolidation,0.0,0.0,0.0,0.7161179013885426,0.0,0.0,0.0,211,3192
+biovil,gaussian,0,0.0,gaussian,Edema,0.0,0.0,0.0,0.732852345919891,0.0,0.0,0.0,726,2677
+biovil,gaussian,0,0.0,gaussian,Enlarged Cardiomediastinum,0.0,0.0,0.0,0.5232099189154403,0.0,0.0,0.0,143,3260
+biovil,gaussian,0,0.0,gaussian,Fracture,0.0,0.0,0.0,0.555221635261983,0.0,0.0,0.0,87,3316
+biovil,gaussian,0,0.0,gaussian,Lung Lesion,0.0,0.0,0.0,0.6359708099777903,0.0,0.0,0.0,121,3282
+biovil,gaussian,0,0.0,gaussian,Lung Opacity,0.0,0.0,0.0,0.659517798086839,0.0,0.0,0.0,1098,2305
+biovil,gaussian,0,0.0,gaussian,Pleural Effusion,0.0,0.0,0.0,0.8447136424428037,0.0,0.0,0.0,1095,2308
+biovil,gaussian,0,0.0,gaussian,Pleural Other,0.0,0.0,0.0,0.5326489877388081,0.0,0.0,0.0,63,3340
+biovil,gaussian,0,0.0,gaussian,Pneumonia,0.0,0.0,0.0,0.6626518108403974,0.0,0.0,0.0,342,3061
+biovil,gaussian,0,0.0,gaussian,Pneumothorax,0.0,0.0,0.0,0.780284381498342,0.0,0.0,0.0,108,3295
+biovil,gaussian,0,0.0,gaussian,Support Devices,0.0,0.0,0.0,0.7379194367929021,0.0,0.0,0.0,1211,2192
+biovil-t,gaussian,0,0.0,gaussian,Atelectasis,0.0,0.0,0.0,0.6453425163029785,0.0,0.0,0.0,764,2639
+biovil-t,gaussian,0,0.0,gaussian,Cardiomegaly,0.0,0.0,0.0,0.7011666441107756,0.0,0.0,0.0,896,2507
+biovil-t,gaussian,0,0.0,gaussian,Consolidation,0.0,0.0,0.0,0.6886989392913564,0.0,0.0,0.0,211,3192
+biovil-t,gaussian,0,0.0,gaussian,Edema,0.0,0.0,0.0,0.7625621172502008,0.0,0.0,0.0,726,2677
+biovil-t,gaussian,0,0.0,gaussian,Enlarged Cardiomediastinum,0.0,0.0,0.0,0.5572825947059076,0.0,0.0,0.0,143,3260
+biovil-t,gaussian,0,0.0,gaussian,Fracture,0.0,0.0,0.0,0.5214979964782385,0.0,0.0,0.0,87,3316
+biovil-t,gaussian,0,0.0,gaussian,Lung Lesion,0.0,0.0,0.0,0.623813336959423,0.0,0.0,0.0,121,3282
+biovil-t,gaussian,0,0.0,gaussian,Lung Opacity,0.0,0.0,0.0,0.6341235691792215,0.0,0.0,0.0,1098,2305
+biovil-t,gaussian,0,0.0,gaussian,Pleural Effusion,0.0,0.0,0.0,0.8113561722972706,0.0,0.0,0.0,1095,2308
+biovil-t,gaussian,0,0.0,gaussian,Pleural Other,0.0,0.0,0.0,0.4936793080505656,0.0,0.0,0.0,63,3340
+biovil-t,gaussian,0,0.0,gaussian,Pneumonia,0.0,0.0,0.0,0.6372024201852775,0.0,0.0,0.0,342,3061
+biovil-t,gaussian,0,0.0,gaussian,Pneumothorax,0.0,0.0,0.0,0.7411763052885967,0.0,0.0,0.0,108,3295
+biovil-t,gaussian,0,0.0,gaussian,Support Devices,0.0,0.0,0.0,0.7852840748129977,0.0,0.0,0.0,1211,2192
+cxr-clip-r50,gaussian,0,0.0,gaussian,Atelectasis,0.0,0.0,0.0,0.6556227668341769,0.0,0.0,0.0,764,2639
+cxr-clip-r50,gaussian,0,0.0,gaussian,Cardiomegaly,0.0,0.0,0.0,0.7178761076129694,0.0,0.0,0.0,896,2507
+cxr-clip-r50,gaussian,0,0.0,gaussian,Consolidation,0.0,0.0,0.0,0.735394469586288,0.0,0.0,0.0,211,3192
+cxr-clip-r50,gaussian,0,0.0,gaussian,Edema,0.0,0.0,0.0,0.7941216422725574,0.0,0.0,0.0,726,2677
+cxr-clip-r50,gaussian,0,0.0,gaussian,Enlarged Cardiomediastinum,0.0,0.0,0.0,0.6176133682268652,0.0,0.0,0.0,143,3260
+cxr-clip-r50,gaussian,0,0.0,gaussian,Fracture,0.0,0.0,0.0,0.5647539619816146,0.0,0.0,0.0,87,3316
+cxr-clip-r50,gaussian,0,0.0,gaussian,Lung Lesion,0.0,0.0,0.0,0.7078731472947859,0.0,0.0,0.0,121,3282
+cxr-clip-r50,gaussian,0,0.0,gaussian,Lung Opacity,0.0,0.0,0.0,0.6305762004670294,0.0,0.0,0.0,1098,2305
+cxr-clip-r50,gaussian,0,0.0,gaussian,Pleural Effusion,0.0,0.0,0.0,0.8282321565648172,0.0,0.0,0.0,1095,2308
+cxr-clip-r50,gaussian,0,0.0,gaussian,Pleural Other,0.0,0.0,0.0,0.6274165953806672,0.0,0.0,0.0,63,3340
+cxr-clip-r50,gaussian,0,0.0,gaussian,Pneumonia,0.0,0.0,0.0,0.6299321209481289,0.0,0.0,0.0,342,3061
+cxr-clip-r50,gaussian,0,0.0,gaussian,Pneumothorax,0.0,0.0,0.0,0.8070982970831226,0.0,0.0,0.0,108,3295
+cxr-clip-r50,gaussian,0,0.0,gaussian,Support Devices,0.0,0.0,0.0,0.759353131573713,0.0,0.0,0.0,1211,2192
+cxr-clip-swint,gaussian,0,0.0,gaussian,Atelectasis,0.0,0.0,0.0,0.6572436409952206,0.0,0.0,0.0,764,2639
+cxr-clip-swint,gaussian,0,0.0,gaussian,Cardiomegaly,0.0,0.0,0.0,0.7151493674853268,0.0,0.0,0.0,896,2507
+cxr-clip-swint,gaussian,0,0.0,gaussian,Consolidation,0.0,0.0,0.0,0.7376631745239877,0.0,0.0,0.0,211,3192
+cxr-clip-swint,gaussian,0,0.0,gaussian,Edema,0.0,0.0,0.0,0.8019677880444682,0.0,0.0,0.0,726,2677
+cxr-clip-swint,gaussian,0,0.0,gaussian,Enlarged Cardiomediastinum,0.0,0.0,0.0,0.6009631472821657,0.0,0.0,0.0,143,3260
+cxr-clip-swint,gaussian,0,0.0,gaussian,Fracture,0.0,0.0,0.0,0.4678119323932726,0.0,0.0,0.0,87,3316
+cxr-clip-swint,gaussian,0,0.0,gaussian,Lung Lesion,0.0,0.0,0.0,0.6579388701708795,0.0,0.0,0.0,121,3282
+cxr-clip-swint,gaussian,0,0.0,gaussian,Lung Opacity,0.0,0.0,0.0,0.6395509089687818,0.0,0.0,0.0,1098,2305
+cxr-clip-swint,gaussian,0,0.0,gaussian,Pleural Effusion,0.0,0.0,0.0,0.8316500874464836,0.0,0.0,0.0,1095,2308
+cxr-clip-swint,gaussian,0,0.0,gaussian,Pleural Other,0.0,0.0,0.0,0.6282054937743561,0.0,0.0,0.0,63,3340
+cxr-clip-swint,gaussian,0,0.0,gaussian,Pneumonia,0.0,0.0,0.0,0.6435241703299956,0.0,0.0,0.0,342,3061
+cxr-clip-swint,gaussian,0,0.0,gaussian,Pneumothorax,0.0,0.0,0.0,0.74551790029787,0.0,0.0,0.0,108,3295
+cxr-clip-swint,gaussian,0,0.0,gaussian,Support Devices,0.0,0.0,0.0,0.8199887587624393,0.0,0.0,0.0,1211,2192
