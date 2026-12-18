@@ -7,7 +7,8 @@ from models.image_encoder import SIZES, canonical
 def read_batch(files, mode=None):
     batch = []
     for file in files:
-        with Image.open(file) as im:
+        source = file.open_image() if hasattr(file, 'open_image') else Image.open(file)
+        with source as im:
             batch.append(np.asarray(im.convert(mode or ('L' if im.mode=='L' else 'RGB'))))
     return batch
 
