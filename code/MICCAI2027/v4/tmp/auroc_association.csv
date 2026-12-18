@@ -1,0 +1,271 @@
+model,path,reference,metric,n,rho,p
+chexzero,gaussian,gaussian,Reference Projection,13,-0.1758241758241758,0.5655798619595344
+chexzero,gaussian,gaussian,Mean Displacement Projection,13,-0.6043956043956044,0.028672705671407
+chexzero,gaussian,gaussian,Prompt Separation,13,0.38461538461538464,0.19441291997748633
+chexzero,gaussian,gaussian,Effective Direction Norm,13,0.1758241758241758,0.5655798619595344
+chexzero,gaussian,gaussian,Effective Direction Angle (deg),13,-0.45604395604395603,0.11728306543614493
+chexzero,gaussian,gaussian,Prompt Direction Uncertainty,13,-0.4010989010989011,0.17435746494503296
+chexzero,uniform,uniform,Reference Projection,13,-0.12637362637362637,0.6807854750709491
+chexzero,uniform,uniform,Mean Displacement Projection,13,-0.5989010989010989,0.03055411417293788
+chexzero,uniform,uniform,Prompt Separation,13,0.3736263736263736,0.20855405979520916
+chexzero,uniform,uniform,Effective Direction Norm,13,0.12637362637362637,0.6807854750709491
+chexzero,uniform,uniform,Effective Direction Angle (deg),13,-0.43956043956043955,0.13286024415692987
+chexzero,uniform,uniform,Prompt Direction Uncertainty,13,-0.39010989010989006,0.18757411613383787
+chexzero,salt_and_pepper,salt_and_pepper,Reference Projection,13,-0.049450549450549455,0.8725444288811492
+chexzero,salt_and_pepper,salt_and_pepper,Mean Displacement Projection,13,-0.4945054945054945,0.08582353060960757
+chexzero,salt_and_pepper,salt_and_pepper,Prompt Separation,13,0.3021978021978022,0.3156083662499548
+chexzero,salt_and_pepper,salt_and_pepper,Effective Direction Norm,13,0.049450549450549455,0.8725444288811492
+chexzero,salt_and_pepper,salt_and_pepper,Effective Direction Angle (deg),13,-0.3516483516483516,0.2386997053420338
+chexzero,salt_and_pepper,salt_and_pepper,Prompt Direction Uncertainty,13,-0.30769230769230765,0.30644705251252896
+chexzero,grid_pattern,grid_pattern,Reference Projection,13,-0.1758241758241758,0.5655798619595344
+chexzero,grid_pattern,grid_pattern,Mean Displacement Projection,13,-0.4340659340659341,0.1383423778882126
+chexzero,grid_pattern,grid_pattern,Prompt Separation,13,0.510989010989011,0.07432891414402144
+chexzero,grid_pattern,grid_pattern,Effective Direction Norm,13,0.1758241758241758,0.5655798619595344
+chexzero,grid_pattern,grid_pattern,Effective Direction Angle (deg),13,-0.1868131868131868,0.5411235235098939
+chexzero,grid_pattern,grid_pattern,Prompt Direction Uncertainty,13,-0.5,0.0818642311656944
+chexzero,downscaling,solid_gray,Reference Projection,13,0.18131868131868134,0.5532950092839335
+chexzero,downscaling,solid_gray,Mean Displacement Projection,13,-0.08241758241758242,0.788950927847518
+chexzero,downscaling,solid_gray,Prompt Separation,13,0.40659340659340654,0.16797834614789647
+chexzero,downscaling,solid_gray,Effective Direction Norm,13,-0.18131868131868134,0.5532950092839335
+chexzero,downscaling,solid_gray,Effective Direction Angle (deg),13,-0.0934065934065934,0.7615000227827017
+chexzero,downscaling,solid_gray,Prompt Direction Uncertainty,13,-0.34615384615384615,0.24662526251007172
+chexzero,contrast_increase,salt_and_pepper,Reference Projection,13,-0.3021978021978022,0.3156083662499548
+chexzero,contrast_increase,salt_and_pepper,Mean Displacement Projection,13,-0.11538461538461539,0.7073898735142603
+chexzero,contrast_increase,salt_and_pepper,Prompt Separation,13,0.6098901098901099,0.02687783442125201
+chexzero,contrast_increase,salt_and_pepper,Effective Direction Norm,13,0.3021978021978022,0.3156083662499548
+chexzero,contrast_increase,salt_and_pepper,Effective Direction Angle (deg),13,-0.16483516483516483,0.590478988652005
+chexzero,contrast_increase,salt_and_pepper,Prompt Direction Uncertainty,13,-0.7967032967032966,0.001113652652268588
+chexzero,contrast_decrease,solid_gray,Reference Projection,13,-0.0934065934065934,0.7615000227827017
+chexzero,contrast_decrease,solid_gray,Mean Displacement Projection,13,-0.38461538461538464,0.19441291997748633
+chexzero,contrast_decrease,solid_gray,Prompt Separation,13,0.4230769230769231,0.14974854155496808
+chexzero,contrast_decrease,solid_gray,Effective Direction Norm,13,0.0934065934065934,0.7615000227827017
+chexzero,contrast_decrease,solid_gray,Effective Direction Angle (deg),13,-0.5604395604395606,0.046345905894064635
+chexzero,contrast_decrease,solid_gray,Prompt Direction Uncertainty,13,-0.46153846153846156,0.11237597055825141
+chexzero,brightness_increase,white,Reference Projection,13,-0.016483516483516484,0.9573761750901848
+chexzero,brightness_increase,white,Mean Displacement Projection,13,-0.3131868131868132,0.2974384220710294
+chexzero,brightness_increase,white,Prompt Separation,13,0.43956043956043955,0.13286024415692987
+chexzero,brightness_increase,white,Effective Direction Norm,13,0.016483516483516484,0.9573761750901848
+chexzero,brightness_increase,white,Effective Direction Angle (deg),13,-0.3186813186813187,0.28858316144472024
+chexzero,brightness_increase,white,Prompt Direction Uncertainty,13,-0.532967032967033,0.06073650306561789
+chexzero,brightness_decrease,black,Reference Projection,13,0.07142857142857142,0.8166280406760861
+chexzero,brightness_decrease,black,Mean Displacement Projection,13,-0.5,0.0818642311656944
+chexzero,brightness_decrease,black,Prompt Separation,13,0.5549450549450549,0.04900449559833096
+chexzero,brightness_decrease,black,Effective Direction Norm,13,-0.07142857142857142,0.8166280406760861
+chexzero,brightness_decrease,black,Effective Direction Angle (deg),13,-0.32417582417582413,0.27988186889314004
+chexzero,brightness_decrease,black,Prompt Direction Uncertainty,13,-0.5824175824175823,0.0367413343586543
+biovil,gaussian,gaussian,Reference Projection,13,0.4835164835164835,0.09413469259693934
+biovil,gaussian,gaussian,Mean Displacement Projection,13,0.5549450549450549,0.04900449559833096
+biovil,gaussian,gaussian,Prompt Separation,13,-0.021978021978021976,0.9431862416608071
+biovil,gaussian,gaussian,Effective Direction Norm,13,-0.4835164835164835,0.09413469259693934
+biovil,gaussian,gaussian,Effective Direction Angle (deg),13,0.6318681318681317,0.020516042572872477
+biovil,gaussian,gaussian,Prompt Direction Uncertainty,13,0.12637362637362637,0.6807854750709491
+biovil,uniform,uniform,Reference Projection,13,0.532967032967033,0.06073650306561789
+biovil,uniform,uniform,Mean Displacement Projection,13,0.5879120879120878,0.03458605834210791
+biovil,uniform,uniform,Prompt Separation,13,-0.021978021978021976,0.9431862416608071
+biovil,uniform,uniform,Effective Direction Norm,13,-0.532967032967033,0.06073650306561789
+biovil,uniform,uniform,Effective Direction Angle (deg),13,0.6098901098901099,0.02687783442125201
+biovil,uniform,uniform,Prompt Direction Uncertainty,13,0.12637362637362637,0.6807854750709491
+biovil,salt_and_pepper,salt_and_pepper,Reference Projection,13,0.03296703296703297,0.9148564744875124
+biovil,salt_and_pepper,salt_and_pepper,Mean Displacement Projection,13,0.13736263736263735,0.6545168402947127
+biovil,salt_and_pepper,salt_and_pepper,Prompt Separation,13,0.3186813186813187,0.28858316144472024
+biovil,salt_and_pepper,salt_and_pepper,Effective Direction Norm,13,-0.03296703296703297,0.9148564744875124
+biovil,salt_and_pepper,salt_and_pepper,Effective Direction Angle (deg),13,0.23626373626373626,0.43708354383118136
+biovil,salt_and_pepper,salt_and_pepper,Prompt Direction Uncertainty,13,-0.33516483516483514,0.26294314035936023
+biovil,grid_pattern,grid_pattern,Reference Projection,13,-0.010989010989010988,0.971577682777073
+biovil,grid_pattern,grid_pattern,Mean Displacement Projection,13,0.19230769230769232,0.5290679872349874
+biovil,grid_pattern,grid_pattern,Prompt Separation,13,0.3626373626373627,0.22331572029248178
+biovil,grid_pattern,grid_pattern,Effective Direction Norm,13,0.010989010989010988,0.971577682777073
+biovil,grid_pattern,grid_pattern,Effective Direction Angle (deg),13,0.18131868131868134,0.5532950092839335
+biovil,grid_pattern,grid_pattern,Prompt Direction Uncertainty,13,-0.3131868131868132,0.2974384220710294
+biovil,downscaling,solid_gray,Reference Projection,13,-0.13736263736263735,0.6545168402947127
+biovil,downscaling,solid_gray,Mean Displacement Projection,13,0.22527472527472525,0.45930514272500556
+biovil,downscaling,solid_gray,Prompt Separation,13,0.054945054945054944,0.8585042942308734
+biovil,downscaling,solid_gray,Effective Direction Norm,13,0.13736263736263735,0.6545168402947127
+biovil,downscaling,solid_gray,Effective Direction Angle (deg),13,-0.03296703296703297,0.9148564744875124
+biovil,downscaling,solid_gray,Prompt Direction Uncertainty,13,-0.021978021978021976,0.9431862416608071
+biovil,contrast_increase,salt_and_pepper,Reference Projection,13,-0.2912087912087912,0.33438585619752936
+biovil,contrast_increase,salt_and_pepper,Mean Displacement Projection,13,-0.12637362637362637,0.6807854750709491
+biovil,contrast_increase,salt_and_pepper,Prompt Separation,13,-0.2912087912087912,0.33438585619752936
+biovil,contrast_increase,salt_and_pepper,Effective Direction Norm,13,0.2912087912087912,0.33438585619752936
+biovil,contrast_increase,salt_and_pepper,Effective Direction Angle (deg),13,-0.25274725274725274,0.40477407127094633
+biovil,contrast_increase,salt_and_pepper,Prompt Direction Uncertainty,13,0.13186813186813187,0.6676075762175145
+biovil,contrast_decrease,solid_gray,Reference Projection,13,0.2692307692307692,0.3737330422818916
+biovil,contrast_decrease,solid_gray,Mean Displacement Projection,13,0.5274725274725275,0.0639548914835548
+biovil,contrast_decrease,solid_gray,Prompt Separation,13,-0.10989010989010989,0.7208097995138618
+biovil,contrast_decrease,solid_gray,Effective Direction Norm,13,-0.2692307692307692,0.3737330422818916
+biovil,contrast_decrease,solid_gray,Effective Direction Angle (deg),13,0.3516483516483516,0.2386997053420338
+biovil,contrast_decrease,solid_gray,Prompt Direction Uncertainty,13,0.25274725274725274,0.40477407127094633
+biovil,brightness_increase,white,Reference Projection,13,-0.1043956043956044,0.7343037452877025
+biovil,brightness_increase,white,Mean Displacement Projection,13,0.12087912087912088,0.6940473279966857
+biovil,brightness_increase,white,Prompt Separation,13,0.08241758241758242,0.788950927847518
+biovil,brightness_increase,white,Effective Direction Norm,13,0.1043956043956044,0.7343037452877025
+biovil,brightness_increase,white,Effective Direction Angle (deg),13,-0.04395604395604395,0.8866190227890784
+biovil,brightness_increase,white,Prompt Direction Uncertainty,13,-0.15384615384615383,0.6157988686488813
+biovil,brightness_decrease,black,Reference Projection,13,0.5659340659340659,0.04379259223545486
+biovil,brightness_decrease,black,Mean Displacement Projection,13,0.2582417582417582,0.3942840173973614
+biovil,brightness_decrease,black,Prompt Separation,13,0.0934065934065934,0.7615000227827017
+biovil,brightness_decrease,black,Effective Direction Norm,13,-0.5659340659340659,0.04379259223545486
+biovil,brightness_decrease,black,Effective Direction Angle (deg),13,0.43956043956043955,0.13286024415692987
+biovil,brightness_decrease,black,Prompt Direction Uncertainty,13,-0.04395604395604395,0.8866190227890784
+biovil-t,gaussian,gaussian,Reference Projection,13,0.22527472527472525,0.45930514272500556
+biovil-t,gaussian,gaussian,Mean Displacement Projection,13,0.2912087912087912,0.33438585619752936
+biovil-t,gaussian,gaussian,Prompt Separation,13,0.010989010989010988,0.971577682777073
+biovil-t,gaussian,gaussian,Effective Direction Norm,13,-0.22527472527472525,0.45930514272500556
+biovil-t,gaussian,gaussian,Effective Direction Angle (deg),13,0.42857142857142855,0.14397143468783608
+biovil-t,gaussian,gaussian,Prompt Direction Uncertainty,13,-0.010989010989010988,0.971577682777073
+biovil-t,uniform,uniform,Reference Projection,13,0.19230769230769232,0.5290679872349874
+biovil-t,uniform,uniform,Mean Displacement Projection,13,0.24175824175824176,0.4261755195945088
+biovil-t,uniform,uniform,Prompt Separation,13,0.06593406593406594,0.830542385756094
+biovil-t,uniform,uniform,Effective Direction Norm,13,-0.19230769230769232,0.5290679872349874
+biovil-t,uniform,uniform,Effective Direction Angle (deg),13,0.4175824175824176,0.15567475363347452
+biovil-t,uniform,uniform,Prompt Direction Uncertainty,13,0.010989010989010988,0.971577682777073
+biovil-t,salt_and_pepper,salt_and_pepper,Reference Projection,13,0.42857142857142855,0.14397143468783608
+biovil-t,salt_and_pepper,salt_and_pepper,Mean Displacement Projection,13,0.46153846153846156,0.11237597055825141
+biovil-t,salt_and_pepper,salt_and_pepper,Prompt Separation,13,0.43956043956043955,0.13286024415692987
+biovil-t,salt_and_pepper,salt_and_pepper,Effective Direction Norm,13,-0.42857142857142855,0.14397143468783608
+biovil-t,salt_and_pepper,salt_and_pepper,Effective Direction Angle (deg),13,0.5824175824175823,0.0367413343586543
+biovil-t,salt_and_pepper,salt_and_pepper,Prompt Direction Uncertainty,13,-0.21428571428571427,0.4820544547023681
+biovil-t,grid_pattern,grid_pattern,Reference Projection,13,0.1758241758241758,0.5655798619595344
+biovil-t,grid_pattern,grid_pattern,Mean Displacement Projection,13,0.30769230769230765,0.30644705251252896
+biovil-t,grid_pattern,grid_pattern,Prompt Separation,13,0.4230769230769231,0.14974854155496808
+biovil-t,grid_pattern,grid_pattern,Effective Direction Norm,13,-0.1758241758241758,0.5655798619595344
+biovil-t,grid_pattern,grid_pattern,Effective Direction Angle (deg),13,-0.18131868131868134,0.5532950092839335
+biovil-t,grid_pattern,grid_pattern,Prompt Direction Uncertainty,13,-0.21428571428571427,0.4820544547023681
+biovil-t,downscaling,solid_gray,Reference Projection,13,-0.12637362637362637,0.6807854750709491
+biovil-t,downscaling,solid_gray,Mean Displacement Projection,13,-0.03846153846153846,0.9007243023389339
+biovil-t,downscaling,solid_gray,Prompt Separation,13,0.3131868131868132,0.2974384220710294
+biovil-t,downscaling,solid_gray,Effective Direction Norm,13,0.12637362637362637,0.6807854750709491
+biovil-t,downscaling,solid_gray,Effective Direction Angle (deg),13,0.005494505494505494,0.9857869107140622
+biovil-t,downscaling,solid_gray,Prompt Direction Uncertainty,13,-0.0934065934065934,0.7615000227827017
+biovil-t,contrast_increase,salt_and_pepper,Reference Projection,13,-0.20329670329670327,0.5053147342962485
+biovil-t,contrast_increase,salt_and_pepper,Mean Displacement Projection,13,-0.25274725274725274,0.40477407127094633
+biovil-t,contrast_increase,salt_and_pepper,Prompt Separation,13,-0.25274725274725274,0.40477407127094633
+biovil-t,contrast_increase,salt_and_pepper,Effective Direction Norm,13,0.20329670329670327,0.5053147342962485
+biovil-t,contrast_increase,salt_and_pepper,Effective Direction Angle (deg),13,0.18131868131868134,0.5532950092839335
+biovil-t,contrast_increase,salt_and_pepper,Prompt Direction Uncertainty,13,-0.005494505494505494,0.9857869107140622
+biovil-t,contrast_decrease,solid_gray,Reference Projection,13,-0.14835164835164835,0.6286094178894162
+biovil-t,contrast_decrease,solid_gray,Mean Displacement Projection,13,-0.39560439560439564,0.18088916310494077
+biovil-t,contrast_decrease,solid_gray,Prompt Separation,13,0.5384615384615384,0.05763443347046609
+biovil-t,contrast_decrease,solid_gray,Effective Direction Norm,13,0.14835164835164835,0.6286094178894162
+biovil-t,contrast_decrease,solid_gray,Effective Direction Angle (deg),13,-0.42857142857142855,0.14397143468783608
+biovil-t,contrast_decrease,solid_gray,Prompt Direction Uncertainty,13,-0.13186813186813187,0.6676075762175145
+biovil-t,brightness_increase,white,Reference Projection,13,0.010989010989010988,0.971577682777073
+biovil-t,brightness_increase,white,Mean Displacement Projection,13,-0.25274725274725274,0.40477407127094633
+biovil-t,brightness_increase,white,Prompt Separation,13,0.4010989010989011,0.17435746494503296
+biovil-t,brightness_increase,white,Effective Direction Norm,13,-0.010989010989010988,0.971577682777073
+biovil-t,brightness_increase,white,Effective Direction Angle (deg),13,-0.30769230769230765,0.30644705251252896
+biovil-t,brightness_increase,white,Prompt Direction Uncertainty,13,-0.12637362637362637,0.6807854750709491
+biovil-t,brightness_decrease,black,Reference Projection,13,-0.6703296703296703,0.012166220319952023
+biovil-t,brightness_decrease,black,Mean Displacement Projection,13,-0.40659340659340654,0.16797834614789647
+biovil-t,brightness_decrease,black,Prompt Separation,13,0.4450549450549451,0.12752383613843685
+biovil-t,brightness_decrease,black,Effective Direction Norm,13,0.6703296703296703,0.012166220319952023
+biovil-t,brightness_decrease,black,Effective Direction Angle (deg),13,0.07142857142857142,0.8166280406760861
+biovil-t,brightness_decrease,black,Prompt Direction Uncertainty,13,-0.23626373626373626,0.43708354383118136
+cxr-clip-r50,gaussian,gaussian,Reference Projection,13,0.15934065934065936,0.6030877531318971
+cxr-clip-r50,gaussian,gaussian,Mean Displacement Projection,13,-0.054945054945054944,0.8585042942308734
+cxr-clip-r50,gaussian,gaussian,Prompt Separation,13,0.19780219780219782,0.5171309114848299
+cxr-clip-r50,gaussian,gaussian,Effective Direction Norm,13,-0.15934065934065936,0.6030877531318971
+cxr-clip-r50,gaussian,gaussian,Effective Direction Angle (deg),13,-0.1868131868131868,0.5411235235098939
+cxr-clip-r50,gaussian,gaussian,Prompt Direction Uncertainty,13,-0.24725274725274726,0.415405119725538
+cxr-clip-r50,uniform,uniform,Reference Projection,13,0.12637362637362637,0.6807854750709491
+cxr-clip-r50,uniform,uniform,Mean Displacement Projection,13,-0.08241758241758242,0.788950927847518
+cxr-clip-r50,uniform,uniform,Prompt Separation,13,0.1868131868131868,0.5411235235098939
+cxr-clip-r50,uniform,uniform,Effective Direction Norm,13,-0.12637362637362637,0.6807854750709491
+cxr-clip-r50,uniform,uniform,Effective Direction Angle (deg),13,-0.21978021978021978,0.4706148514721425
+cxr-clip-r50,uniform,uniform,Prompt Direction Uncertainty,13,-0.23626373626373626,0.43708354383118136
+cxr-clip-r50,salt_and_pepper,salt_and_pepper,Reference Projection,13,0.2967032967032967,0.3249215884859749
+cxr-clip-r50,salt_and_pepper,salt_and_pepper,Mean Displacement Projection,13,-0.016483516483516484,0.9573761750901848
+cxr-clip-r50,salt_and_pepper,salt_and_pepper,Prompt Separation,13,0.19780219780219782,0.5171309114848299
+cxr-clip-r50,salt_and_pepper,salt_and_pepper,Effective Direction Norm,13,-0.2967032967032967,0.3249215884859749
+cxr-clip-r50,salt_and_pepper,salt_and_pepper,Effective Direction Angle (deg),13,-0.21428571428571427,0.4820544547023681
+cxr-clip-r50,salt_and_pepper,salt_and_pepper,Prompt Direction Uncertainty,13,-0.24725274725274726,0.415405119725538
+cxr-clip-r50,grid_pattern,grid_pattern,Reference Projection,13,0.005494505494505494,0.9857869107140622
+cxr-clip-r50,grid_pattern,grid_pattern,Mean Displacement Projection,13,-0.15384615384615383,0.6157988686488813
+cxr-clip-r50,grid_pattern,grid_pattern,Prompt Separation,13,0.24725274725274726,0.415405119725538
+cxr-clip-r50,grid_pattern,grid_pattern,Effective Direction Norm,13,-0.005494505494505494,0.9857869107140622
+cxr-clip-r50,grid_pattern,grid_pattern,Effective Direction Angle (deg),13,-0.3131868131868132,0.2974384220710294
+cxr-clip-r50,grid_pattern,grid_pattern,Prompt Direction Uncertainty,13,-0.19230769230769232,0.5290679872349874
+cxr-clip-r50,downscaling,solid_gray,Reference Projection,13,0.2582417582417582,0.3942840173973614
+cxr-clip-r50,downscaling,solid_gray,Mean Displacement Projection,13,0.08241758241758242,0.788950927847518
+cxr-clip-r50,downscaling,solid_gray,Prompt Separation,13,0.13736263736263735,0.6545168402947127
+cxr-clip-r50,downscaling,solid_gray,Effective Direction Norm,13,-0.2582417582417582,0.3942840173973614
+cxr-clip-r50,downscaling,solid_gray,Effective Direction Angle (deg),13,-0.38461538461538464,0.19441291997748633
+cxr-clip-r50,downscaling,solid_gray,Prompt Direction Uncertainty,13,-0.14835164835164835,0.6286094178894162
+cxr-clip-r50,contrast_increase,salt_and_pepper,Reference Projection,13,-0.06593406593406594,0.830542385756094
+cxr-clip-r50,contrast_increase,salt_and_pepper,Mean Displacement Projection,13,-0.1043956043956044,0.7343037452877025
+cxr-clip-r50,contrast_increase,salt_and_pepper,Prompt Separation,13,-0.027472527472527472,0.9290117291603509
+cxr-clip-r50,contrast_increase,salt_and_pepper,Effective Direction Norm,13,0.06593406593406594,0.830542385756094
+cxr-clip-r50,contrast_increase,salt_and_pepper,Effective Direction Angle (deg),13,-0.2582417582417582,0.3942840173973614
+cxr-clip-r50,contrast_increase,salt_and_pepper,Prompt Direction Uncertainty,13,-0.18131868131868134,0.5532950092839335
+cxr-clip-r50,contrast_decrease,solid_gray,Reference Projection,13,0.1868131868131868,0.5411235235098939
+cxr-clip-r50,contrast_decrease,solid_gray,Mean Displacement Projection,13,0.04395604395604395,0.8866190227890784
+cxr-clip-r50,contrast_decrease,solid_gray,Prompt Separation,13,0.23076923076923078,0.4481273823153657
+cxr-clip-r50,contrast_decrease,solid_gray,Effective Direction Norm,13,-0.1868131868131868,0.5411235235098939
+cxr-clip-r50,contrast_decrease,solid_gray,Effective Direction Angle (deg),13,-0.41208791208791207,0.1617510527725265
+cxr-clip-r50,contrast_decrease,solid_gray,Prompt Direction Uncertainty,13,-0.25274725274725274,0.40477407127094633
+cxr-clip-r50,brightness_increase,white,Reference Projection,13,0.12087912087912088,0.6940473279966857
+cxr-clip-r50,brightness_increase,white,Mean Displacement Projection,13,0.13186813186813187,0.6676075762175145
+cxr-clip-r50,brightness_increase,white,Prompt Separation,13,-0.005494505494505494,0.9857869107140622
+cxr-clip-r50,brightness_increase,white,Effective Direction Norm,13,-0.12087912087912088,0.6940473279966857
+cxr-clip-r50,brightness_increase,white,Effective Direction Angle (deg),13,-0.13186813186813187,0.6676075762175145
+cxr-clip-r50,brightness_increase,white,Prompt Direction Uncertainty,13,-0.13736263736263735,0.6545168402947127
+cxr-clip-r50,brightness_decrease,black,Reference Projection,13,0.04395604395604395,0.8866190227890784
+cxr-clip-r50,brightness_decrease,black,Mean Displacement Projection,13,0.19780219780219782,0.5171309114848299
+cxr-clip-r50,brightness_decrease,black,Prompt Separation,13,0.4175824175824176,0.15567475363347452
+cxr-clip-r50,brightness_decrease,black,Effective Direction Norm,13,-0.04395604395604395,0.8866190227890784
+cxr-clip-r50,brightness_decrease,black,Effective Direction Angle (deg),13,-0.576923076923077,0.03899262343244828
+cxr-clip-r50,brightness_decrease,black,Prompt Direction Uncertainty,13,-0.532967032967033,0.06073650306561789
+cxr-clip-swint,gaussian,gaussian,Reference Projection,13,-0.0879120879120879,0.775195408889122
+cxr-clip-swint,gaussian,gaussian,Mean Displacement Projection,13,-0.3516483516483516,0.2386997053420338
+cxr-clip-swint,gaussian,gaussian,Prompt Separation,13,0.027472527472527472,0.9290117291603509
+cxr-clip-swint,gaussian,gaussian,Effective Direction Norm,13,0.0879120879120879,0.775195408889122
+cxr-clip-swint,gaussian,gaussian,Effective Direction Angle (deg),13,-0.3186813186813187,0.28858316144472024
+cxr-clip-swint,gaussian,gaussian,Prompt Direction Uncertainty,13,0.0934065934065934,0.7615000227827017
+cxr-clip-swint,uniform,uniform,Reference Projection,13,-0.13186813186813187,0.6676075762175145
+cxr-clip-swint,uniform,uniform,Mean Displacement Projection,13,-0.43956043956043955,0.13286024415692987
+cxr-clip-swint,uniform,uniform,Prompt Separation,13,0.12637362637362637,0.6807854750709491
+cxr-clip-swint,uniform,uniform,Effective Direction Norm,13,0.13186813186813187,0.6676075762175145
+cxr-clip-swint,uniform,uniform,Effective Direction Angle (deg),13,-0.39560439560439564,0.18088916310494077
+cxr-clip-swint,uniform,uniform,Prompt Direction Uncertainty,13,-0.010989010989010988,0.971577682777073
+cxr-clip-swint,salt_and_pepper,salt_and_pepper,Reference Projection,13,-0.2692307692307692,0.3737330422818916
+cxr-clip-swint,salt_and_pepper,salt_and_pepper,Mean Displacement Projection,13,-0.35714285714285715,0.2309298623020339
+cxr-clip-swint,salt_and_pepper,salt_and_pepper,Prompt Separation,13,0.15934065934065936,0.6030877531318971
+cxr-clip-swint,salt_and_pepper,salt_and_pepper,Effective Direction Norm,13,0.2692307692307692,0.3737330422818916
+cxr-clip-swint,salt_and_pepper,salt_and_pepper,Effective Direction Angle (deg),13,-0.3681318681318681,0.21585718064938147
+cxr-clip-swint,salt_and_pepper,salt_and_pepper,Prompt Direction Uncertainty,13,-0.07692307692307691,0.8027630076692551
+cxr-clip-swint,grid_pattern,grid_pattern,Reference Projection,13,0.11538461538461539,0.7073898735142603
+cxr-clip-swint,grid_pattern,grid_pattern,Mean Displacement Projection,13,0.054945054945054944,0.8585042942308734
+cxr-clip-swint,grid_pattern,grid_pattern,Prompt Separation,13,0.2087912087912088,0.493621819356885
+cxr-clip-swint,grid_pattern,grid_pattern,Effective Direction Norm,13,-0.11538461538461539,0.7073898735142603
+cxr-clip-swint,grid_pattern,grid_pattern,Effective Direction Angle (deg),13,-0.054945054945054944,0.8585042942308734
+cxr-clip-swint,grid_pattern,grid_pattern,Prompt Direction Uncertainty,13,-0.13736263736263735,0.6545168402947127
+cxr-clip-swint,downscaling,solid_gray,Reference Projection,13,-0.4450549450549451,0.12752383613843685
+cxr-clip-swint,downscaling,solid_gray,Mean Displacement Projection,13,-0.34615384615384615,0.24662526251007172
+cxr-clip-swint,downscaling,solid_gray,Prompt Separation,13,0.39560439560439564,0.18088916310494077
+cxr-clip-swint,downscaling,solid_gray,Effective Direction Norm,13,0.4450549450549451,0.12752383613843685
+cxr-clip-swint,downscaling,solid_gray,Effective Direction Angle (deg),13,-0.46153846153846156,0.11237597055825141
+cxr-clip-swint,downscaling,solid_gray,Prompt Direction Uncertainty,13,-0.2692307692307692,0.3737330422818916
+cxr-clip-swint,contrast_increase,salt_and_pepper,Reference Projection,13,-0.32417582417582413,0.27988186889314004
+cxr-clip-swint,contrast_increase,salt_and_pepper,Mean Displacement Projection,13,-0.5934065934065934,0.03252444027009706
+cxr-clip-swint,contrast_increase,salt_and_pepper,Prompt Separation,13,0.17032967032967034,0.5779754288392673
+cxr-clip-swint,contrast_increase,salt_and_pepper,Effective Direction Norm,13,0.32417582417582413,0.27988186889314004
+cxr-clip-swint,contrast_increase,salt_and_pepper,Effective Direction Angle (deg),13,-0.48901098901098894,0.08991308230865641
+cxr-clip-swint,contrast_increase,salt_and_pepper,Prompt Direction Uncertainty,13,0.04395604395604395,0.8866190227890784
+cxr-clip-swint,contrast_decrease,solid_gray,Reference Projection,13,-0.021978021978021976,0.9431862416608071
+cxr-clip-swint,contrast_decrease,solid_gray,Mean Displacement Projection,13,0.03296703296703297,0.9148564744875124
+cxr-clip-swint,contrast_decrease,solid_gray,Prompt Separation,13,-0.3681318681318681,0.21585718064938147
+cxr-clip-swint,contrast_decrease,solid_gray,Effective Direction Norm,13,0.021978021978021976,0.9431862416608071
+cxr-clip-swint,contrast_decrease,solid_gray,Effective Direction Angle (deg),13,-0.11538461538461539,0.7073898735142603
+cxr-clip-swint,contrast_decrease,solid_gray,Prompt Direction Uncertainty,13,0.41208791208791207,0.1617510527725265
+cxr-clip-swint,brightness_increase,white,Reference Projection,13,-0.3516483516483516,0.2386997053420338
+cxr-clip-swint,brightness_increase,white,Mean Displacement Projection,13,-0.30769230769230765,0.30644705251252896
+cxr-clip-swint,brightness_increase,white,Prompt Separation,13,-0.07692307692307691,0.8027630076692551
+cxr-clip-swint,brightness_increase,white,Effective Direction Norm,13,0.3516483516483516,0.2386997053420338
+cxr-clip-swint,brightness_increase,white,Effective Direction Angle (deg),13,-0.5549450549450549,0.04900449559833096
+cxr-clip-swint,brightness_increase,white,Prompt Direction Uncertainty,13,0.054945054945054944,0.8585042942308734
+cxr-clip-swint,brightness_decrease,black,Reference Projection,13,-0.11538461538461539,0.7073898735142603
+cxr-clip-swint,brightness_decrease,black,Mean Displacement Projection,13,-0.049450549450549455,0.8725444288811492
+cxr-clip-swint,brightness_decrease,black,Prompt Separation,13,0.45604395604395603,0.11728306543614493
+cxr-clip-swint,brightness_decrease,black,Effective Direction Norm,13,0.11538461538461539,0.7073898735142603
+cxr-clip-swint,brightness_decrease,black,Effective Direction Angle (deg),13,-0.4010989010989011,0.17435746494503296
+cxr-clip-swint,brightness_decrease,black,Prompt Direction Uncertainty,13,-0.3681318681318681,0.21585718064938147
