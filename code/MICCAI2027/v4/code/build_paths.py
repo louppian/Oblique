@@ -1,11 +1,8 @@
-"""Build MIMIC only. Existing NIH and independent reference caches are read-only."""
+"""Build MIMIC only. Reuse existing embeddings and freeze Train scores before evaluating targets."""
 from concurrent.futures import ThreadPoolExecutor
-from dataset import mimic_cxr, MODELS, cohort, prompts, np
+from dataset import mimic_cxr, MODELS, cohort, prompts, np, patients, TRAIN
 from utils.noise import REFERENCE, SCALES, draw_noise
 from utils.embedding_cache import EmbeddingCache,build_texts
-
-def cache_for(model,dataset):
-    return EmbeddingCache(model)
 
 def schedule(cache,dataset,size):
     yield cache.root/'image'/dataset/'embeddings.npy','uniform',0
@@ -15,15 +12,15 @@ def schedule(cache,dataset,size):
             name=str(level) if kind=='downscaling' else f'{level:.2f}'
             yield cache.root/'image_noise'/dataset/kind/(name+'.npy'),kind,level
 
-def build(model,dataset,ids,y,rows):
+def build(model,dataset,ids,y,rows,patient_ids,clean_only=False):
     import torch
     from models.image_encoder import canonical,SIZES,DIMS,load_encoder
     from utils.preprocess import pixels,read_batch
-    cache=cache_for(model,dataset)
+    cache=EmbeddingCache(model)
     words=prompts('mimic_test')
     text=cache.root/'text'/'mimic_test'
     image=cache.root/'image'/dataset
-    for folder,key,v in [(text,'prompts',words),(image,'image_ids',ids),(image,'labels',y)]:
+    for folder,key,v in [(text,'prompts',words),(image,'image_ids',ids),(image,'labels',y),(image,'patient_ids',patient_ids)]:
         folder.mkdir(parents=True,exist_ok=True)
         path=folder/(key+'.npy')
         if path.exists():
@@ -33,6 +30,7 @@ def build(model,dataset,ids,y,rows):
     size,dim=SIZES[canonical(model)],DIMS[canonical(model)]
     pending=[]
     for target,kind,level in schedule(cache,dataset,size):
+        if clean_only and level:continue
         if target.exists():
             if np.load(target,mmap_mode='r').shape!=(len(ids),dim):raise ValueError(target)
             continue
@@ -73,9 +71,55 @@ def build(model,dataset,ids,y,rows):
         del buf
     for path,_,_ in pending:path.with_suffix('.partial.npy').replace(path)
 
-if __name__=='__main__':
-    from imagecodecs import jpegxl_decode  # Check JXL support before building any cache.
-    index=mimic_cxr.index()
-    for dataset in ('mimic_train','mimic_test'):
-        data=cohort(dataset,index)
-        for model in MODELS:build(model,dataset,*data)
+def prepare(model):
+    """Fill missing reference/text inputs, then freeze Train estimates."""
+    from geometry import fit,REFS
+    cache=EmbeddingCache(model)
+    try:
+        for k in REFS:cache.image_only_noise(k)
+    except FileNotFoundError:
+        cache.build_references()
+    for target in ('mimic_test','nih_test'):
+        text=cache.root/'text'/target
+        text.mkdir(parents=True,exist_ok=True)
+        if not (text/'prompts.npy').exists():
+            if (text/'embeddings.npy').exists():raise ValueError(f'Missing prompt order: {text}')
+            np.save(text/'prompts.npy',prompts(target))
+        if not (text/'embeddings.npy').exists():build_texts(model,prompts(target),text/'embeddings.npy')
+    fit(cache,model)
+
+def complete(model,dataset):
+    from models.image_encoder import canonical,SIZES,DIMS
+    c=EmbeddingCache(model)
+    folder=c.root/'image'/dataset
+    if not all((folder/name).exists() for name in ('image_ids.npy','labels.npy')):return False
+    ids=np.load(folder/'image_ids.npy')
+    shape=(237972 if dataset==TRAIN else 3403,DIMS[canonical(model)])
+    if len(ids)!=shape[0] or np.load(folder/'labels.npy',mmap_mode='r').shape!=(len(ids),14):
+        raise ValueError(folder)
+    for path,_,_ in schedule(c,dataset,SIZES[canonical(model)]):
+        if not path.exists():return False
+        if np.load(path,mmap_mode='r').shape!=shape:raise ValueError(path)
+    return True
+
+def main():
+    index=None
+    train_ids=None
+    for dataset in (TRAIN,'mimic_test'):
+        missing=[m for m in MODELS if not complete(m,dataset)]
+        if missing:
+            if index is None:index=mimic_cxr.index()
+            data=cohort(dataset,index)
+            pid=patients(data[0])
+        if dataset==TRAIN:
+            for model in MODELS:
+                if model in missing:build(model,dataset,*data,pid,clean_only=True)
+                folder=EmbeddingCache(model).root/'image'/TRAIN
+                current=np.load(folder/'image_ids.npy')
+                if train_ids is None:train_ids=current
+                elif not np.array_equal(train_ids,current):raise ValueError(f'Train ID mismatch: {model}')
+                print(model,'Train estimates',flush=True)
+                prepare(model)
+        for model in missing:build(model,dataset,*data,pid)
+
+if __name__=='__main__':main()

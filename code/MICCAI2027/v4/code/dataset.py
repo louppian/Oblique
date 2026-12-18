@@ -38,3 +38,14 @@ def cohort(dataset,index=None):
     if (len(rows),labels.sum())!=expected:raise ValueError(f'Check {dataset} cohort and labels')
     return np.array(list(records)),labels,rows
 
+
+TRAIN='mimic_train'
+DISPLAY[TRAIN]='MIMIC Train'
+
+def patients(ids):
+    from zipfile import ZipFile
+    import pandas as pd
+    with ZipFile(mimic_cxr.DIRECTORY/'metadata.zip') as archive:
+        with archive.open('jpg/mimic-cxr-jpg-2.1.0/mimic-cxr-2.0.0-split.csv.gz') as f:
+            table=pd.read_csv(f,compression='gzip',usecols=['dicom_id','subject_id'],index_col='dicom_id')
+    return table.loc[ids,'subject_id'].to_numpy()
