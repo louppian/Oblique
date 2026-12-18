@@ -1,33 +1,40 @@
+"""Generate versioned paper CSVs and LaTeX tables from the v3 results."""
 from pathlib import Path
 import pandas as pd
 
-root=Path(__file__).parent/'results'
+root=Path(__file__).resolve().parent/'results'
 def read(key):return pd.read_csv(root/f'{key}.csv')
-def table(i,f):
-    f.to_csv(root/f'table{i}.csv')
-    print(f.to_latex(escape=True))
+def save(i,f):
+    stem=f'v3.4_table{i}'
+    f.to_csv(root/(stem+'.csv'))
+    (root/(stem+'.tex')).write_text(f.to_latex(escape=True),encoding='utf8')
 
 names=['CheXzero','BioViL','BioViL-T','CXR-CLIP-R50','CXR-CLIP-SwinT']
-f=read('concentration')
+labels=['Gaussian','Uniform','S&P','Grid','Down','C+','C−','B+','B−']
+f=read('metrics')
 models=f.model.unique()
-t=f.pivot(index='model',columns='reference',values='R').loc[models,f.reference.unique()[:5]]
-t.columns=['Gaussian','Uniform','S&P','Grid','Gray']
-t.index=pd.Index(names,name='Model')
-table(1,t.map('{:.4f}'.format))
+paths=f.path.unique()
 q=read('orthogonality').groupby('model')[['global_angle','local_angle','global_projection','projection']].mean().loc[models]
 q.columns=['Global (deg)','Local (deg)','Global proj.','Local proj.']
-q.index=t.index
-table(2,q.map('{:.4f}'.format))
-
-f=read('metrics')
-def cell(g):return f'{g.rho.median():.3f} / {g.overlap.mean():.1%}'
-for i,key,cols,methods in [(3,'model',names,f.method.unique()[:5]),(4,'path',['Gaussian','Uniform','S&P','Grid','Down','C+','C-','B+','B-'],f.method.unique()[5:])]:
+q.index=pd.Index(names,name='Model')
+save(1,q.map('{:.4f}'.format))
+def cell(g):return f'{g.rho.median():.4f} / {g.overlap.mean():.4%}'
+for i,key,cols,methods in [(2,'model',names,f.method.unique()[:5]),(3,'path',labels,f.method.unique()[5:])]:
     rows={}
     for method in methods:
         g=f[f.method==method]
-        rows[method]=[cell(g[g[key]==v]) for v in f[key].unique()]
-        if i==3:rows[method].append(cell(g))
-    if i==3:
-        cols=cols+['Overall']
-        rows['Chance']=['0 / 21.43%']*len(cols)
-    table(i,pd.DataFrame.from_dict(rows,orient='index',columns=cols).rename_axis('Method'))
+        rows[method]=[cell(g[g[key]==v]) for v in f[key].unique()]+[cell(g)]
+    if i==2:rows['Chance']=['0.0000 / 21.4286%']*6
+    t=pd.DataFrame.from_dict(rows,orient='index',columns=cols+['Overall'])
+    save(i,t.rename_axis('Method') if i==2 else t.T.rename_axis('Path'))
+
+a=read('association').query('n==14').set_index(['path','model','basis'])
+rows=[]
+for path,label in zip(paths,labels):
+    for model,name in zip(models,names):
+        row=[label,name]
+        for key in ['global','local']:
+            g=a.loc[(path,model,key)]
+            row.extend([f'{g.rho:.4f}','<0.0001' if g.p<.0001 else f'{g.p:.4f}'])
+        rows.append(row)
+save('S1',pd.DataFrame(rows,columns=['Path','Model','Global rho','Global p','Local rho','Local p']).set_index('Path'))
