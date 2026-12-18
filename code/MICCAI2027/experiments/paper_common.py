@@ -10,7 +10,7 @@ threadpool_limits(4)
 ROOT=Path(__file__).resolve().parents[1]/'outputs'
 NAMES=nih.NIH_CLASSES+['No Finding']
 REFS=list(dict.fromkeys(REFERENCE.values()))
-MODELS=('chexzero','biovil')
+MODELS=('chexzero','biovil','cxr-clip-r50','cxr-clip-swint','biovil-t')
 GROUPS=["01_robustness","02_distributions","03_modality_gap","04_trajectories","05_preference","06_margin_stability","07_decisions"]
 
 def save(group,name,rows):

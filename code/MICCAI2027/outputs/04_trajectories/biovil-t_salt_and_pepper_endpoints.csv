@@ -1,0 +1,8 @@
+model,path,k,level,reference,candidate,angle,sample_angle
+biovil-t,salt_and_pepper,20,1.0,salt_and_pepper,gaussian,27.42571656961105,27.556734626293146
+biovil-t,salt_and_pepper,20,1.0,salt_and_pepper,uniform,23.37536893152128,23.531514402083
+biovil-t,salt_and_pepper,20,1.0,salt_and_pepper,salt_and_pepper,0.04434695801769661,2.7397123989462373
+biovil-t,salt_and_pepper,20,1.0,salt_and_pepper,grid_pattern,64.17940430724947,64.21071873066654
+biovil-t,salt_and_pepper,20,1.0,salt_and_pepper,solid_gray,55.825346705131814,55.86306482605535
+biovil-t,salt_and_pepper,20,1.0,salt_and_pepper,white,55.64405244893071,55.682052396798305
+biovil-t,salt_and_pepper,20,1.0,salt_and_pepper,black,56.75045472269328,56.78858468846218

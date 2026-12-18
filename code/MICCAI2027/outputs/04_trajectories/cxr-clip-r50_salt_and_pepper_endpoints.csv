@@ -1,0 +1,8 @@
+model,path,k,level,reference,candidate,angle,sample_angle
+cxr-clip-r50,salt_and_pepper,20,1.0,salt_and_pepper,gaussian,11.276405889638282,11.382319657075527
+cxr-clip-r50,salt_and_pepper,20,1.0,salt_and_pepper,uniform,10.511046809450882,10.624105915785487
+cxr-clip-r50,salt_and_pepper,20,1.0,salt_and_pepper,salt_and_pepper,0.08145468235742437,1.5932526994461294
+cxr-clip-r50,salt_and_pepper,20,1.0,salt_and_pepper,grid_pattern,75.72818494539781,75.73401393820374
+cxr-clip-r50,salt_and_pepper,20,1.0,salt_and_pepper,solid_gray,54.48446166748921,54.5005441346519
+cxr-clip-r50,salt_and_pepper,20,1.0,salt_and_pepper,white,62.756522882259,62.76815304157879
+cxr-clip-r50,salt_and_pepper,20,1.0,salt_and_pepper,black,58.89275457701572,58.906249913155364

@@ -12,9 +12,11 @@
 | [06](experiments/06_margin_stability.py) | 13–15, 17 | 결정경계와 손상 경로의 관계가 마진 변화를 설명하는가? | [직교각, 이탈각, 마진 민감도, 상관관계](outputs/06_margin_stability/) |
 | [07](experiments/07_decisions.py) | 18–19 | 마진 변화가 실제 강건성에 어떻게 전달되는가? | [경계 거리, 판정 반전, 영상 간 순위 변화](outputs/07_decisions/) |
 
+5개 모델의 결과는 총 710개 CSV로 구성된다. 모델 가중치와 NIH 캐시는 로컬에서 준비한다.
+
 ## 실행
 
-`code/MICCAI2027`에서 아래 순서대로 실행한다. 각 파일은 CheXzero와 BioViL의 기존 NIH test 임베딩 캐시를 읽는다. 06은 01에서 저장한 질환별 지표를 사용한다.
+`code/MICCAI2027`에서 아래 순서대로 실행한다. 각 파일은 CheXzero, BioViL, BioViL-T, CXR-CLIP-R50, CXR-CLIP-SwinT의 기존 NIH test 임베딩 캐시를 읽는다. 06은 01에서 저장한 질환별 지표를 사용한다.
 
 ```powershell
 python experiments/01_robustness.py
@@ -35,4 +37,4 @@ python experiments/07_decisions.py
 - 05의 양성·음성 집단은 질환별 NIH 라벨로 나눈다.
 - 06은 중간 19단계 평균과 종점을 나누어 계산한다. 상수 조건은 제외하고 Spearman ρ와 양측 원시 p값을 기록한다. 이동량이 0이면 이탈각도 미정의다.
 - 07의 `distance_bin`은 경계에 가까운 순서로 0–4와 전체 all이다. `g_in/g_out`은 글로벌, `inside_flip/outside_flip`은 로컬 성분별 반전율이다. 순위 전환의 p, n, t는 각각 정순위, 역순위, 동점을 뜻한다. 첫 글자는 원본, 둘째 글자는 손상 후 상태다.
-- 이전 실행 파일과 산출물은 `archive/previous/`에 보관했다. 논문 개요의 기존 실험 번호는 위 표에서 대응시킨다.
+- 이전 실행 파일과 산출물은 로컬 `archive/previous/`에 보관했다. 논문 개요의 기존 실험 번호는 위 표에서 대응시킨다.

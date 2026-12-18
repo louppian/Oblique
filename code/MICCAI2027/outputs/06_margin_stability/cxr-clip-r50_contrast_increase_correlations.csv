@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+cxr-clip-r50,contrast_increase,intermediate,global,normalized_change,15,0.2642857142857143,0.34117375799008204
+cxr-clip-r50,contrast_increase,intermediate,global,keep,15,-0.0035714285714285704,0.9899214068809781
+cxr-clip-r50,contrast_increase,intermediate,global,auroc,14,0.11208791208791209,0.7028331631967695
+cxr-clip-r50,contrast_increase,intermediate,global,auc_drop,14,0.16923076923076924,0.5630172739962107
+cxr-clip-r50,contrast_increase,intermediate,local,normalized_change,15,-0.175,0.5327481481378592
+cxr-clip-r50,contrast_increase,intermediate,local,keep,15,-0.28571428571428564,0.30193635132254926
+cxr-clip-r50,contrast_increase,intermediate,local,auroc,14,-0.7230769230769231,0.0034752946180943048
+cxr-clip-r50,contrast_increase,intermediate,local,auc_drop,14,-0.054945054945054944,0.8520077036323678
+cxr-clip-r50,contrast_increase,endpoint,global,normalized_change,15,-0.007142857142857141,0.9798442277615982
+cxr-clip-r50,contrast_increase,endpoint,global,keep,15,0.11428571428571425,0.6850657626568974
+cxr-clip-r50,contrast_increase,endpoint,global,auroc,14,0.15164835164835166,0.6047905984521367
+cxr-clip-r50,contrast_increase,endpoint,global,auc_drop,14,0.07692307692307693,0.7938058883554534
+cxr-clip-r50,contrast_increase,endpoint,local,normalized_change,15,0.024999999999999998,0.9295289708192378
+cxr-clip-r50,contrast_increase,endpoint,local,keep,15,-0.1928571428571428,0.49104870160522307
+cxr-clip-r50,contrast_increase,endpoint,local,auroc,14,-0.15164835164835166,0.6047905984521367
+cxr-clip-r50,contrast_increase,endpoint,local,auc_drop,14,-0.5604395604395604,0.037104477004074404

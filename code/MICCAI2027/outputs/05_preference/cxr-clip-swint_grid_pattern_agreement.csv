@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Atelectasis,0.02167752329495541,0.3148148148148148
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Cardiomegaly,0.07977783045689762,0.4543678699796843
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Effusion,0.04013714788405161,0.5778246601031412
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Infiltration,0.05178670768657001,0.6187294889826536
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Mass,0.06877203817988417,0.5082044069385842
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Nodule,0.07100693325614402,0.4410845444600719
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Pneumonia,0.012090819360147107,0.5840756368182528
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Pneumothorax,-0.004308652473167573,0.45753242694170965
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Consolidation,0.042837242140574286,0.5688779496796375
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Edema,0.012725688357503658,0.5289107673073917
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Emphysema,-0.02682901883806168,0.6964760118768557
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Fibrosis,0.026981320329078566,0.5993905297702766
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Pleural Thickening,0.0021069301533077314,0.5812626972964525
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,Hernia,-0.010479603224618118,0.6347085482106579
+cxr-clip-swint,grid_pattern,0,0.0,grid_pattern,No Finding,-0.06584379944841698,0.7259728082512893
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Atelectasis,0.02167752329495541,0.272308173152055
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Cardiomegaly,0.07977783045689762,0.6928817002656665
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Effusion,0.04013714788405161,0.6089623378652914
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Infiltration,0.05178670768657001,0.8415377402719175
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Mass,0.06877203817988417,0.8538052820753242
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Nodule,0.07100693325614402,0.797312080012502
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Pneumonia,0.012090819360147107,0.8372011251758087
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Pneumothorax,-0.004308652473167573,0.3269260822003438
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Consolidation,0.042837242140574286,0.8037193311454914
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Edema,0.012725688357503658,0.9011173620878262
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Emphysema,-0.02682901883806168,0.08208313799031099
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Fibrosis,0.026981320329078566,0.9414361619002969
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Pleural Thickening,0.0021069301533077314,0.6934677293327083
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,Hernia,-0.010479603224618118,0.6100171901859666
+cxr-clip-swint,grid_pattern,1,0.05,grid_pattern,No Finding,-0.06584379944841698,0.9957415221128302
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Atelectasis,0.02167752329495541,0.2045241443975621
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Cardiomegaly,0.07977783045689762,0.9235036724488201
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Effusion,0.04013714788405161,0.5462962962962963
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Infiltration,0.05178670768657001,0.8129004531958118
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Mass,0.06877203817988417,0.7732067510548524
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Nodule,0.07100693325614402,0.7441006407251133
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Pneumonia,0.012090819360147107,0.4837474605407095
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Pneumothorax,-0.004308652473167573,0.6278715424285044
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Consolidation,0.042837242140574286,0.6298249726519769
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Edema,0.012725688357503658,0.7623847476168151
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Emphysema,-0.02682901883806168,0.3934989842162838
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Fibrosis,0.026981320329078566,0.6971011095483669
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Pleural Thickening,0.0021069301533077314,0.3506016565088295
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,Hernia,-0.010479603224618118,0.8699406157212064
+cxr-clip-swint,grid_pattern,2,0.1,grid_pattern,No Finding,-0.06584379944841698,0.9986325988435693
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Atelectasis,0.02167752329495541,0.24120956399437413
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Cardiomegaly,0.07977783045689762,0.9861306454133458
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Effusion,0.04013714788405161,0.5708313799031098
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Infiltration,0.05178670768657001,0.8201672136271292
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Mass,0.06877203817988417,0.7303484919518675
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Nodule,0.07100693325614402,0.7358180965775902
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Pneumonia,0.012090819360147107,0.2851617440225035
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Pneumothorax,-0.004308652473167573,0.8837709017033911
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Consolidation,0.042837242140574286,0.6377558993592749
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Edema,0.012725688357503658,0.696671354899203
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Emphysema,-0.02682901883806168,0.6379903109860916
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Fibrosis,0.026981320329078566,0.5120331301765901
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Pleural Thickening,0.0021069301533077314,0.08845132051883106
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,Hernia,-0.010479603224618118,0.9885528988904516
+cxr-clip-swint,grid_pattern,3,0.15,grid_pattern,No Finding,-0.06584379944841698,0.9971089232692608
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Atelectasis,0.02167752329495541,0.38787310517268325
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Cardiomegaly,0.07977783045689762,0.9996874511642444
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Effusion,0.04013714788405161,0.6987029223316144
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Infiltration,0.05178670768657001,0.9349507735583685
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Mass,0.06877203817988417,0.8397015158618534
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Nodule,0.07100693325614402,0.8774027191748711
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Pneumonia,0.012090819360147107,0.4344428817002657
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Pneumothorax,-0.004308652473167573,0.9586263478668542
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Consolidation,0.042837242140574286,0.798796686982341
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Edema,0.012725688357503658,0.8255196124394437
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Emphysema,-0.02682901883806168,0.6266604156899516
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Fibrosis,0.026981320329078566,0.5910689170182841
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Pleural Thickening,0.0021069301533077314,0.009649945303953742
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,Hernia,-0.010479603224618118,0.998515393030161
+cxr-clip-swint,grid_pattern,4,0.2,grid_pattern,No Finding,-0.06584379944841698,0.9992576965150805
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Atelectasis,0.02167752329495541,0.6080637599624942
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Effusion,0.04013714788405161,0.8803328645100797
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Infiltration,0.05178670768657001,0.9974214721050164
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Mass,0.06877203817988417,0.9612830129707767
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Nodule,0.07100693325614402,0.982223784966401
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Pneumonia,0.012090819360147107,0.6493202062822316
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Pneumothorax,-0.004308652473167573,0.9740975152367557
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Consolidation,0.042837242140574286,0.9718706047819972
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Edema,0.012725688357503658,0.9805047663697453
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Emphysema,-0.02682901883806168,0.6235739959368651
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Fibrosis,0.026981320329078566,0.81090795436787
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Pleural Thickening,0.0021069301533077314,0.0032426941709642132
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,Hernia,-0.010479603224618118,0.9972261290826692
+cxr-clip-swint,grid_pattern,5,0.25,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Atelectasis,0.02167752329495541,0.8511876855758712
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Effusion,0.04013714788405161,0.9883575558681044
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Infiltration,0.05178670768657001,0.9999609313955306
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Mass,0.06877203817988417,0.9953899046726051
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Nodule,0.07100693325614402,0.9976558837318331
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Pneumonia,0.012090819360147107,0.8758790436005626
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Pneumothorax,-0.004308652473167573,0.9742537896546335
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Consolidation,0.042837242140574286,0.9996093139553055
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Edema,0.012725688357503658,0.9993358337240194
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Emphysema,-0.02682901883806168,0.7077668385685263
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Fibrosis,0.026981320329078566,0.9692139396780747
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Pleural Thickening,0.0021069301533077314,0.003945929051414283
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,Hernia,-0.010479603224618118,0.9924597593373965
+cxr-clip-swint,grid_pattern,6,0.3,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Atelectasis,0.02167752329495541,0.9866385372714487
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Effusion,0.04013714788405161,0.9996093139553055
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Mass,0.06877203817988417,0.9988279418659165
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Nodule,0.07100693325614402,0.9996093139553055
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Pneumonia,0.012090819360147107,0.9838255977496484
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Pneumothorax,-0.004308652473167573,0.9708157524613221
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Edema,0.012725688357503658,1.0
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Emphysema,-0.02682901883806168,0.8081731520550086
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Fibrosis,0.026981320329078566,0.9964447569932802
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Pleural Thickening,0.0021069301533077314,0.008868573214564775
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,Hernia,-0.010479603224618118,0.9832786372870761
+cxr-clip-swint,grid_pattern,7,0.35,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Atelectasis,0.02167752329495541,0.9991014220972027
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Mass,0.06877203817988417,0.999570245350836
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Nodule,0.07100693325614402,0.9999609313955306
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Pneumonia,0.012090819360147107,0.9968745116424441
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Pneumothorax,-0.004308652473167573,0.9659712455071104
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Edema,0.012725688357503658,1.0
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Emphysema,-0.02682901883806168,0.8837318330989217
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Fibrosis,0.026981320329078566,0.9995311767463666
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Pleural Thickening,0.0021069301533077314,0.020706360368807627
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,Hernia,-0.010479603224618118,0.9743709954680418
+cxr-clip-swint,grid_pattern,8,0.4,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Atelectasis,0.02167752329495541,0.9998437255821222
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Mass,0.06877203817988417,0.9997655883731833
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Pneumonia,0.012090819360147107,0.9984372558212221
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Pneumothorax,-0.004308652473167573,0.9638224722612908
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Edema,0.012725688357503658,1.0
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Emphysema,-0.02682901883806168,0.9357321456477574
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Fibrosis,0.026981320329078566,0.9998046569776528
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Pleural Thickening,0.0021069301533077314,0.04110017190185967
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,Hernia,-0.010479603224618118,0.9679637443350524
+cxr-clip-swint,grid_pattern,9,0.45,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Mass,0.06877203817988417,0.9999609313955306
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Pneumonia,0.012090819360147107,0.9994139709329583
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Pneumothorax,-0.004308652473167573,0.9686669792155024
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Edema,0.012725688357503658,1.0
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Emphysema,-0.02682901883806168,0.9690576652601969
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Fibrosis,0.026981320329078566,0.9999218627910611
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Pleural Thickening,0.0021069301533077314,0.07630098452883263
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,Hernia,-0.010479603224618118,0.9698781059540553
+cxr-clip-swint,grid_pattern,10,0.5,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Pneumonia,0.012090819360147107,0.9997655883731833
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Pneumothorax,-0.004308652473167573,0.9808563838099703
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Edema,0.012725688357503658,0.9999609313955306
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Emphysema,-0.02682901883806168,0.9866776058759181
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Pleural Thickening,0.0021069301533077314,0.1275199249882794
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,Hernia,-0.010479603224618118,0.9771448663853727
+cxr-clip-swint,grid_pattern,11,0.55,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Pneumonia,0.012090819360147107,0.9998827941865917
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Pneumothorax,-0.004308652473167573,0.9913658384122519
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Edema,0.012725688357503658,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Emphysema,-0.02682901883806168,0.9961322081575246
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Pleural Thickening,0.0021069301533077314,0.1967494921081419
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,Hernia,-0.010479603224618118,0.9866385372714487
+cxr-clip-swint,grid_pattern,12,0.6,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Pneumothorax,-0.004308652473167573,0.9963275511798718
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Edema,0.012725688357503658,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Emphysema,-0.02682901883806168,0.9992576965150805
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Pleural Thickening,0.0021069301533077314,0.26887013595874354
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,Hernia,-0.010479603224618118,0.9914049070167213
+cxr-clip-swint,grid_pattern,13,0.65,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Pneumothorax,-0.004308652473167573,0.9981247069854665
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Edema,0.012725688357503658,0.9998046569776528
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Emphysema,-0.02682901883806168,0.9998827941865917
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Pleural Thickening,0.0021069301533077314,0.3490389123300516
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,Hernia,-0.010479603224618118,0.9938271604938271
+cxr-clip-swint,grid_pattern,14,0.7,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Pneumothorax,-0.004308652473167573,0.9975386779184248
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Edema,0.012725688357503658,0.9990623534927332
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Emphysema,-0.02682901883806168,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Pleural Thickening,0.0021069301533077314,0.42741053289576497
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,Hernia,-0.010479603224618118,0.9949992186279106
+cxr-clip-swint,grid_pattern,15,0.75,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Pneumothorax,-0.004308652473167573,0.9943741209563994
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Edema,0.012725688357503658,0.9939834349117049
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Emphysema,-0.02682901883806168,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Pleural Thickening,0.0021069301533077314,0.49171745585247695
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,Hernia,-0.010479603224618118,0.995468041881544
+cxr-clip-swint,grid_pattern,16,0.8,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Pneumothorax,-0.004308652473167573,0.9842553523988123
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Edema,0.012725688357503658,0.9809345210189092
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Emphysema,-0.02682901883806168,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Pleural Thickening,0.0021069301533077314,0.547312080012502
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,Hernia,-0.010479603224618118,0.9960931395530551
+cxr-clip-swint,grid_pattern,17,0.85,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Pneumothorax,-0.004308652473167573,0.9706204094389749
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Edema,0.012725688357503658,0.9590951711204876
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Emphysema,-0.02682901883806168,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Pleural Thickening,0.0021069301533077314,0.5914986716674481
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,Hernia,-0.010479603224618118,0.9962494139709329
+cxr-clip-swint,grid_pattern,18,0.9,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Pneumothorax,-0.004308652473167573,0.9585091420534458
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Edema,0.012725688357503658,0.9333880293795905
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Emphysema,-0.02682901883806168,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Pleural Thickening,0.0021069301533077314,0.6244725738396625
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,Hernia,-0.010479603224618118,0.9943741209563994
+cxr-clip-swint,grid_pattern,19,0.95,grid_pattern,No Finding,-0.06584379944841698,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Atelectasis,0.02167752329495541,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Cardiomegaly,0.07977783045689762,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Effusion,0.04013714788405161,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Infiltration,0.05178670768657001,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Mass,0.06877203817988417,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Nodule,0.07100693325614402,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Pneumonia,0.012090819360147107,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Pneumothorax,-0.004308652473167573,0.9448741990936084
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Consolidation,0.042837242140574286,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Edema,0.012725688357503658,0.8956868260665729
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Emphysema,-0.02682901883806168,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Fibrosis,0.026981320329078566,1.0
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Pleural Thickening,0.0021069301533077314,0.6525238318487263
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,Hernia,-0.010479603224618118,0.9922253477105798
+cxr-clip-swint,grid_pattern,20,1.0,grid_pattern,No Finding,-0.06584379944841698,1.0

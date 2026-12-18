@@ -2,14 +2,14 @@ from pathlib import Path
 import sys,numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 from data import nih
-from utils.embedding_cache import EmbeddingCache
+from utils.embedding_cache import EmbeddingCache,build_images,build_texts
 from utils.noise import DAMAGE_TYPES
 from utils.noise import SCALES
 from models.image_encoder import SIZES as MODEL_SIZES,canonical,load_encoder
 from PIL import Image
 import torch
 
-SIZES={m:MODEL_SIZES[canonical(m)] for m in ('chexzero','biovil')}
+NEW_MODELS=('cxr-clip-r50','cxr-clip-swint','biovil-t')
 
 def tensor(batch,device):
     return torch.as_tensor(np.stack(batch),device=device).float().div_(255).unsqueeze(1).expand(-1,3,-1,-1)
@@ -19,7 +19,8 @@ def resolution_cache(cache,paths,images):
     from concurrent.futures import ThreadPoolExecutor
     folder=cache.root/'image_noise/nih_test/downscaling'
     folder.mkdir(parents=True,exist_ok=True)
-    files={v:folder/f'{v}.npy' for v in SCALES[1:] if v!=SIZES[cache.model]}
+    size=MODEL_SIZES[canonical(cache.model)]
+    files={v:folder/f'{v}.npy' for v in SCALES[1:] if v!=size}
     pending={v:np.lib.format.open_memmap(f.with_suffix('.partial.npy'),mode='w+',shape=images.shape,dtype=np.float32)
              for v,f in files.items() if not f.exists()}
     if pending:
@@ -28,7 +29,6 @@ def resolution_cache(cache,paths,images):
         def resize(path):
             with Image.open(path) as src:
                 im=src.convert('L')
-            size=SIZES[cache.model]
             return {v:np.asarray(im.resize((v,v),Image.Resampling.LANCZOS).resize((size,size),Image.Resampling.LANCZOS))
                     if v!=1 else im.resize((1,1),Image.Resampling.LANCZOS).getpixel((0,0)) for v in pending}
         with ThreadPoolExecutor(10) as pool:
@@ -49,18 +49,56 @@ def resolution_cache(cache,paths,images):
             data.flush()
             del data
             files[v].with_suffix('.partial.npy').replace(files[v])
-    return {SIZES[cache.model]:images,**{v:np.load(f,mmap_mode='r') for v,f in files.items()}}
+    return {size:images,**{v:np.load(f,mmap_mode='r') for v,f in files.items()}}
 
 
-if __name__=='__main__':
+def prepare(cache,ids,paths):
+    import json
+    model=cache.model
+    dataset='nih_test'
+    image=cache.root/'image'/dataset
+    prompts=np.asarray(nih.prompts300())
+    for folder,name,values in [(image,'image_ids',ids),(image,'labels',nih.labels(ids)),
+                               (cache.root/'text'/dataset,'prompts',prompts)]:
+        folder.mkdir(parents=True,exist_ok=True)
+        file=folder/(name+'.npy')
+        if file.exists():
+            assert np.array_equal(np.load(file),values)
+        else:
+            np.save(file,values)
+    for kind in ('text','text_only_noise'):
+        build_texts(model,prompts,cache.root/kind/dataset/'embeddings.npy',noise=kind=='text_only_noise')
+    cache.build_references()
+    build_images(model,paths,[(image/'embeddings.npy','uniform',0,None,0,len(ids))],mode='L')
+    bank=cache.load(dataset,{'image_ids':ids,'prompts':prompts})
+    meta=dict(model=canonical(model),dataset='NIH',split='test',images=len(ids),texts=len(prompts),
+              dimension=bank['images'].shape[1],resize=MODEL_SIZES[canonical(model)],seed_reference=0,seed_evaluation=1)
+    for kind in ('image','image_noise','text','text_only_noise','image_only_noise'):
+        folder=cache.root/kind
+        if kind!='image_only_noise':folder=folder/dataset
+        folder.mkdir(parents=True,exist_ok=True)
+        (folder/'metadata.json').write_text(json.dumps(meta,indent=2),encoding='utf8')
+
+def run(models):
     ids=nih.ids()
     files=nih.paths()
     paths=[files[i] for i in ids]
-    for kind in DAMAGE_TYPES:
-        for model in ('chexzero','biovil'):
-            cache=EmbeddingCache(model)
+    for model in models:
+        cache=EmbeddingCache(model)
+        print(model,'prepare',len(ids),flush=True)
+        if model in NEW_MODELS:prepare(cache,ids,paths)
+        for kind in DAMAGE_TYPES:
+            print(model,kind,'start',flush=True)
             assert np.array_equal(np.load(cache.root/'image/nih_test/image_ids.npy'),ids)
             if kind=='downscaling':
                 resolution_cache(cache,paths,cache.image('nih_test'))
             else:
                 cache.build_sweep('nih_test',paths,kind)
+            for level in (SCALES if kind=='downscaling' else np.arange(21)/20):
+                x=cache.image_noise('nih_test',kind,level)
+                assert x.shape==cache.image('nih_test').shape and np.allclose(np.linalg.norm(x,axis=1),1,atol=1e-4)
+            del x
+            print(model,kind,'21 levels verified',flush=True)
+
+if __name__=='__main__':
+    run(('chexzero','biovil'))

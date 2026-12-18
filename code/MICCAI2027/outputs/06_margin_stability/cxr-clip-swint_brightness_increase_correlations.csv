@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+cxr-clip-swint,brightness_increase,intermediate,global,normalized_change,15,-0.3428571428571428,0.2109237934147519
+cxr-clip-swint,brightness_increase,intermediate,global,keep,15,0.22142857142857136,0.42771371901637
+cxr-clip-swint,brightness_increase,intermediate,global,auroc,14,0.14285714285714285,0.6261174762253241
+cxr-clip-swint,brightness_increase,intermediate,global,auc_drop,14,-0.5692307692307692,0.03361941707727026
+cxr-clip-swint,brightness_increase,intermediate,local,normalized_change,15,-0.4035714285714285,0.13576799650365623
+cxr-clip-swint,brightness_increase,intermediate,local,keep,15,0.17857142857142855,0.5242843600465524
+cxr-clip-swint,brightness_increase,intermediate,local,auroc,14,-0.02417582417582418,0.9346189946036425
+cxr-clip-swint,brightness_increase,intermediate,local,auc_drop,14,-0.4153846153846154,0.1396659475175258
+cxr-clip-swint,brightness_increase,endpoint,global,normalized_change,15,-0.682142857142857,0.005086326468977252
+cxr-clip-swint,brightness_increase,endpoint,global,keep,15,0.28571428571428564,0.30193635132254926
+cxr-clip-swint,brightness_increase,endpoint,global,auroc,14,0.5560439560439561,0.038943650418660554
+cxr-clip-swint,brightness_increase,endpoint,global,auc_drop,14,-0.23076923076923075,0.4273358616774502
+cxr-clip-swint,brightness_increase,endpoint,local,normalized_change,15,-0.9857142857142854,1.929094874606783e-11
+cxr-clip-swint,brightness_increase,endpoint,local,keep,15,0.8499999999999999,5.9958885253110174e-05
+cxr-clip-swint,brightness_increase,endpoint,local,auroc,14,0.054945054945054944,0.8520077036323678
+cxr-clip-swint,brightness_increase,endpoint,local,auc_drop,14,-0.3274725274725274,0.25307100077194056

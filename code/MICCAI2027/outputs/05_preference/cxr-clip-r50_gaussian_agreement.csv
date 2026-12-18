@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+cxr-clip-r50,gaussian,0,0.0,gaussian,Atelectasis,0.05017520137466454,0.41854195968120017
+cxr-clip-r50,gaussian,0,0.0,gaussian,Cardiomegaly,0.018460666368893673,0.2882481637755899
+cxr-clip-r50,gaussian,0,0.0,gaussian,Effusion,0.026948507616142415,0.4748788873261447
+cxr-clip-r50,gaussian,0,0.0,gaussian,Infiltration,0.03610296430163269,0.6284575714955462
+cxr-clip-r50,gaussian,0,0.0,gaussian,Mass,-0.04432015536446989,0.4755821222065948
+cxr-clip-r50,gaussian,0,0.0,gaussian,Nodule,0.019235960960238215,0.5024613220815752
+cxr-clip-r50,gaussian,0,0.0,gaussian,Pneumonia,0.040067315423804685,0.613533364588217
+cxr-clip-r50,gaussian,0,0.0,gaussian,Pneumothorax,-0.03929756821730655,0.4692920768870136
+cxr-clip-r50,gaussian,0,0.0,gaussian,Consolidation,0.04400263870411415,0.5772776996405689
+cxr-clip-r50,gaussian,0,0.0,gaussian,Edema,0.08419955801645537,0.5215658696671355
+cxr-clip-r50,gaussian,0,0.0,gaussian,Emphysema,-0.0717184839529275,0.7972339428035631
+cxr-clip-r50,gaussian,0,0.0,gaussian,Fibrosis,7.791593128952598e-05,0.6515861853414596
+cxr-clip-r50,gaussian,0,0.0,gaussian,Pleural Thickening,0.008908610343395199,0.6430301609626504
+cxr-clip-r50,gaussian,0,0.0,gaussian,Hernia,-0.02403074125790759,0.5686826066572902
+cxr-clip-r50,gaussian,0,0.0,gaussian,No Finding,0.002201841204752277,0.29231129864041255
+cxr-clip-r50,gaussian,1,0.05,gaussian,Atelectasis,0.05017520137466454,0.3350914205344585
+cxr-clip-r50,gaussian,1,0.05,gaussian,Cardiomegaly,0.018460666368893673,0.2483200500078137
+cxr-clip-r50,gaussian,1,0.05,gaussian,Effusion,0.026948507616142415,0.47722300359431163
+cxr-clip-r50,gaussian,1,0.05,gaussian,Infiltration,0.03610296430163269,0.6358024691358025
+cxr-clip-r50,gaussian,1,0.05,gaussian,Mass,-0.04432015536446989,0.5368026254102204
+cxr-clip-r50,gaussian,1,0.05,gaussian,Nodule,0.019235960960238215,0.35626660415689954
+cxr-clip-r50,gaussian,1,0.05,gaussian,Pneumonia,0.040067315423804685,0.613884982028442
+cxr-clip-r50,gaussian,1,0.05,gaussian,Pneumothorax,-0.03929756821730655,0.5114471011095484
+cxr-clip-r50,gaussian,1,0.05,gaussian,Consolidation,0.04400263870411415,0.5659087357399594
+cxr-clip-r50,gaussian,1,0.05,gaussian,Edema,0.08419955801645537,0.515861853414596
+cxr-clip-r50,gaussian,1,0.05,gaussian,Emphysema,-0.0717184839529275,0.8847085482106579
+cxr-clip-r50,gaussian,1,0.05,gaussian,Fibrosis,7.791593128952598e-05,0.5879824972651977
+cxr-clip-r50,gaussian,1,0.05,gaussian,Pleural Thickening,0.008908610343395199,0.6199796843256759
+cxr-clip-r50,gaussian,1,0.05,gaussian,Hernia,-0.02403074125790759,0.6543991248632599
+cxr-clip-r50,gaussian,1,0.05,gaussian,No Finding,0.002201841204752277,0.287466791686201
+cxr-clip-r50,gaussian,2,0.1,gaussian,Atelectasis,0.05017520137466454,0.2581653383341147
+cxr-clip-r50,gaussian,2,0.1,gaussian,Cardiomegaly,0.018460666368893673,0.2123378652914518
+cxr-clip-r50,gaussian,2,0.1,gaussian,Effusion,0.026948507616142415,0.4843334896077512
+cxr-clip-r50,gaussian,2,0.1,gaussian,Infiltration,0.03610296430163269,0.6270511017346461
+cxr-clip-r50,gaussian,2,0.1,gaussian,Mass,-0.04432015536446989,0.5740350054696046
+cxr-clip-r50,gaussian,2,0.1,gaussian,Nodule,0.019235960960238215,0.22734020940771996
+cxr-clip-r50,gaussian,2,0.1,gaussian,Pneumonia,0.040067315423804685,0.6028676355680576
+cxr-clip-r50,gaussian,2,0.1,gaussian,Pneumothorax,-0.03929756821730655,0.5541881543991248
+cxr-clip-r50,gaussian,2,0.1,gaussian,Consolidation,0.04400263870411415,0.5505938427879357
+cxr-clip-r50,gaussian,2,0.1,gaussian,Edema,0.08419955801645537,0.5203547429285826
+cxr-clip-r50,gaussian,2,0.1,gaussian,Emphysema,-0.0717184839529275,0.9373339584310049
+cxr-clip-r50,gaussian,2,0.1,gaussian,Fibrosis,7.791593128952598e-05,0.5132833255196124
+cxr-clip-r50,gaussian,2,0.1,gaussian,Pleural Thickening,0.008908610343395199,0.5875918112205032
+cxr-clip-r50,gaussian,2,0.1,gaussian,Hernia,-0.02403074125790759,0.7244882012814502
+cxr-clip-r50,gaussian,2,0.1,gaussian,No Finding,0.002201841204752277,0.30192217533989685
+cxr-clip-r50,gaussian,3,0.15,gaussian,Atelectasis,0.05017520137466454,0.23613064541334583
+cxr-clip-r50,gaussian,3,0.15,gaussian,Cardiomegaly,0.018460666368893673,0.21491639318643538
+cxr-clip-r50,gaussian,3,0.15,gaussian,Effusion,0.026948507616142415,0.4919909360837631
+cxr-clip-r50,gaussian,3,0.15,gaussian,Infiltration,0.03610296430163269,0.6136505704016253
+cxr-clip-r50,gaussian,3,0.15,gaussian,Mass,-0.04432015536446989,0.5740350054696046
+cxr-clip-r50,gaussian,3,0.15,gaussian,Nodule,0.019235960960238215,0.17920768870135959
+cxr-clip-r50,gaussian,3,0.15,gaussian,Pneumonia,0.040067315423804685,0.5898968588842006
+cxr-clip-r50,gaussian,3,0.15,gaussian,Pneumothorax,-0.03929756821730655,0.5587982497265198
+cxr-clip-r50,gaussian,3,0.15,gaussian,Consolidation,0.04400263870411415,0.541647132364432
+cxr-clip-r50,gaussian,3,0.15,gaussian,Edema,0.08419955801645537,0.5255508673230193
+cxr-clip-r50,gaussian,3,0.15,gaussian,Emphysema,-0.0717184839529275,0.9572198781059541
+cxr-clip-r50,gaussian,3,0.15,gaussian,Fibrosis,7.791593128952598e-05,0.4571808095014846
+cxr-clip-r50,gaussian,3,0.15,gaussian,Pleural Thickening,0.008908610343395199,0.5727848101265823
+cxr-clip-r50,gaussian,3,0.15,gaussian,Hernia,-0.02403074125790759,0.7441006407251133
+cxr-clip-r50,gaussian,3,0.15,gaussian,No Finding,0.002201841204752277,0.3277465228942022
+cxr-clip-r50,gaussian,4,0.2,gaussian,Atelectasis,0.05017520137466454,0.24245975933739647
+cxr-clip-r50,gaussian,4,0.2,gaussian,Cardiomegaly,0.018460666368893673,0.23906079074855446
+cxr-clip-r50,gaussian,4,0.2,gaussian,Effusion,0.026948507616142415,0.5016799499921862
+cxr-clip-r50,gaussian,4,0.2,gaussian,Infiltration,0.03610296430163269,0.5992342553523988
+cxr-clip-r50,gaussian,4,0.2,gaussian,Mass,-0.04432015536446989,0.5636818252852008
+cxr-clip-r50,gaussian,4,0.2,gaussian,Nodule,0.019235960960238215,0.15783716205657133
+cxr-clip-r50,gaussian,4,0.2,gaussian,Pneumonia,0.040067315423804685,0.5777855914986717
+cxr-clip-r50,gaussian,4,0.2,gaussian,Pneumothorax,-0.03929756821730655,0.5416080637599625
+cxr-clip-r50,gaussian,4,0.2,gaussian,Consolidation,0.04400263870411415,0.5364119393655259
+cxr-clip-r50,gaussian,4,0.2,gaussian,Edema,0.08419955801645537,0.518127832473824
+cxr-clip-r50,gaussian,4,0.2,gaussian,Emphysema,-0.0717184839529275,0.964877324581966
+cxr-clip-r50,gaussian,4,0.2,gaussian,Fibrosis,7.791593128952598e-05,0.3965072667604313
+cxr-clip-r50,gaussian,4,0.2,gaussian,Pleural Thickening,0.008908610343395199,0.5706360368807626
+cxr-clip-r50,gaussian,4,0.2,gaussian,Hernia,-0.02403074125790759,0.7449992186279106
+cxr-clip-r50,gaussian,4,0.2,gaussian,No Finding,0.002201841204752277,0.367987185497734
+cxr-clip-r50,gaussian,5,0.25,gaussian,Atelectasis,0.05017520137466454,0.26308798249726517
+cxr-clip-r50,gaussian,5,0.25,gaussian,Cardiomegaly,0.018460666368893673,0.27574621034536645
+cxr-clip-r50,gaussian,5,0.25,gaussian,Effusion,0.026948507616142415,0.5121503359899985
+cxr-clip-r50,gaussian,5,0.25,gaussian,Infiltration,0.03610296430163269,0.5895452414439756
+cxr-clip-r50,gaussian,5,0.25,gaussian,Mass,-0.04432015536446989,0.553328645100797
+cxr-clip-r50,gaussian,5,0.25,gaussian,Nodule,0.019235960960238215,0.1420534458509142
+cxr-clip-r50,gaussian,5,0.25,gaussian,Pneumonia,0.040067315423804685,0.5608298171589311
+cxr-clip-r50,gaussian,5,0.25,gaussian,Pneumothorax,-0.03929756821730655,0.5179715580559462
+cxr-clip-r50,gaussian,5,0.25,gaussian,Consolidation,0.04400263870411415,0.5245350836068136
+cxr-clip-r50,gaussian,5,0.25,gaussian,Edema,0.08419955801645537,0.5027738709173308
+cxr-clip-r50,gaussian,5,0.25,gaussian,Emphysema,-0.0717184839529275,0.9674167838724801
+cxr-clip-r50,gaussian,5,0.25,gaussian,Fibrosis,7.791593128952598e-05,0.3301297077668386
+cxr-clip-r50,gaussian,5,0.25,gaussian,Pleural Thickening,0.008908610343395199,0.5803641193936553
+cxr-clip-r50,gaussian,5,0.25,gaussian,Hernia,-0.02403074125790759,0.735974370995468
+cxr-clip-r50,gaussian,5,0.25,gaussian,No Finding,0.002201841204752277,0.41389279574933585
+cxr-clip-r50,gaussian,6,0.3,gaussian,Atelectasis,0.05017520137466454,0.28942022190967337
+cxr-clip-r50,gaussian,6,0.3,gaussian,Cardiomegaly,0.018460666368893673,0.32833255196124395
+cxr-clip-r50,gaussian,6,0.3,gaussian,Effusion,0.026948507616142415,0.5197296452570714
+cxr-clip-r50,gaussian,6,0.3,gaussian,Infiltration,0.03610296430163269,0.5828254414752305
+cxr-clip-r50,gaussian,6,0.3,gaussian,Mass,-0.04432015536446989,0.5480153148929521
+cxr-clip-r50,gaussian,6,0.3,gaussian,Nodule,0.019235960960238215,0.13115330520393811
+cxr-clip-r50,gaussian,6,0.3,gaussian,Pneumonia,0.040067315423804685,0.5421159556180654
+cxr-clip-r50,gaussian,6,0.3,gaussian,Pneumothorax,-0.03929756821730655,0.4996874511642444
+cxr-clip-r50,gaussian,6,0.3,gaussian,Consolidation,0.04400263870411415,0.5105094546022816
+cxr-clip-r50,gaussian,6,0.3,gaussian,Edema,0.08419955801645537,0.4837474605407095
+cxr-clip-r50,gaussian,6,0.3,gaussian,Emphysema,-0.0717184839529275,0.9615564932020628
+cxr-clip-r50,gaussian,6,0.3,gaussian,Fibrosis,7.791593128952598e-05,0.2586341615877481
+cxr-clip-r50,gaussian,6,0.3,gaussian,Pleural Thickening,0.008908610343395199,0.5925535239881231
+cxr-clip-r50,gaussian,6,0.3,gaussian,Hernia,-0.02403074125790759,0.7223394280356306
+cxr-clip-r50,gaussian,6,0.3,gaussian,No Finding,0.002201841204752277,0.46003281762775433
+cxr-clip-r50,gaussian,7,0.35,gaussian,Atelectasis,0.05017520137466454,0.31528363806844817
+cxr-clip-r50,gaussian,7,0.35,gaussian,Cardiomegaly,0.018460666368893673,0.39525707141740896
+cxr-clip-r50,gaussian,7,0.35,gaussian,Effusion,0.026948507616142415,0.526840131270511
+cxr-clip-r50,gaussian,7,0.35,gaussian,Infiltration,0.03610296430163269,0.584349117049539
+cxr-clip-r50,gaussian,7,0.35,gaussian,Mass,-0.04432015536446989,0.5576652601969058
+cxr-clip-r50,gaussian,7,0.35,gaussian,Nodule,0.019235960960238215,0.12501953430223472
+cxr-clip-r50,gaussian,7,0.35,gaussian,Pneumonia,0.040067315423804685,0.5073448976402563
+cxr-clip-r50,gaussian,7,0.35,gaussian,Pneumothorax,-0.03929756821730655,0.49179559306141585
+cxr-clip-r50,gaussian,7,0.35,gaussian,Consolidation,0.04400263870411415,0.48042662916080636
+cxr-clip-r50,gaussian,7,0.35,gaussian,Edema,0.08419955801645537,0.4616346304110017
+cxr-clip-r50,gaussian,7,0.35,gaussian,Emphysema,-0.0717184839529275,0.9493670886075949
+cxr-clip-r50,gaussian,7,0.35,gaussian,Fibrosis,7.791593128952598e-05,0.18846694796061886
+cxr-clip-r50,gaussian,7,0.35,gaussian,Pleural Thickening,0.008908610343395199,0.617987185497734
+cxr-clip-r50,gaussian,7,0.35,gaussian,Hernia,-0.02403074125790759,0.7132364431942491
+cxr-clip-r50,gaussian,7,0.35,gaussian,No Finding,0.002201841204752277,0.5028520081262697
+cxr-clip-r50,gaussian,8,0.4,gaussian,Atelectasis,0.05017520137466454,0.3344272542584779
+cxr-clip-r50,gaussian,8,0.4,gaussian,Cardiomegaly,0.018460666368893673,0.4664010001562744
+cxr-clip-r50,gaussian,8,0.4,gaussian,Effusion,0.026948507616142415,0.5389904672605095
+cxr-clip-r50,gaussian,8,0.4,gaussian,Infiltration,0.03610296430163269,0.5961869042037818
+cxr-clip-r50,gaussian,8,0.4,gaussian,Mass,-0.04432015536446989,0.6018127832473824
+cxr-clip-r50,gaussian,8,0.4,gaussian,Nodule,0.019235960960238215,0.11701047038599781
+cxr-clip-r50,gaussian,8,0.4,gaussian,Pneumonia,0.040067315423804685,0.45120331301765904
+cxr-clip-r50,gaussian,8,0.4,gaussian,Pneumothorax,-0.03929756821730655,0.49812470698546646
+cxr-clip-r50,gaussian,8,0.4,gaussian,Consolidation,0.04400263870411415,0.4310829817158931
+cxr-clip-r50,gaussian,8,0.4,gaussian,Edema,0.08419955801645537,0.44479606188466947
+cxr-clip-r50,gaussian,8,0.4,gaussian,Emphysema,-0.0717184839529275,0.9347944991404907
+cxr-clip-r50,gaussian,8,0.4,gaussian,Fibrosis,7.791593128952598e-05,0.12712923894358494
+cxr-clip-r50,gaussian,8,0.4,gaussian,Pleural Thickening,0.008908610343395199,0.6603766213470855
+cxr-clip-r50,gaussian,8,0.4,gaussian,Hernia,-0.02403074125790759,0.7153070792311299
+cxr-clip-r50,gaussian,8,0.4,gaussian,No Finding,0.002201841204752277,0.5439521800281294
+cxr-clip-r50,gaussian,9,0.45,gaussian,Atelectasis,0.05017520137466454,0.3412251914361619
+cxr-clip-r50,gaussian,9,0.45,gaussian,Cardiomegaly,0.018460666368893673,0.5341459603062979
+cxr-clip-r50,gaussian,9,0.45,gaussian,Effusion,0.026948507616142415,0.5643459915611815
+cxr-clip-r50,gaussian,9,0.45,gaussian,Infiltration,0.03610296430163269,0.6255274261603375
+cxr-clip-r50,gaussian,9,0.45,gaussian,Mass,-0.04432015536446989,0.6756524456946398
+cxr-clip-r50,gaussian,9,0.45,gaussian,Nodule,0.019235960960238215,0.10224253789654633
+cxr-clip-r50,gaussian,9,0.45,gaussian,Pneumonia,0.040067315423804685,0.3743944366307235
+cxr-clip-r50,gaussian,9,0.45,gaussian,Pneumothorax,-0.03929756821730655,0.5399671823722456
+cxr-clip-r50,gaussian,9,0.45,gaussian,Consolidation,0.04400263870411415,0.3609548366932333
+cxr-clip-r50,gaussian,9,0.45,gaussian,Edema,0.08419955801645537,0.4263556805750899
+cxr-clip-r50,gaussian,9,0.45,gaussian,Emphysema,-0.0717184839529275,0.9242069073292702
+cxr-clip-r50,gaussian,9,0.45,gaussian,Fibrosis,7.791593128952598e-05,0.0770823566182216
+cxr-clip-r50,gaussian,9,0.45,gaussian,Pleural Thickening,0.008908610343395199,0.7224175652445695
+cxr-clip-r50,gaussian,9,0.45,gaussian,Hernia,-0.02403074125790759,0.7396077512111268
+cxr-clip-r50,gaussian,9,0.45,gaussian,No Finding,0.002201841204752277,0.5834114705422723
+cxr-clip-r50,gaussian,10,0.5,gaussian,Atelectasis,0.05017520137466454,0.33778715424285044
+cxr-clip-r50,gaussian,10,0.5,gaussian,Cardiomegaly,0.018460666368893673,0.5569620253164557
+cxr-clip-r50,gaussian,10,0.5,gaussian,Effusion,0.026948507616142415,0.6064619471792467
+cxr-clip-r50,gaussian,10,0.5,gaussian,Infiltration,0.03610296430163269,0.6774105328957649
+cxr-clip-r50,gaussian,10,0.5,gaussian,Mass,-0.04432015536446989,0.7748867010470386
+cxr-clip-r50,gaussian,10,0.5,gaussian,Nodule,0.019235960960238215,0.08220034380371934
+cxr-clip-r50,gaussian,10,0.5,gaussian,Pneumonia,0.040067315423804685,0.2885607126113455
+cxr-clip-r50,gaussian,10,0.5,gaussian,Pneumothorax,-0.03929756821730655,0.6237302703547429
+cxr-clip-r50,gaussian,10,0.5,gaussian,Consolidation,0.04400263870411415,0.27324581965932176
+cxr-clip-r50,gaussian,10,0.5,gaussian,Edema,0.08419955801645537,0.4077980934521019
+cxr-clip-r50,gaussian,10,0.5,gaussian,Emphysema,-0.0717184839529275,0.9302625410220347
+cxr-clip-r50,gaussian,10,0.5,gaussian,Fibrosis,7.791593128952598e-05,0.04051414283481794
+cxr-clip-r50,gaussian,10,0.5,gaussian,Pleural Thickening,0.008908610343395199,0.7917643381778403
+cxr-clip-r50,gaussian,10,0.5,gaussian,Hernia,-0.02403074125790759,0.7891076730739178
+cxr-clip-r50,gaussian,10,0.5,gaussian,No Finding,0.002201841204752277,0.6146272855133614
+cxr-clip-r50,gaussian,11,0.55,gaussian,Atelectasis,0.05017520137466454,0.3401703391154868
+cxr-clip-r50,gaussian,11,0.55,gaussian,Cardiomegaly,0.018460666368893673,0.5209017033911548
+cxr-clip-r50,gaussian,11,0.55,gaussian,Effusion,0.026948507616142415,0.6655336771370527
+cxr-clip-r50,gaussian,11,0.55,gaussian,Infiltration,0.03610296430163269,0.7270276605719643
+cxr-clip-r50,gaussian,11,0.55,gaussian,Mass,-0.04432015536446989,0.8859978121581497
+cxr-clip-r50,gaussian,11,0.55,gaussian,Nodule,0.019235960960238215,0.051492420690732926
+cxr-clip-r50,gaussian,11,0.55,gaussian,Pneumonia,0.040067315423804685,0.21417408970151586
+cxr-clip-r50,gaussian,11,0.55,gaussian,Pneumothorax,-0.03929756821730655,0.7379278012189404
+cxr-clip-r50,gaussian,11,0.55,gaussian,Consolidation,0.04400263870411415,0.1848726363494296
+cxr-clip-r50,gaussian,11,0.55,gaussian,Edema,0.08419955801645537,0.40182059696827627
+cxr-clip-r50,gaussian,11,0.55,gaussian,Emphysema,-0.0717184839529275,0.9523753711517424
+cxr-clip-r50,gaussian,11,0.55,gaussian,Fibrosis,7.791593128952598e-05,0.01683856852633224
+cxr-clip-r50,gaussian,11,0.55,gaussian,Pleural Thickening,0.008908610343395199,0.8674402250351617
+cxr-clip-r50,gaussian,11,0.55,gaussian,Hernia,-0.02403074125790759,0.8591186122831692
+cxr-clip-r50,gaussian,11,0.55,gaussian,No Finding,0.002201841204752277,0.6576418190342241
+cxr-clip-r50,gaussian,12,0.6,gaussian,Atelectasis,0.05017520137466454,0.4018596655727457
+cxr-clip-r50,gaussian,12,0.6,gaussian,Cardiomegaly,0.018460666368893673,0.43952180028129395
+cxr-clip-r50,gaussian,12,0.6,gaussian,Effusion,0.026948507616142415,0.7387091733083294
+cxr-clip-r50,gaussian,12,0.6,gaussian,Infiltration,0.03610296430163269,0.7887951242381622
+cxr-clip-r50,gaussian,12,0.6,gaussian,Mass,-0.04432015536446989,0.9705032036255665
+cxr-clip-r50,gaussian,12,0.6,gaussian,Nodule,0.019235960960238215,0.019612439443663074
+cxr-clip-r50,gaussian,12,0.6,gaussian,Pneumonia,0.040067315423804685,0.22456633849038912
+cxr-clip-r50,gaussian,12,0.6,gaussian,Pneumothorax,-0.03929756821730655,0.851343959993749
+cxr-clip-r50,gaussian,12,0.6,gaussian,Consolidation,0.04400263870411415,0.13435693077043287
+cxr-clip-r50,gaussian,12,0.6,gaussian,Edema,0.08419955801645537,0.43209876543209874
+cxr-clip-r50,gaussian,12,0.6,gaussian,Emphysema,-0.0717184839529275,0.9811689326457259
+cxr-clip-r50,gaussian,12,0.6,gaussian,Fibrosis,7.791593128952598e-05,0.005157055789967183
+cxr-clip-r50,gaussian,12,0.6,gaussian,Pleural Thickening,0.008908610343395199,0.9378809188935772
+cxr-clip-r50,gaussian,12,0.6,gaussian,Hernia,-0.02403074125790759,0.9308876386935458
+cxr-clip-r50,gaussian,12,0.6,gaussian,No Finding,0.002201841204752277,0.7184716361931551
+cxr-clip-r50,gaussian,13,0.65,gaussian,Atelectasis,0.05017520137466454,0.5432489451476793
+cxr-clip-r50,gaussian,13,0.65,gaussian,Cardiomegaly,0.018460666368893673,0.31688545085169556
+cxr-clip-r50,gaussian,13,0.65,gaussian,Effusion,0.026948507616142415,0.8166510392248789
+cxr-clip-r50,gaussian,13,0.65,gaussian,Infiltration,0.03610296430163269,0.8951789342084701
+cxr-clip-r50,gaussian,13,0.65,gaussian,Mass,-0.04432015536446989,0.9974214721050164
+cxr-clip-r50,gaussian,13,0.65,gaussian,Nodule,0.019235960960238215,0.0076183778715424285
+cxr-clip-r50,gaussian,13,0.65,gaussian,Pneumonia,0.040067315423804685,0.37318330989217063
+cxr-clip-r50,gaussian,13,0.65,gaussian,Pneumothorax,-0.03929756821730655,0.9432333177058916
+cxr-clip-r50,gaussian,13,0.65,gaussian,Consolidation,0.04400263870411415,0.19452258165338335
+cxr-clip-r50,gaussian,13,0.65,gaussian,Edema,0.08419955801645537,0.5258634161587749
+cxr-clip-r50,gaussian,13,0.65,gaussian,Emphysema,-0.0717184839529275,0.9976168151273637
+cxr-clip-r50,gaussian,13,0.65,gaussian,Fibrosis,7.791593128952598e-05,0.0006250976715111736
+cxr-clip-r50,gaussian,13,0.65,gaussian,Pleural Thickening,0.008908610343395199,0.9796061884669479
+cxr-clip-r50,gaussian,13,0.65,gaussian,Hernia,-0.02403074125790759,0.9767932489451476
+cxr-clip-r50,gaussian,13,0.65,gaussian,No Finding,0.002201841204752277,0.7780903266135334
+cxr-clip-r50,gaussian,14,0.7,gaussian,Atelectasis,0.05017520137466454,0.6923347398030942
+cxr-clip-r50,gaussian,14,0.7,gaussian,Cardiomegaly,0.018460666368893673,0.16533833411470542
+cxr-clip-r50,gaussian,14,0.7,gaussian,Effusion,0.026948507616142415,0.9155336771370527
+cxr-clip-r50,gaussian,14,0.7,gaussian,Infiltration,0.03610296430163269,0.9865213314580403
+cxr-clip-r50,gaussian,14,0.7,gaussian,Mass,-0.04432015536446989,0.9999609313955306
+cxr-clip-r50,gaussian,14,0.7,gaussian,Nodule,0.019235960960238215,0.02676199406157212
+cxr-clip-r50,gaussian,14,0.7,gaussian,Pneumonia,0.040067315423804685,0.5679793717768401
+cxr-clip-r50,gaussian,14,0.7,gaussian,Pneumothorax,-0.03929756821730655,0.9910142209720268
+cxr-clip-r50,gaussian,14,0.7,gaussian,Consolidation,0.04400263870411415,0.38931864353805284
+cxr-clip-r50,gaussian,14,0.7,gaussian,Edema,0.08419955801645537,0.6455696202531646
+cxr-clip-r50,gaussian,14,0.7,gaussian,Emphysema,-0.0717184839529275,1.0
+cxr-clip-r50,gaussian,14,0.7,gaussian,Fibrosis,7.791593128952598e-05,0.00011720581340834506
+cxr-clip-r50,gaussian,14,0.7,gaussian,Pleural Thickening,0.008908610343395199,0.9952726988591968
+cxr-clip-r50,gaussian,14,0.7,gaussian,Hernia,-0.02403074125790759,0.9960150023441162
+cxr-clip-r50,gaussian,14,0.7,gaussian,No Finding,0.002201841204752277,0.8314580403187998
+cxr-clip-r50,gaussian,15,0.75,gaussian,Atelectasis,0.05017520137466454,0.8819737458977965
+cxr-clip-r50,gaussian,15,0.75,gaussian,Cardiomegaly,0.018460666368893673,0.19616346304110016
+cxr-clip-r50,gaussian,15,0.75,gaussian,Effusion,0.026948507616142415,0.9918737302703547
+cxr-clip-r50,gaussian,15,0.75,gaussian,Infiltration,0.03610296430163269,0.9998437255821222
+cxr-clip-r50,gaussian,15,0.75,gaussian,Mass,-0.04432015536446989,1.0
+cxr-clip-r50,gaussian,15,0.75,gaussian,Nodule,0.019235960960238215,0.17119862478512268
+cxr-clip-r50,gaussian,15,0.75,gaussian,Pneumonia,0.040067315423804685,0.8040709485857165
+cxr-clip-r50,gaussian,15,0.75,gaussian,Pneumothorax,-0.03929756821730655,0.9997265197687139
+cxr-clip-r50,gaussian,15,0.75,gaussian,Consolidation,0.04400263870411415,0.6293561493983435
+cxr-clip-r50,gaussian,15,0.75,gaussian,Edema,0.08419955801645537,0.8439599937490233
+cxr-clip-r50,gaussian,15,0.75,gaussian,Emphysema,-0.0717184839529275,1.0
+cxr-clip-r50,gaussian,15,0.75,gaussian,Fibrosis,7.791593128952598e-05,0.0
+cxr-clip-r50,gaussian,15,0.75,gaussian,Pleural Thickening,0.008908610343395199,0.9995311767463666
+cxr-clip-r50,gaussian,15,0.75,gaussian,Hernia,-0.02403074125790759,0.9994921081418972
+cxr-clip-r50,gaussian,15,0.75,gaussian,No Finding,0.002201841204752277,0.9354195968120019
+cxr-clip-r50,gaussian,16,0.8,gaussian,Atelectasis,0.05017520137466454,0.9979684325675887
+cxr-clip-r50,gaussian,16,0.8,gaussian,Cardiomegaly,0.018460666368893673,0.5087513674011565
+cxr-clip-r50,gaussian,16,0.8,gaussian,Effusion,0.026948507616142415,1.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,Infiltration,0.03610296430163269,1.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,Mass,-0.04432015536446989,1.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,Nodule,0.019235960960238215,0.4848023128613846
+cxr-clip-r50,gaussian,16,0.8,gaussian,Pneumonia,0.040067315423804685,0.9896468198155962
+cxr-clip-r50,gaussian,16,0.8,gaussian,Pneumothorax,-0.03929756821730655,1.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,Consolidation,0.04400263870411415,0.9015861853414596
+cxr-clip-r50,gaussian,16,0.8,gaussian,Edema,0.08419955801645537,0.993553680262541
+cxr-clip-r50,gaussian,16,0.8,gaussian,Emphysema,-0.0717184839529275,1.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,Fibrosis,7.791593128952598e-05,0.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,Pleural Thickening,0.008908610343395199,1.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,Hernia,-0.02403074125790759,1.0
+cxr-clip-r50,gaussian,16,0.8,gaussian,No Finding,0.002201841204752277,0.9969135802469136
+cxr-clip-r50,gaussian,17,0.85,gaussian,Atelectasis,0.05017520137466454,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Cardiomegaly,0.018460666368893673,0.9080325050789185
+cxr-clip-r50,gaussian,17,0.85,gaussian,Effusion,0.026948507616142415,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Infiltration,0.03610296430163269,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Mass,-0.04432015536446989,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Nodule,0.019235960960238215,0.8747069854664792
+cxr-clip-r50,gaussian,17,0.85,gaussian,Pneumonia,0.040067315423804685,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Pneumothorax,-0.03929756821730655,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Consolidation,0.04400263870411415,0.999648382559775
+cxr-clip-r50,gaussian,17,0.85,gaussian,Edema,0.08419955801645537,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Emphysema,-0.0717184839529275,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Fibrosis,7.791593128952598e-05,0.0019534302234724176
+cxr-clip-r50,gaussian,17,0.85,gaussian,Pleural Thickening,0.008908610343395199,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,Hernia,-0.02403074125790759,1.0
+cxr-clip-r50,gaussian,17,0.85,gaussian,No Finding,0.002201841204752277,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Atelectasis,0.05017520137466454,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Cardiomegaly,0.018460666368893673,0.9999609313955306
+cxr-clip-r50,gaussian,18,0.9,gaussian,Effusion,0.026948507616142415,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Infiltration,0.03610296430163269,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Mass,-0.04432015536446989,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Nodule,0.019235960960238215,0.9999218627910611
+cxr-clip-r50,gaussian,18,0.9,gaussian,Pneumonia,0.040067315423804685,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Pneumothorax,-0.03929756821730655,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Consolidation,0.04400263870411415,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Edema,0.08419955801645537,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Emphysema,-0.0717184839529275,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Fibrosis,7.791593128952598e-05,0.03848257540240663
+cxr-clip-r50,gaussian,18,0.9,gaussian,Pleural Thickening,0.008908610343395199,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,Hernia,-0.02403074125790759,1.0
+cxr-clip-r50,gaussian,18,0.9,gaussian,No Finding,0.002201841204752277,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Atelectasis,0.05017520137466454,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Cardiomegaly,0.018460666368893673,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Effusion,0.026948507616142415,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Infiltration,0.03610296430163269,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Mass,-0.04432015536446989,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Nodule,0.019235960960238215,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Pneumonia,0.040067315423804685,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Pneumothorax,-0.03929756821730655,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Consolidation,0.04400263870411415,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Edema,0.08419955801645537,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Emphysema,-0.0717184839529275,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Fibrosis,7.791593128952598e-05,0.2802781684638225
+cxr-clip-r50,gaussian,19,0.95,gaussian,Pleural Thickening,0.008908610343395199,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,Hernia,-0.02403074125790759,1.0
+cxr-clip-r50,gaussian,19,0.95,gaussian,No Finding,0.002201841204752277,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Atelectasis,0.05017520137466454,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Cardiomegaly,0.018460666368893673,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Effusion,0.026948507616142415,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Infiltration,0.03610296430163269,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Mass,-0.04432015536446989,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Nodule,0.019235960960238215,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Pneumonia,0.040067315423804685,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Pneumothorax,-0.03929756821730655,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Consolidation,0.04400263870411415,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Edema,0.08419955801645537,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Emphysema,-0.0717184839529275,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Fibrosis,7.791593128952598e-05,0.5511408032505078
+cxr-clip-r50,gaussian,20,1.0,gaussian,Pleural Thickening,0.008908610343395199,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,Hernia,-0.02403074125790759,1.0
+cxr-clip-r50,gaussian,20,1.0,gaussian,No Finding,0.002201841204752277,0.9999218627910611

@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Atelectasis,-0.033136238033749224,0.6851851851851852
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.4543678699796843
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Effusion,0.007492085729166547,0.5778246601031412
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Infiltration,-0.04535974696934368,0.38127051101734644
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Mass,0.03410867311968362,0.5082044069385842
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Nodule,0.04886758117963696,0.4410845444600719
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Pneumonia,0.007332167554984007,0.5840756368182528
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.45753242694170965
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Consolidation,-0.004945544940183757,0.43112205032036255
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Edema,0.01731132290325592,0.5289107673073917
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Emphysema,-0.0391612744826797,0.6964760118768557
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Fibrosis,-0.020052048267339674,0.4006094702297234
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.5812626972964525
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,Hernia,0.008458768781586832,0.3652914517893421
+cxr-clip-swint,salt_and_pepper,0,0.0,salt_and_pepper,No Finding,-0.016511501459699943,0.7259728082512893
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Atelectasis,-0.033136238033749224,0.8473198937333959
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.552547273011408
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Effusion,0.007492085729166547,0.5349664010001562
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Infiltration,-0.04535974696934368,0.471245507110486
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Mass,0.03410867311968362,0.3380606344741366
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Nodule,0.04886758117963696,0.09560087513674012
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Pneumonia,0.007332167554984007,0.33634161587748085
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.7838334114705423
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Consolidation,-0.004945544940183757,0.5638771683075481
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Edema,0.01731132290325592,0.48995936865135176
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Emphysema,-0.0391612744826797,0.9896077512111268
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Fibrosis,-0.020052048267339674,0.7229645257071418
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.4084231911236131
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,Hernia,0.008458768781586832,0.19081106422878574
+cxr-clip-swint,salt_and_pepper,1,0.05,salt_and_pepper,No Finding,-0.016511501459699943,0.5906391623691202
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Atelectasis,-0.033136238033749224,0.8908032505078919
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.678113767776215
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Effusion,0.007492085729166547,0.48218471636193155
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Infiltration,-0.04535974696934368,0.47530864197530864
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Mass,0.03410867311968362,0.3357946554149086
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Nodule,0.04886758117963696,0.08794342866072824
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Pneumonia,0.007332167554984007,0.2733630254727301
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.897444913267698
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Consolidation,-0.004945544940183757,0.5882950461009533
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Edema,0.01731132290325592,0.49929676511954996
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Emphysema,-0.0391612744826797,0.9969135802469136
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Fibrosis,-0.020052048267339674,0.7592592592592593
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.3218080950148461
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,Hernia,0.008458768781586832,0.15033598999843725
+cxr-clip-swint,salt_and_pepper,2,0.1,salt_and_pepper,No Finding,-0.016511501459699943,0.5664556962025317
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9108454446007188
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.7640646976090014
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Effusion,0.007492085729166547,0.4611267385528989
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Infiltration,-0.04535974696934368,0.45882169088920144
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Mass,0.03410867311968362,0.3150492264416315
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Nodule,0.04886758117963696,0.09540553211439287
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Pneumonia,0.007332167554984007,0.24081887794967963
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9493670886075949
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Consolidation,-0.004945544940183757,0.5844663228629473
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Edema,0.01731132290325592,0.5522737927801219
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Emphysema,-0.0391612744826797,0.9984372558212221
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Fibrosis,-0.020052048267339674,0.7740662603531802
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.27840287544928893
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,Hernia,0.008458768781586832,0.11032973902172215
+cxr-clip-swint,salt_and_pepper,3,0.15,salt_and_pepper,No Finding,-0.016511501459699943,0.5687998124706986
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9241287701203313
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.8191514299109236
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Effusion,0.007492085729166547,0.4714017815283638
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Infiltration,-0.04535974696934368,0.42885607126113456
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Mass,0.03410867311968362,0.27430067197999686
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Nodule,0.04886758117963696,0.11240037505860291
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Pneumonia,0.007332167554984007,0.22015158618534145
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9764416315049227
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Consolidation,-0.004945544940183757,0.5584466322862948
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Edema,0.01731132290325592,0.6147835599312392
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Emphysema,-0.0391612744826797,0.9989451476793249
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Fibrosis,-0.020052048267339674,0.7856305672761369
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.2600015627441788
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,Hernia,0.008458768781586832,0.07286294733552118
+cxr-clip-swint,salt_and_pepper,4,0.2,salt_and_pepper,No Finding,-0.016511501459699943,0.5882559774964838
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9374511642444132
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.859274886701047
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Effusion,0.007492085729166547,0.5017971558055946
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Infiltration,-0.04535974696934368,0.39717143303641195
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Mass,0.03410867311968362,0.2240584466322863
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Nodule,0.04886758117963696,0.14267854352242537
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Pneumonia,0.007332167554984007,0.2061259571808095
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9895686826066573
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Consolidation,-0.004945544940183757,0.5128535708704485
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Edema,0.01731132290325592,0.6677605875918112
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Emphysema,-0.0391612744826797,0.9995311767463666
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Fibrosis,-0.020052048267339674,0.8030942334739803
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.2674636661978434
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,Hernia,0.008458768781586832,0.04246757305829036
+cxr-clip-swint,salt_and_pepper,5,0.25,salt_and_pepper,No Finding,-0.016511501459699943,0.618416940146898
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9471792467573058
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.8888888888888888
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Effusion,0.007492085729166547,0.548366932333177
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Infiltration,-0.04535974696934368,0.37146429129551495
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Mass,0.03410867311968362,0.1825285200812627
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Nodule,0.04886758117963696,0.19155336771370526
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Pneumonia,0.007332167554984007,0.20690732927019848
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9955852476949524
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Consolidation,-0.004945544940183757,0.4702687919987498
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Edema,0.01731132290325592,0.7122597280825129
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Emphysema,-0.0391612744826797,0.9997265197687139
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Fibrosis,-0.020052048267339674,0.8255586810439131
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.28656821378340364
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,Hernia,0.008458768781586832,0.022698859196749493
+cxr-clip-swint,salt_and_pepper,6,0.3,salt_and_pepper,No Finding,-0.016511501459699943,0.6489685888420066
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9571026722925458
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.9144397562119081
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Effusion,0.007492085729166547,0.5964994530395374
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Infiltration,-0.04535974696934368,0.3556805750898578
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Mass,0.03410867311968362,0.13912330051570557
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Nodule,0.04886758117963696,0.2528910767307392
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Pneumonia,0.007332167554984007,0.21976090014064698
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9980465697765276
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Consolidation,-0.004945544940183757,0.4329973433348961
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Edema,0.01731132290325592,0.7568370057821535
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Emphysema,-0.0391612744826797,0.9999218627910611
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Fibrosis,-0.020052048267339674,0.8520862634786686
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.3153227066729176
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,Hernia,0.008458768781586832,0.016213470854821065
+cxr-clip-swint,salt_and_pepper,7,0.35,salt_and_pepper,No Finding,-0.016511501459699943,0.6753008282544147
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9676121268948273
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.9350289107673074
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Effusion,0.007492085729166547,0.652055008595093
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Infiltration,-0.04535974696934368,0.3503672448820128
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Mass,0.03410867311968362,0.12076105641506485
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Nodule,0.04886758117963696,0.3310282856696359
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Pneumonia,0.007332167554984007,0.24964838255977498
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9994530395374277
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Consolidation,-0.004945544940183757,0.40252383184872637
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Edema,0.01731132290325592,0.8089545241443976
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Emphysema,-0.0391612744826797,0.9999218627910611
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Fibrosis,-0.020052048267339674,0.886896390060947
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.35540709485857164
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,Hernia,0.008458768781586832,0.02223003594311611
+cxr-clip-swint,salt_and_pepper,8,0.4,salt_and_pepper,No Finding,-0.016511501459699943,0.7007735583684951
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9755039849976559
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.9581575246132208
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Effusion,0.007492085729166547,0.706868260665729
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Infiltration,-0.04535974696934368,0.3545475855602438
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Mass,0.03410867311968362,0.13021565869667134
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Nodule,0.04886758117963696,0.4100250039068605
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Pneumonia,0.007332167554984007,0.29875761837787157
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9998046569776528
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Consolidation,-0.004945544940183757,0.377832473824035
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Edema,0.01731132290325592,0.8680262541022035
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Emphysema,-0.0391612744826797,0.9999609313955306
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Fibrosis,-0.020052048267339674,0.9166275980621972
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.4074074074074074
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,Hernia,0.008458768781586832,0.046452570714174087
+cxr-clip-swint,salt_and_pepper,9,0.45,salt_and_pepper,No Finding,-0.016511501459699943,0.7329660884513205
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Atelectasis,-0.033136238033749224,0.981520550085951
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.9770667291764338
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Effusion,0.007492085729166547,0.7683622441006407
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Infiltration,-0.04535974696934368,0.37978590404750745
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Mass,0.03410867311968362,0.1812392561337709
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Nodule,0.04886758117963696,0.5063681825285201
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Pneumonia,0.007332167554984007,0.36243944366307235
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9997655883731833
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Consolidation,-0.004945544940183757,0.3563838099703079
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Edema,0.01731132290325592,0.9283481794030317
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Fibrosis,-0.020052048267339674,0.9423738084075637
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.4800359431161119
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,Hernia,0.008458768781586832,0.09282700421940929
+cxr-clip-swint,salt_and_pepper,10,0.5,salt_and_pepper,No Finding,-0.016511501459699943,0.7832473824035006
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9866385372714487
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.990857946554149
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Effusion,0.007492085729166547,0.8437646507266761
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Infiltration,-0.04535974696934368,0.45311767463666197
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Mass,0.03410867311968362,0.26980778246601034
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Nodule,0.04886758117963696,0.6341615877480856
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Pneumonia,0.007332167554984007,0.445538365369589
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9998046569776528
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Consolidation,-0.004945544940183757,0.33356774496015
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Edema,0.01731132290325592,0.973589623378653
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Fibrosis,-0.020052048267339674,0.9647991873730271
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.577121425222691
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,Hernia,0.008458768781586832,0.16580715736833881
+cxr-clip-swint,salt_and_pepper,11,0.55,salt_and_pepper,No Finding,-0.016511501459699943,0.8563447413658384
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9931629942178465
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.9980075011720582
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Effusion,0.007492085729166547,0.9169401468979528
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Infiltration,-0.04535974696934368,0.6073214564775746
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Mass,0.03410867311968362,0.39974996093139553
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Nodule,0.04886758117963696,0.8028598218471636
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Pneumonia,0.007332167554984007,0.570675105485232
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9999218627910611
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Consolidation,-0.004945544940183757,0.30028129395218
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Edema,0.01731132290325592,0.9940615721206438
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Fibrosis,-0.020052048267339674,0.9794889826535396
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.7090951711204876
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,Hernia,0.008458768781586832,0.27265979059228007
+cxr-clip-swint,salt_and_pepper,12,0.6,salt_and_pepper,No Finding,-0.016511501459699943,0.9325675886857322
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9968354430379747
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Cardiomegaly,0.03293126472581441,0.9996874511642444
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Effusion,0.007492085729166547,0.9726910454758556
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Infiltration,-0.04535974696934368,0.8027035474292858
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Mass,0.03410867311968362,0.6080246913580247
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Nodule,0.04886758117963696,0.9568291920612596
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Pneumonia,0.007332167554984007,0.7649632755117988
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Pneumothorax,-0.023018116595231435,0.9999609313955306
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Consolidation,-0.004945544940183757,0.2307001093920925
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Edema,0.01731132290325592,0.9990623534927332
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Fibrosis,-0.020052048267339674,0.9893342709798406
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.8616971401781528
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,Hernia,0.008458768781586832,0.42584778871698703
+cxr-clip-swint,salt_and_pepper,13,0.65,salt_and_pepper,No Finding,-0.016511501459699943,0.9866385372714487
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9990623534927332
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Cardiomegaly,0.03293126472581441,1.0
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Effusion,0.007492085729166547,0.9962103453664635
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Infiltration,-0.04535974696934368,0.9479996874511643
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Mass,0.03410867311968362,0.8689639006094703
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Nodule,0.04886758117963696,0.9977730895452415
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Pneumonia,0.007332167554984007,0.9511251758087201
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Pneumothorax,-0.023018116595231435,1.0
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Consolidation,-0.004945544940183757,0.17373808407563682
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Edema,0.01731132290325592,0.9999609313955306
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Fibrosis,-0.020052048267339674,0.9965619628066885
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.9633927176121269
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,Hernia,0.008458768781586832,0.656586966713549
+cxr-clip-swint,salt_and_pepper,14,0.7,salt_and_pepper,No Finding,-0.016511501459699943,0.9991014220972027
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Atelectasis,-0.033136238033749224,0.9997265197687139
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Cardiomegaly,0.03293126472581441,1.0
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Effusion,0.007492085729166547,0.9998437255821222
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Infiltration,-0.04535974696934368,0.9937099546804188
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Mass,0.03410867311968362,0.9872245663384904
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Nodule,0.04886758117963696,0.9998046569776528
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Pneumonia,0.007332167554984007,0.996601031411158
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Pneumothorax,-0.023018116595231435,1.0
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Consolidation,-0.004945544940183757,0.2351148616971402
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Edema,0.01731132290325592,1.0
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Fibrosis,-0.020052048267339674,0.9993749023284888
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.9930457884044382
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,Hernia,0.008458768781586832,0.886466635411783
+cxr-clip-swint,salt_and_pepper,15,0.75,salt_and_pepper,No Finding,-0.016511501459699943,0.9999218627910611
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Atelectasis,-0.033136238033749224,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Cardiomegaly,0.03293126472581441,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Effusion,0.007492085729166547,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Infiltration,-0.04535974696934368,0.9997655883731833
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Mass,0.03410867311968362,0.999570245350836
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Nodule,0.04886758117963696,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Pneumonia,0.007332167554984007,0.9997265197687139
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Pneumothorax,-0.023018116595231435,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Consolidation,-0.004945544940183757,0.4465150804813252
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Edema,0.01731132290325592,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Fibrosis,-0.020052048267339674,1.0
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.9982809814033443
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,Hernia,0.008458768781586832,0.9735505547741835
+cxr-clip-swint,salt_and_pepper,16,0.8,salt_and_pepper,No Finding,-0.016511501459699943,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Atelectasis,-0.033136238033749224,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Cardiomegaly,0.03293126472581441,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Effusion,0.007492085729166547,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Infiltration,-0.04535974696934368,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Mass,0.03410867311968362,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Nodule,0.04886758117963696,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Pneumonia,0.007332167554984007,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Pneumothorax,-0.023018116595231435,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Consolidation,-0.004945544940183757,0.7380059384278793
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Edema,0.01731132290325592,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Fibrosis,-0.020052048267339674,1.0
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.9991795593061416
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,Hernia,0.008458768781586832,0.9962494139709329
+cxr-clip-swint,salt_and_pepper,17,0.85,salt_and_pepper,No Finding,-0.016511501459699943,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Atelectasis,-0.033136238033749224,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Cardiomegaly,0.03293126472581441,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Effusion,0.007492085729166547,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Infiltration,-0.04535974696934368,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Mass,0.03410867311968362,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Nodule,0.04886758117963696,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Pneumonia,0.007332167554984007,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Pneumothorax,-0.023018116595231435,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Consolidation,-0.004945544940183757,0.9021331458040319
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Edema,0.01731132290325592,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Fibrosis,-0.020052048267339674,1.0
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.999648382559775
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,Hernia,0.008458768781586832,0.9996093139553055
+cxr-clip-swint,salt_and_pepper,18,0.9,salt_and_pepper,No Finding,-0.016511501459699943,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Atelectasis,-0.033136238033749224,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Cardiomegaly,0.03293126472581441,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Effusion,0.007492085729166547,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Infiltration,-0.04535974696934368,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Mass,0.03410867311968362,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Nodule,0.04886758117963696,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Pneumonia,0.007332167554984007,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Pneumothorax,-0.023018116595231435,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Consolidation,-0.004945544940183757,0.9510470385997812
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Edema,0.01731132290325592,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Fibrosis,-0.020052048267339674,1.0
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.9998827941865917
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,Hernia,0.008458768781586832,0.9999609313955306
+cxr-clip-swint,salt_and_pepper,19,0.95,salt_and_pepper,No Finding,-0.016511501459699943,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Atelectasis,-0.033136238033749224,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Cardiomegaly,0.03293126472581441,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Effusion,0.007492085729166547,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Infiltration,-0.04535974696934368,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Mass,0.03410867311968362,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Nodule,0.04886758117963696,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Pneumonia,0.007332167554984007,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Pneumothorax,-0.023018116595231435,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Consolidation,-0.004945544940183757,0.9640568838881075
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Edema,0.01731132290325592,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Emphysema,-0.0391612744826797,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Fibrosis,-0.020052048267339674,1.0
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Pleural Thickening,0.004412386899561101,0.9998046569776528
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,Hernia,0.008458768781586832,0.9998046569776528
+cxr-clip-swint,salt_and_pepper,20,1.0,salt_and_pepper,No Finding,-0.016511501459699943,1.0

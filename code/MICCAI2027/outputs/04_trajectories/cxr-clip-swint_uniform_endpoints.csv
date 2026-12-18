@@ -1,0 +1,8 @@
+model,path,k,level,reference,candidate,angle,sample_angle
+cxr-clip-swint,uniform,20,1.0,uniform,gaussian,0.5792349084157536,3.006091396189019
+cxr-clip-swint,uniform,20,1.0,uniform,uniform,0.11314332931002428,2.952421650020851
+cxr-clip-swint,uniform,20,1.0,uniform,salt_and_pepper,4.11525082848646,5.084160440272411
+cxr-clip-swint,uniform,20,1.0,uniform,grid_pattern,53.414754475756105,53.474291349901364
+cxr-clip-swint,uniform,20,1.0,uniform,solid_gray,54.26150303763434,54.31859427284546
+cxr-clip-swint,uniform,20,1.0,uniform,white,53.918238827782,53.97620417954831
+cxr-clip-swint,uniform,20,1.0,uniform,black,60.41839555712262,60.46356375374387

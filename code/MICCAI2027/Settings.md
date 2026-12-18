@@ -11,6 +11,9 @@ NIH에서 CheXzero와 BioViL을 비교하는 공통 데이터, 인코더 출력,
 |---|---|---|---|
 | CheXzero ViT-B/32 | `ckpt/CheXzero/best_64_0.0001_original_35000_0.864.pt` | 3×224×224 | `encode_image` 후 L2 정규화 |
 | BioViL v1.1 ResNet-50 | `ckpt/BioViL/biovil_image_resnet50_proj_size_128.pt` | 3×480×480 | `projected_global_embedding` 후 L2 정규화 |
+| BioViL-T | `ckpt/BioViL-T/biovil_t_image_model_proj_size_128.pt` | 3×448×448 | 단일 영상 projected global embedding |
+| CXR-CLIP-R50 | `ckpt/CXR-CLIP/r50_m.tar` | 3×224×224 | ImageNet 정규화, 전역 평균 풀링 후 projection |
+| CXR-CLIP-SwinT | `ckpt/CXR-CLIP/swint_m.tar` | 3×224×224 | 평균·표준편차 0.5 정규화, 첫 토큰 projection |
 
 ### 이미지·텍스트 인코더 출력 차원
 
@@ -18,6 +21,11 @@ NIH에서 CheXzero와 BioViL을 비교하는 공통 데이터, 인코더 출력,
 |---|---:|---:|---|
 | CheXzero ViT-B/32 · CLIP 텍스트 Transformer | 512 | 512 | 25,596×512 / 300×512 / 300×512 |
 | BioViL ResNet-50 · CXR-BERT | 128 | 128 | 25,596×128 / 300×128 / 300×128 |
+| BioViL-T · CXR-BERT | 128 | 128 | 25,596×128 / 300×128 / 300×128 |
+| CXR-CLIP-R50 · BioClinicalBERT | 512 | 512 | 25,596×512 / 300×512 / 300×512 |
+| CXR-CLIP-SwinT · BioClinicalBERT | 512 | 512 | 25,596×512 / 300×512 / 300×512 |
+
+CXR-CLIP은 MIMIC-CXR 단독 체크포인트와 마지막 유효 토큰을 사용한다. 모든 모델의 전역 투영을 L2 정규화한다.
 
 차원은 이미지–텍스트 내적에 사용하는 최종 출력 기준이다. 공식 test ID 25,596개의 유일성, 두 이미지 캐시의 ID 및 순서, 두 텍스트 캐시의 300개 문장 및 순서, 라벨 배열 25,596×15를 확인했다.
 

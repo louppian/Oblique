@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+biovil-t,gaussian,intermediate,global,normalized_change,15,-0.6071428571428571,0.01638130676830708
+biovil-t,gaussian,intermediate,global,keep,15,0.1964285714285714,0.48289875627163353
+biovil-t,gaussian,intermediate,global,auroc,14,-0.2835164835164835,0.32596594744177293
+biovil-t,gaussian,intermediate,global,auc_drop,14,-0.3010989010989011,0.2955144656072167
+biovil-t,gaussian,intermediate,local,normalized_change,15,-0.7642857142857141,0.0009073101116849783
+biovil-t,gaussian,intermediate,local,keep,15,0.09285714285714285,0.7420450099073671
+biovil-t,gaussian,intermediate,local,auroc,14,-0.5076923076923077,0.06383915813376863
+biovil-t,gaussian,intermediate,local,auc_drop,14,0.16483516483516483,0.5733464050131384
+biovil-t,gaussian,endpoint,global,normalized_change,15,-0.5035714285714286,0.05565451716115846
+biovil-t,gaussian,endpoint,global,keep,15,0.0035714285714285704,0.9899214068809781
+biovil-t,gaussian,endpoint,global,auroc,14,0.23076923076923075,0.4273358616774502
+biovil-t,gaussian,endpoint,global,auc_drop,14,-0.4197802197802198,0.13510107382914255
+biovil-t,gaussian,endpoint,local,normalized_change,15,-0.9928571428571428,2.1681214863293047e-13
+biovil-t,gaussian,endpoint,local,keep,15,0.3,0.2773167803683841
+biovil-t,gaussian,endpoint,local,auroc,14,0.032967032967032975,0.9109186530718452
+biovil-t,gaussian,endpoint,local,auc_drop,14,-0.4945054945054946,0.07224967403413256

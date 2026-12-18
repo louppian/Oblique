@@ -1,0 +1,8 @@
+model,path,k,level,reference,alpha_gain,candidate,angle,sample_angle
+cxr-clip-r50,contrast_increase,20,1.0,salt_and_pepper,inf,gaussian,76.0040027277869,77.09687214524173
+cxr-clip-r50,contrast_increase,20,1.0,salt_and_pepper,inf,uniform,75.78981495488819,76.90005502830084
+cxr-clip-r50,contrast_increase,20,1.0,salt_and_pepper,inf,salt_and_pepper,73.75137329458262,75.03146659808893
+cxr-clip-r50,contrast_increase,20,1.0,salt_and_pepper,inf,grid_pattern,82.73198550957999,83.29307607543517
+cxr-clip-r50,contrast_increase,20,1.0,salt_and_pepper,inf,solid_gray,63.17654675341536,65.3685237397585
+cxr-clip-r50,contrast_increase,20,1.0,salt_and_pepper,inf,white,62.774008851254386,65.0049578870267
+cxr-clip-r50,contrast_increase,20,1.0,salt_and_pepper,inf,black,59.97322067255477,62.47667850638653

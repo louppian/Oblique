@@ -1,0 +1,316 @@
+model,path,k,level,reference,item,preference,agreement
+cxr-clip-swint,uniform,0,0.0,uniform,Atelectasis,-0.02852135020112527,0.6851851851851852
+cxr-clip-swint,uniform,0,0.0,uniform,Cardiomegaly,0.03733261657711671,0.4543678699796843
+cxr-clip-swint,uniform,0,0.0,uniform,Effusion,0.013145312532320857,0.5778246601031412
+cxr-clip-swint,uniform,0,0.0,uniform,Infiltration,-0.03426829850091298,0.38127051101734644
+cxr-clip-swint,uniform,0,0.0,uniform,Mass,0.03727775922412357,0.5082044069385842
+cxr-clip-swint,uniform,0,0.0,uniform,Nodule,0.05119303389414542,0.4410845444600719
+cxr-clip-swint,uniform,0,0.0,uniform,Pneumonia,0.011662079414097297,0.5840756368182528
+cxr-clip-swint,uniform,0,0.0,uniform,Pneumothorax,-0.017543967790127495,0.45753242694170965
+cxr-clip-swint,uniform,0,0.0,uniform,Consolidation,0.001422597863405371,0.5688779496796375
+cxr-clip-swint,uniform,0,0.0,uniform,Edema,0.019230027586904695,0.5289107673073917
+cxr-clip-swint,uniform,0,0.0,uniform,Emphysema,-0.037799037441823474,0.6964760118768557
+cxr-clip-swint,uniform,0,0.0,uniform,Fibrosis,-0.018002473857530267,0.4006094702297234
+cxr-clip-swint,uniform,0,0.0,uniform,Pleural Thickening,0.008562706962313121,0.5812626972964525
+cxr-clip-swint,uniform,0,0.0,uniform,Hernia,0.01370081557096385,0.3652914517893421
+cxr-clip-swint,uniform,0,0.0,uniform,No Finding,-0.019256894021874745,0.7259728082512893
+cxr-clip-swint,uniform,1,0.05,uniform,Atelectasis,-0.02852135020112527,0.7190576652601969
+cxr-clip-swint,uniform,1,0.05,uniform,Cardiomegaly,0.03733261657711671,0.4381934677293327
+cxr-clip-swint,uniform,1,0.05,uniform,Effusion,0.013145312532320857,0.5920456321300203
+cxr-clip-swint,uniform,1,0.05,uniform,Infiltration,-0.03426829850091298,0.4015861853414596
+cxr-clip-swint,uniform,1,0.05,uniform,Mass,0.03727775922412357,0.4201047038599781
+cxr-clip-swint,uniform,1,0.05,uniform,Nodule,0.05119303389414542,0.3096968276293171
+cxr-clip-swint,uniform,1,0.05,uniform,Pneumonia,0.011662079414097297,0.5403578684169401
+cxr-clip-swint,uniform,1,0.05,uniform,Pneumothorax,-0.017543967790127495,0.5025785278949836
+cxr-clip-swint,uniform,1,0.05,uniform,Consolidation,0.001422597863405371,0.5489529614002188
+cxr-clip-swint,uniform,1,0.05,uniform,Edema,0.019230027586904695,0.5325832161275199
+cxr-clip-swint,uniform,1,0.05,uniform,Emphysema,-0.037799037441823474,0.8221597124550711
+cxr-clip-swint,uniform,1,0.05,uniform,Fibrosis,-0.018002473857530267,0.455735271136115
+cxr-clip-swint,uniform,1,0.05,uniform,Pleural Thickening,0.008562706962313121,0.5484450695421159
+cxr-clip-swint,uniform,1,0.05,uniform,Hernia,0.01370081557096385,0.26379121737771527
+cxr-clip-swint,uniform,1,0.05,uniform,No Finding,-0.019256894021874745,0.6838568526332239
+cxr-clip-swint,uniform,2,0.1,uniform,Atelectasis,-0.02852135020112527,0.7601578371620565
+cxr-clip-swint,uniform,2,0.1,uniform,Cardiomegaly,0.03733261657711671,0.4201047038599781
+cxr-clip-swint,uniform,2,0.1,uniform,Effusion,0.013145312532320857,0.6001328332551962
+cxr-clip-swint,uniform,2,0.1,uniform,Infiltration,-0.03426829850091298,0.43241131426785434
+cxr-clip-swint,uniform,2,0.1,uniform,Mass,0.03727775922412357,0.3484919518674793
+cxr-clip-swint,uniform,2,0.1,uniform,Nodule,0.05119303389414542,0.18393498984216283
+cxr-clip-swint,uniform,2,0.1,uniform,Pneumonia,0.011662079414097297,0.48523206751054854
+cxr-clip-swint,uniform,2,0.1,uniform,Pneumothorax,-0.017543967790127495,0.5525863416158775
+cxr-clip-swint,uniform,2,0.1,uniform,Consolidation,0.001422597863405371,0.5201984685107048
+cxr-clip-swint,uniform,2,0.1,uniform,Edema,0.019230027586904695,0.5167994999218628
+cxr-clip-swint,uniform,2,0.1,uniform,Emphysema,-0.037799037441823474,0.9261603375527426
+cxr-clip-swint,uniform,2,0.1,uniform,Fibrosis,-0.018002473857530267,0.5674714799187373
+cxr-clip-swint,uniform,2,0.1,uniform,Pleural Thickening,0.008562706962313121,0.5123847476168151
+cxr-clip-swint,uniform,2,0.1,uniform,Hernia,0.01370081557096385,0.20292233161431475
+cxr-clip-swint,uniform,2,0.1,uniform,No Finding,-0.019256894021874745,0.6370917330832943
+cxr-clip-swint,uniform,3,0.15,uniform,Atelectasis,-0.02852135020112527,0.7868416940146898
+cxr-clip-swint,uniform,3,0.15,uniform,Cardiomegaly,0.03733261657711671,0.43295827473042664
+cxr-clip-swint,uniform,3,0.15,uniform,Effusion,0.013145312532320857,0.5986091576808876
+cxr-clip-swint,uniform,3,0.15,uniform,Infiltration,-0.03426829850091298,0.4456165025785279
+cxr-clip-swint,uniform,3,0.15,uniform,Mass,0.03727775922412357,0.33360681356461946
+cxr-clip-swint,uniform,3,0.15,uniform,Nodule,0.05119303389414542,0.13732614471011095
+cxr-clip-swint,uniform,3,0.15,uniform,Pneumonia,0.011662079414097297,0.4461243944366307
+cxr-clip-swint,uniform,3,0.15,uniform,Pneumothorax,-0.017543967790127495,0.598726363494296
+cxr-clip-swint,uniform,3,0.15,uniform,Consolidation,0.001422597863405371,0.5040631348648227
+cxr-clip-swint,uniform,3,0.15,uniform,Edema,0.019230027586904695,0.503398968588842
+cxr-clip-swint,uniform,3,0.15,uniform,Emphysema,-0.037799037441823474,0.9633536490076574
+cxr-clip-swint,uniform,3,0.15,uniform,Fibrosis,-0.018002473857530267,0.642991092358181
+cxr-clip-swint,uniform,3,0.15,uniform,Pleural Thickening,0.008562706962313121,0.4872245663384904
+cxr-clip-swint,uniform,3,0.15,uniform,Hernia,0.01370081557096385,0.1897171433036412
+cxr-clip-swint,uniform,3,0.15,uniform,No Finding,-0.019256894021874745,0.6231442412877012
+cxr-clip-swint,uniform,4,0.2,uniform,Atelectasis,-0.02852135020112527,0.8139162369120175
+cxr-clip-swint,uniform,4,0.2,uniform,Cardiomegaly,0.03733261657711671,0.46671354899203
+cxr-clip-swint,uniform,4,0.2,uniform,Effusion,0.013145312532320857,0.5884903891233005
+cxr-clip-swint,uniform,4,0.2,uniform,Infiltration,-0.03426829850091298,0.450070323488045
+cxr-clip-swint,uniform,4,0.2,uniform,Mass,0.03727775922412357,0.3230582903578684
+cxr-clip-swint,uniform,4,0.2,uniform,Nodule,0.05119303389414542,0.10595405532114392
+cxr-clip-swint,uniform,4,0.2,uniform,Pneumonia,0.011662079414097297,0.4040865760275043
+cxr-clip-swint,uniform,4,0.2,uniform,Pneumothorax,-0.017543967790127495,0.6558837318330989
+cxr-clip-swint,uniform,4,0.2,uniform,Consolidation,0.001422597863405371,0.48745897796530707
+cxr-clip-swint,uniform,4,0.2,uniform,Edema,0.019230027586904695,0.49820284419440536
+cxr-clip-swint,uniform,4,0.2,uniform,Emphysema,-0.037799037441823474,0.9789029535864979
+cxr-clip-swint,uniform,4,0.2,uniform,Fibrosis,-0.018002473857530267,0.6945225816533833
+cxr-clip-swint,uniform,4,0.2,uniform,Pleural Thickening,0.008562706962313121,0.4596030629785904
+cxr-clip-swint,uniform,4,0.2,uniform,Hernia,0.01370081557096385,0.176629160806376
+cxr-clip-swint,uniform,4,0.2,uniform,No Finding,-0.019256894021874745,0.6130645413345835
+cxr-clip-swint,uniform,5,0.25,uniform,Atelectasis,-0.02852135020112527,0.8393498984216283
+cxr-clip-swint,uniform,5,0.25,uniform,Cardiomegaly,0.03733261657711671,0.5106266604156899
+cxr-clip-swint,uniform,5,0.25,uniform,Effusion,0.013145312532320857,0.5725113298952962
+cxr-clip-swint,uniform,5,0.25,uniform,Infiltration,-0.03426829850091298,0.4562822315986873
+cxr-clip-swint,uniform,5,0.25,uniform,Mass,0.03727775922412357,0.3093061415846226
+cxr-clip-swint,uniform,5,0.25,uniform,Nodule,0.05119303389414542,0.0851695577433974
+cxr-clip-swint,uniform,5,0.25,uniform,Pneumonia,0.011662079414097297,0.36451007969995314
+cxr-clip-swint,uniform,5,0.25,uniform,Pneumothorax,-0.017543967790127495,0.7247616815127363
+cxr-clip-swint,uniform,5,0.25,uniform,Consolidation,0.001422597863405371,0.46401781528363806
+cxr-clip-swint,uniform,5,0.25,uniform,Edema,0.019230027586904695,0.4941006407251133
+cxr-clip-swint,uniform,5,0.25,uniform,Emphysema,-0.037799037441823474,0.9880450070323488
+cxr-clip-swint,uniform,5,0.25,uniform,Fibrosis,-0.018002473857530267,0.729957805907173
+cxr-clip-swint,uniform,5,0.25,uniform,Pleural Thickening,0.008562706962313121,0.4282700421940928
+cxr-clip-swint,uniform,5,0.25,uniform,Hernia,0.01370081557096385,0.1634630411001719
+cxr-clip-swint,uniform,5,0.25,uniform,No Finding,-0.019256894021874745,0.6007579309267073
+cxr-clip-swint,uniform,6,0.3,uniform,Atelectasis,-0.02852135020112527,0.8654477262072199
+cxr-clip-swint,uniform,6,0.3,uniform,Cardiomegaly,0.03733261657711671,0.5650492264416315
+cxr-clip-swint,uniform,6,0.3,uniform,Effusion,0.013145312532320857,0.5477809032661354
+cxr-clip-swint,uniform,6,0.3,uniform,Infiltration,-0.03426829850091298,0.4665572745741522
+cxr-clip-swint,uniform,6,0.3,uniform,Mass,0.03727775922412357,0.2997734020940772
+cxr-clip-swint,uniform,6,0.3,uniform,Nodule,0.05119303389414542,0.07032348804500703
+cxr-clip-swint,uniform,6,0.3,uniform,Pneumonia,0.011662079414097297,0.31590873573995937
+cxr-clip-swint,uniform,6,0.3,uniform,Pneumothorax,-0.017543967790127495,0.7981325207063603
+cxr-clip-swint,uniform,6,0.3,uniform,Consolidation,0.001422597863405371,0.4348335677449601
+cxr-clip-swint,uniform,6,0.3,uniform,Edema,0.019230027586904695,0.48937333958431006
+cxr-clip-swint,uniform,6,0.3,uniform,Emphysema,-0.037799037441823474,0.9942178465385216
+cxr-clip-swint,uniform,6,0.3,uniform,Fibrosis,-0.018002473857530267,0.7627754336615096
+cxr-clip-swint,uniform,6,0.3,uniform,Pleural Thickening,0.008562706962313121,0.3917018284106892
+cxr-clip-swint,uniform,6,0.3,uniform,Hernia,0.01370081557096385,0.14377246444756994
+cxr-clip-swint,uniform,6,0.3,uniform,No Finding,-0.019256894021874745,0.5873964681981559
+cxr-clip-swint,uniform,7,0.35,uniform,Atelectasis,-0.02852135020112527,0.8877168307548055
+cxr-clip-swint,uniform,7,0.35,uniform,Cardiomegaly,0.03733261657711671,0.6261525238318487
+cxr-clip-swint,uniform,7,0.35,uniform,Effusion,0.013145312532320857,0.5180496952648851
+cxr-clip-swint,uniform,7,0.35,uniform,Infiltration,-0.03426829850091298,0.4722222222222222
+cxr-clip-swint,uniform,7,0.35,uniform,Mass,0.03727775922412357,0.29504610095327394
+cxr-clip-swint,uniform,7,0.35,uniform,Nodule,0.05119303389414542,0.06446319737458978
+cxr-clip-swint,uniform,7,0.35,uniform,Pneumonia,0.011662079414097297,0.26855758712298794
+cxr-clip-swint,uniform,7,0.35,uniform,Pneumothorax,-0.017543967790127495,0.8640021878418503
+cxr-clip-swint,uniform,7,0.35,uniform,Consolidation,0.001422597863405371,0.4091654946085326
+cxr-clip-swint,uniform,7,0.35,uniform,Edema,0.019230027586904695,0.4876543209876543
+cxr-clip-swint,uniform,7,0.35,uniform,Emphysema,-0.037799037441823474,0.9965228942022191
+cxr-clip-swint,uniform,7,0.35,uniform,Fibrosis,-0.018002473857530267,0.7871933114549148
+cxr-clip-swint,uniform,7,0.35,uniform,Pleural Thickening,0.008562706962313121,0.35177371464291296
+cxr-clip-swint,uniform,7,0.35,uniform,Hernia,0.01370081557096385,0.12404281919049852
+cxr-clip-swint,uniform,7,0.35,uniform,No Finding,-0.019256894021874745,0.5782153461478357
+cxr-clip-swint,uniform,8,0.4,uniform,Atelectasis,-0.02852135020112527,0.9015471167369902
+cxr-clip-swint,uniform,8,0.4,uniform,Cardiomegaly,0.03733261657711671,0.7034302234724176
+cxr-clip-swint,uniform,8,0.4,uniform,Effusion,0.013145312532320857,0.493202062822316
+cxr-clip-swint,uniform,8,0.4,uniform,Infiltration,-0.03426829850091298,0.46835443037974683
+cxr-clip-swint,uniform,8,0.4,uniform,Mass,0.03727775922412357,0.2905922800437568
+cxr-clip-swint,uniform,8,0.4,uniform,Nodule,0.05119303389414542,0.06930770432880137
+cxr-clip-swint,uniform,8,0.4,uniform,Pneumonia,0.011662079414097297,0.23589623378652916
+cxr-clip-swint,uniform,8,0.4,uniform,Pneumothorax,-0.017543967790127495,0.9124081887794968
+cxr-clip-swint,uniform,8,0.4,uniform,Consolidation,0.001422597863405371,0.3991639318643538
+cxr-clip-swint,uniform,8,0.4,uniform,Edema,0.019230027586904695,0.5072667604313174
+cxr-clip-swint,uniform,8,0.4,uniform,Emphysema,-0.037799037441823474,0.9982028441944054
+cxr-clip-swint,uniform,8,0.4,uniform,Fibrosis,-0.018002473857530267,0.8022737927801219
+cxr-clip-swint,uniform,8,0.4,uniform,Pleural Thickening,0.008562706962313121,0.3170807938740428
+cxr-clip-swint,uniform,8,0.4,uniform,Hernia,0.01370081557096385,0.10142209720268792
+cxr-clip-swint,uniform,8,0.4,uniform,No Finding,-0.019256894021874745,0.585833724019378
+cxr-clip-swint,uniform,9,0.45,uniform,Atelectasis,-0.02852135020112527,0.9124081887794968
+cxr-clip-swint,uniform,9,0.45,uniform,Cardiomegaly,0.03733261657711671,0.770042194092827
+cxr-clip-swint,uniform,9,0.45,uniform,Effusion,0.013145312532320857,0.49105328957649635
+cxr-clip-swint,uniform,9,0.45,uniform,Infiltration,-0.03426829850091298,0.43854508516955776
+cxr-clip-swint,uniform,9,0.45,uniform,Mass,0.03727775922412357,0.26926082200343804
+cxr-clip-swint,uniform,9,0.45,uniform,Nodule,0.05119303389414542,0.08266916705735271
+cxr-clip-swint,uniform,9,0.45,uniform,Pneumonia,0.011662079414097297,0.20811845600875137
+cxr-clip-swint,uniform,9,0.45,uniform,Pneumothorax,-0.017543967790127495,0.9515158618534146
+cxr-clip-swint,uniform,9,0.45,uniform,Consolidation,0.001422597863405371,0.41295514924206905
+cxr-clip-swint,uniform,9,0.45,uniform,Edema,0.019230027586904695,0.5529379590561025
+cxr-clip-swint,uniform,9,0.45,uniform,Emphysema,-0.037799037441823474,0.9990623534927332
+cxr-clip-swint,uniform,9,0.45,uniform,Fibrosis,-0.018002473857530267,0.815791529926551
+cxr-clip-swint,uniform,9,0.45,uniform,Pleural Thickening,0.008562706962313121,0.2972339428035631
+cxr-clip-swint,uniform,9,0.45,uniform,Hernia,0.01370081557096385,0.07454289732770746
+cxr-clip-swint,uniform,9,0.45,uniform,No Finding,-0.019256894021874745,0.6090404750742303
+cxr-clip-swint,uniform,10,0.5,uniform,Atelectasis,-0.02852135020112527,0.9231520550085951
+cxr-clip-swint,uniform,10,0.5,uniform,Cardiomegaly,0.03733261657711671,0.8270432880137522
+cxr-clip-swint,uniform,10,0.5,uniform,Effusion,0.013145312532320857,0.5254727301140804
+cxr-clip-swint,uniform,10,0.5,uniform,Infiltration,-0.03426829850091298,0.3939287388654477
+cxr-clip-swint,uniform,10,0.5,uniform,Mass,0.03727775922412357,0.22362869198312235
+cxr-clip-swint,uniform,10,0.5,uniform,Nodule,0.05119303389414542,0.11849507735583685
+cxr-clip-swint,uniform,10,0.5,uniform,Pneumonia,0.011662079414097297,0.19526488513830287
+cxr-clip-swint,uniform,10,0.5,uniform,Pneumothorax,-0.017543967790127495,0.976910454758556
+cxr-clip-swint,uniform,10,0.5,uniform,Consolidation,0.001422597863405371,0.46018909204563213
+cxr-clip-swint,uniform,10,0.5,uniform,Edema,0.019230027586904695,0.6160337552742616
+cxr-clip-swint,uniform,10,0.5,uniform,Emphysema,-0.037799037441823474,0.9995311767463666
+cxr-clip-swint,uniform,10,0.5,uniform,Fibrosis,-0.018002473857530267,0.8363025472730115
+cxr-clip-swint,uniform,10,0.5,uniform,Pleural Thickening,0.008562706962313121,0.3114158462259728
+cxr-clip-swint,uniform,10,0.5,uniform,Hernia,0.01370081557096385,0.04360056258790436
+cxr-clip-swint,uniform,10,0.5,uniform,No Finding,-0.019256894021874745,0.646741678387248
+cxr-clip-swint,uniform,11,0.55,uniform,Atelectasis,-0.02852135020112527,0.9366307235505548
+cxr-clip-swint,uniform,11,0.55,uniform,Cardiomegaly,0.03733261657711671,0.8841615877480856
+cxr-clip-swint,uniform,11,0.55,uniform,Effusion,0.013145312532320857,0.5848570089076418
+cxr-clip-swint,uniform,11,0.55,uniform,Infiltration,-0.03426829850091298,0.3485700890764182
+cxr-clip-swint,uniform,11,0.55,uniform,Mass,0.03727775922412357,0.16651039224878889
+cxr-clip-swint,uniform,11,0.55,uniform,Nodule,0.05119303389414542,0.19139709329582746
+cxr-clip-swint,uniform,11,0.55,uniform,Pneumonia,0.011662079414097297,0.1956946397874668
+cxr-clip-swint,uniform,11,0.55,uniform,Pneumothorax,-0.017543967790127495,0.9914049070167213
+cxr-clip-swint,uniform,11,0.55,uniform,Consolidation,0.001422597863405371,0.5191436161900297
+cxr-clip-swint,uniform,11,0.55,uniform,Edema,0.019230027586904695,0.6717065166432254
+cxr-clip-swint,uniform,11,0.55,uniform,Emphysema,-0.037799037441823474,0.9999218627910611
+cxr-clip-swint,uniform,11,0.55,uniform,Fibrosis,-0.018002473857530267,0.8658384122519144
+cxr-clip-swint,uniform,11,0.55,uniform,Pleural Thickening,0.008562706962313121,0.365369588998281
+cxr-clip-swint,uniform,11,0.55,uniform,Hernia,0.01370081557096385,0.022620721987810597
+cxr-clip-swint,uniform,11,0.55,uniform,No Finding,-0.019256894021874745,0.6894045944678856
+cxr-clip-swint,uniform,12,0.6,uniform,Atelectasis,-0.02852135020112527,0.9513595874355368
+cxr-clip-swint,uniform,12,0.6,uniform,Cardiomegaly,0.03733261657711671,0.9324113142678544
+cxr-clip-swint,uniform,12,0.6,uniform,Effusion,0.013145312532320857,0.6557665260196905
+cxr-clip-swint,uniform,12,0.6,uniform,Infiltration,-0.03426829850091298,0.311259571808095
+cxr-clip-swint,uniform,12,0.6,uniform,Mass,0.03727775922412357,0.12220659478043444
+cxr-clip-swint,uniform,12,0.6,uniform,Nodule,0.05119303389414542,0.30805594624160026
+cxr-clip-swint,uniform,12,0.6,uniform,Pneumonia,0.011662079414097297,0.23542741053289576
+cxr-clip-swint,uniform,12,0.6,uniform,Pneumothorax,-0.017543967790127495,0.9972651976871386
+cxr-clip-swint,uniform,12,0.6,uniform,Consolidation,0.001422597863405371,0.5761837787154243
+cxr-clip-swint,uniform,12,0.6,uniform,Edema,0.019230027586904695,0.7326535396155649
+cxr-clip-swint,uniform,12,0.6,uniform,Emphysema,-0.037799037441823474,0.9999609313955306
+cxr-clip-swint,uniform,12,0.6,uniform,Fibrosis,-0.018002473857530267,0.9103375527426161
+cxr-clip-swint,uniform,12,0.6,uniform,Pleural Thickening,0.008562706962313121,0.45280512580090637
+cxr-clip-swint,uniform,12,0.6,uniform,Hernia,0.01370081557096385,0.015705578996718237
+cxr-clip-swint,uniform,12,0.6,uniform,No Finding,-0.019256894021874745,0.7262462884825754
+cxr-clip-swint,uniform,13,0.65,uniform,Atelectasis,-0.02852135020112527,0.9647601187685576
+cxr-clip-swint,uniform,13,0.65,uniform,Cardiomegaly,0.03733261657711671,0.9692530082825441
+cxr-clip-swint,uniform,13,0.65,uniform,Effusion,0.013145312532320857,0.7469917174558525
+cxr-clip-swint,uniform,13,0.65,uniform,Infiltration,-0.03426829850091298,0.25836068135646195
+cxr-clip-swint,uniform,13,0.65,uniform,Mass,0.03727775922412357,0.1292780121894046
+cxr-clip-swint,uniform,13,0.65,uniform,Nodule,0.05119303389414542,0.4443272386310361
+cxr-clip-swint,uniform,13,0.65,uniform,Pneumonia,0.011662079414097297,0.32907485544616344
+cxr-clip-swint,uniform,13,0.65,uniform,Pneumothorax,-0.017543967790127495,0.9978902953586498
+cxr-clip-swint,uniform,13,0.65,uniform,Consolidation,0.001422597863405371,0.6331848726363495
+cxr-clip-swint,uniform,13,0.65,uniform,Edema,0.019230027586904695,0.8145413345835287
+cxr-clip-swint,uniform,13,0.65,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,13,0.65,uniform,Fibrosis,-0.018002473857530267,0.9510470385997812
+cxr-clip-swint,uniform,13,0.65,uniform,Pleural Thickening,0.008562706962313121,0.5698546647913737
+cxr-clip-swint,uniform,13,0.65,uniform,Hernia,0.01370081557096385,0.04125644631973746
+cxr-clip-swint,uniform,13,0.65,uniform,No Finding,-0.019256894021874745,0.7712142522269104
+cxr-clip-swint,uniform,14,0.7,uniform,Atelectasis,-0.02852135020112527,0.9764807001093921
+cxr-clip-swint,uniform,14,0.7,uniform,Cardiomegaly,0.03733261657711671,0.9921081418971714
+cxr-clip-swint,uniform,14,0.7,uniform,Effusion,0.013145312532320857,0.8761525238318487
+cxr-clip-swint,uniform,14,0.7,uniform,Infiltration,-0.03426829850091298,0.23558368495077356
+cxr-clip-swint,uniform,14,0.7,uniform,Mass,0.03727775922412357,0.23515393030160964
+cxr-clip-swint,uniform,14,0.7,uniform,Nodule,0.05119303389414542,0.6322472261290827
+cxr-clip-swint,uniform,14,0.7,uniform,Pneumonia,0.011662079414097297,0.465580559462416
+cxr-clip-swint,uniform,14,0.7,uniform,Pneumothorax,-0.017543967790127495,0.9971089232692608
+cxr-clip-swint,uniform,14,0.7,uniform,Consolidation,0.001422597863405371,0.7009298327863729
+cxr-clip-swint,uniform,14,0.7,uniform,Edema,0.019230027586904695,0.9174480387560556
+cxr-clip-swint,uniform,14,0.7,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,14,0.7,uniform,Fibrosis,-0.018002473857530267,0.9763634942959838
+cxr-clip-swint,uniform,14,0.7,uniform,Pleural Thickening,0.008562706962313121,0.7263244256915143
+cxr-clip-swint,uniform,14,0.7,uniform,Hernia,0.01370081557096385,0.12662134708548212
+cxr-clip-swint,uniform,14,0.7,uniform,No Finding,-0.019256894021874745,0.8688857634005314
+cxr-clip-swint,uniform,15,0.75,uniform,Atelectasis,-0.02852135020112527,0.9862869198312236
+cxr-clip-swint,uniform,15,0.75,uniform,Cardiomegaly,0.03733261657711671,0.9990623534927332
+cxr-clip-swint,uniform,15,0.75,uniform,Effusion,0.013145312532320857,0.9717533989685888
+cxr-clip-swint,uniform,15,0.75,uniform,Infiltration,-0.03426829850091298,0.40701672136271294
+cxr-clip-swint,uniform,15,0.75,uniform,Mass,0.03727775922412357,0.4542115955618065
+cxr-clip-swint,uniform,15,0.75,uniform,Nodule,0.05119303389414542,0.8966635411783092
+cxr-clip-swint,uniform,15,0.75,uniform,Pneumonia,0.011662079414097297,0.691358024691358
+cxr-clip-swint,uniform,15,0.75,uniform,Pneumothorax,-0.017543967790127495,0.9965619628066885
+cxr-clip-swint,uniform,15,0.75,uniform,Consolidation,0.001422597863405371,0.8088763869354587
+cxr-clip-swint,uniform,15,0.75,uniform,Edema,0.019230027586904695,0.9842553523988123
+cxr-clip-swint,uniform,15,0.75,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,15,0.75,uniform,Fibrosis,-0.018002473857530267,0.9872636349429599
+cxr-clip-swint,uniform,15,0.75,uniform,Pleural Thickening,0.008562706962313121,0.8952180028129395
+cxr-clip-swint,uniform,15,0.75,uniform,Hernia,0.01370081557096385,0.29942178465385216
+cxr-clip-swint,uniform,15,0.75,uniform,No Finding,-0.019256894021874745,0.9764807001093921
+cxr-clip-swint,uniform,16,0.8,uniform,Atelectasis,-0.02852135020112527,0.9951554930457884
+cxr-clip-swint,uniform,16,0.8,uniform,Cardiomegaly,0.03733261657711671,1.0
+cxr-clip-swint,uniform,16,0.8,uniform,Effusion,0.013145312532320857,0.998867010470386
+cxr-clip-swint,uniform,16,0.8,uniform,Infiltration,-0.03426829850091298,0.7753945929051415
+cxr-clip-swint,uniform,16,0.8,uniform,Mass,0.03727775922412357,0.8426707298015315
+cxr-clip-swint,uniform,16,0.8,uniform,Nodule,0.05119303389414542,0.9971479918737303
+cxr-clip-swint,uniform,16,0.8,uniform,Pneumonia,0.011662079414097297,0.9619081106422879
+cxr-clip-swint,uniform,16,0.8,uniform,Pneumothorax,-0.017543967790127495,0.998867010470386
+cxr-clip-swint,uniform,16,0.8,uniform,Consolidation,0.001422597863405371,0.9502265979059228
+cxr-clip-swint,uniform,16,0.8,uniform,Edema,0.019230027586904695,0.9989060790748554
+cxr-clip-swint,uniform,16,0.8,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,16,0.8,uniform,Fibrosis,-0.018002473857530267,0.9949992186279106
+cxr-clip-swint,uniform,16,0.8,uniform,Pleural Thickening,0.008562706962313121,0.9864822628535709
+cxr-clip-swint,uniform,16,0.8,uniform,Hernia,0.01370081557096385,0.6302547273011408
+cxr-clip-swint,uniform,16,0.8,uniform,No Finding,-0.019256894021874745,0.9991795593061416
+cxr-clip-swint,uniform,17,0.85,uniform,Atelectasis,-0.02852135020112527,0.999570245350836
+cxr-clip-swint,uniform,17,0.85,uniform,Cardiomegaly,0.03733261657711671,1.0
+cxr-clip-swint,uniform,17,0.85,uniform,Effusion,0.013145312532320857,1.0
+cxr-clip-swint,uniform,17,0.85,uniform,Infiltration,-0.03426829850091298,0.9832786372870761
+cxr-clip-swint,uniform,17,0.85,uniform,Mass,0.03727775922412357,0.9955461790904829
+cxr-clip-swint,uniform,17,0.85,uniform,Nodule,0.05119303389414542,0.9999218627910611
+cxr-clip-swint,uniform,17,0.85,uniform,Pneumonia,0.011662079414097297,0.9993358337240194
+cxr-clip-swint,uniform,17,0.85,uniform,Pneumothorax,-0.017543967790127495,0.9999218627910611
+cxr-clip-swint,uniform,17,0.85,uniform,Consolidation,0.001422597863405371,0.9774183466166588
+cxr-clip-swint,uniform,17,0.85,uniform,Edema,0.019230027586904695,0.9999609313955306
+cxr-clip-swint,uniform,17,0.85,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,17,0.85,uniform,Fibrosis,-0.018002473857530267,0.9997655883731833
+cxr-clip-swint,uniform,17,0.85,uniform,Pleural Thickening,0.008562706962313121,0.9993749023284888
+cxr-clip-swint,uniform,17,0.85,uniform,Hernia,0.01370081557096385,0.9574542897327707
+cxr-clip-swint,uniform,17,0.85,uniform,No Finding,-0.019256894021874745,0.9999609313955306
+cxr-clip-swint,uniform,18,0.9,uniform,Atelectasis,-0.02852135020112527,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Cardiomegaly,0.03733261657711671,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Effusion,0.013145312532320857,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Infiltration,-0.03426829850091298,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Mass,0.03727775922412357,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Nodule,0.05119303389414542,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Pneumonia,0.011662079414097297,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Pneumothorax,-0.017543967790127495,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Consolidation,0.001422597863405371,0.9347944991404907
+cxr-clip-swint,uniform,18,0.9,uniform,Edema,0.019230027586904695,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Fibrosis,-0.018002473857530267,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Pleural Thickening,0.008562706962313121,1.0
+cxr-clip-swint,uniform,18,0.9,uniform,Hernia,0.01370081557096385,0.9994139709329583
+cxr-clip-swint,uniform,18,0.9,uniform,No Finding,-0.019256894021874745,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Atelectasis,-0.02852135020112527,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Cardiomegaly,0.03733261657711671,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Effusion,0.013145312532320857,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Infiltration,-0.03426829850091298,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Mass,0.03727775922412357,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Nodule,0.05119303389414542,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Pneumonia,0.011662079414097297,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Pneumothorax,-0.017543967790127495,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Consolidation,0.001422597863405371,0.8132911392405063
+cxr-clip-swint,uniform,19,0.95,uniform,Edema,0.019230027586904695,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Fibrosis,-0.018002473857530267,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Pleural Thickening,0.008562706962313121,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,Hernia,0.01370081557096385,1.0
+cxr-clip-swint,uniform,19,0.95,uniform,No Finding,-0.019256894021874745,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Atelectasis,-0.02852135020112527,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Cardiomegaly,0.03733261657711671,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Effusion,0.013145312532320857,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Infiltration,-0.03426829850091298,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Mass,0.03727775922412357,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Nodule,0.05119303389414542,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Pneumonia,0.011662079414097297,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Pneumothorax,-0.017543967790127495,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Consolidation,0.001422597863405371,0.7092514455383654
+cxr-clip-swint,uniform,20,1.0,uniform,Edema,0.019230027586904695,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Emphysema,-0.037799037441823474,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Fibrosis,-0.018002473857530267,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Pleural Thickening,0.008562706962313121,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,Hernia,0.01370081557096385,1.0
+cxr-clip-swint,uniform,20,1.0,uniform,No Finding,-0.019256894021874745,1.0

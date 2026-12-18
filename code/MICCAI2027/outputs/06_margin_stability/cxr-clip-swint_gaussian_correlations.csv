@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+cxr-clip-swint,gaussian,intermediate,global,normalized_change,15,-0.4107142857142856,0.1283286460157489
+cxr-clip-swint,gaussian,intermediate,global,keep,15,-0.035714285714285705,0.8994469934720875
+cxr-clip-swint,gaussian,intermediate,global,auroc,14,0.3626373626373627,0.2025645438172416
+cxr-clip-swint,gaussian,intermediate,global,auc_drop,14,-0.1384615384615385,0.6368849912650185
+cxr-clip-swint,gaussian,intermediate,local,normalized_change,15,-0.3214285714285714,0.24271904680166828
+cxr-clip-swint,gaussian,intermediate,local,keep,15,0.3,0.2773167803683841
+cxr-clip-swint,gaussian,intermediate,local,auroc,14,0.0945054945054945,0.7479382611415479
+cxr-clip-swint,gaussian,intermediate,local,auc_drop,14,-0.178021978021978,0.5425969526062154
+cxr-clip-swint,gaussian,endpoint,global,normalized_change,15,-0.32499999999999996,0.23722543823723394
+cxr-clip-swint,gaussian,endpoint,global,keep,15,-0.017857142857142853,0.9496353041738619
+cxr-clip-swint,gaussian,endpoint,global,auroc,14,0.015384615384615385,0.958369789371986
+cxr-clip-swint,gaussian,endpoint,global,auc_drop,14,0.178021978021978,0.5425969526062154
+cxr-clip-swint,gaussian,endpoint,local,normalized_change,15,-0.9714285714285713,1.6870764886091308e-09
+cxr-clip-swint,gaussian,endpoint,local,keep,15,0.8749999999999999,1.9522613815941116e-05
+cxr-clip-swint,gaussian,endpoint,local,auroc,14,-0.02857142857142857,0.9227613765698747
+cxr-clip-swint,gaussian,endpoint,local,auc_drop,14,0.02857142857142857,0.9227613765698747

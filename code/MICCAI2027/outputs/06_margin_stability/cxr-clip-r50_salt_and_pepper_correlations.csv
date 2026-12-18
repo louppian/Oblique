@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+cxr-clip-r50,salt_and_pepper,intermediate,global,normalized_change,15,-0.10357142857142855,0.7133796306287292
+cxr-clip-r50,salt_and_pepper,intermediate,global,keep,15,-0.028571428571428564,0.9194899083821858
+cxr-clip-r50,salt_and_pepper,intermediate,global,auroc,14,-0.02417582417582418,0.9346189946036425
+cxr-clip-r50,salt_and_pepper,intermediate,global,auc_drop,14,0.0989010989010989,0.7365853699253173
+cxr-clip-r50,salt_and_pepper,intermediate,local,normalized_change,15,-0.782142857142857,0.0005697096277734964
+cxr-clip-r50,salt_and_pepper,intermediate,local,keep,15,0.20357142857142854,0.4667950724891123
+cxr-clip-r50,salt_and_pepper,intermediate,local,auroc,14,-0.5296703296703297,0.05141659813787072
+cxr-clip-r50,salt_and_pepper,intermediate,local,auc_drop,14,-0.3626373626373627,0.2025645438172416
+cxr-clip-r50,salt_and_pepper,endpoint,global,normalized_change,15,-0.13214285714285715,0.6387442188840663
+cxr-clip-r50,salt_and_pepper,endpoint,global,keep,15,0.014285714285714282,0.9596997645989475
+cxr-clip-r50,salt_and_pepper,endpoint,global,auroc,14,0.15604395604395604,0.5942347005808511
+cxr-clip-r50,salt_and_pepper,endpoint,global,auc_drop,14,0.14285714285714285,0.6261174762253241
+cxr-clip-r50,salt_and_pepper,endpoint,local,normalized_change,15,-0.95,6.086257958053976e-08
+cxr-clip-r50,salt_and_pepper,endpoint,local,keep,15,0.6214285714285712,0.013402006712181815
+cxr-clip-r50,salt_and_pepper,endpoint,local,auroc,14,-0.015384615384615385,0.958369789371986
+cxr-clip-r50,salt_and_pepper,endpoint,local,auc_drop,14,-0.6,0.023308410879999998

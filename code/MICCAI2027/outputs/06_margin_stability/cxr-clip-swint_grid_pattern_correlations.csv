@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+cxr-clip-swint,grid_pattern,intermediate,global,normalized_change,15,-0.6499999999999999,0.008711583621912315
+cxr-clip-swint,grid_pattern,intermediate,global,keep,15,-0.04285714285714285,0.8794603130258999
+cxr-clip-swint,grid_pattern,intermediate,global,auroc,14,0.0989010989010989,0.7365853699253173
+cxr-clip-swint,grid_pattern,intermediate,global,auc_drop,14,-0.24395604395604395,0.400624803916119
+cxr-clip-swint,grid_pattern,intermediate,local,normalized_change,15,-0.9357142857142854,3.010645621400808e-07
+cxr-clip-swint,grid_pattern,intermediate,local,keep,15,0.35357142857142854,0.19607167843419873
+cxr-clip-swint,grid_pattern,intermediate,local,auroc,14,-0.12087912087912088,0.6806070200628929
+cxr-clip-swint,grid_pattern,intermediate,local,auc_drop,14,-0.2571428571428571,0.3748119038799704
+cxr-clip-swint,grid_pattern,endpoint,global,normalized_change,15,-0.6535714285714285,0.008230371463638968
+cxr-clip-swint,grid_pattern,endpoint,global,keep,15,0.0,1.0
+cxr-clip-swint,grid_pattern,endpoint,global,auroc,14,-0.06813186813186813,0.8169838797817922
+cxr-clip-swint,grid_pattern,endpoint,global,auc_drop,14,-0.06373626373626373,0.8286264229286121
+cxr-clip-swint,grid_pattern,endpoint,local,normalized_change,15,-0.9928571428571428,2.1681214863293047e-13
+cxr-clip-swint,grid_pattern,endpoint,local,keep,15,0.5,0.05769884126895998
+cxr-clip-swint,grid_pattern,endpoint,local,auroc,14,0.06813186813186813,0.8169838797817922
+cxr-clip-swint,grid_pattern,endpoint,local,auc_drop,14,-0.2967032967032967,0.302966723838702

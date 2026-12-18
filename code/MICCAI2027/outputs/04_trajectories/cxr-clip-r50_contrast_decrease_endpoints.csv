@@ -1,0 +1,8 @@
+model,path,k,level,reference,candidate,angle,sample_angle
+cxr-clip-r50,contrast_decrease,20,1.0,solid_gray,gaussian,50.49770002353748,50.978504641752906
+cxr-clip-r50,contrast_decrease,20,1.0,solid_gray,uniform,50.68321184755516,51.160787387165925
+cxr-clip-r50,contrast_decrease,20,1.0,solid_gray,salt_and_pepper,53.21012761752897,53.64518625465733
+cxr-clip-r50,contrast_decrease,20,1.0,solid_gray,grid_pattern,77.97636971434102,78.0928493663533
+cxr-clip-r50,contrast_decrease,20,1.0,solid_gray,solid_gray,10.878766249805972,13.552693677273313
+cxr-clip-r50,contrast_decrease,20,1.0,solid_gray,white,34.784260082170505,35.541526656645225
+cxr-clip-r50,contrast_decrease,20,1.0,solid_gray,black,28.349543951967206,29.169970524886278

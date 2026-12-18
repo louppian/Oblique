@@ -1,9 +1,13 @@
 from functools import partial
+from . import BioViL_T, CXR_CLIP
 from . import CheXzero, BioViL, CLIP, SigLIP, CARZero, BI_MCQ, Bi_EDL, MedKLIP
 
 MODELS = {
     'CheXzero': (224, 512, CheXzero.load_image),
     'BioViL': (480, 128, BioViL.load_image),
+    'BioViL-T': (448, 128, BioViL_T.load_image),
+    'CXR-CLIP-R50': (224, 512, partial(CXR_CLIP.load_image,variant='CXR-CLIP-R50')),
+    'CXR-CLIP-SwinT': (224, 512, partial(CXR_CLIP.load_image,variant='CXR-CLIP-SwinT')),
     'CLIP': (224, 512, CLIP.load_image),
     'CLIP-ViT-B-16': (224, 512, partial(CLIP.load_image, variant='ViT-B-16')),
     'CLIP-ViT-B-32': (224, 512, CLIP.load_image),
@@ -33,7 +37,7 @@ def load_encoder(model, device='cuda'):
         import torch
         with torch.autocast(x.device.type,dtype=torch.float16,enabled=x.is_cuda):
             features = net(x)
-        if model == 'BioViL': features = features.projected_global_embedding
+        if model in ('BioViL','BioViL-T'): features = features.projected_global_embedding
         elif model in ('CARZero', 'BI_MCQ', 'Bi-EDL'): features = features[0]
         if features.ndim != 2 or features.shape[1] != DIMS[model]:
             raise ValueError(f'{model}: unexpected embedding shape {features.shape}')

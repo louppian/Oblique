@@ -237,7 +237,7 @@ def build_image_sweep(model,paths,folder,distribution,levels,batch_size=32,worke
 
 def build_texts(model,prompts,target,batch_size=64,noise=False):
     import torch
-    from models import CheXzero,BioViL
+    from models import CheXzero,BioViL,BioViL_T,CXR_CLIP
     from models.image_encoder import canonical,DIMS
     model=canonical(model)
     from .noise import uniform_tokens
@@ -256,12 +256,15 @@ def build_texts(model,prompts,target,batch_size=64,noise=False):
         tokens=CheXzero.tokenize(prompts).pin_memory()
         if noise: tokens=randomize(tokens,[0,49406,49407],np.arange(49408),(tokens.numpy()!=0).astype(np.int64))
         def encode(rows): return net.encode_text(tokens[rows].to('cuda',non_blocking=True))
-    elif model=='BioViL':
-        net=BioViL.load_text().float().eval().requires_grad_(False)
-        tokens={k:v.pin_memory() for k,v in BioViL.tokenize(prompts).items()}
+    elif model in ('BioViL','BioViL-T') or model in CXR_CLIP.FILES:
+        adapter={'BioViL':BioViL,'BioViL-T':BioViL_T}.get(model,CXR_CLIP)
+        kwargs={'variant':model} if adapter is CXR_CLIP else {}
+        net=adapter.load_text(**kwargs).float().eval().requires_grad_(False)
+        tokens={k:v.pin_memory() for k,v in adapter.tokenize(prompts).items()}
         if noise:
             from transformers import BertTokenizer
-            tokenizer=BertTokenizer.from_pretrained(str(BioViL.ROOT/'ckpt/BioViL'),local_files_only=True)
+            folder=adapter.TEXT if adapter is not BioViL else BioViL.ROOT/'ckpt/BioViL'
+            tokenizer=BertTokenizer.from_pretrained(str(folder),local_files_only=True)
             tokens['input_ids']=randomize(tokens['input_ids'],tokenizer.all_special_ids,np.arange(len(tokenizer)),tokens['attention_mask'].numpy())
         def encode(rows):
             batch={k:v[rows].to('cuda',non_blocking=True) for k,v in tokens.items()}
