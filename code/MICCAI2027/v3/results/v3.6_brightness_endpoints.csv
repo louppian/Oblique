@@ -1,0 +1,11 @@
+model,path,reference,endpoint_dtype,reference_dtype,all_identical,all_match_reference,angle_deg
+chexzero,brightness_increase,white,float32,float32,False,False,0.06419484055511672
+chexzero,brightness_decrease,black,float32,float32,False,False,0.05184313938483939
+biovil,brightness_increase,white,float32,float32,False,False,0.017413032127602816
+biovil,brightness_decrease,black,float32,float32,True,False,0.07202513030463754
+biovil-t,brightness_increase,white,float32,float32,False,False,0.017769379525760125
+biovil-t,brightness_decrease,black,float32,float32,False,False,0.013129606866039551
+cxr-clip-r50,brightness_increase,white,float32,float32,False,False,0.031539659499089864
+cxr-clip-r50,brightness_decrease,black,float32,float32,False,False,0.025027917589824294
+cxr-clip-swint,brightness_increase,white,float32,float32,False,False,0.05628999861033803
+cxr-clip-swint,brightness_decrease,black,float32,float32,False,False,0.05056350757559619

@@ -1,4 +1,4 @@
-"""Run from any directory after code/analysis.py. Inputs are the archived v3 CSVs."""
+"""Run from any directory after code/analysis_v36.py. Inputs are the archived v3 CSVs."""
 from pathlib import Path
 from itertools import combinations
 import matplotlib
@@ -16,92 +16,36 @@ plt.rcParams.update({'font.size':10,'text.color':ink,'axes.labelcolor':ink,'axes
     'axes.spines.left':False,'axes.spines.bottom':False,'xtick.color':ink,'ytick.color':ink,
     'xtick.major.size':0,'ytick.major.size':0,'axes.axisbelow':True})
 def save(n):
-    fig.savefig(root/'figure'/f'v3.4_figure{n}.png',dpi=320,bbox_inches='tight',pad_inches=.12)
+    fig.savefig(root/'figure'/f'v3.6_figure{n}.png',dpi=320,bbox_inches='tight',pad_inches=.12)
     plt.close(fig)
 
-def line(ax,p,q,color=ink,style='-',width=1.5):
-    ax.plot(*zip(p,q),style,color=color,lw=width)
-def arrow(ax,p,q,color=ink):
-    ax.annotate('',q,p,arrowprops=dict(arrowstyle='-|>',color=color,lw=2,shrinkA=0,shrinkB=0,mutation_scale=14))
-def label(ax,x,y,t,c=ink):
-    ax.text(x,y,t,ha='center',va='center',color=c,fontsize=12)
-def plane(ax,points,c):
-    ax.fill(*zip(*points),facecolor=c+'19',edgecolor=c,lw=1)
-def arc(ax,p,t,r,txt):
-    a=np.linspace(0,np.deg2rad(t),60)
-    ax.plot(p[0]+r*np.cos(a),p[1]+r*np.sin(a),color=ink,lw=1)
-    label(ax,p[0]+(r+.35)*np.cos(a[30]),p[1]+(r+.35)*np.sin(a[30]),txt)
-
-fig,axs=plt.subplots(2,2,figsize=(10,6.3),layout='constrained')
-for ax,title in zip(axs.flat,['A   Global and local planes','B   Disease normals','C   Observed displacement','D   Pre-corruption ranking']):
-    ax.set(xlim=(0,10),ylim=(0,6),aspect='equal')
-    ax.set_title(title,loc='left')
-    ax.axis('off')
-a,b,c,d=axs.flat
-plane(a,[(.4,.4),(7,.4),(9.6,3.5),(3,3.5)],blue)
-plane(a,[(2,1.5),(8.6,1.5),(7.6,5.6),(1,5.6)],teal)
-line(a,(2,1.5),(8.6,1.5),ink,'--')
-O,M,U,B=(1.6,.75),(3.7,1.5),(4.8,4.8),(7.8,1.5)
-for p,q,col in [(O,(5.8,2.25),blue),(M,B,ink),(M,U,teal),(U,B,teal)]:arrow(a,p,q,col)
-for p,t,dx,dy in [(O,'O',-.3,0),(M,r'$\mu_I$',0,-.48),(U,r'$u_i$',0,.4),(B,r'$b_c$',.32,-.36)]:
-    a.scatter(*p,s=28,color=ink,zorder=5)
-    label(a,p[0]+dx,p[1]+dy,t)
-label(a,6.1,2.64,r'$r_I$',blue)
-label(a,2.6,4.5,'Local',teal)
-label(a,5.9,.78,'Global',blue)
-plane(b,[(.2,.45),(8.5,.45),(9.8,1.94),(1.5,1.94)],teal)
-for i,(x,t,col) in enumerate([(1,28,blue),(6,70,orange)],1):
-    p=(x,1.2)
-    q=(x+4*np.cos(np.deg2rad(t)),1.2+4*np.sin(np.deg2rad(t)))
-    foot=(q[0],1.2)
-    arrow(b,p,q,col);arrow(b,p,foot,teal);line(b,foot,q,col,'--',1)
-    arc(b,p,t,1.25 if i==1 else .85,rf'$\phi_{i}$')
-    label(b,q[0],q[1]+.46,rf'$\hat w_{i}$',col)
-    label(b,(x+foot[0])/2,.68,rf'$\cos\phi_{i}$',teal)
-plane(c,[(.1,.5),(8.4,.5),(9.8,2.05),(1.5,2.05)],teal)
-p,h,q=(1,1.25),(5.5,1.25),(5.5,4.65)
-from matplotlib.path import Path as Curve
-from matplotlib.patches import PathPatch
-c.add_patch(PathPatch(Curve([p,(1.8,5.6),(4,5.1),q,(7,4.2),(7.8,2.2),(9,3.4)],[1]+[4]*6),fill=False,lw=2,color=blue))
-arrow(c,p,h,teal);arrow(c,h,q,orange);arrow(c,p,q)
-arc(c,p,np.degrees(np.arctan2(3.4,4.5)),1.3,r'$\eta$')
-for point,t,dy in [(p,r'$u_i$',-.43),(q,r'$u_{i,k}^a$',.55),((9,3.4),r'$u_{i,T}^a$',.55),((8,1.25),r'$b_c$',-.43)]:
-    c.scatter(*point,s=32,color=blue if point!=(8,1.25) else teal)
-    label(c,point[0],point[1]+dy,t)
-label(c,3.5,.72,r'$\Delta u_\parallel$',teal);label(c,6.32,2.84,r'$\Delta u_\perp$',orange);label(c,3,3.55,r'$\Delta u$')
-for x,title,txt,col in [(2.35,'Clean + reference',r'$u_i,\ \mu_I,\ b_c\ \to\ P_{i,c}^L$',teal),(7.65,'Prompt ensemble',r'$t^+,\ t^-\ \to\ \hat w_d$',blue)]:
-    label(d,x,5.25,title,col);label(d,x,4.37,txt,col)
-    arrow(d,(x,3.95),(4 if x<5 else 6,3.15),col)
-label(d,5,2.53,r'$S^L_{c,d}=\sqrt{\frac{1}{N}\sum_i\|\Pi_{P^L_{i,c}}\hat w_d\|^2}$')
-arrow(d,(5,1.8),(5,1.04))
-label(d,5,.55,'Rank diseases by decreasing score')
-save(1)
-
-f=read('concentration')
+# Figure 1 uses the v3.5 sphere schematic.
+from runpy import run_path
+arrow=run_path(str(root/'code'/'method_v35.py'),init_globals={'figure_target':root/'figure'/'v3.6_figure1.png'})['arrow']
+f=read('v3.6_concentration')
 models=f.model.unique()
 names=['CheXzero','BioViL','BioViL-T','R50','SwinT']
 refs=f.reference.unique()
 short=['Gaussian','Uniform','S&P','Grid','Gray','White','Black']
 paths=read('association').path.unique()
 labels=['Gaussian','Uniform','S&P','Grid','Down','C+','C−','B+','B−']
-def heat(ax,z,rows,cols,title,cmap='Blues',lo=0,hi=1,p=None):
+def heat(ax,z,rows,cols,title,cmap='Blues',lo=0,hi=1):
     im=ax.imshow(z,cmap=cmap,vmin=lo,vmax=hi,aspect='auto')
     ax.set(xticks=range(len(cols)),xticklabels=cols,yticks=range(len(rows)),yticklabels=rows)
     ax.xaxis.tick_top()
     ax.set_title(title,loc='left')
     for (i,j),v in np.ndenumerate(z):
         rgb=im.cmap(im.norm(v))[:3]
-        stars='' if p is None else '*'*sum(p[i,j]<t for t in [.05,.01,.001])
-        ax.text(j,i,f'{v:.4f}'+stars,ha='center',va='center',fontsize=9,color=ink if np.dot(rgb,[.299,.587,.114])>.55 else 'white')
+        ax.text(j,i,f'{v:.4f}',ha='center',va='center',fontsize=9,color=ink if np.dot(rgb,[.299,.587,.114])>.55 else 'white')
     return im
 
 ang=read('angles').set_index(['model','reference'])
 def pairs(ax,ids,title):
     z=np.array([[ang.loc[(m,refs[i]),refs[j]] for m in models] for i,j in ids])
     heat(ax,z,[short[i]+' – '+short[j] for i,j in ids],names,title,'YlGnBu',0,130)
-fig,(a,b)=plt.subplots(2,1,figsize=(7.5,6.6),height_ratios=[5,10],layout='constrained')
-z=f.pivot(index='reference',columns='model',values='R').loc[refs[:5],models].values
-heat(a,z,short[:5],names,'A   Concentration  ·  mean resultant length','BuGn',.8,1)
+fig,(a,b)=plt.subplots(2,1,figsize=(7.5,6.6),height_ratios=[6,10],layout='constrained')
+z=f.pivot(index='reference',columns='model',values='R').loc[["NIH",*refs[:5]],models].values
+heat(a,z,['NIH',*short[:5]],names,'A   Concentration  ·  mean resultant length','BuGn',.25,1)
 pairs(b,[(0,1),(0,2),(0,3),(0,4),(2,3),(2,4),(3,4),(4,5),(4,6),(5,6)],'B   Angle between reference directions (°)')
 save(2)
 fig,a=plt.subplots(figsize=(7.5,8),layout='constrained')
@@ -196,7 +140,38 @@ fig,axes=plt.subplots(1,2,figsize=(12,4.3),layout='constrained')
 for i,key in enumerate(['global','local']):
     def matrix(col):return f[f.basis==key].pivot(index='path',columns='model',values=col).loc[paths,models].values
     ax=axes[i]
-    im=heat(ax,matrix('rho'),labels if not i else ['']*9,names,['A   Global plane','B   Local plane'][i],'RdBu_r',-1,1,matrix('p'))
+    im=heat(ax,matrix('rho'),labels if not i else ['']*9,names,['A   Global plane','B   Local plane'][i],'RdBu_r',-1,1)
     for pos in [4.5,6.5]:ax.axhline(pos,color=ink,lw=1)
 fig.colorbar(im,ax=axes,location='bottom',shrink=.5,aspect=45,pad=.06,label='Spearman ρ  ·  angle vs. observed sensitivity')
 save(5)
+
+scores=read('v3.6_rankings')
+codes=['G','U','SP','Gr','D','C+','C−','B+','B−']
+def ranking(indices,num):
+    global fig
+    fig,axs=plt.subplots(len(indices),3,figsize=(13,5.7*len(indices)),squeeze=False,layout='constrained')
+    for row,i in enumerate(indices):
+        sub=scores[scores.model==models[i]]
+        items=sub.item.unique()
+        def wide(col):return sub.pivot(index='item',columns='path',values=col).loc[items,paths]
+        for j,key in enumerate(['observed_rank','Local Plane_rank','observed']):
+            ax=axs[row,j]
+            corr=j==2
+            z=wide(key).corr(method='spearman').values if corr else wide(key).values
+            im=ax.imshow(z,aspect='equal' if corr else 'auto',cmap='RdBu_r' if corr else 'YlGnBu_r',
+                         vmin=-1 if corr else 1,vmax=1 if corr else 14)
+            ax.set(xticks=range(9),xticklabels=codes,yticks=range(len(z)),
+                   yticklabels=codes if corr else items if j==0 else ['']*14)
+            ax.xaxis.tick_top()
+            title=['Observed rank','Local Plane rank','Observed rank correlation'][j]
+            ax.set_title(f'{chr(65+row*3+j)}   {names[i]}  ·  {title}',loc='left')
+            if corr:
+                fig.colorbar(im,ax=ax,location='bottom',pad=.04,aspect=26,label='Spearman ρ')
+            else:
+                for (r,k),v in np.ndenumerate(z):
+                    ax.text(k,r,str(int(v)),ha='center',va='center',color='white' if v<=6 else ink,
+                            weight='bold' if v<=3 else 'normal')
+    save(num)
+
+ranking([0,4],6)
+for i in range(1,4):ranking([i],f'S{i+2}')

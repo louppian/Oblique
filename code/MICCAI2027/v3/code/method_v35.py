@@ -12,7 +12,8 @@ plt.rcParams.update({'font.size':10,'text.color':ink,'axes.labelcolor':ink,'axes
     'axes.spines.left':False,'axes.spines.bottom':False,'xtick.color':ink,'ytick.color':ink,
     'xtick.major.size':0,'ytick.major.size':0,'axes.axisbelow':True})
 def save(n):
-    fig.savefig(root/'figure'/f'v3.5_figure{n}.png',dpi=320,bbox_inches='tight',pad_inches=.12)
+    target=globals().get('figure_target',root/'figure'/f'v3.5_figure{n}.png')
+    fig.savefig(target,dpi=320,bbox_inches='tight',pad_inches=.12)
     plt.close(fig)
 
 def line(ax,p,q,color=ink,style='-',width=1.5):
