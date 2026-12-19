@@ -13,7 +13,8 @@ def schedule(cache,dataset,size):
             name=str(level) if kind=='downscaling' else f'{level:.2f}'
             yield cache.root/'image_noise'/dataset/kind/(name+'.npy'),kind,level
 
-BATCH=192
+BATCH=64
+SOLID={'downscaling','contrast_decrease','brightness_increase','brightness_decrease'}
 SPLIT={
     'a40':('gaussian','uniform','salt_and_pepper','grid_pattern'),
     'a6000':('downscaling','contrast_increase','contrast_decrease','brightness_increase','brightness_decrease')
@@ -50,6 +51,12 @@ def transform(raw,row,kind,targets):
     else:
         eps=draw_noise(row,kind,1,raw.shape)
     for level,sizes in targets.items():
+        if level==1 and kind in SOLID:
+            if kind=='downscaling':value=base.resize((1,1),resize).getpixel((0,0))
+            elif kind=='contrast_decrease':value=int(mean)
+            else:value=255 if kind=='brightness_increase' else 0
+            for dest in sizes.values():dest[:]=value
+            continue
         if kind=='clean':im=base
         elif lut:im=base.point(intensity_map(kind,level,mean).tolist())
         elif kind=='downscaling':im=base.resize((level,level),resize)
@@ -65,7 +72,7 @@ def batches(rows,groups,first,stop,batch):
         for start in range(first,stop,batch):
             raw=list(pool.map(decode,rows[start:min(start+batch,stop)]))
             for kind,levels in groups.items():
-                host={k:{side:torch.empty((len(raw),side,side),dtype=torch.uint8,pin_memory=True)
+                host={k:{side:torch.empty((len(raw),1,1) if k==1 and kind in SOLID else (len(raw),side,side),dtype=torch.uint8,pin_memory=True)
                          for side in sizes} for k,sizes in levels.items()}
                 arrays={k:{side:t.numpy() for side,t in sizes.items()} for k,sizes in host.items()}
                 jobs=[]
@@ -83,14 +90,23 @@ def prefetch(source):
             future=pool.submit(next,source,None)
             yield item
 
-def write_batch(start,outputs,events,progress):
+def write_batch(start,outputs,events,progress,kind,last):
     for event in events:event.synchronize()
     for buf,tensor in outputs:
         values=tensor.numpy()
         if not valid_rows(values).all():raise ValueError(buf.filename)
         buf[start:start+len(values)]=values
-    if progress is not None:
-        progress.update(start+len(values)-progress.n)
+    progress.set_postfix_str(f'{kind} saved through {start+len(values)}',refresh=False)
+    if last:progress.update(start+len(values)-progress.n)
+    else:progress.refresh()
+
+def gray_table(net,side,batch):
+    import torch
+    # Match the strides and batch size of ordinary inference.
+    values=torch.arange(256,device='cuda',dtype=torch.float32).div_(255)
+    gray=values.repeat(2)[:((255+batch)//batch)*batch]
+    return torch.cat([net(v[:,None,None].expand(-1,side,side).contiguous()[:,None].expand(-1,3,-1,-1))
+                      for v in gray.split(batch)])[:256]
 
 def infer(rows,plans,models,dataset,batch):
     import torch
@@ -107,33 +123,40 @@ def infer(rows,plans,models,dataset,batch):
                 levels=groups.setdefault(kind,{})
                 levels.setdefault(level,{}).setdefault(size,{})[model]=buf
             for start,kind,host in batches(rows,groups,first,stop,batch):
-                yield start,groups[kind],host,kind==next(reversed(groups))
+                yield start,kind,groups[kind],host,kind==next(reversed(groups))
     phase='clean' if plans[min(plans)][0][0]=='clean' else 'noise'
     label=f'{torch.cuda.get_device_name()} {dataset} {phase} B{batch}'
     pending=None
+    tables={}
     # The single writer completes every preceding group before advancing the image count.
     with torch.inference_mode(), tqdm(total=len(rows),initial=min(plans),desc=label,
             unit='img',miniters=1,mininterval=1,bar_format='{l_bar}{bar:20}| {n_fmt}/{total_fmt} '
-            '[{elapsed} elapsed, ETA {remaining}, {rate_fmt}]') as progress, ThreadPoolExecutor(1) as writer:
-        for start,targets,host,last in prefetch(work()):
+            '[{elapsed} elapsed, ETA {remaining}, {rate_fmt}]{postfix}') as progress, ThreadPoolExecutor(1) as writer:
+        for start,kind,targets,host,last in prefetch(work()):
             outputs=[]
             for level,sizes in host.items():
                 for side,tensor in sizes.items():
                     # One upload for all models of this size. The allocator must
                     # keep the input alive until every consumer has finished.
-                    x=tensor.to('cuda',non_blocking=True).float().div_(255).unsqueeze(1).expand(-1,3,-1,-1)
+                    solid=level==1 and kind in SOLID and len(tensor)==batch
+                    x=tensor.to('cuda',non_blocking=True)
+                    if solid:x=x.view(-1).long()
+                    else:x=x.expand(-1,side,side).contiguous().float().div_(255).unsqueeze(1).expand(-1,3,-1,-1)
                     for model,buf in targets[level][side].items():
                         stream=streams[model]
                         stream.wait_stream(default)
                         x.record_stream(stream)
                         with torch.cuda.stream(stream):
-                            z=nets[model](x)
+                            if solid:
+                                if model not in tables:tables[model]=gray_table(nets[model],side,batch)
+                                z=tables[model].index_select(0,x)
+                            else:z=nets[model](x)
                             cpu=torch.empty_like(z,device='cpu',pin_memory=True)
                             cpu.copy_(z,non_blocking=True)
                             outputs.append((buf,cpu))
             events=[stream.record_event() for stream in streams.values()]
             if pending is not None:pending.result()
-            pending=writer.submit(write_batch,start,outputs,events,progress if last else None)
+            pending=writer.submit(write_batch,start,outputs,events,progress,kind,last)
         pending.result()
 
 def build(models,dataset,ids,y,rows,patient_ids,clean_only=False,kinds=None):
@@ -169,8 +192,7 @@ def build(models,dataset,ids,y,rows,patient_ids,clean_only=False,kinds=None):
     if not files:return
     if plans:
         import torch
-        for batch in (BATCH,128,64):
-            if batch>BATCH:continue
+        for batch in (BATCH,32):
             if not plans:break
             active=list(dict.fromkeys(entry[3] for group in plans.values() for entry in group))
             print(dataset,'resume rows -> files',{k:len(v) for k,v in plans.items()},flush=True)
@@ -178,7 +200,7 @@ def build(models,dataset,ids,y,rows,patient_ids,clean_only=False,kinds=None):
                 infer(rows,plans,active,dataset,batch)
                 break
             except torch.cuda.OutOfMemoryError:
-                if batch<=64:raise
+                if batch<=32:raise
                 print('CUDA OOM: rescanning partials before smaller batch',flush=True)
             import gc
             gc.collect()
