@@ -1,0 +1,1576 @@
+model,path,level,reference,item,distance_bin,n,initial_distance,flip,inside_flip,outside_flip
+biovil,brightness_increase,0.0,white,Atelectasis,0,5120,0.0498772017389246,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Cardiomegaly,0,5120,0.032392868544472,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Cardiomegaly,1,5119,0.09877221511391818,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Cardiomegaly,2,5119,0.1807991440606051,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Effusion,0,5120,0.07946554341116885,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Infiltration,0,5120,0.0391904086486926,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Infiltration,1,5119,0.13732748014747923,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Mass,0,5120,0.07929365054602086,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Mass,1,5119,0.23669206370215196,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Nodule,0,5120,0.049084744468198126,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Nodule,1,5119,0.14583648549341385,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumonia,0,5120,0.10248312573207356,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumothorax,0,5120,0.10817107134779472,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumothorax,1,5119,0.29477926796940623,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Consolidation,0,5120,0.07030834746851124,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Edema,0,5120,0.053397283045896395,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Emphysema,0,5120,0.046019837703124164,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Emphysema,1,5119,0.13653426767369686,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Fibrosis,0,5120,0.05188814666547885,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Fibrosis,1,5119,0.1589123295872114,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pleural Thickening,0,5120,0.06071265483132839,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pleural Thickening,1,5119,0.18437401876253354,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Hernia,0,5120,0.0376804136083712,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,No Finding,0,5120,0.07563564749807045,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,No Finding,1,5119,0.19660383111173332,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,brightness_increase,0.0,white,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Atelectasis,0,5120,0.0498772017389246,0.034765625,0.00234375,0.034765625
+biovil,brightness_increase,0.05,white,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Cardiomegaly,0,5120,0.032392868544472,0.0548828125,0.007421875,0.0537109375
+biovil,brightness_increase,0.05,white,Cardiomegaly,1,5119,0.09877221511391818,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.05,white,Cardiomegaly,2,5119,0.1807991440606051,0.0001953506544246923,0.0,0.0001953506544246923
+biovil,brightness_increase,0.05,white,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Effusion,0,5120,0.07946554341116885,0.030859375,0.00390625,0.0291015625
+biovil,brightness_increase,0.05,white,Effusion,1,5119,0.22097370231042476,0.0001953506544246923,0.0,0.0001953506544246923
+biovil,brightness_increase,0.05,white,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Infiltration,0,5120,0.0391904086486926,0.04765625,0.013671875,0.0412109375
+biovil,brightness_increase,0.05,white,Infiltration,1,5119,0.13732748014747923,0.0003907013088493846,0.0,0.0003907013088493846
+biovil,brightness_increase,0.05,white,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Mass,0,5120,0.07929365054602086,0.0416015625,0.0150390625,0.0322265625
+biovil,brightness_increase,0.05,white,Mass,1,5119,0.23669206370215196,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.05,white,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Nodule,0,5120,0.049084744468198126,0.06875,0.020703125,0.059765625
+biovil,brightness_increase,0.05,white,Nodule,1,5119,0.14583648549341385,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.05,white,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pneumonia,0,5120,0.10248312573207356,0.03125,0.00703125,0.02578125
+biovil,brightness_increase,0.05,white,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pneumothorax,0,5120,0.10817107134779472,0.0419921875,0.0103515625,0.0337890625
+biovil,brightness_increase,0.05,white,Pneumothorax,1,5119,0.29477926796940623,0.0003907013088493846,0.0,0.0003907013088493846
+biovil,brightness_increase,0.05,white,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Consolidation,0,5120,0.07030834746851124,0.0359375,0.0060546875,0.033203125
+biovil,brightness_increase,0.05,white,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Edema,0,5120,0.053397283045896395,0.04140625,0.001171875,0.041796875
+biovil,brightness_increase,0.05,white,Edema,1,5119,0.16283715616718838,0.0001953506544246923,0.0,0.0001953506544246923
+biovil,brightness_increase,0.05,white,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Emphysema,0,5120,0.046019837703124164,0.0623046875,0.0232421875,0.0490234375
+biovil,brightness_increase,0.05,white,Emphysema,1,5119,0.13653426767369686,0.000586051963274077,0.0,0.0
+biovil,brightness_increase,0.05,white,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Fibrosis,0,5120,0.05188814666547885,0.0421875,0.013671875,0.03515625
+biovil,brightness_increase,0.05,white,Fibrosis,1,5119,0.1589123295872114,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.05,white,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pleural Thickening,0,5120,0.06071265483132839,0.0578125,0.021875,0.0439453125
+biovil,brightness_increase,0.05,white,Pleural Thickening,1,5119,0.18437401876253354,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.05,white,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Hernia,0,5120,0.0376804136083712,0.0572265625,0.012109375,0.0515625
+biovil,brightness_increase,0.05,white,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,No Finding,0,5120,0.07563564749807045,0.0408203125,0.0080078125,0.0375
+biovil,brightness_increase,0.05,white,No Finding,1,5119,0.19660383111173332,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.05,white,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,brightness_increase,0.05,white,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Atelectasis,0,5120,0.0498772017389246,0.0638671875,0.004296875,0.0626953125
+biovil,brightness_increase,0.1,white,Atelectasis,1,5119,0.13918743070781697,0.0009767532721234617,0.0001953506544246923,0.0009767532721234617
+biovil,brightness_increase,0.1,white,Atelectasis,2,5119,0.24009433547322337,0.0003907013088493846,0.0,0.0003907013088493846
+biovil,brightness_increase,0.1,white,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Cardiomegaly,0,5120,0.032392868544472,0.109375,0.0134765625,0.106640625
+biovil,brightness_increase,0.1,white,Cardiomegaly,1,5119,0.09877221511391818,0.0021488571986716157,0.0,0.0013674545809728462
+biovil,brightness_increase,0.1,white,Cardiomegaly,2,5119,0.1807991440606051,0.000586051963274077,0.0,0.0001953506544246923
+biovil,brightness_increase,0.1,white,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Effusion,0,5120,0.07946554341116885,0.0529296875,0.00703125,0.0486328125
+biovil,brightness_increase,0.1,white,Effusion,1,5119,0.22097370231042476,0.0001953506544246923,0.0,0.0001953506544246923
+biovil,brightness_increase,0.1,white,Effusion,2,5119,0.3489137314551595,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.1,white,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Infiltration,0,5120,0.0391904086486926,0.0916015625,0.0224609375,0.081640625
+biovil,brightness_increase,0.1,white,Infiltration,1,5119,0.13732748014747923,0.0042977143973432315,0.0,0.003125610470795077
+biovil,brightness_increase,0.1,white,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Mass,0,5120,0.07929365054602086,0.0783203125,0.028515625,0.06171875
+biovil,brightness_increase,0.1,white,Mass,1,5119,0.23669206370215196,0.001172103926548154,0.0,0.0
+biovil,brightness_increase,0.1,white,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Nodule,0,5120,0.049084744468198126,0.115234375,0.037109375,0.1021484375
+biovil,brightness_increase,0.1,white,Nodule,1,5119,0.14583648549341385,0.003125610470795077,0.0,0.0027349091619456923
+biovil,brightness_increase,0.1,white,Nodule,2,5119,0.24609393063985513,0.0007814026176987692,0.0,0.0
+biovil,brightness_increase,0.1,white,Nodule,3,5119,0.3640909834663988,0.0001953506544246923,0.0,0.0001953506544246923
+biovil,brightness_increase,0.1,white,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pneumonia,0,5120,0.10248312573207356,0.062109375,0.0154296875,0.0505859375
+biovil,brightness_increase,0.1,white,Pneumonia,1,5119,0.25369820652858927,0.0003907013088493846,0.0,0.0
+biovil,brightness_increase,0.1,white,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pneumothorax,0,5120,0.10817107134779472,0.0779296875,0.0181640625,0.06484375
+biovil,brightness_increase,0.1,white,Pneumothorax,1,5119,0.29477926796940623,0.000586051963274077,0.0,0.000586051963274077
+biovil,brightness_increase,0.1,white,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Consolidation,0,5120,0.07030834746851124,0.0640625,0.0125,0.0591796875
+biovil,brightness_increase,0.1,white,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Edema,0,5120,0.053397283045896395,0.074609375,0.001171875,0.0734375
+biovil,brightness_increase,0.1,white,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Emphysema,0,5120,0.046019837703124164,0.113671875,0.045703125,0.08984375
+biovil,brightness_increase,0.1,white,Emphysema,1,5119,0.13653426767369686,0.007032623559288923,0.0001953506544246923,0.0035163117796444617
+biovil,brightness_increase,0.1,white,Emphysema,2,5119,0.23282011081416534,0.001172103926548154,0.0001953506544246923,0.0001953506544246923
+biovil,brightness_increase,0.1,white,Emphysema,3,5119,0.3574410668150012,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.1,white,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Fibrosis,0,5120,0.05188814666547885,0.0775390625,0.0234375,0.0669921875
+biovil,brightness_increase,0.1,white,Fibrosis,1,5119,0.1589123295872114,0.0017581558898222308,0.0001953506544246923,0.0
+biovil,brightness_increase,0.1,white,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pleural Thickening,0,5120,0.06071265483132839,0.1029296875,0.0400390625,0.0798828125
+biovil,brightness_increase,0.1,white,Pleural Thickening,1,5119,0.18437401876253354,0.0029302598163703846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.1,white,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0001953506544246923,0.0
+biovil,brightness_increase,0.1,white,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Hernia,0,5120,0.0376804136083712,0.1013671875,0.02578125,0.0912109375
+biovil,brightness_increase,0.1,white,Hernia,1,5119,0.1257873609952241,0.003907013088493847,0.0001953506544246923,0.0025395585075210004
+biovil,brightness_increase,0.1,white,Hernia,2,5119,0.2337566364973049,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.1,white,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,No Finding,0,5120,0.07563564749807045,0.075390625,0.013671875,0.0697265625
+biovil,brightness_increase,0.1,white,No Finding,1,5119,0.19660383111173332,0.0009767532721234617,0.0,0.0007814026176987692
+biovil,brightness_increase,0.1,white,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,brightness_increase,0.1,white,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Atelectasis,0,5120,0.0498772017389246,0.0916015625,0.0078125,0.0900390625
+biovil,brightness_increase,0.15,white,Atelectasis,1,5119,0.13918743070781697,0.004493065051767923,0.0001953506544246923,0.004102363742918539
+biovil,brightness_increase,0.15,white,Atelectasis,2,5119,0.24009433547322337,0.0007814026176987692,0.0,0.000586051963274077
+biovil,brightness_increase,0.15,white,Atelectasis,3,5119,0.38352442809757264,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.15,white,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Cardiomegaly,0,5120,0.032392868544472,0.1517578125,0.0197265625,0.1490234375
+biovil,brightness_increase,0.15,white,Cardiomegaly,1,5119,0.09877221511391818,0.007423324868138308,0.0,0.006055870287165462
+biovil,brightness_increase,0.15,white,Cardiomegaly,2,5119,0.1807991440606051,0.0025395585075210004,0.0,0.0019535065442469234
+biovil,brightness_increase,0.15,white,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Effusion,0,5120,0.07946554341116885,0.079296875,0.0119140625,0.0744140625
+biovil,brightness_increase,0.15,white,Effusion,1,5119,0.22097370231042476,0.0017581558898222308,0.0,0.0007814026176987692
+biovil,brightness_increase,0.15,white,Effusion,2,5119,0.3489137314551595,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.15,white,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Infiltration,0,5120,0.0391904086486926,0.127734375,0.0291015625,0.1130859375
+biovil,brightness_increase,0.15,white,Infiltration,1,5119,0.13732748014747923,0.009376831412385232,0.0001953506544246923,0.006837272904864231
+biovil,brightness_increase,0.15,white,Infiltration,2,5119,0.29159142258302134,0.0007814026176987692,0.0,0.0001953506544246923
+biovil,brightness_increase,0.15,white,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Mass,0,5120,0.07929365054602086,0.1126953125,0.04375,0.0892578125
+biovil,brightness_increase,0.15,white,Mass,1,5119,0.23669206370215196,0.0033209611252197693,0.0,0.001172103926548154
+biovil,brightness_increase,0.15,white,Mass,2,5119,0.37686960975745654,0.000586051963274077,0.0,0.0
+biovil,brightness_increase,0.15,white,Mass,3,5119,0.5014070404659946,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.15,white,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Nodule,0,5120,0.049084744468198126,0.16171875,0.051171875,0.1419921875
+biovil,brightness_increase,0.15,white,Nodule,1,5119,0.14583648549341385,0.011916389919906232,0.0,0.006251220941590154
+biovil,brightness_increase,0.15,white,Nodule,2,5119,0.24609393063985513,0.0029302598163703846,0.0,0.000586051963274077
+biovil,brightness_increase,0.15,white,Nodule,3,5119,0.3640909834663988,0.0007814026176987692,0.0,0.0001953506544246923
+biovil,brightness_increase,0.15,white,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Pneumonia,0,5120,0.10248312573207356,0.088671875,0.023046875,0.0728515625
+biovil,brightness_increase,0.15,white,Pneumonia,1,5119,0.25369820652858927,0.0029302598163703846,0.0,0.0009767532721234617
+biovil,brightness_increase,0.15,white,Pneumonia,2,5119,0.39797614761366495,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.15,white,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Pneumothorax,0,5120,0.10817107134779472,0.1134765625,0.0248046875,0.0896484375
+biovil,brightness_increase,0.15,white,Pneumothorax,1,5119,0.29477926796940623,0.0015628052353975385,0.0,0.0007814026176987692
+biovil,brightness_increase,0.15,white,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Consolidation,0,5120,0.07030834746851124,0.0982421875,0.0171875,0.09140625
+biovil,brightness_increase,0.15,white,Consolidation,1,5119,0.20970727172455486,0.0009767532721234617,0.0,0.0003907013088493846
+biovil,brightness_increase,0.15,white,Consolidation,2,5119,0.37857038571476564,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.15,white,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Edema,0,5120,0.053397283045896395,0.1072265625,0.0021484375,0.105078125
+biovil,brightness_increase,0.15,white,Edema,1,5119,0.16283715616718838,0.000586051963274077,0.0,0.000586051963274077
+biovil,brightness_increase,0.15,white,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Emphysema,0,5120,0.046019837703124164,0.158203125,0.0634765625,0.1224609375
+biovil,brightness_increase,0.15,white,Emphysema,1,5119,0.13653426767369686,0.01680015628052354,0.000586051963274077,0.007814026176987694
+biovil,brightness_increase,0.15,white,Emphysema,2,5119,0.23282011081416534,0.0029302598163703846,0.0001953506544246923,0.0
+biovil,brightness_increase,0.15,white,Emphysema,3,5119,0.3574410668150012,0.0003907013088493846,0.0,0.0
+biovil,brightness_increase,0.15,white,Emphysema,4,5119,0.5694384800586735,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.15,white,Fibrosis,0,5120,0.05188814666547885,0.1138671875,0.0373046875,0.0958984375
+biovil,brightness_increase,0.15,white,Fibrosis,1,5119,0.1589123295872114,0.007032623559288923,0.0003907013088493846,0.002344207853096308
+biovil,brightness_increase,0.15,white,Fibrosis,2,5119,0.299188254945723,0.001172103926548154,0.0,0.0003907013088493846
+biovil,brightness_increase,0.15,white,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Pleural Thickening,0,5120,0.06071265483132839,0.14375,0.0576171875,0.1103515625
+biovil,brightness_increase,0.15,white,Pleural Thickening,1,5119,0.18437401876253354,0.007423324868138308,0.0,0.0021488571986716157
+biovil,brightness_increase,0.15,white,Pleural Thickening,2,5119,0.32525594595236074,0.001172103926548154,0.0001953506544246923,0.0
+biovil,brightness_increase,0.15,white,Pleural Thickening,3,5119,0.4594912373464741,0.000586051963274077,0.0,0.0
+biovil,brightness_increase,0.15,white,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,brightness_increase,0.15,white,Hernia,0,5120,0.0376804136083712,0.13828125,0.0400390625,0.1314453125
+biovil,brightness_increase,0.15,white,Hernia,1,5119,0.1257873609952241,0.010744285993358077,0.0003907013088493846,0.006055870287165462
+biovil,brightness_increase,0.15,white,Hernia,2,5119,0.2337566364973049,0.0021488571986716157,0.0,0.0007814026176987692
+biovil,brightness_increase,0.15,white,Hernia,3,5119,0.3934870371911115,0.000586051963274077,0.0,0.0001953506544246923
+biovil,brightness_increase,0.15,white,Hernia,4,5119,0.6636819591449662,0.0003907013088493846,0.0,0.0
+biovil,brightness_increase,0.15,white,No Finding,0,5120,0.07563564749807045,0.1009765625,0.01953125,0.0947265625
+biovil,brightness_increase,0.15,white,No Finding,1,5119,0.19660383111173332,0.006641922250439539,0.0,0.004688415706192616
+biovil,brightness_increase,0.15,white,No Finding,2,5119,0.301774143453146,0.001172103926548154,0.0,0.0007814026176987692
+biovil,brightness_increase,0.15,white,No Finding,3,5119,0.4468854983276105,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.15,white,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Atelectasis,0,5120,0.0498772017389246,0.1220703125,0.011328125,0.1193359375
+biovil,brightness_increase,0.2,white,Atelectasis,1,5119,0.13918743070781697,0.010353584684508694,0.0001953506544246923,0.009376831412385232
+biovil,brightness_increase,0.2,white,Atelectasis,2,5119,0.24009433547322337,0.0021488571986716157,0.0,0.001172103926548154
+biovil,brightness_increase,0.2,white,Atelectasis,3,5119,0.38352442809757264,0.0003907013088493846,0.0,0.0
+biovil,brightness_increase,0.2,white,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Cardiomegaly,0,5120,0.032392868544472,0.1892578125,0.0291015625,0.1845703125
+biovil,brightness_increase,0.2,white,Cardiomegaly,1,5119,0.09877221511391818,0.017776909552647,0.0,0.014846649736276616
+biovil,brightness_increase,0.2,white,Cardiomegaly,2,5119,0.1807991440606051,0.005860519632740769,0.0001953506544246923,0.0042977143973432315
+biovil,brightness_increase,0.2,white,Cardiomegaly,3,5119,0.34685924181681727,0.0007814026176987692,0.0,0.0
+biovil,brightness_increase,0.2,white,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Effusion,0,5120,0.07946554341116885,0.1142578125,0.01484375,0.10390625
+biovil,brightness_increase,0.2,white,Effusion,1,5119,0.22097370231042476,0.005079117015042001,0.0,0.0029302598163703846
+biovil,brightness_increase,0.2,white,Effusion,2,5119,0.3489137314551595,0.0013674545809728462,0.0,0.001172103926548154
+biovil,brightness_increase,0.2,white,Effusion,3,5119,0.4928673988404843,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.2,white,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Infiltration,0,5120,0.0391904086486926,0.1662109375,0.040234375,0.1490234375
+biovil,brightness_increase,0.2,white,Infiltration,1,5119,0.13732748014747923,0.019535065442469232,0.000586051963274077,0.014846649736276616
+biovil,brightness_increase,0.2,white,Infiltration,2,5119,0.29159142258302134,0.003125610470795077,0.0,0.0013674545809728462
+biovil,brightness_increase,0.2,white,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Mass,0,5120,0.07929365054602086,0.1375,0.055859375,0.110546875
+biovil,brightness_increase,0.2,white,Mass,1,5119,0.23669206370215196,0.008790779449111155,0.0,0.0033209611252197693
+biovil,brightness_increase,0.2,white,Mass,2,5119,0.37686960975745654,0.002344207853096308,0.0,0.0001953506544246923
+biovil,brightness_increase,0.2,white,Mass,3,5119,0.5014070404659946,0.0003907013088493846,0.0,0.0
+biovil,brightness_increase,0.2,white,Mass,4,5119,0.6568848907870722,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.2,white,Nodule,0,5120,0.049084744468198126,0.196875,0.064453125,0.177734375
+biovil,brightness_increase,0.2,white,Nodule,1,5119,0.14583648549341385,0.02187927329556554,0.0001953506544246923,0.01426059777300254
+biovil,brightness_increase,0.2,white,Nodule,2,5119,0.24609393063985513,0.004102363742918539,0.0,0.0029302598163703846
+biovil,brightness_increase,0.2,white,Nodule,3,5119,0.3640909834663988,0.0027349091619456923,0.0,0.0003907013088493846
+biovil,brightness_increase,0.2,white,Nodule,4,5119,0.5437977172777108,0.001172103926548154,0.0,0.0
+biovil,brightness_increase,0.2,white,Pneumonia,0,5120,0.10248312573207356,0.11875,0.03125,0.096875
+biovil,brightness_increase,0.2,white,Pneumonia,1,5119,0.25369820652858927,0.007032623559288923,0.0,0.004102363742918539
+biovil,brightness_increase,0.2,white,Pneumonia,2,5119,0.39797614761366495,0.001172103926548154,0.0,0.000586051963274077
+biovil,brightness_increase,0.2,white,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Pneumothorax,0,5120,0.10817107134779472,0.145703125,0.0349609375,0.115234375
+biovil,brightness_increase,0.2,white,Pneumothorax,1,5119,0.29477926796940623,0.006641922250439539,0.0001953506544246923,0.0013674545809728462
+biovil,brightness_increase,0.2,white,Pneumothorax,2,5119,0.4413245847735611,0.0017581558898222308,0.0,0.0001953506544246923
+biovil,brightness_increase,0.2,white,Pneumothorax,3,5119,0.5671551313169537,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.2,white,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Consolidation,0,5120,0.07030834746851124,0.129296875,0.0212890625,0.123046875
+biovil,brightness_increase,0.2,white,Consolidation,1,5119,0.20970727172455486,0.005079117015042001,0.0,0.002344207853096308
+biovil,brightness_increase,0.2,white,Consolidation,2,5119,0.37857038571476564,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.2,white,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Edema,0,5120,0.053397283045896395,0.1404296875,0.003125,0.1400390625
+biovil,brightness_increase,0.2,white,Edema,1,5119,0.16283715616718838,0.004493065051767923,0.0,0.0035163117796444617
+biovil,brightness_increase,0.2,white,Edema,2,5119,0.2991210374705693,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.2,white,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Emphysema,0,5120,0.046019837703124164,0.1935546875,0.0896484375,0.152734375
+biovil,brightness_increase,0.2,white,Emphysema,1,5119,0.13653426767369686,0.028325844891580385,0.0025395585075210004,0.012697792537605002
+biovil,brightness_increase,0.2,white,Emphysema,2,5119,0.23282011081416534,0.007227974213713616,0.000586051963274077,0.001172103926548154
+biovil,brightness_increase,0.2,white,Emphysema,3,5119,0.3574410668150012,0.0033209611252197693,0.0,0.0
+biovil,brightness_increase,0.2,white,Emphysema,4,5119,0.5694384800586735,0.001172103926548154,0.0,0.0
+biovil,brightness_increase,0.2,white,Fibrosis,0,5120,0.05188814666547885,0.1521484375,0.0513671875,0.1267578125
+biovil,brightness_increase,0.2,white,Fibrosis,1,5119,0.1589123295872114,0.01680015628052354,0.0003907013088493846,0.008790779449111155
+biovil,brightness_increase,0.2,white,Fibrosis,2,5119,0.299188254945723,0.0029302598163703846,0.0,0.000586051963274077
+biovil,brightness_increase,0.2,white,Fibrosis,3,5119,0.4501405912864878,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.2,white,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,brightness_increase,0.2,white,Pleural Thickening,0,5120,0.06071265483132839,0.1828125,0.0740234375,0.1435546875
+biovil,brightness_increase,0.2,white,Pleural Thickening,1,5119,0.18437401876253354,0.01601875366282477,0.0003907013088493846,0.005469818323891385
+biovil,brightness_increase,0.2,white,Pleural Thickening,2,5119,0.32525594595236074,0.004102363742918539,0.0001953506544246923,0.000586051963274077
+biovil,brightness_increase,0.2,white,Pleural Thickening,3,5119,0.4594912373464741,0.0017581558898222308,0.0,0.0
+biovil,brightness_increase,0.2,white,Pleural Thickening,4,5119,0.6294384761955553,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.2,white,Hernia,0,5120,0.0376804136083712,0.1775390625,0.055859375,0.16328125
+biovil,brightness_increase,0.2,white,Hernia,1,5119,0.1257873609952241,0.022269974604414926,0.0009767532721234617,0.01504200039070131
+biovil,brightness_increase,0.2,white,Hernia,2,5119,0.2337566364973049,0.005274467669466693,0.0,0.0029302598163703846
+biovil,brightness_increase,0.2,white,Hernia,3,5119,0.3934870371911115,0.0019535065442469234,0.0,0.0007814026176987692
+biovil,brightness_increase,0.2,white,Hernia,4,5119,0.6636819591449662,0.0007814026176987692,0.0,0.0001953506544246923
+biovil,brightness_increase,0.2,white,No Finding,0,5120,0.07563564749807045,0.1283203125,0.025,0.118359375
+biovil,brightness_increase,0.2,white,No Finding,1,5119,0.19660383111173332,0.012111740574330924,0.0,0.009767532721234616
+biovil,brightness_increase,0.2,white,No Finding,2,5119,0.301774143453146,0.0025395585075210004,0.0,0.001172103926548154
+biovil,brightness_increase,0.2,white,No Finding,3,5119,0.4468854983276105,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.2,white,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,brightness_increase,0.25,white,Atelectasis,0,5120,0.0498772017389246,0.15,0.014453125,0.144921875
+biovil,brightness_increase,0.25,white,Atelectasis,1,5119,0.13918743070781697,0.019925766751318616,0.0007814026176987692,0.016604805626098847
+biovil,brightness_increase,0.25,white,Atelectasis,2,5119,0.24009433547322337,0.006446571596014847,0.0003907013088493846,0.004688415706192616
+biovil,brightness_increase,0.25,white,Atelectasis,3,5119,0.38352442809757264,0.0009767532721234617,0.0,0.0
+biovil,brightness_increase,0.25,white,Atelectasis,4,5119,0.6584311273440316,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.25,white,Cardiomegaly,0,5120,0.032392868544472,0.2189453125,0.0435546875,0.2185546875
+biovil,brightness_increase,0.25,white,Cardiomegaly,1,5119,0.09877221511391818,0.031256104707950774,0.001172103926548154,0.027153740965032234
+biovil,brightness_increase,0.25,white,Cardiomegaly,2,5119,0.1807991440606051,0.011721039265481539,0.000586051963274077,0.007618675522563001
+biovil,brightness_increase,0.25,white,Cardiomegaly,3,5119,0.34685924181681727,0.003907013088493847,0.0001953506544246923,0.0015628052353975385
+biovil,brightness_increase,0.25,white,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,brightness_increase,0.25,white,Effusion,0,5120,0.07946554341116885,0.1486328125,0.0201171875,0.1373046875
+biovil,brightness_increase,0.25,white,Effusion,1,5119,0.22097370231042476,0.012307091228755616,0.000586051963274077,0.008790779449111155
+biovil,brightness_increase,0.25,white,Effusion,2,5119,0.3489137314551595,0.006251220941590154,0.0,0.0021488571986716157
+biovil,brightness_increase,0.25,white,Effusion,3,5119,0.4928673988404843,0.0007814026176987692,0.0001953506544246923,0.0
+biovil,brightness_increase,0.25,white,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,brightness_increase,0.25,white,Infiltration,0,5120,0.0391904086486926,0.2056640625,0.059375,0.1857421875
+biovil,brightness_increase,0.25,white,Infiltration,1,5119,0.13732748014747923,0.03438171517874585,0.0009767532721234617,0.02617698769290877
+biovil,brightness_increase,0.25,white,Infiltration,2,5119,0.29159142258302134,0.007814026176987694,0.0003907013088493846,0.0021488571986716157
+biovil,brightness_increase,0.25,white,Infiltration,3,5119,0.47615755855239017,0.001172103926548154,0.0,0.0001953506544246923
+biovil,brightness_increase,0.25,white,Infiltration,4,5119,0.6663574267810227,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.25,white,Mass,0,5120,0.07929365054602086,0.173046875,0.0736328125,0.1373046875
+biovil,brightness_increase,0.25,white,Mass,1,5119,0.23669206370215196,0.01855831217034577,0.001172103926548154,0.006837272904864231
+biovil,brightness_increase,0.25,white,Mass,2,5119,0.37686960975745654,0.007423324868138308,0.0009767532721234617,0.001172103926548154
+biovil,brightness_increase,0.25,white,Mass,3,5119,0.5014070404659946,0.0015628052353975385,0.0001953506544246923,0.0
+biovil,brightness_increase,0.25,white,Mass,4,5119,0.6568848907870722,0.0001953506544246923,0.0003907013088493846,0.0
+biovil,brightness_increase,0.25,white,Nodule,0,5120,0.049084744468198126,0.23203125,0.0802734375,0.208203125
+biovil,brightness_increase,0.25,white,Nodule,1,5119,0.14583648549341385,0.042391092010158234,0.0019535065442469234,0.027935143582731
+biovil,brightness_increase,0.25,white,Nodule,2,5119,0.24609393063985513,0.011330337956632155,0.0001953506544246923,0.005860519632740769
+biovil,brightness_increase,0.25,white,Nodule,3,5119,0.3640909834663988,0.005274467669466693,0.0,0.001172103926548154
+biovil,brightness_increase,0.25,white,Nodule,4,5119,0.5437977172777108,0.0025395585075210004,0.0001953506544246923,0.0
+biovil,brightness_increase,0.25,white,Pneumonia,0,5120,0.10248312573207356,0.1431640625,0.04140625,0.1201171875
+biovil,brightness_increase,0.25,white,Pneumonia,1,5119,0.25369820652858927,0.01582340300840008,0.000586051963274077,0.008204727485837077
+biovil,brightness_increase,0.25,white,Pneumonia,2,5119,0.39797614761366495,0.004493065051767923,0.000586051963274077,0.0019535065442469234
+biovil,brightness_increase,0.25,white,Pneumonia,3,5119,0.5430916441993747,0.001172103926548154,0.0001953506544246923,0.0
+biovil,brightness_increase,0.25,white,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,brightness_increase,0.25,white,Pneumothorax,0,5120,0.10817107134779472,0.1755859375,0.044921875,0.1404296875
+biovil,brightness_increase,0.25,white,Pneumothorax,1,5119,0.29477926796940623,0.01426059777300254,0.000586051963274077,0.005274467669466693
+biovil,brightness_increase,0.25,white,Pneumothorax,2,5119,0.4413245847735611,0.0035163117796444617,0.0001953506544246923,0.0015628052353975385
+biovil,brightness_increase,0.25,white,Pneumothorax,3,5119,0.5671551313169537,0.0021488571986716157,0.0001953506544246923,0.0001953506544246923
+biovil,brightness_increase,0.25,white,Pneumothorax,4,5119,0.7050298980353027,0.000586051963274077,0.0,0.0
+biovil,brightness_increase,0.25,white,Consolidation,0,5120,0.07030834746851124,0.163671875,0.02578125,0.15625
+biovil,brightness_increase,0.25,white,Consolidation,1,5119,0.20970727172455486,0.013674545809728463,0.0003907013088493846,0.009181480757960539
+biovil,brightness_increase,0.25,white,Consolidation,2,5119,0.37857038571476564,0.001172103926548154,0.0001953506544246923,0.0007814026176987692
+biovil,brightness_increase,0.25,white,Consolidation,3,5119,0.5479047085690814,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,brightness_increase,0.25,white,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,brightness_increase,0.25,white,Edema,0,5120,0.053397283045896395,0.1751953125,0.004296875,0.1716796875
+biovil,brightness_increase,0.25,white,Edema,1,5119,0.16283715616718838,0.012502441883180308,0.0,0.009962883375659308
+biovil,brightness_increase,0.25,white,Edema,2,5119,0.2991210374705693,0.0021488571986716157,0.0001953506544246923,0.0007814026176987692
+biovil,brightness_increase,0.25,white,Edema,3,5119,0.47393998839597384,0.0003907013088493846,0.0,0.0
+biovil,brightness_increase,0.25,white,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,brightness_increase,0.25,white,Emphysema,0,5120,0.046019837703124164,0.2322265625,0.1177734375,0.1828125
+biovil,brightness_increase,0.25,white,Emphysema,1,5119,0.13653426767369686,0.05294002734909162,0.007227974213713616,0.021683922641140847
+biovil,brightness_increase,0.25,white,Emphysema,2,5119,0.23282011081416534,0.015237351045126002,0.0015628052353975385,0.004493065051767923
+biovil,brightness_increase,0.25,white,Emphysema,3,5119,0.3574410668150012,0.007814026176987694,0.0009767532721234617,0.001172103926548154
+biovil,brightness_increase,0.25,white,Emphysema,4,5119,0.5694384800586735,0.003125610470795077,0.0001953506544246923,0.0
+biovil,brightness_increase,0.25,white,Fibrosis,0,5120,0.05188814666547885,0.18828125,0.069140625,0.1568359375
+biovil,brightness_increase,0.25,white,Fibrosis,1,5119,0.1589123295872114,0.028716546200429773,0.002344207853096308,0.01680015628052354
+biovil,brightness_increase,0.25,white,Fibrosis,2,5119,0.299188254945723,0.007814026176987694,0.0001953506544246923,0.0033209611252197693
+biovil,brightness_increase,0.25,white,Fibrosis,3,5119,0.4501405912864878,0.001172103926548154,0.0001953506544246923,0.0001953506544246923
+biovil,brightness_increase,0.25,white,Fibrosis,4,5119,0.6586915515519323,0.0001953506544246923,0.0,0.0
+biovil,brightness_increase,0.25,white,Pleural Thickening,0,5120,0.06071265483132839,0.2142578125,0.0923828125,0.1701171875
+biovil,brightness_increase,0.25,white,Pleural Thickening,1,5119,0.18437401876253354,0.03418636452432116,0.0027349091619456923,0.012893143192029694
+biovil,brightness_increase,0.25,white,Pleural Thickening,2,5119,0.32525594595236074,0.01093963664778277,0.0009767532721234617,0.002344207853096308
+biovil,brightness_increase,0.25,white,Pleural Thickening,3,5119,0.4594912373464741,0.004493065051767923,0.0007814026176987692,0.0003907013088493846
+biovil,brightness_increase,0.25,white,Pleural Thickening,4,5119,0.6294384761955553,0.0009767532721234617,0.0,0.0
+biovil,brightness_increase,0.25,white,Hernia,0,5120,0.0376804136083712,0.21328125,0.076171875,0.1943359375
+biovil,brightness_increase,0.25,white,Hernia,1,5119,0.1257873609952241,0.036921273686266846,0.0029302598163703846,0.026372338347333463
+biovil,brightness_increase,0.25,white,Hernia,2,5119,0.2337566364973049,0.011330337956632155,0.0009767532721234617,0.007814026176987694
+biovil,brightness_increase,0.25,white,Hernia,3,5119,0.3934870371911115,0.006251220941590154,0.0001953506544246923,0.0029302598163703846
+biovil,brightness_increase,0.25,white,Hernia,4,5119,0.6636819591449662,0.0009767532721234617,0.0001953506544246923,0.0001953506544246923
+biovil,brightness_increase,0.25,white,No Finding,0,5120,0.07563564749807045,0.1515625,0.0328125,0.140234375
+biovil,brightness_increase,0.25,white,No Finding,1,5119,0.19660383111173332,0.02441883180308654,0.000586051963274077,0.01855831217034577
+biovil,brightness_increase,0.25,white,No Finding,2,5119,0.301774143453146,0.007227974213713616,0.0,0.0035163117796444617
+biovil,brightness_increase,0.25,white,No Finding,3,5119,0.4468854983276105,0.0021488571986716157,0.0,0.000586051963274077
+biovil,brightness_increase,0.25,white,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,brightness_increase,0.3,white,Atelectasis,0,5120,0.0498772017389246,0.1767578125,0.023828125,0.1708984375
+biovil,brightness_increase,0.3,white,Atelectasis,1,5119,0.13918743070781697,0.03633522172299277,0.0042977143973432315,0.03027935143582731
+biovil,brightness_increase,0.3,white,Atelectasis,2,5119,0.24009433547322337,0.013479195155303771,0.002344207853096308,0.009572182066809924
+biovil,brightness_increase,0.3,white,Atelectasis,3,5119,0.38352442809757264,0.007618675522563001,0.0001953506544246923,0.0021488571986716157
+biovil,brightness_increase,0.3,white,Atelectasis,4,5119,0.6584311273440316,0.001172103926548154,0.0,0.0001953506544246923
+biovil,brightness_increase,0.3,white,Cardiomegaly,0,5120,0.032392868544472,0.2537109375,0.067578125,0.2431640625
+biovil,brightness_increase,0.3,white,Cardiomegaly,1,5119,0.09877221511391818,0.048251611642899005,0.009376831412385232,0.04219574135573354
+biovil,brightness_increase,0.3,white,Cardiomegaly,2,5119,0.1807991440606051,0.01933971478804454,0.0033209611252197693,0.012893143192029694
+biovil,brightness_increase,0.3,white,Cardiomegaly,3,5119,0.34685924181681727,0.008204727485837077,0.001172103926548154,0.0035163117796444617
+biovil,brightness_increase,0.3,white,Cardiomegaly,4,5119,0.684772704286084,0.0009767532721234617,0.0,0.0
+biovil,brightness_increase,0.3,white,Effusion,0,5120,0.07946554341116885,0.18203125,0.028125,0.1701171875
+biovil,brightness_increase,0.3,white,Effusion,1,5119,0.22097370231042476,0.03262355928892362,0.0025395585075210004,0.022856026567689
+biovil,brightness_increase,0.3,white,Effusion,2,5119,0.3489137314551595,0.015237351045126002,0.0019535065442469234,0.005665168978316077
+biovil,brightness_increase,0.3,white,Effusion,3,5119,0.4928673988404843,0.004102363742918539,0.0013674545809728462,0.0003907013088493846
+biovil,brightness_increase,0.3,white,Effusion,4,5119,0.6807991278246069,0.0009767532721234617,0.0001953506544246923,0.0
+biovil,brightness_increase,0.3,white,Infiltration,0,5120,0.0391904086486926,0.23984375,0.0779296875,0.219921875
+biovil,brightness_increase,0.3,white,Infiltration,1,5119,0.13732748014747923,0.05235397538581754,0.004493065051767923,0.03867942957608908
+biovil,brightness_increase,0.3,white,Infiltration,2,5119,0.29159142258302134,0.016409454971674155,0.002344207853096308,0.006837272904864231
+biovil,brightness_increase,0.3,white,Infiltration,3,5119,0.47615755855239017,0.0035163117796444617,0.0009767532721234617,0.0007814026176987692
+biovil,brightness_increase,0.3,white,Infiltration,4,5119,0.6663574267810227,0.0007814026176987692,0.0001953506544246923,0.0
+biovil,brightness_increase,0.3,white,Mass,0,5120,0.07929365054602086,0.203125,0.0943359375,0.1623046875
+biovil,brightness_increase,0.3,white,Mass,1,5119,0.23669206370215196,0.03633522172299277,0.006446571596014847,0.011721039265481539
+biovil,brightness_increase,0.3,white,Mass,2,5119,0.37686960975745654,0.01699550693494823,0.0021488571986716157,0.0021488571986716157
+biovil,brightness_increase,0.3,white,Mass,3,5119,0.5014070404659946,0.007618675522563001,0.003711662434069154,0.0001953506544246923
+biovil,brightness_increase,0.3,white,Mass,4,5119,0.6568848907870722,0.0017581558898222308,0.0009767532721234617,0.0
+biovil,brightness_increase,0.3,white,Nodule,0,5120,0.049084744468198126,0.2787109375,0.09921875,0.2533203125
+biovil,brightness_increase,0.3,white,Nodule,1,5119,0.14583648549341385,0.07423324868138308,0.00840007814026177,0.04864231295174839
+biovil,brightness_increase,0.3,white,Nodule,2,5119,0.24609393063985513,0.02949794881812854,0.0019535065442469234,0.01426059777300254
+biovil,brightness_increase,0.3,white,Nodule,3,5119,0.3640909834663988,0.01504200039070131,0.0019535065442469234,0.003907013088493847
+biovil,brightness_increase,0.3,white,Nodule,4,5119,0.5437977172777108,0.005665168978316077,0.0003907013088493846,0.0
+biovil,brightness_increase,0.3,white,Pneumonia,0,5120,0.10248312573207356,0.176171875,0.0521484375,0.1482421875
+biovil,brightness_increase,0.3,white,Pneumonia,1,5119,0.25369820652858927,0.028716546200429773,0.004102363742918539,0.013088493846454385
+biovil,brightness_increase,0.3,white,Pneumonia,2,5119,0.39797614761366495,0.013869896464153155,0.0035163117796444617,0.003125610470795077
+biovil,brightness_increase,0.3,white,Pneumonia,3,5119,0.5430916441993747,0.004883766360617308,0.0013674545809728462,0.0003907013088493846
+biovil,brightness_increase,0.3,white,Pneumonia,4,5119,0.6936870524979389,0.0007814026176987692,0.0001953506544246923,0.0
+biovil,brightness_increase,0.3,white,Pneumothorax,0,5120,0.10817107134779472,0.205859375,0.0572265625,0.1638671875
+biovil,brightness_increase,0.3,white,Pneumothorax,1,5119,0.29477926796940623,0.03379566321547177,0.003125610470795077,0.013674545809728463
+biovil,brightness_increase,0.3,white,Pneumothorax,2,5119,0.4413245847735611,0.01426059777300254,0.001172103926548154,0.004688415706192616
+biovil,brightness_increase,0.3,white,Pneumothorax,3,5119,0.5671551313169537,0.011134987302207463,0.0025395585075210004,0.0015628052353975385
+biovil,brightness_increase,0.3,white,Pneumothorax,4,5119,0.7050298980353027,0.006837272904864231,0.001172103926548154,0.000586051963274077
+biovil,brightness_increase,0.3,white,Consolidation,0,5120,0.07030834746851124,0.2052734375,0.033984375,0.193359375
+biovil,brightness_increase,0.3,white,Consolidation,1,5119,0.20970727172455486,0.03418636452432116,0.0029302598163703846,0.022465325258839618
+biovil,brightness_increase,0.3,white,Consolidation,2,5119,0.37857038571476564,0.0035163117796444617,0.0019535065442469234,0.0009767532721234617
+biovil,brightness_increase,0.3,white,Consolidation,3,5119,0.5479047085690814,0.0007814026176987692,0.0003907013088493846,0.0001953506544246923
+biovil,brightness_increase,0.3,white,Consolidation,4,5119,0.7317984870473012,0.0003907013088493846,0.0001953506544246923,0.0
+biovil,brightness_increase,0.3,white,Edema,0,5120,0.053397283045896395,0.216015625,0.0072265625,0.209375
+biovil,brightness_increase,0.3,white,Edema,1,5119,0.16283715616718838,0.023832779839812464,0.002344207853096308,0.01758155889822231
+biovil,brightness_increase,0.3,white,Edema,2,5119,0.2991210374705693,0.004102363742918539,0.000586051963274077,0.0009767532721234617
+biovil,brightness_increase,0.3,white,Edema,3,5119,0.47393998839597384,0.0007814026176987692,0.000586051963274077,0.0
+biovil,brightness_increase,0.3,white,Edema,4,5119,0.6814838623192285,0.0001953506544246923,0.0003907013088493846,0.0
+biovil,brightness_increase,0.3,white,Emphysema,0,5120,0.046019837703124164,0.2671875,0.1435546875,0.21796875
+biovil,brightness_increase,0.3,white,Emphysema,1,5119,0.13653426767369686,0.08341472943934362,0.01426059777300254,0.04297714397343231
+biovil,brightness_increase,0.3,white,Emphysema,2,5119,0.23282011081416534,0.03653057237741746,0.007618675522563001,0.011525688611056847
+biovil,brightness_increase,0.3,white,Emphysema,3,5119,0.3574410668150012,0.021488571986716155,0.005274467669466693,0.0021488571986716157
+biovil,brightness_increase,0.3,white,Emphysema,4,5119,0.5694384800586735,0.007814026176987694,0.0017581558898222308,0.0
+biovil,brightness_increase,0.3,white,Fibrosis,0,5120,0.05188814666547885,0.225390625,0.092578125,0.191796875
+biovil,brightness_increase,0.3,white,Fibrosis,1,5119,0.1589123295872114,0.052549326040242234,0.007423324868138308,0.026958390310607542
+biovil,brightness_increase,0.3,white,Fibrosis,2,5119,0.299188254945723,0.017972260207071693,0.005274467669466693,0.005665168978316077
+biovil,brightness_increase,0.3,white,Fibrosis,3,5119,0.4501405912864878,0.003907013088493847,0.0007814026176987692,0.0001953506544246923
+biovil,brightness_increase,0.3,white,Fibrosis,4,5119,0.6586915515519323,0.0009767532721234617,0.0003907013088493846,0.0
+biovil,brightness_increase,0.3,white,Pleural Thickening,0,5120,0.06071265483132839,0.2583984375,0.116015625,0.2080078125
+biovil,brightness_increase,0.3,white,Pleural Thickening,1,5119,0.18437401876253354,0.06563781988669662,0.00840007814026177,0.029888650126977924
+biovil,brightness_increase,0.3,white,Pleural Thickening,2,5119,0.32525594595236074,0.027544442273881618,0.004688415706192616,0.008790779449111155
+biovil,brightness_increase,0.3,white,Pleural Thickening,3,5119,0.4594912373464741,0.014455948427427232,0.005469818323891385,0.0007814026176987692
+biovil,brightness_increase,0.3,white,Pleural Thickening,4,5119,0.6294384761955553,0.002344207853096308,0.0007814026176987692,0.0
+biovil,brightness_increase,0.3,white,Hernia,0,5120,0.0376804136083712,0.2546875,0.0970703125,0.2349609375
+biovil,brightness_increase,0.3,white,Hernia,1,5119,0.1257873609952241,0.07052158624731393,0.011330337956632155,0.0509865208048447
+biovil,brightness_increase,0.3,white,Hernia,2,5119,0.2337566364973049,0.02422348114866185,0.003125610470795077,0.017190857589372926
+biovil,brightness_increase,0.3,white,Hernia,3,5119,0.3934870371911115,0.018362961515921077,0.0007814026176987692,0.007227974213713616
+biovil,brightness_increase,0.3,white,Hernia,4,5119,0.6636819591449662,0.0027349091619456923,0.0003907013088493846,0.0007814026176987692
+biovil,brightness_increase,0.3,white,No Finding,0,5120,0.07563564749807045,0.184765625,0.0439453125,0.1681640625
+biovil,brightness_increase,0.3,white,No Finding,1,5119,0.19660383111173332,0.040046884157061924,0.0027349091619456923,0.028911896854854464
+biovil,brightness_increase,0.3,white,No Finding,2,5119,0.301774143453146,0.016409454971674155,0.0019535065442469234,0.009376831412385232
+biovil,brightness_increase,0.3,white,No Finding,3,5119,0.4468854983276105,0.009767532721234616,0.0007814026176987692,0.002344207853096308
+biovil,brightness_increase,0.3,white,No Finding,4,5119,0.6896189286444357,0.0015628052353975385,0.0001953506544246923,0.0001953506544246923
+biovil,brightness_increase,0.35,white,Atelectasis,0,5120,0.0498772017389246,0.1982421875,0.0388671875,0.1904296875
+biovil,brightness_increase,0.35,white,Atelectasis,1,5119,0.13918743070781697,0.057433092400859545,0.012307091228755616,0.04473529986325454
+biovil,brightness_increase,0.35,white,Atelectasis,2,5119,0.24009433547322337,0.028130494237155693,0.009572182066809924,0.01680015628052354
+biovil,brightness_increase,0.35,white,Atelectasis,3,5119,0.38352442809757264,0.01504200039070131,0.003125610470795077,0.005469818323891385
+biovil,brightness_increase,0.35,white,Atelectasis,4,5119,0.6584311273440316,0.004883766360617308,0.0003907013088493846,0.0001953506544246923
+biovil,brightness_increase,0.35,white,Cardiomegaly,0,5120,0.032392868544472,0.28828125,0.093359375,0.2720703125
+biovil,brightness_increase,0.35,white,Cardiomegaly,1,5119,0.09877221511391818,0.08009376831412385,0.02422348114866185,0.06485641726899785
+biovil,brightness_increase,0.35,white,Cardiomegaly,2,5119,0.1807991440606051,0.03281890994334831,0.015432701699550693,0.019730416096893924
+biovil,brightness_increase,0.35,white,Cardiomegaly,3,5119,0.34685924181681727,0.017776909552647,0.006837272904864231,0.006055870287165462
+biovil,brightness_increase,0.35,white,Cardiomegaly,4,5119,0.684772704286084,0.0019535065442469234,0.001172103926548154,0.0
+biovil,brightness_increase,0.35,white,Effusion,0,5120,0.07946554341116885,0.2271484375,0.04296875,0.2115234375
+biovil,brightness_increase,0.35,white,Effusion,1,5119,0.22097370231042476,0.05919124829068177,0.007032623559288923,0.04121898808361008
+biovil,brightness_increase,0.35,white,Effusion,2,5119,0.3489137314551595,0.03281890994334831,0.008595428794686463,0.011525688611056847
+biovil,brightness_increase,0.35,white,Effusion,3,5119,0.4928673988404843,0.01699550693494823,0.0042977143973432315,0.0019535065442469234
+biovil,brightness_increase,0.35,white,Effusion,4,5119,0.6807991278246069,0.007423324868138308,0.002344207853096308,0.0
+biovil,brightness_increase,0.35,white,Infiltration,0,5120,0.0391904086486926,0.2859375,0.1060546875,0.2560546875
+biovil,brightness_increase,0.35,white,Infiltration,1,5119,0.13732748014747923,0.07833561242430162,0.013088493846454385,0.052549326040242234
+biovil,brightness_increase,0.35,white,Infiltration,2,5119,0.29159142258302134,0.027544442273881618,0.009572182066809924,0.010158234030084002
+biovil,brightness_increase,0.35,white,Infiltration,3,5119,0.47615755855239017,0.008009376831412385,0.005274467669466693,0.0003907013088493846
+biovil,brightness_increase,0.35,white,Infiltration,4,5119,0.6663574267810227,0.0027349091619456923,0.0017581558898222308,0.0
+biovil,brightness_increase,0.35,white,Mass,0,5120,0.07929365054602086,0.239453125,0.119140625,0.1939453125
+biovil,brightness_increase,0.35,white,Mass,1,5119,0.23669206370215196,0.06739597577651885,0.018949013479195156,0.021683922641140847
+biovil,brightness_increase,0.35,white,Mass,2,5119,0.37686960975745654,0.038093377612815005,0.010158234030084002,0.003711662434069154
+biovil,brightness_increase,0.35,white,Mass,3,5119,0.5014070404659946,0.018753662824770465,0.010548935338933385,0.0003907013088493846
+biovil,brightness_increase,0.35,white,Mass,4,5119,0.6568848907870722,0.007814026176987694,0.005860519632740769,0.0
+biovil,brightness_increase,0.35,white,Nodule,0,5120,0.049084744468198126,0.321875,0.13515625,0.295703125
+biovil,brightness_increase,0.35,white,Nodule,1,5119,0.14583648549341385,0.11877319789021293,0.018167610861496385,0.08321937878491893
+biovil,brightness_increase,0.35,white,Nodule,2,5119,0.24609393063985513,0.053916780621215084,0.007814026176987694,0.027153740965032234
+biovil,brightness_increase,0.35,white,Nodule,3,5119,0.3640909834663988,0.03281890994334831,0.004883766360617308,0.009962883375659308
+biovil,brightness_increase,0.35,white,Nodule,4,5119,0.5437977172777108,0.011721039265481539,0.003125610470795077,0.0
+biovil,brightness_increase,0.35,white,Pneumonia,0,5120,0.10248312573207356,0.214453125,0.0763671875,0.1775390625
+biovil,brightness_increase,0.35,white,Pneumonia,1,5119,0.25369820652858927,0.05196327407696816,0.013479195155303771,0.024028130494237156
+biovil,brightness_increase,0.35,white,Pneumonia,2,5119,0.39797614761366495,0.028716546200429773,0.011330337956632155,0.006641922250439539
+biovil,brightness_increase,0.35,white,Pneumonia,3,5119,0.5430916441993747,0.012307091228755616,0.006251220941590154,0.000586051963274077
+biovil,brightness_increase,0.35,white,Pneumonia,4,5119,0.6936870524979389,0.0042977143973432315,0.0015628052353975385,0.0
+biovil,brightness_increase,0.35,white,Pneumothorax,0,5120,0.10817107134779472,0.2443359375,0.0853515625,0.193359375
+biovil,brightness_increase,0.35,white,Pneumothorax,1,5119,0.29477926796940623,0.06329361203360032,0.008986130103535847,0.027349091619456926
+biovil,brightness_increase,0.35,white,Pneumothorax,2,5119,0.4413245847735611,0.03789802695839031,0.007618675522563001,0.015432701699550693
+biovil,brightness_increase,0.35,white,Pneumothorax,3,5119,0.5671551313169537,0.033014260597773,0.007032623559288923,0.005079117015042001
+biovil,brightness_increase,0.35,white,Pneumothorax,4,5119,0.7050298980353027,0.018949013479195156,0.004493065051767923,0.0
+biovil,brightness_increase,0.35,white,Consolidation,0,5120,0.07030834746851124,0.2580078125,0.0486328125,0.2404296875
+biovil,brightness_increase,0.35,white,Consolidation,1,5119,0.20970727172455486,0.06348896268802501,0.008790779449111155,0.042391092010158234
+biovil,brightness_increase,0.35,white,Consolidation,2,5119,0.37857038571476564,0.013674545809728463,0.008009376831412385,0.0013674545809728462
+biovil,brightness_increase,0.35,white,Consolidation,3,5119,0.5479047085690814,0.003125610470795077,0.0017581558898222308,0.0001953506544246923
+biovil,brightness_increase,0.35,white,Consolidation,4,5119,0.7317984870473012,0.004102363742918539,0.004102363742918539,0.0
+biovil,brightness_increase,0.35,white,Edema,0,5120,0.053397283045896395,0.25390625,0.0138671875,0.2482421875
+biovil,brightness_increase,0.35,white,Edema,1,5119,0.16283715616718838,0.048251611642899005,0.005860519632740769,0.033014260597773
+biovil,brightness_increase,0.35,white,Edema,2,5119,0.2991210374705693,0.012697792537605002,0.004883766360617308,0.0035163117796444617
+biovil,brightness_increase,0.35,white,Edema,3,5119,0.47393998839597384,0.0027349091619456923,0.001172103926548154,0.0
+biovil,brightness_increase,0.35,white,Edema,4,5119,0.6814838623192285,0.003125610470795077,0.0035163117796444617,0.0
+biovil,brightness_increase,0.35,white,Emphysema,0,5120,0.046019837703124164,0.301953125,0.176953125,0.25390625
+biovil,brightness_increase,0.35,white,Emphysema,1,5119,0.13653426767369686,0.1246337175229537,0.03887478023051377,0.0636843133424497
+biovil,brightness_increase,0.35,white,Emphysema,2,5119,0.23282011081416534,0.06387966399687439,0.02441883180308654,0.01680015628052354
+biovil,brightness_increase,0.35,white,Emphysema,3,5119,0.3574410668150012,0.03867942957608908,0.01601875366282477,0.003125610470795077
+biovil,brightness_increase,0.35,white,Emphysema,4,5119,0.5694384800586735,0.01426059777300254,0.004493065051767923,0.0
+biovil,brightness_increase,0.35,white,Fibrosis,0,5120,0.05188814666547885,0.265625,0.128125,0.216015625
+biovil,brightness_increase,0.35,white,Fibrosis,1,5119,0.1589123295872114,0.07794491111545224,0.021488571986716155,0.0408282867747607
+biovil,brightness_increase,0.35,white,Fibrosis,2,5119,0.299188254945723,0.030670052744676695,0.015237351045126002,0.006837272904864231
+biovil,brightness_increase,0.35,white,Fibrosis,3,5119,0.4501405912864878,0.010548935338933385,0.008009376831412385,0.0001953506544246923
+biovil,brightness_increase,0.35,white,Fibrosis,4,5119,0.6586915515519323,0.0033209611252197693,0.003125610470795077,0.0
+biovil,brightness_increase,0.35,white,Pleural Thickening,0,5120,0.06071265483132839,0.301171875,0.151171875,0.24453125
+biovil,brightness_increase,0.35,white,Pleural Thickening,1,5119,0.18437401876253354,0.09474506739597578,0.021488571986716155,0.050791170150420006
+biovil,brightness_increase,0.35,white,Pleural Thickening,2,5119,0.32525594595236074,0.05782379370970893,0.016409454971674155,0.01680015628052354
+biovil,brightness_increase,0.35,white,Pleural Thickening,3,5119,0.4594912373464741,0.030865403399101387,0.01582340300840008,0.0017581558898222308
+biovil,brightness_increase,0.35,white,Pleural Thickening,4,5119,0.6294384761955553,0.006446571596014847,0.003711662434069154,0.0
+biovil,brightness_increase,0.35,white,Hernia,0,5120,0.0376804136083712,0.29765625,0.1373046875,0.28359375
+biovil,brightness_increase,0.35,white,Hernia,1,5119,0.1257873609952241,0.10588005469818323,0.028325844891580385,0.0816565735495214
+biovil,brightness_increase,0.35,white,Hernia,2,5119,0.2337566364973049,0.04903301426059777,0.011330337956632155,0.03106075405352608
+biovil,brightness_increase,0.35,white,Hernia,3,5119,0.3934870371911115,0.03770267630396562,0.007423324868138308,0.013674545809728463
+biovil,brightness_increase,0.35,white,Hernia,4,5119,0.6636819591449662,0.009181480757960539,0.000586051963274077,0.0009767532721234617
+biovil,brightness_increase,0.35,white,No Finding,0,5120,0.07563564749807045,0.2212890625,0.062109375,0.20390625
+biovil,brightness_increase,0.35,white,No Finding,1,5119,0.19660383111173332,0.05645633912873608,0.008986130103535847,0.04219574135573354
+biovil,brightness_increase,0.35,white,No Finding,2,5119,0.301774143453146,0.029888650126977924,0.007618675522563001,0.014065247118577847
+biovil,brightness_increase,0.35,white,No Finding,3,5119,0.4468854983276105,0.022074623949990234,0.004883766360617308,0.004688415706192616
+biovil,brightness_increase,0.35,white,No Finding,4,5119,0.6896189286444357,0.006446571596014847,0.0013674545809728462,0.0
+biovil,brightness_increase,0.4,white,Atelectasis,0,5120,0.0498772017389246,0.2326171875,0.0712890625,0.215234375
+biovil,brightness_increase,0.4,white,Atelectasis,1,5119,0.13918743070781697,0.08263332682164486,0.034577065833170544,0.060949404180504006
+biovil,brightness_increase,0.4,white,Atelectasis,2,5119,0.24009433547322337,0.043172494627857,0.02090252002344208,0.025395585075210003
+biovil,brightness_increase,0.4,white,Atelectasis,3,5119,0.38352442809757264,0.033404961906622385,0.013283844500879077,0.009376831412385232
+biovil,brightness_increase,0.4,white,Atelectasis,4,5119,0.6584311273440316,0.013674545809728463,0.0035163117796444617,0.001172103926548154
+biovil,brightness_increase,0.4,white,Cardiomegaly,0,5120,0.032392868544472,0.315625,0.141015625,0.3005859375
+biovil,brightness_increase,0.4,white,Cardiomegaly,1,5119,0.09877221511391818,0.11271732760304747,0.0484469622973237,0.09103340496190662
+biovil,brightness_increase,0.4,white,Cardiomegaly,2,5119,0.1807991440606051,0.05294002734909162,0.035553819105294,0.027935143582731
+biovil,brightness_increase,0.4,white,Cardiomegaly,3,5119,0.34685924181681727,0.03360031256104708,0.028716546200429773,0.007032623559288923
+biovil,brightness_increase,0.4,white,Cardiomegaly,4,5119,0.684772704286084,0.007618675522563001,0.004102363742918539,0.0001953506544246923
+biovil,brightness_increase,0.4,white,Effusion,0,5120,0.07946554341116885,0.2671875,0.067578125,0.2462890625
+biovil,brightness_increase,0.4,white,Effusion,1,5119,0.22097370231042476,0.09865208048446962,0.02090252002344208,0.05762844305528424
+biovil,brightness_increase,0.4,white,Effusion,2,5119,0.3489137314551595,0.05469818323891385,0.018167610861496385,0.016604805626098847
+biovil,brightness_increase,0.4,white,Effusion,3,5119,0.4928673988404843,0.03008400078140262,0.013479195155303771,0.0033209611252197693
+biovil,brightness_increase,0.4,white,Effusion,4,5119,0.6807991278246069,0.019730416096893924,0.009767532721234616,0.0
+biovil,brightness_increase,0.4,white,Infiltration,0,5120,0.0391904086486926,0.3255859375,0.1447265625,0.28828125
+biovil,brightness_increase,0.4,white,Infiltration,1,5119,0.13732748014747923,0.11154522367649931,0.03281890994334831,0.0689587810119164
+biovil,brightness_increase,0.4,white,Infiltration,2,5119,0.29159142258302134,0.05000976753272123,0.023637429185387773,0.014846649736276616
+biovil,brightness_increase,0.4,white,Infiltration,3,5119,0.47615755855239017,0.023442078530963077,0.021293221332291463,0.0001953506544246923
+biovil,brightness_increase,0.4,white,Infiltration,4,5119,0.6663574267810227,0.010744285993358077,0.009962883375659308,0.0
+biovil,brightness_increase,0.4,white,Mass,0,5120,0.07929365054602086,0.273046875,0.159375,0.2212890625
+biovil,brightness_increase,0.4,white,Mass,1,5119,0.23669206370215196,0.10021488571986716,0.0408282867747607,0.03203750732564954
+biovil,brightness_increase,0.4,white,Mass,2,5119,0.37686960975745654,0.06680992381324477,0.027544442273881618,0.006446571596014847
+biovil,brightness_increase,0.4,white,Mass,3,5119,0.5014070404659946,0.04219574135573354,0.029107247509279156,0.000586051963274077
+biovil,brightness_increase,0.4,white,Mass,4,5119,0.6568848907870722,0.017972260207071693,0.014846649736276616,0.0
+biovil,brightness_increase,0.4,white,Nodule,0,5120,0.049084744468198126,0.3638671875,0.1755859375,0.3369140625
+biovil,brightness_increase,0.4,white,Nodule,1,5119,0.14583648549341385,0.1680015628052354,0.044930650517679235,0.1220941590154327
+biovil,brightness_increase,0.4,white,Nodule,2,5119,0.24609393063985513,0.09572182066809924,0.025395585075210003,0.050205118187145924
+biovil,brightness_increase,0.4,white,Nodule,3,5119,0.3640909834663988,0.06290291072475093,0.019730416096893924,0.01914436413361985
+biovil,brightness_increase,0.4,white,Nodule,4,5119,0.5437977172777108,0.02617698769290877,0.008790779449111155,0.000586051963274077
+biovil,brightness_increase,0.4,white,Pneumonia,0,5120,0.10248312573207356,0.250390625,0.0990234375,0.2005859375
+biovil,brightness_increase,0.4,white,Pneumonia,1,5119,0.25369820652858927,0.08497753467474116,0.032428208634498926,0.03848407892166439
+biovil,brightness_increase,0.4,white,Pneumonia,2,5119,0.39797614761366495,0.05977730025395585,0.027349091619456926,0.011134987302207463
+biovil,brightness_increase,0.4,white,Pneumonia,3,5119,0.5430916441993747,0.030474702090252003,0.020316468060168003,0.0003907013088493846
+biovil,brightness_increase,0.4,white,Pneumonia,4,5119,0.6936870524979389,0.013869896464153155,0.009962883375659308,0.0
+biovil,brightness_increase,0.4,white,Pneumothorax,0,5120,0.10817107134779472,0.2791015625,0.11171875,0.2279296875
+biovil,brightness_increase,0.4,white,Pneumothorax,1,5119,0.29477926796940623,0.09845672983004493,0.02617698769290877,0.04805626098847431
+biovil,brightness_increase,0.4,white,Pneumothorax,2,5119,0.4413245847735611,0.06700527446766946,0.017190857589372926,0.027935143582731
+biovil,brightness_increase,0.4,white,Pneumothorax,3,5119,0.5671551313169537,0.06251220941590155,0.017386208243797618,0.014455948427427232
+biovil,brightness_increase,0.4,white,Pneumothorax,4,5119,0.7050298980353027,0.043563195936706385,0.01504200039070131,0.0015628052353975385
+biovil,brightness_increase,0.4,white,Consolidation,0,5120,0.07030834746851124,0.3072265625,0.0685546875,0.283203125
+biovil,brightness_increase,0.4,white,Consolidation,1,5119,0.20970727172455486,0.10216839226411409,0.019730416096893924,0.0636843133424497
+biovil,brightness_increase,0.4,white,Consolidation,2,5119,0.37857038571476564,0.026763039656182847,0.018167610861496385,0.0019535065442469234
+biovil,brightness_increase,0.4,white,Consolidation,3,5119,0.5479047085690814,0.01093963664778277,0.008204727485837077,0.0
+biovil,brightness_increase,0.4,white,Consolidation,4,5119,0.7317984870473012,0.015432701699550693,0.016214104317249463,0.0
+biovil,brightness_increase,0.4,white,Edema,0,5120,0.053397283045896395,0.2923828125,0.0263671875,0.28203125
+biovil,brightness_increase,0.4,white,Edema,1,5119,0.16283715616718838,0.07247509279156085,0.014455948427427232,0.04981441687829654
+biovil,brightness_increase,0.4,white,Edema,2,5119,0.2991210374705693,0.02617698769290877,0.011330337956632155,0.006446571596014847
+biovil,brightness_increase,0.4,white,Edema,3,5119,0.47393998839597384,0.009181480757960539,0.007032623559288923,0.0001953506544246923
+biovil,brightness_increase,0.4,white,Edema,4,5119,0.6814838623192285,0.013869896464153155,0.013283844500879077,0.0
+biovil,brightness_increase,0.4,white,Emphysema,0,5120,0.046019837703124164,0.343359375,0.2228515625,0.2828125
+biovil,brightness_increase,0.4,white,Emphysema,1,5119,0.13653426767369686,0.172689978511428,0.06993553428403985,0.08595428794686462
+biovil,brightness_increase,0.4,white,Emphysema,2,5119,0.23282011081416534,0.09630787263137332,0.04629810509865208,0.023246727876538385
+biovil,brightness_increase,0.4,white,Emphysema,3,5119,0.3574410668150012,0.06778667708536823,0.039265481539363156,0.005860519632740769
+biovil,brightness_increase,0.4,white,Emphysema,4,5119,0.5694384800586735,0.027544442273881618,0.014455948427427232,0.0001953506544246923
+biovil,brightness_increase,0.4,white,Fibrosis,0,5120,0.05188814666547885,0.308984375,0.1662109375,0.252734375
+biovil,brightness_increase,0.4,white,Fibrosis,1,5119,0.1589123295872114,0.10920101582340301,0.0484469622973237,0.05000976753272123
+biovil,brightness_increase,0.4,white,Fibrosis,2,5119,0.299188254945723,0.05489353389333854,0.03184215667122485,0.009767532721234616
+biovil,brightness_increase,0.4,white,Fibrosis,3,5119,0.4501405912864878,0.028911896854854464,0.02773979292830631,0.000586051963274077
+biovil,brightness_increase,0.4,white,Fibrosis,4,5119,0.6586915515519323,0.011134987302207463,0.011916389919906232,0.0
+biovil,brightness_increase,0.4,white,Pleural Thickening,0,5120,0.06071265483132839,0.3474609375,0.1982421875,0.28515625
+biovil,brightness_increase,0.4,white,Pleural Thickening,1,5119,0.18437401876253354,0.13401054893533892,0.04786091033404962,0.06759132643094354
+biovil,brightness_increase,0.4,white,Pleural Thickening,2,5119,0.32525594595236074,0.08810314514553624,0.03750732564954093,0.022269974604414926
+biovil,brightness_increase,0.4,white,Pleural Thickening,3,5119,0.4594912373464741,0.06055870287165462,0.03281890994334831,0.0027349091619456923
+biovil,brightness_increase,0.4,white,Pleural Thickening,4,5119,0.6294384761955553,0.022269974604414926,0.011721039265481539,0.0
+biovil,brightness_increase,0.4,white,Hernia,0,5120,0.0376804136083712,0.3421875,0.1787109375,0.312109375
+biovil,brightness_increase,0.4,white,Hernia,1,5119,0.1257873609952241,0.16116428990037115,0.05215862473139285,0.12678257472162532
+biovil,brightness_increase,0.4,white,Hernia,2,5119,0.2337566364973049,0.07989841765969916,0.029693299472553232,0.046884157061926154
+biovil,brightness_increase,0.4,white,Hernia,3,5119,0.3934870371911115,0.06427036530572378,0.020707169369017387,0.02266067591326431
+biovil,brightness_increase,0.4,white,Hernia,4,5119,0.6636819591449662,0.020316468060168003,0.0033209611252197693,0.0021488571986716157
+biovil,brightness_increase,0.4,white,No Finding,0,5120,0.07563564749807045,0.2607421875,0.090234375,0.2361328125
+biovil,brightness_increase,0.4,white,No Finding,1,5119,0.19660383111173332,0.08321937878491893,0.026763039656182847,0.05801914436413362
+biovil,brightness_increase,0.4,white,No Finding,2,5119,0.301774143453146,0.050791170150420006,0.019730416096893924,0.02266067591326431
+biovil,brightness_increase,0.4,white,No Finding,3,5119,0.4468854983276105,0.03867942957608908,0.016604805626098847,0.007227974213713616
+biovil,brightness_increase,0.4,white,No Finding,4,5119,0.6896189286444357,0.023442078530963077,0.006837272904864231,0.0001953506544246923
+biovil,brightness_increase,0.45,white,Atelectasis,0,5120,0.0498772017389246,0.2650390625,0.1068359375,0.2357421875
+biovil,brightness_increase,0.45,white,Atelectasis,1,5119,0.13918743070781697,0.11369408087517094,0.06661457315882008,0.07286579410041023
+biovil,brightness_increase,0.45,white,Atelectasis,2,5119,0.24009433547322337,0.06544246923227193,0.04336784528228169,0.03281890994334831
+biovil,brightness_increase,0.45,white,Atelectasis,3,5119,0.38352442809757264,0.06036335221722993,0.03535846845086931,0.014455948427427232
+biovil,brightness_increase,0.45,white,Atelectasis,4,5119,0.6584311273440316,0.027349091619456926,0.005469818323891385,0.001172103926548154
+biovil,brightness_increase,0.45,white,Cardiomegaly,0,5120,0.032392868544472,0.34609375,0.2009765625,0.325
+biovil,brightness_increase,0.45,white,Cardiomegaly,1,5119,0.09877221511391818,0.15393631568665755,0.08517288532916585,0.111740574330924
+biovil,brightness_increase,0.45,white,Cardiomegaly,2,5119,0.1807991440606051,0.078726313733151,0.06856807970306701,0.03594452041414339
+biovil,brightness_increase,0.45,white,Cardiomegaly,3,5119,0.34685924181681727,0.06055870287165462,0.05372142996679039,0.00840007814026177
+biovil,brightness_increase,0.45,white,Cardiomegaly,4,5119,0.684772704286084,0.018167610861496385,0.010158234030084002,0.0001953506544246923
+biovil,brightness_increase,0.45,white,Effusion,0,5120,0.07946554341116885,0.3109375,0.103515625,0.269140625
+biovil,brightness_increase,0.45,white,Effusion,1,5119,0.22097370231042476,0.1426059777300254,0.043172494627857,0.08126587224067201
+biovil,brightness_increase,0.45,white,Effusion,2,5119,0.3489137314551595,0.09298691150615354,0.04121898808361008,0.02441883180308654
+biovil,brightness_increase,0.45,white,Effusion,3,5119,0.4928673988404843,0.05118187145926939,0.02422348114866185,0.0033209611252197693
+biovil,brightness_increase,0.45,white,Effusion,4,5119,0.6807991278246069,0.03516311779644462,0.022465325258839618,0.000586051963274077
+biovil,brightness_increase,0.45,white,Infiltration,0,5120,0.0391904086486926,0.3630859375,0.188671875,0.325
+biovil,brightness_increase,0.45,white,Infiltration,1,5119,0.13732748014747923,0.16448525102559095,0.06446571596014847,0.10099628833756594
+biovil,brightness_increase,0.45,white,Infiltration,2,5119,0.29159142258302134,0.08107052158624731,0.05000976753272123,0.020511818714592695
+biovil,brightness_increase,0.45,white,Infiltration,3,5119,0.47615755855239017,0.04903301426059777,0.045712053135378,0.0007814026176987692
+biovil,brightness_increase,0.45,white,Infiltration,4,5119,0.6663574267810227,0.028325844891580385,0.025004883766360616,0.0
+biovil,brightness_increase,0.45,white,Mass,0,5120,0.07929365054602086,0.3087890625,0.2,0.2451171875
+biovil,brightness_increase,0.45,white,Mass,1,5119,0.23669206370215196,0.14963860128931433,0.07521000195350655,0.043563195936706385
+biovil,brightness_increase,0.45,white,Mass,2,5119,0.37686960975745654,0.10314514553623755,0.0662238718499707,0.006641922250439539
+biovil,brightness_increase,0.45,white,Mass,3,5119,0.5014070404659946,0.07052158624731393,0.04747020902520024,0.0007814026176987692
+biovil,brightness_increase,0.45,white,Mass,4,5119,0.6568848907870722,0.0408282867747607,0.03360031256104708,0.0
+biovil,brightness_increase,0.45,white,Nodule,0,5120,0.049084744468198126,0.3890625,0.219921875,0.359765625
+biovil,brightness_increase,0.45,white,Nodule,1,5119,0.14583648549341385,0.22973236960343818,0.07032623559288924,0.15667122484860324
+biovil,brightness_increase,0.45,white,Nodule,2,5119,0.24609393063985513,0.14143387380347724,0.050205118187145924,0.06641922250439539
+biovil,brightness_increase,0.45,white,Nodule,3,5119,0.3640909834663988,0.09591717132252393,0.041414338738034774,0.023246727876538385
+biovil,brightness_increase,0.45,white,Nodule,4,5119,0.5437977172777108,0.048251611642899005,0.024614182457511232,0.0019535065442469234
+biovil,brightness_increase,0.45,white,Pneumonia,0,5120,0.10248312573207356,0.282421875,0.1357421875,0.22890625
+biovil,brightness_increase,0.45,white,Pneumonia,1,5119,0.25369820652858927,0.12834537995702286,0.059386598945106464,0.054112131275639776
+biovil,brightness_increase,0.45,white,Pneumonia,2,5119,0.39797614761366495,0.09240085954287947,0.05430748193006447,0.015237351045126002
+biovil,brightness_increase,0.45,white,Pneumonia,3,5119,0.5430916441993747,0.05762844305528424,0.04610275444422739,0.001172103926548154
+biovil,brightness_increase,0.45,white,Pneumonia,4,5119,0.6936870524979389,0.031256104707950774,0.025786286384059387,0.0
+biovil,brightness_increase,0.45,white,Pneumothorax,0,5120,0.10817107134779472,0.312109375,0.1416015625,0.2576171875
+biovil,brightness_increase,0.45,white,Pneumothorax,1,5119,0.29477926796940623,0.1474897440906427,0.04453994920882985,0.07677280718890409
+biovil,brightness_increase,0.45,white,Pneumothorax,2,5119,0.4413245847735611,0.10998241844110178,0.04102363742918539,0.04102363742918539
+biovil,brightness_increase,0.45,white,Pneumothorax,3,5119,0.5671551313169537,0.09767532721234616,0.03750732564954093,0.01855831217034577
+biovil,brightness_increase,0.45,white,Pneumothorax,4,5119,0.7050298980353027,0.07306114475483493,0.03360031256104708,0.0019535065442469234
+biovil,brightness_increase,0.45,white,Consolidation,0,5120,0.07030834746851124,0.3486328125,0.1015625,0.3232421875
+biovil,brightness_increase,0.45,white,Consolidation,1,5119,0.20970727172455486,0.14631764016409454,0.040242234811486616,0.08868919710881032
+biovil,brightness_increase,0.45,white,Consolidation,2,5119,0.37857038571476564,0.04747020902520024,0.03750732564954093,0.0042977143973432315
+biovil,brightness_increase,0.45,white,Consolidation,3,5119,0.5479047085690814,0.024809533111935924,0.022856026567689,0.0
+biovil,brightness_increase,0.45,white,Consolidation,4,5119,0.7317984870473012,0.04414924789998047,0.04414924789998047,0.0
+biovil,brightness_increase,0.45,white,Edema,0,5120,0.053397283045896395,0.325,0.04921875,0.3048828125
+biovil,brightness_increase,0.45,white,Edema,1,5119,0.16283715616718838,0.10470795077163508,0.03008400078140262,0.06427036530572378
+biovil,brightness_increase,0.45,white,Edema,2,5119,0.2991210374705693,0.0408282867747607,0.02520023442078531,0.008986130103535847
+biovil,brightness_increase,0.45,white,Edema,3,5119,0.47393998839597384,0.022856026567689,0.021683922641140847,0.0
+biovil,brightness_increase,0.45,white,Edema,4,5119,0.6814838623192285,0.035553819105294,0.03594452041414339,0.0
+biovil,brightness_increase,0.45,white,Emphysema,0,5120,0.046019837703124164,0.3759765625,0.2728515625,0.310546875
+biovil,brightness_increase,0.45,white,Emphysema,1,5119,0.13653426767369686,0.21508107052158626,0.11584293807384255,0.09943348310216839
+biovil,brightness_increase,0.45,white,Emphysema,2,5119,0.23282011081416534,0.13420589958976362,0.07774956046102754,0.025786286384059387
+biovil,brightness_increase,0.45,white,Emphysema,3,5119,0.3574410668150012,0.10294979488181286,0.06954483297519047,0.006837272904864231
+biovil,brightness_increase,0.45,white,Emphysema,4,5119,0.5694384800586735,0.05469818323891385,0.03203750732564954,0.0
+biovil,brightness_increase,0.45,white,Fibrosis,0,5120,0.05188814666547885,0.3505859375,0.2123046875,0.2828125
+biovil,brightness_increase,0.45,white,Fibrosis,1,5119,0.1589123295872114,0.14924789998046492,0.08810314514553624,0.06856807970306701
+biovil,brightness_increase,0.45,white,Fibrosis,2,5119,0.299188254945723,0.08966595038093378,0.06505176792342254,0.01504200039070131
+biovil,brightness_increase,0.45,white,Fibrosis,3,5119,0.4501405912864878,0.05821449501855831,0.05704239109201016,0.001172103926548154
+biovil,brightness_increase,0.45,white,Fibrosis,4,5119,0.6586915515519323,0.025590935729634695,0.028130494237155693,0.0
+biovil,brightness_increase,0.45,white,Pleural Thickening,0,5120,0.06071265483132839,0.38515625,0.24296875,0.326171875
+biovil,brightness_increase,0.45,white,Pleural Thickening,1,5119,0.18437401876253354,0.1984762648954874,0.08282867747606955,0.09865208048446962
+biovil,brightness_increase,0.45,white,Pleural Thickening,2,5119,0.32525594595236074,0.1301035358468451,0.07032623559288924,0.028911896854854464
+biovil,brightness_increase,0.45,white,Pleural Thickening,3,5119,0.4594912373464741,0.0890798984176597,0.05997265090838054,0.0042977143973432315
+biovil,brightness_increase,0.45,white,Pleural Thickening,4,5119,0.6294384761955553,0.043953897245555776,0.028911896854854464,0.0001953506544246923
+biovil,brightness_increase,0.45,white,Hernia,0,5120,0.0376804136083712,0.377734375,0.23125,0.351953125
+biovil,brightness_increase,0.45,white,Hernia,1,5119,0.1257873609952241,0.21527642117601095,0.08439148271146708,0.16175034186364523
+biovil,brightness_increase,0.45,white,Hernia,2,5119,0.2337566364973049,0.12326626294198086,0.053916780621215084,0.06427036530572378
+biovil,brightness_increase,0.45,white,Hernia,3,5119,0.3934870371911115,0.09122875561633131,0.04102363742918539,0.025590935729634695
+biovil,brightness_increase,0.45,white,Hernia,4,5119,0.6636819591449662,0.032232857980074234,0.009767532721234616,0.003125610470795077
+biovil,brightness_increase,0.45,white,No Finding,0,5120,0.07563564749807045,0.2953125,0.1296875,0.2625
+biovil,brightness_increase,0.45,white,No Finding,1,5119,0.19660383111173332,0.12033600312561048,0.04903301426059777,0.07540535260793124
+biovil,brightness_increase,0.45,white,No Finding,2,5119,0.301774143453146,0.08517288532916585,0.04747020902520024,0.03262355928892362
+biovil,brightness_increase,0.45,white,No Finding,3,5119,0.4468854983276105,0.06505176792342254,0.035553819105294,0.00840007814026177
+biovil,brightness_increase,0.45,white,No Finding,4,5119,0.6896189286444357,0.04434459855440516,0.01855831217034577,0.0007814026176987692
+biovil,brightness_increase,0.5,white,Atelectasis,0,5120,0.0498772017389246,0.2970703125,0.1751953125,0.2560546875
+biovil,brightness_increase,0.5,white,Atelectasis,1,5119,0.13918743070781697,0.14983395194373902,0.119359249853487,0.08829849579996094
+biovil,brightness_increase,0.5,white,Atelectasis,2,5119,0.24009433547322337,0.09064270365305724,0.09064270365305724,0.03633522172299277
+biovil,brightness_increase,0.5,white,Atelectasis,3,5119,0.38352442809757264,0.08868919710881032,0.06720062512209415,0.024028130494237156
+biovil,brightness_increase,0.5,white,Atelectasis,4,5119,0.6584311273440316,0.05704239109201016,0.013869896464153155,0.003711662434069154
+biovil,brightness_increase,0.5,white,Cardiomegaly,0,5120,0.032392868544472,0.3767578125,0.2841796875,0.346875
+biovil,brightness_increase,0.5,white,Cardiomegaly,1,5119,0.09877221511391818,0.19769486227778862,0.157452627466302,0.134596600898613
+biovil,brightness_increase,0.5,white,Cardiomegaly,2,5119,0.1807991440606051,0.12248486032428209,0.1275639773393241,0.04043758546591131
+biovil,brightness_increase,0.5,white,Cardiomegaly,3,5119,0.34685924181681727,0.10607540535260793,0.09591717132252393,0.009376831412385232
+biovil,brightness_increase,0.5,white,Cardiomegaly,4,5119,0.684772704286084,0.02852119554600508,0.017386208243797618,0.0001953506544246923
+biovil,brightness_increase,0.5,white,Effusion,0,5120,0.07946554341116885,0.355859375,0.1546875,0.2955078125
+biovil,brightness_increase,0.5,white,Effusion,1,5119,0.22097370231042476,0.20922055088884547,0.08009376831412385,0.11154522367649931
+biovil,brightness_increase,0.5,white,Effusion,2,5119,0.3489137314551595,0.1344012502441883,0.07325649540925962,0.03184215667122485
+biovil,brightness_increase,0.5,white,Effusion,3,5119,0.4928673988404843,0.08126587224067201,0.054112131275639776,0.003125610470795077
+biovil,brightness_increase,0.5,white,Effusion,4,5119,0.6807991278246069,0.05684704043758547,0.04434459855440516,0.0
+biovil,brightness_increase,0.5,white,Infiltration,0,5120,0.0391904086486926,0.396484375,0.24296875,0.34921875
+biovil,brightness_increase,0.5,white,Infiltration,1,5119,0.13732748014747923,0.23012307091228756,0.11271732760304747,0.1322523930455167
+biovil,brightness_increase,0.5,white,Infiltration,2,5119,0.29159142258302134,0.12795467864817348,0.10041023637429185,0.02441883180308654
+biovil,brightness_increase,0.5,white,Infiltration,3,5119,0.47615755855239017,0.08380543074819301,0.08458683336589178,0.001172103926548154
+biovil,brightness_increase,0.5,white,Infiltration,4,5119,0.6663574267810227,0.045907403789802695,0.04649345575307677,0.0001953506544246923
+biovil,brightness_increase,0.5,white,Mass,0,5120,0.07929365054602086,0.352734375,0.25859375,0.2673828125
+biovil,brightness_increase,0.5,white,Mass,1,5119,0.23669206370215196,0.21527642117601095,0.13635475678843523,0.05469818323891385
+biovil,brightness_increase,0.5,white,Mass,2,5119,0.37686960975745654,0.15432701699550694,0.11056847040437585,0.009181480757960539
+biovil,brightness_increase,0.5,white,Mass,3,5119,0.5014070404659946,0.11252197694862277,0.08185192420394609,0.000586051963274077
+biovil,brightness_increase,0.5,white,Mass,4,5119,0.6568848907870722,0.07149833951943739,0.06680992381324477,0.0
+biovil,brightness_increase,0.5,white,Nodule,0,5120,0.049084744468198126,0.4197265625,0.2751953125,0.3798828125
+biovil,brightness_increase,0.5,white,Nodule,1,5119,0.14583648549341385,0.2852119554600508,0.1252197694862278,0.18753662824770462
+biovil,brightness_increase,0.5,white,Nodule,2,5119,0.24609393063985513,0.19417855049814417,0.08966595038093378,0.08107052158624731
+biovil,brightness_increase,0.5,white,Nodule,3,5119,0.3640909834663988,0.14299667903887478,0.07618675522563001,0.028130494237155693
+biovil,brightness_increase,0.5,white,Nodule,4,5119,0.5437977172777108,0.07931236569642508,0.04629810509865208,0.0015628052353975385
+biovil,brightness_increase,0.5,white,Pneumonia,0,5120,0.10248312573207356,0.333984375,0.191015625,0.2623046875
+biovil,brightness_increase,0.5,white,Pneumonia,1,5119,0.25369820652858927,0.20199257667513187,0.10158234030084001,0.07716350849775347
+biovil,brightness_increase,0.5,white,Pneumonia,2,5119,0.39797614761366495,0.14104317249462786,0.09787067786677085,0.020121117405743308
+biovil,brightness_increase,0.5,white,Pneumonia,3,5119,0.5430916441993747,0.0916194569251807,0.08478218402031647,0.0017581558898222308
+biovil,brightness_increase,0.5,white,Pneumonia,4,5119,0.6936870524979389,0.05723774174643485,0.05450283258448916,0.0
+biovil,brightness_increase,0.5,white,Pneumothorax,0,5120,0.10817107134779472,0.3640625,0.215625,0.292578125
+biovil,brightness_increase,0.5,white,Pneumothorax,1,5119,0.29477926796940623,0.21410431724946277,0.07345184606368431,0.10783356124243017
+biovil,brightness_increase,0.5,white,Pneumothorax,2,5119,0.4413245847735611,0.16936901738620824,0.07501465129908186,0.05977730025395585
+biovil,brightness_increase,0.5,white,Pneumothorax,3,5119,0.5671551313169537,0.1629224457901934,0.07208439148271147,0.025004883766360616
+biovil,brightness_increase,0.5,white,Pneumothorax,4,5119,0.7050298980353027,0.13381519828091423,0.06485641726899785,0.0021488571986716157
+biovil,brightness_increase,0.5,white,Consolidation,0,5120,0.07030834746851124,0.407421875,0.1388671875,0.3728515625
+biovil,brightness_increase,0.5,white,Consolidation,1,5119,0.20970727172455486,0.21215081070521585,0.073647196718109,0.11584293807384255
+biovil,brightness_increase,0.5,white,Consolidation,2,5119,0.37857038571476564,0.07442859933580777,0.06270756007032624,0.005274467669466693
+biovil,brightness_increase,0.5,white,Consolidation,3,5119,0.5479047085690814,0.04453994920882985,0.04649345575307677,0.0
+biovil,brightness_increase,0.5,white,Consolidation,4,5119,0.7317984870473012,0.07423324868138308,0.08243797616722016,0.0
+biovil,brightness_increase,0.5,white,Edema,0,5120,0.053397283045896395,0.35625,0.0837890625,0.333203125
+biovil,brightness_increase,0.5,white,Edema,1,5119,0.16283715616718838,0.14983395194373902,0.05567493651103731,0.08419613205704239
+biovil,brightness_increase,0.5,white,Edema,2,5119,0.2991210374705693,0.07052158624731393,0.052549326040242234,0.009376831412385232
+biovil,brightness_increase,0.5,white,Edema,3,5119,0.47393998839597384,0.04610275444422739,0.04453994920882985,0.0001953506544246923
+biovil,brightness_increase,0.5,white,Edema,4,5119,0.6814838623192285,0.06505176792342254,0.06583317054112131,0.0
+biovil,brightness_increase,0.5,white,Emphysema,0,5120,0.046019837703124164,0.4146484375,0.334375,0.3375
+biovil,brightness_increase,0.5,white,Emphysema,1,5119,0.13653426767369686,0.2867747606954483,0.1889040828286775,0.12678257472162532
+biovil,brightness_increase,0.5,white,Emphysema,2,5119,0.23282011081416534,0.19964836882203554,0.13029888650126978,0.035553819105294
+biovil,brightness_increase,0.5,white,Emphysema,3,5119,0.3574410668150012,0.15217815979683533,0.11154522367649931,0.006446571596014847
+biovil,brightness_increase,0.5,white,Emphysema,4,5119,0.5694384800586735,0.08204727485837078,0.05997265090838054,0.0
+biovil,brightness_increase,0.5,white,Fibrosis,0,5120,0.05188814666547885,0.3919921875,0.274609375,0.31640625
+biovil,brightness_increase,0.5,white,Fibrosis,1,5119,0.1589123295872114,0.22211369408087517,0.144754834928697,0.09767532721234616
+biovil,brightness_increase,0.5,white,Fibrosis,2,5119,0.299188254945723,0.14182457511232663,0.1246337175229537,0.021488571986716155
+biovil,brightness_increase,0.5,white,Fibrosis,3,5119,0.4501405912864878,0.09279156085172885,0.0966985739402227,0.0025395585075210004
+biovil,brightness_increase,0.5,white,Fibrosis,4,5119,0.6586915515519323,0.046884157061926154,0.04883766360617308,0.0003907013088493846
+biovil,brightness_increase,0.5,white,Pleural Thickening,0,5120,0.06071265483132839,0.425390625,0.3056640625,0.358203125
+biovil,brightness_increase,0.5,white,Pleural Thickening,1,5119,0.18437401876253354,0.28032818909943347,0.14455948427427232,0.13928501660480563
+biovil,brightness_increase,0.5,white,Pleural Thickening,2,5119,0.32525594595236074,0.18362961515921078,0.12424301621410432,0.031256104707950774
+biovil,brightness_increase,0.5,white,Pleural Thickening,3,5119,0.4594912373464741,0.13537800351631177,0.09806602852119554,0.0042977143973432315
+biovil,brightness_increase,0.5,white,Pleural Thickening,4,5119,0.6294384761955553,0.066028521195546,0.05040046884157062,0.0001953506544246923
+biovil,brightness_increase,0.5,white,Hernia,0,5120,0.0376804136083712,0.4142578125,0.299609375,0.3771484375
+biovil,brightness_increase,0.5,white,Hernia,1,5119,0.1257873609952241,0.2904864231295175,0.14416878296542293,0.21566712248486034
+biovil,brightness_increase,0.5,white,Hernia,2,5119,0.2337566364973049,0.19242039460832194,0.09376831412385231,0.091424106270756
+biovil,brightness_increase,0.5,white,Hernia,3,5119,0.3934870371911115,0.12658722406720063,0.07599140457120532,0.030865403399101387
+biovil,brightness_increase,0.5,white,Hernia,4,5119,0.6636819591449662,0.04551670248095331,0.017386208243797618,0.0027349091619456923
+biovil,brightness_increase,0.5,white,No Finding,0,5120,0.07563564749807045,0.3388671875,0.18203125,0.290234375
+biovil,brightness_increase,0.5,white,No Finding,1,5119,0.19660383111173332,0.17679234225434656,0.0943543660871264,0.09826137917562024
+biovil,brightness_increase,0.5,white,No Finding,2,5119,0.301774143453146,0.13498730220746238,0.08868919710881032,0.04649345575307677
+biovil,brightness_increase,0.5,white,No Finding,3,5119,0.4468854983276105,0.10216839226411409,0.07169369017386208,0.011525688611056847
+biovil,brightness_increase,0.5,white,No Finding,4,5119,0.6896189286444357,0.06915413166634109,0.04043758546591131,0.0007814026176987692
+biovil,brightness_increase,0.55,white,Atelectasis,0,5120,0.0498772017389246,0.3359375,0.265234375,0.2681640625
+biovil,brightness_increase,0.55,white,Atelectasis,1,5119,0.13918743070781697,0.19535065442469232,0.21801133033795664,0.09122875561633131
+biovil,brightness_increase,0.55,white,Atelectasis,2,5119,0.24009433547322337,0.13576870482516115,0.17679234225434656,0.04434459855440516
+biovil,brightness_increase,0.55,white,Atelectasis,3,5119,0.38352442809757264,0.12932213322914632,0.10763821058800548,0.029107247509279156
+biovil,brightness_increase,0.55,white,Atelectasis,4,5119,0.6584311273440316,0.07833561242430162,0.027153740965032234,0.004493065051767923
+biovil,brightness_increase,0.55,white,Cardiomegaly,0,5120,0.032392868544472,0.4099609375,0.3802734375,0.3693359375
+biovil,brightness_increase,0.55,white,Cardiomegaly,1,5119,0.09877221511391818,0.25630005860519633,0.2623559288923618,0.1576479781207267
+biovil,brightness_increase,0.55,white,Cardiomegaly,2,5119,0.1807991440606051,0.17640164094549718,0.23051377222113695,0.05118187145926939
+biovil,brightness_increase,0.55,white,Cardiomegaly,3,5119,0.34685924181681727,0.15100605587028718,0.15862473139285016,0.011525688611056847
+biovil,brightness_increase,0.55,white,Cardiomegaly,4,5119,0.684772704286084,0.040242234811486616,0.02773979292830631,0.0
+biovil,brightness_increase,0.55,white,Effusion,0,5120,0.07946554341116885,0.40546875,0.2189453125,0.30859375
+biovil,brightness_increase,0.55,white,Effusion,1,5119,0.22097370231042476,0.29537018949013477,0.1451455362375464,0.13361984762648954
+biovil,brightness_increase,0.55,white,Effusion,2,5119,0.3489137314551595,0.19495995311584294,0.12873608126587224,0.03946083219378785
+biovil,brightness_increase,0.55,white,Effusion,3,5119,0.4928673988404843,0.1297128345379957,0.10607540535260793,0.005860519632740769
+biovil,brightness_increase,0.55,white,Effusion,4,5119,0.6807991278246069,0.0943543660871264,0.07481930064465717,0.0003907013088493846
+biovil,brightness_increase,0.55,white,Infiltration,0,5120,0.0391904086486926,0.425390625,0.3267578125,0.369140625
+biovil,brightness_increase,0.55,white,Infiltration,1,5119,0.13732748014747923,0.2928306309826138,0.1937878491892948,0.15159210783356125
+biovil,brightness_increase,0.55,white,Infiltration,2,5119,0.29159142258302134,0.19163899199062318,0.17542488767337372,0.03203750732564954
+biovil,brightness_increase,0.55,white,Infiltration,3,5119,0.47615755855239017,0.13615940613401054,0.1531549130689588,0.0013674545809728462
+biovil,brightness_increase,0.55,white,Infiltration,4,5119,0.6663574267810227,0.07599140457120532,0.0816565735495214,0.0
+biovil,brightness_increase,0.55,white,Mass,0,5120,0.07929365054602086,0.39609375,0.3408203125,0.2720703125
+biovil,brightness_increase,0.55,white,Mass,1,5119,0.23669206370215196,0.29146317640164093,0.22250439538972455,0.06544246923227193
+biovil,brightness_increase,0.55,white,Mass,2,5119,0.37686960975745654,0.22856026567689003,0.17659699159992187,0.013869896464153155
+biovil,brightness_increase,0.55,white,Mass,3,5119,0.5014070404659946,0.17679234225434656,0.14416878296542293,0.001172103926548154
+biovil,brightness_increase,0.55,white,Mass,4,5119,0.6568848907870722,0.11681969134596601,0.111740574330924,0.0
+biovil,brightness_increase,0.55,white,Nodule,0,5120,0.049084744468198126,0.439453125,0.3302734375,0.395703125
+biovil,brightness_increase,0.55,white,Nodule,1,5119,0.14583648549341385,0.33619847626489546,0.1933971478804454,0.20453213518265287
+biovil,brightness_increase,0.55,white,Nodule,2,5119,0.24609393063985513,0.27329556554014456,0.13811291267825748,0.10041023637429185
+biovil,brightness_increase,0.55,white,Nodule,3,5119,0.3640909834663988,0.2037507325649541,0.1144754834928697,0.031451455362375466
+biovil,brightness_increase,0.55,white,Nodule,4,5119,0.5437977172777108,0.1275639773393241,0.08771244383668686,0.0019535065442469234
+biovil,brightness_increase,0.55,white,Pneumonia,0,5120,0.10248312573207356,0.4080078125,0.26640625,0.30859375
+biovil,brightness_increase,0.55,white,Pneumonia,1,5119,0.25369820652858927,0.2979097479976558,0.1728853291658527,0.11994530181676108
+biovil,brightness_increase,0.55,white,Pneumonia,2,5119,0.39797614761366495,0.2213322914631764,0.1703457706583317,0.027153740965032234
+biovil,brightness_increase,0.55,white,Pneumonia,3,5119,0.5430916441993747,0.15081070521586248,0.1426059777300254,0.0019535065442469234
+biovil,brightness_increase,0.55,white,Pneumonia,4,5119,0.6936870524979389,0.0943543660871264,0.09611252197694863,0.0
+biovil,brightness_increase,0.55,white,Pneumothorax,0,5120,0.10817107134779472,0.41015625,0.3072265625,0.3306640625
+biovil,brightness_increase,0.55,white,Pneumothorax,1,5119,0.29477926796940623,0.29615159210783354,0.1222895096698574,0.15628052353975386
+biovil,brightness_increase,0.55,white,Pneumothorax,2,5119,0.4413245847735611,0.2621605782379371,0.11896854854463762,0.08849384645438563
+biovil,brightness_increase,0.55,white,Pneumothorax,3,5119,0.5671551313169537,0.27075600703262354,0.11974995116233639,0.03848407892166439
+biovil,brightness_increase,0.55,white,Pneumothorax,4,5119,0.7050298980353027,0.2570814612228951,0.13108028911896855,0.004688415706192616
+biovil,brightness_increase,0.55,white,Consolidation,0,5120,0.07030834746851124,0.467578125,0.197265625,0.414453125
+biovil,brightness_increase,0.55,white,Consolidation,1,5119,0.20970727172455486,0.2838445008790779,0.12170345770658332,0.14455948427427232
+biovil,brightness_increase,0.55,white,Consolidation,2,5119,0.37857038571476564,0.11740574330924008,0.11271732760304747,0.005079117015042001
+biovil,brightness_increase,0.55,white,Consolidation,3,5119,0.5479047085690814,0.07579605391678063,0.08986130103535847,0.0
+biovil,brightness_increase,0.55,white,Consolidation,4,5119,0.7317984870473012,0.13361984762648954,0.1506153545614378,0.0
+biovil,brightness_increase,0.55,white,Edema,0,5120,0.053397283045896395,0.3828125,0.12734375,0.344140625
+biovil,brightness_increase,0.55,white,Edema,1,5119,0.16283715616718838,0.19261574526274663,0.09962883375659308,0.09630787263137332
+biovil,brightness_increase,0.55,white,Edema,2,5119,0.2991210374705693,0.10001953506544246,0.0968939245946474,0.011525688611056847
+biovil,brightness_increase,0.55,white,Edema,3,5119,0.47393998839597384,0.07247509279156085,0.07853096307872631,0.0003907013088493846
+biovil,brightness_increase,0.55,white,Edema,4,5119,0.6814838623192285,0.11388943152959563,0.12092205508888455,0.0
+biovil,brightness_increase,0.55,white,Emphysema,0,5120,0.046019837703124164,0.4591796875,0.400390625,0.3677734375
+biovil,brightness_increase,0.55,white,Emphysema,1,5119,0.13653426767369686,0.3711662434069154,0.28657941004102366,0.1603828872826724
+biovil,brightness_increase,0.55,white,Emphysema,2,5119,0.23282011081416534,0.29361203360031257,0.210783356124243,0.05313537800351631
+biovil,brightness_increase,0.55,white,Emphysema,3,5119,0.3574410668150012,0.22699746044149247,0.1724946278570033,0.008204727485837077
+biovil,brightness_increase,0.55,white,Emphysema,4,5119,0.5694384800586735,0.1299081851924204,0.09533111935924986,0.0
+biovil,brightness_increase,0.55,white,Fibrosis,0,5120,0.05188814666547885,0.43828125,0.3630859375,0.3408203125
+biovil,brightness_increase,0.55,white,Fibrosis,1,5119,0.1589123295872114,0.3180308654033991,0.2445790193397148,0.1271732760304747
+biovil,brightness_increase,0.55,white,Fibrosis,2,5119,0.299188254945723,0.21136940808751709,0.2060949404180504,0.02617698769290877
+biovil,brightness_increase,0.55,white,Fibrosis,3,5119,0.4501405912864878,0.14670834147294393,0.1680015628052354,0.0017581558898222308
+biovil,brightness_increase,0.55,white,Fibrosis,4,5119,0.6586915515519323,0.07579605391678063,0.09181480757960539,0.0
+biovil,brightness_increase,0.55,white,Pleural Thickening,0,5120,0.06071265483132839,0.4498046875,0.3689453125,0.3720703125
+biovil,brightness_increase,0.55,white,Pleural Thickening,1,5119,0.18437401876253354,0.34967767142019923,0.2264114084782184,0.16448525102559095
+biovil,brightness_increase,0.55,white,Pleural Thickening,2,5119,0.32525594595236074,0.2672396952529791,0.20257862863840595,0.03731197499511623
+biovil,brightness_increase,0.55,white,Pleural Thickening,3,5119,0.4594912373464741,0.198085563586638,0.15686657550302793,0.005469818323891385
+biovil,brightness_increase,0.55,white,Pleural Thickening,4,5119,0.6294384761955553,0.10080093768314125,0.08048446962297323,0.0001953506544246923
+biovil,brightness_increase,0.55,white,Hernia,0,5120,0.0376804136083712,0.4447265625,0.3837890625,0.3890625
+biovil,brightness_increase,0.55,white,Hernia,1,5119,0.1257873609952241,0.3557335417073647,0.2289509669857394,0.24282086344989257
+biovil,brightness_increase,0.55,white,Hernia,2,5119,0.2337566364973049,0.2602070716936902,0.15491306895878101,0.11740574330924008
+biovil,brightness_increase,0.55,white,Hernia,3,5119,0.3934870371911115,0.17757374487204533,0.1322523930455167,0.030670052744676695
+biovil,brightness_increase,0.55,white,Hernia,4,5119,0.6636819591449662,0.06641922250439539,0.028716546200429773,0.0029302598163703846
+biovil,brightness_increase,0.55,white,No Finding,0,5120,0.07563564749807045,0.3783203125,0.253515625,0.309765625
+biovil,brightness_increase,0.55,white,No Finding,1,5119,0.19660383111173332,0.25083024028130496,0.1681969134596601,0.1246337175229537
+biovil,brightness_increase,0.55,white,No Finding,2,5119,0.301774143453146,0.19769486227778862,0.15393631568665755,0.055088884547763235
+biovil,brightness_increase,0.55,white,No Finding,3,5119,0.4468854983276105,0.15921078335612424,0.1322523930455167,0.012111740574330924
+biovil,brightness_increase,0.55,white,No Finding,4,5119,0.6896189286444357,0.10216839226411409,0.06680992381324477,0.0009767532721234617
+biovil,brightness_increase,0.6,white,Atelectasis,0,5120,0.0498772017389246,0.38125,0.375,0.27421875
+biovil,brightness_increase,0.6,white,Atelectasis,1,5119,0.13918743070781697,0.2650908380543075,0.37233834733346355,0.09826137917562024
+biovil,brightness_increase,0.6,white,Atelectasis,2,5119,0.24009433547322337,0.1961320570423911,0.29107247509279155,0.046884157061926154
+biovil,brightness_increase,0.6,white,Atelectasis,3,5119,0.38352442809757264,0.17444813440125023,0.18245751123266263,0.03731197499511623
+biovil,brightness_increase,0.6,white,Atelectasis,4,5119,0.6584311273440316,0.11428013283844501,0.05040046884157062,0.007423324868138308
+biovil,brightness_increase,0.6,white,Cardiomegaly,0,5120,0.032392868544472,0.4353515625,0.46171875,0.3728515625
+biovil,brightness_increase,0.6,white,Cardiomegaly,1,5119,0.09877221511391818,0.34284039851533504,0.37507325649540924,0.18382496581363547
+biovil,brightness_increase,0.6,white,Cardiomegaly,2,5119,0.1807991440606051,0.26391873412775935,0.35827310021488573,0.06212150810705216
+biovil,brightness_increase,0.6,white,Cardiomegaly,3,5119,0.34685924181681727,0.23442078530963079,0.25571400664192223,0.016409454971674155
+biovil,brightness_increase,0.6,white,Cardiomegaly,4,5119,0.684772704286084,0.06153545614377808,0.04180504004688416,0.0001953506544246923
+biovil,brightness_increase,0.6,white,Effusion,0,5120,0.07946554341116885,0.46484375,0.321484375,0.3115234375
+biovil,brightness_increase,0.6,white,Effusion,1,5119,0.22097370231042476,0.3867942957608908,0.24262551279546787,0.14768509474506739
+biovil,brightness_increase,0.6,white,Effusion,2,5119,0.3489137314551595,0.2752490720843915,0.210783356124243,0.042391092010158234
+biovil,brightness_increase,0.6,white,Effusion,3,5119,0.4928673988404843,0.20550888845477633,0.1808947059972651,0.007618675522563001
+biovil,brightness_increase,0.6,white,Effusion,4,5119,0.6807991278246069,0.14299667903887478,0.12912678257472163,0.0001953506544246923
+biovil,brightness_increase,0.6,white,Infiltration,0,5120,0.0391904086486926,0.446875,0.3931640625,0.3646484375
+biovil,brightness_increase,0.6,white,Infiltration,1,5119,0.13732748014747923,0.3539753858175425,0.314905254932604,0.15120140652471187
+biovil,brightness_increase,0.6,white,Infiltration,2,5119,0.29159142258302134,0.2877515139675718,0.29634694276225826,0.03887478023051377
+biovil,brightness_increase,0.6,white,Infiltration,3,5119,0.47615755855239017,0.21840203164680602,0.2625512795467865,0.0019535065442469234
+biovil,brightness_increase,0.6,white,Infiltration,4,5119,0.6663574267810227,0.11779644461808947,0.12775932799374878,0.0001953506544246923
+biovil,brightness_increase,0.6,white,Mass,0,5120,0.07929365054602086,0.4451171875,0.4244140625,0.27265625
+biovil,brightness_increase,0.6,white,Mass,1,5119,0.23669206370215196,0.3969525297909748,0.3463567102949795,0.0814612228950967
+biovil,brightness_increase,0.6,white,Mass,2,5119,0.37686960975745654,0.34713811291267826,0.2902910724750928,0.018949013479195156
+biovil,brightness_increase,0.6,white,Mass,3,5119,0.5014070404659946,0.26567689001758155,0.22738816175034188,0.001172103926548154
+biovil,brightness_increase,0.6,white,Mass,4,5119,0.6568848907870722,0.18362961515921078,0.18402031646806016,0.0
+biovil,brightness_increase,0.6,white,Nodule,0,5120,0.049084744468198126,0.467578125,0.396484375,0.3900390625
+biovil,brightness_increase,0.6,white,Nodule,1,5119,0.14583648549341385,0.39265481539363156,0.2951748388357101,0.2084391482711467
+biovil,brightness_increase,0.6,white,Nodule,2,5119,0.24609393063985513,0.34186364524321156,0.21801133033795664,0.11213127563977339
+biovil,brightness_increase,0.6,white,Nodule,3,5119,0.3640909834663988,0.26802109787067785,0.17972260207071694,0.03496776714201993
+biovil,brightness_increase,0.6,white,Nodule,4,5119,0.5437977172777108,0.19867161554991208,0.15100605587028718,0.0021488571986716157
+biovil,brightness_increase,0.6,white,Pneumonia,0,5120,0.10248312573207356,0.494921875,0.35,0.3486328125
+biovil,brightness_increase,0.6,white,Pneumonia,1,5119,0.25369820652858927,0.42117601093963664,0.2748583707755421,0.15491306895878101
+biovil,brightness_increase,0.6,white,Pneumonia,2,5119,0.39797614761366495,0.32916585270560655,0.27622582535651496,0.03399101386989646
+biovil,brightness_increase,0.6,white,Pneumonia,3,5119,0.5430916441993747,0.24106270756007034,0.2445790193397148,0.0013674545809728462
+biovil,brightness_increase,0.6,white,Pneumonia,4,5119,0.6936870524979389,0.15393631568665755,0.15940613401054893,0.0
+biovil,brightness_increase,0.6,white,Pneumothorax,0,5120,0.10817107134779472,0.4302734375,0.33046875,0.3509765625
+biovil,brightness_increase,0.6,white,Pneumothorax,1,5119,0.29477926796940623,0.38034772416487594,0.17112717327603047,0.21703457706583318
+biovil,brightness_increase,0.6,white,Pneumothorax,2,5119,0.4413245847735611,0.39812463371752294,0.17093182262160578,0.12912678257472163
+biovil,brightness_increase,0.6,white,Pneumothorax,3,5119,0.5671551313169537,0.4459855440515726,0.20121117405743308,0.07442859933580777
+biovil,brightness_increase,0.6,white,Pneumothorax,4,5119,0.7050298980353027,0.4182457511232663,0.23461613596405548,0.008986130103535847
+biovil,brightness_increase,0.6,white,Consolidation,0,5120,0.07030834746851124,0.49921875,0.2599609375,0.42421875
+biovil,brightness_increase,0.6,white,Consolidation,1,5119,0.20970727172455486,0.3674545809728463,0.20453213518265287,0.16077358859152177
+biovil,brightness_increase,0.6,white,Consolidation,2,5119,0.37857038571476564,0.18030865403399102,0.17894119945301817,0.007227974213713616
+biovil,brightness_increase,0.6,white,Consolidation,3,5119,0.5479047085690814,0.12326626294198086,0.15139675717913656,0.0
+biovil,brightness_increase,0.6,white,Consolidation,4,5119,0.7317984870473012,0.23598359054502832,0.2650908380543075,0.0
+biovil,brightness_increase,0.6,white,Edema,0,5120,0.053397283045896395,0.4046875,0.196875,0.351171875
+biovil,brightness_increase,0.6,white,Edema,1,5119,0.16283715616718838,0.22856026567689003,0.15706192615745262,0.10529400273490916
+biovil,brightness_increase,0.6,white,Edema,2,5119,0.2991210374705693,0.14104317249462786,0.15725727681187732,0.015432701699550693
+biovil,brightness_increase,0.6,white,Edema,3,5119,0.47393998839597384,0.12072670443445986,0.13928501660480563,0.000586051963274077
+biovil,brightness_increase,0.6,white,Edema,4,5119,0.6814838623192285,0.19984371947646024,0.20922055088884547,0.0
+biovil,brightness_increase,0.6,white,Emphysema,0,5120,0.046019837703124164,0.4796875,0.458203125,0.387890625
+biovil,brightness_increase,0.6,white,Emphysema,1,5119,0.13653426767369686,0.44676694666927136,0.4078921664387576,0.1881226802109787
+biovil,brightness_increase,0.6,white,Emphysema,2,5119,0.23282011081416534,0.40105489353389334,0.3330728657941004,0.07755420980660285
+biovil,brightness_increase,0.6,white,Emphysema,3,5119,0.3574410668150012,0.3256495409259621,0.27095135768704826,0.008986130103535847
+biovil,brightness_increase,0.6,white,Emphysema,4,5119,0.5694384800586735,0.1908575893729244,0.14846649736276615,0.0
+biovil,brightness_increase,0.6,white,Fibrosis,0,5120,0.05188814666547885,0.4857421875,0.455078125,0.3587890625
+biovil,brightness_increase,0.6,white,Fibrosis,1,5119,0.1589123295872114,0.4112131275639773,0.38464543856221917,0.14651299081851923
+biovil,brightness_increase,0.6,white,Fibrosis,2,5119,0.299188254945723,0.30572377417464347,0.3313147099042782,0.029693299472553232
+biovil,brightness_increase,0.6,white,Fibrosis,3,5119,0.4501405912864878,0.23070912287556164,0.276811877319789,0.0019535065442469234
+biovil,brightness_increase,0.6,white,Fibrosis,4,5119,0.6586915515519323,0.12424301621410432,0.1502246532525884,0.0
+biovil,brightness_increase,0.6,white,Pleural Thickening,0,5120,0.06071265483132839,0.4654296875,0.4275390625,0.3640625
+biovil,brightness_increase,0.6,white,Pleural Thickening,1,5119,0.18437401876253354,0.40105489353389334,0.31607735885915217,0.15803867942957608
+biovil,brightness_increase,0.6,white,Pleural Thickening,2,5119,0.32525594595236074,0.3744872045321352,0.30201211174057435,0.04219574135573354
+biovil,brightness_increase,0.6,white,Pleural Thickening,3,5119,0.4594912373464741,0.3049423715569447,0.2510255909357296,0.005469818323891385
+biovil,brightness_increase,0.6,white,Pleural Thickening,4,5119,0.6294384761955553,0.15081070521586248,0.12893143192029694,0.0001953506544246923
+biovil,brightness_increase,0.6,white,Hernia,0,5120,0.0376804136083712,0.4671875,0.454296875,0.381640625
+biovil,brightness_increase,0.6,white,Hernia,1,5119,0.1257873609952241,0.4112131275639773,0.3426450478609103,0.2520023442078531
+biovil,brightness_increase,0.6,white,Hernia,2,5119,0.2337566364973049,0.3311193592498535,0.25317444813440126,0.1347919515530377
+biovil,brightness_increase,0.6,white,Hernia,3,5119,0.3934870371911115,0.24731392850166048,0.22777886305919126,0.02949794881812854
+biovil,brightness_increase,0.6,white,Hernia,4,5119,0.6636819591449662,0.09025200234420785,0.04903301426059777,0.0033209611252197693
+biovil,brightness_increase,0.6,white,No Finding,0,5120,0.07563564749807045,0.4369140625,0.3396484375,0.32734375
+biovil,brightness_increase,0.6,white,No Finding,1,5119,0.19660383111173332,0.3459660089861301,0.2848212541512014,0.15081070521586248
+biovil,brightness_increase,0.6,white,No Finding,2,5119,0.301774143453146,0.29400273490916196,0.26587224067200627,0.06700527446766946
+biovil,brightness_increase,0.6,white,No Finding,3,5119,0.4468854983276105,0.24750927915608517,0.22035553819105294,0.01758155889822231
+biovil,brightness_increase,0.6,white,No Finding,4,5119,0.6896189286444357,0.14143387380347724,0.10099628833756594,0.0001953506544246923
+biovil,brightness_increase,0.65,white,Atelectasis,0,5120,0.0498772017389246,0.4302734375,0.5060546875,0.2705078125
+biovil,brightness_increase,0.65,white,Atelectasis,1,5119,0.13918743070781697,0.36198476264895485,0.5317444813440125,0.09943348310216839
+biovil,brightness_increase,0.65,white,Atelectasis,2,5119,0.24009433547322337,0.27857003320961127,0.44911115452236766,0.05118187145926939
+biovil,brightness_increase,0.65,white,Atelectasis,3,5119,0.38352442809757264,0.24887673373705801,0.2731002148857199,0.047274858370775545
+biovil,brightness_increase,0.65,white,Atelectasis,4,5119,0.6584311273440316,0.1883180308654034,0.08888454776323501,0.007814026176987694
+biovil,brightness_increase,0.65,white,Cardiomegaly,0,5120,0.032392868544472,0.4650390625,0.506640625,0.3751953125
+biovil,brightness_increase,0.65,white,Cardiomegaly,1,5119,0.09877221511391818,0.41590154327017,0.4727485837077554,0.19437390115256886
+biovil,brightness_increase,0.65,white,Cardiomegaly,2,5119,0.1807991440606051,0.3666731783551475,0.47196718109005664,0.06778667708536823
+biovil,brightness_increase,0.65,white,Cardiomegaly,3,5119,0.34685924181681727,0.3293612033600313,0.3565149443250635,0.020707169369017387
+biovil,brightness_increase,0.65,white,Cardiomegaly,4,5119,0.684772704286084,0.09650322328579801,0.058605196327407696,0.0
+biovil,brightness_increase,0.65,white,Effusion,0,5120,0.07946554341116885,0.537109375,0.4408203125,0.32734375
+biovil,brightness_increase,0.65,white,Effusion,1,5119,0.22097370231042476,0.49755811681969137,0.37858956827505374,0.14963860128931433
+biovil,brightness_increase,0.65,white,Effusion,2,5119,0.3489137314551595,0.37898026958390313,0.314905254932604,0.04043758546591131
+biovil,brightness_increase,0.65,white,Effusion,3,5119,0.4928673988404843,0.2979097479976558,0.27700722797421373,0.007227974213713616
+biovil,brightness_increase,0.65,white,Effusion,4,5119,0.6807991278246069,0.22445790193397147,0.20922055088884547,0.0001953506544246923
+biovil,brightness_increase,0.65,white,Infiltration,0,5120,0.0391904086486926,0.47421875,0.4705078125,0.3638671875
+biovil,brightness_increase,0.65,white,Infiltration,1,5119,0.13732748014747923,0.4270365305723774,0.4610275444422739,0.1502246532525884
+biovil,brightness_increase,0.65,white,Infiltration,2,5119,0.29159142258302134,0.38796639968743896,0.4369994139480367,0.03770267630396562
+biovil,brightness_increase,0.65,white,Infiltration,3,5119,0.47615755855239017,0.3330728657941004,0.39773393240867355,0.0027349091619456923
+biovil,brightness_increase,0.65,white,Infiltration,4,5119,0.6663574267810227,0.1830435631959367,0.1959367063879664,0.0
+biovil,brightness_increase,0.65,white,Mass,0,5120,0.07929365054602086,0.5033203125,0.5158203125,0.259375
+biovil,brightness_increase,0.65,white,Mass,1,5119,0.23669206370215196,0.5264700136745458,0.5098652080484469,0.0765774565344794
+biovil,brightness_increase,0.65,white,Mass,2,5119,0.37686960975745654,0.471771830435632,0.43953897245555773,0.02109787067786677
+biovil,brightness_increase,0.65,white,Mass,3,5119,0.5014070404659946,0.3791756202383278,0.3539753858175425,0.000586051963274077
+biovil,brightness_increase,0.65,white,Mass,4,5119,0.6568848907870722,0.2541512014065247,0.2688025004883766,0.0
+biovil,brightness_increase,0.65,white,Nodule,0,5120,0.049084744468198126,0.473046875,0.45625,0.3599609375
+biovil,brightness_increase,0.65,white,Nodule,1,5119,0.14583648549341385,0.42918538777104903,0.38835710099628834,0.1889040828286775
+biovil,brightness_increase,0.65,white,Nodule,2,5119,0.24609393063985513,0.39089665950380936,0.3307286579410041,0.10216839226411409
+biovil,brightness_increase,0.65,white,Nodule,3,5119,0.3640909834663988,0.3383473334635671,0.26763039656182847,0.03399101386989646
+biovil,brightness_increase,0.65,white,Nodule,4,5119,0.5437977172777108,0.2648954873998828,0.22680210978706777,0.0019535065442469234
+biovil,brightness_increase,0.65,white,Pneumonia,0,5120,0.10248312573207356,0.559765625,0.4587890625,0.366796875
+biovil,brightness_increase,0.65,white,Pneumonia,1,5119,0.25369820652858927,0.5411213127563977,0.4262551279546786,0.16741551084196132
+biovil,brightness_increase,0.65,white,Pneumonia,2,5119,0.39797614761366495,0.45165071302988863,0.42273881617503417,0.03438171517874585
+biovil,brightness_increase,0.65,white,Pneumonia,3,5119,0.5430916441993747,0.3584684508693104,0.3688220355538191,0.000586051963274077
+biovil,brightness_increase,0.65,white,Pneumonia,4,5119,0.6936870524979389,0.22445790193397147,0.24106270756007034,0.0
+biovil,brightness_increase,0.65,white,Pneumothorax,0,5120,0.10817107134779472,0.4509765625,0.34609375,0.3521484375
+biovil,brightness_increase,0.65,white,Pneumothorax,1,5119,0.29477926796940623,0.44715764797812074,0.23696034381715178,0.26294198085563586
+biovil,brightness_increase,0.65,white,Pneumothorax,2,5119,0.4413245847735611,0.5079117015042001,0.2678257472162532,0.18441101777690955
+biovil,brightness_increase,0.65,white,Pneumothorax,3,5119,0.5671551313169537,0.6110568470404376,0.3305333072865794,0.10158234030084001
+biovil,brightness_increase,0.65,white,Pneumothorax,4,5119,0.7050298980353027,0.5971869505762845,0.3889431529595624,0.011916389919906232
+biovil,brightness_increase,0.65,white,Consolidation,0,5120,0.07030834746851124,0.5376953125,0.333984375,0.4234375
+biovil,brightness_increase,0.65,white,Consolidation,1,5119,0.20970727172455486,0.4577065833170541,0.3104121898808361,0.16507130298886502
+biovil,brightness_increase,0.65,white,Consolidation,2,5119,0.37857038571476564,0.2494627857003321,0.2521976948622778,0.006251220941590154
+biovil,brightness_increase,0.65,white,Consolidation,3,5119,0.5479047085690814,0.18382496581363547,0.22465325258839616,0.0
+biovil,brightness_increase,0.65,white,Consolidation,4,5119,0.7317984870473012,0.3819105294002735,0.4305528423520219,0.0
+biovil,brightness_increase,0.65,white,Edema,0,5120,0.053397283045896395,0.415625,0.283203125,0.3373046875
+biovil,brightness_increase,0.65,white,Edema,1,5119,0.16283715616718838,0.2777886305919125,0.2420394608321938,0.10451260011721039
+biovil,brightness_increase,0.65,white,Edema,2,5119,0.2991210374705693,0.19163899199062318,0.23227192811095917,0.014846649736276616
+biovil,brightness_increase,0.65,white,Edema,3,5119,0.47393998839597384,0.18655987497558116,0.21527642117601095,0.0001953506544246923
+biovil,brightness_increase,0.65,white,Edema,4,5119,0.6814838623192285,0.3266262941980856,0.34518460636843135,0.0
+biovil,brightness_increase,0.65,white,Emphysema,0,5120,0.046019837703124164,0.5080078125,0.50546875,0.3923828125
+biovil,brightness_increase,0.65,white,Emphysema,1,5119,0.13653426767369686,0.5086931041218988,0.5030279351435827,0.19945301816761085
+biovil,brightness_increase,0.65,white,Emphysema,2,5119,0.23282011081416534,0.4909161945692518,0.46923227192811096,0.07774956046102754
+biovil,brightness_increase,0.65,white,Emphysema,3,5119,0.3574410668150012,0.41570619261574526,0.3864035944520414,0.009767532721234616
+biovil,brightness_increase,0.65,white,Emphysema,4,5119,0.5694384800586735,0.25571400664192223,0.2187927329556554,0.0
+biovil,brightness_increase,0.65,white,Fibrosis,0,5120,0.05188814666547885,0.516015625,0.529296875,0.3671875
+biovil,brightness_increase,0.65,white,Fibrosis,1,5119,0.1589123295872114,0.49990232467278767,0.5338933385426842,0.14416878296542293
+biovil,brightness_increase,0.65,white,Fibrosis,2,5119,0.299188254945723,0.40613401054893533,0.47489744090642705,0.027544442273881618
+biovil,brightness_increase,0.65,white,Fibrosis,3,5119,0.4501405912864878,0.3410822426255128,0.4112131275639773,0.003125610470795077
+biovil,brightness_increase,0.65,white,Fibrosis,4,5119,0.6586915515519323,0.18460636843133424,0.22309044735299863,0.0001953506544246923
+biovil,brightness_increase,0.65,white,Pleural Thickening,0,5120,0.06071265483132839,0.4703125,0.4619140625,0.3333984375
+biovil,brightness_increase,0.65,white,Pleural Thickening,1,5119,0.18437401876253354,0.44246923227192814,0.3989060363352217,0.13596405547958584
+biovil,brightness_increase,0.65,white,Pleural Thickening,2,5119,0.32525594595236074,0.47626489548739986,0.44344598554405157,0.04219574135573354
+biovil,brightness_increase,0.65,white,Pleural Thickening,3,5119,0.4594912373464741,0.4201992576675132,0.3821058800546982,0.005274467669466693
+biovil,brightness_increase,0.65,white,Pleural Thickening,4,5119,0.6294384761955553,0.20531353780035164,0.20003907013088493,0.0
+biovil,brightness_increase,0.65,white,Hernia,0,5120,0.0376804136083712,0.484765625,0.5025390625,0.36640625
+biovil,brightness_increase,0.65,white,Hernia,1,5119,0.1257873609952241,0.4477436999413948,0.44403203750732567,0.22309044735299863
+biovil,brightness_increase,0.65,white,Hernia,2,5119,0.2337566364973049,0.38562219183434265,0.3731197499511623,0.11310802891189685
+biovil,brightness_increase,0.65,white,Hernia,3,5119,0.3934870371911115,0.34244969720648566,0.34752881422152765,0.032428208634498926
+biovil,brightness_increase,0.65,white,Hernia,4,5119,0.6636819591449662,0.12815002930259817,0.08067982027739792,0.003125610470795077
+biovil,brightness_increase,0.65,white,No Finding,0,5120,0.07563564749807045,0.4875,0.459375,0.325390625
+biovil,brightness_increase,0.65,white,No Finding,1,5119,0.19660383111173332,0.46415315491306897,0.4557530767728072,0.16057823793709708
+biovil,brightness_increase,0.65,white,No Finding,2,5119,0.301774143453146,0.4069154131666341,0.4233248681383083,0.06993553428403985
+biovil,brightness_increase,0.65,white,No Finding,3,5119,0.4468854983276105,0.3487009181480758,0.3467474116038289,0.017386208243797618
+biovil,brightness_increase,0.65,white,No Finding,4,5119,0.6896189286444357,0.19417855049814417,0.15120140652471187,0.0001953506544246923
+biovil,brightness_increase,0.7,white,Atelectasis,0,5120,0.0498772017389246,0.497265625,0.61875,0.2630859375
+biovil,brightness_increase,0.7,white,Atelectasis,1,5119,0.13918743070781697,0.4821254151201407,0.6938855245165071,0.0865403399101387
+biovil,brightness_increase,0.7,white,Atelectasis,2,5119,0.24009433547322337,0.4223481148661848,0.6096893924594647,0.05000976753272123
+biovil,brightness_increase,0.7,white,Atelectasis,3,5119,0.38352442809757264,0.3520218792732956,0.38796639968743896,0.04668880640750146
+biovil,brightness_increase,0.7,white,Atelectasis,4,5119,0.6584311273440316,0.2521976948622778,0.11486618480171909,0.006641922250439539
+biovil,brightness_increase,0.7,white,Cardiomegaly,0,5120,0.032392868544472,0.5099609375,0.535546875,0.377734375
+biovil,brightness_increase,0.7,white,Cardiomegaly,1,5119,0.09877221511391818,0.500293025981637,0.5422934166829458,0.18206680992381324
+biovil,brightness_increase,0.7,white,Cardiomegaly,2,5119,0.1807991440606051,0.48739988278960733,0.5579214690369213,0.06055870287165462
+biovil,brightness_increase,0.7,white,Cardiomegaly,3,5119,0.34685924181681727,0.4325063488962688,0.44168782965422937,0.019535065442469232
+biovil,brightness_increase,0.7,white,Cardiomegaly,4,5119,0.684772704286084,0.1017776909552647,0.07267044344598554,0.0001953506544246923
+biovil,brightness_increase,0.7,white,Effusion,0,5120,0.07946554341116885,0.59765625,0.5630859375,0.2974609375
+biovil,brightness_increase,0.7,white,Effusion,1,5119,0.22097370231042476,0.6085172885329165,0.5471771830435632,0.12482906817737839
+biovil,brightness_increase,0.7,white,Effusion,2,5119,0.3489137314551595,0.48564172689978513,0.44207853096307875,0.02852119554600508
+biovil,brightness_increase,0.7,white,Effusion,3,5119,0.4928673988404843,0.4047665559679625,0.38132447743699943,0.0033209611252197693
+biovil,brightness_increase,0.7,white,Effusion,4,5119,0.6807991278246069,0.3006446571596015,0.28540730611447546,0.0001953506544246923
+biovil,brightness_increase,0.7,white,Infiltration,0,5120,0.0391904086486926,0.5134765625,0.5359375,0.34140625
+biovil,brightness_increase,0.7,white,Infiltration,1,5119,0.13732748014747923,0.5247118577847236,0.6151592107833561,0.13615940613401054
+biovil,brightness_increase,0.7,white,Infiltration,2,5119,0.29159142258302134,0.5182652861887087,0.5969915999218597,0.03164680601680016
+biovil,brightness_increase,0.7,white,Infiltration,3,5119,0.47615755855239017,0.47763235006837274,0.5319398319984372,0.0027349091619456923
+biovil,brightness_increase,0.7,white,Infiltration,4,5119,0.6663574267810227,0.2592303184215667,0.2715374096503223,0.0
+biovil,brightness_increase,0.7,white,Mass,0,5120,0.07929365054602086,0.574609375,0.5888671875,0.2419921875
+biovil,brightness_increase,0.7,white,Mass,1,5119,0.23669206370215196,0.6575503027935143,0.6645829263528032,0.05469818323891385
+biovil,brightness_increase,0.7,white,Mass,2,5119,0.37686960975745654,0.5969915999218597,0.5905450283258449,0.012307091228755616
+biovil,brightness_increase,0.7,white,Mass,3,5119,0.5014070404659946,0.5077163508497754,0.5190466888064075,0.0001953506544246923
+biovil,brightness_increase,0.7,white,Mass,4,5119,0.6568848907870722,0.3543660871263919,0.3844500879077945,0.0
+biovil,brightness_increase,0.7,white,Nodule,0,5120,0.049084744468198126,0.4904296875,0.4912109375,0.3171875
+biovil,brightness_increase,0.7,white,Nodule,1,5119,0.14583648549341385,0.45419027153740965,0.4741160382887283,0.13401054893533892
+biovil,brightness_increase,0.7,white,Nodule,2,5119,0.24609393063985513,0.4389529204922836,0.44657159601484664,0.06993553428403985
+biovil,brightness_increase,0.7,white,Nodule,3,5119,0.3640909834663988,0.3875756983785896,0.3721429966790389,0.02617698769290877
+biovil,brightness_increase,0.7,white,Nodule,4,5119,0.5437977172777108,0.34518460636843135,0.34518460636843135,0.002344207853096308
+biovil,brightness_increase,0.7,white,Pneumonia,0,5120,0.10248312573207356,0.6248046875,0.5845703125,0.3318359375
+biovil,brightness_increase,0.7,white,Pneumonia,1,5119,0.25369820652858927,0.6720062512209416,0.613987106856808,0.16389919906231687
+biovil,brightness_increase,0.7,white,Pneumonia,2,5119,0.39797614761366495,0.5882008204727486,0.5997265090838054,0.027349091619456926
+biovil,brightness_increase,0.7,white,Pneumonia,3,5119,0.5430916441993747,0.47997655792146904,0.48759523344403205,0.0009767532721234617
+biovil,brightness_increase,0.7,white,Pneumonia,4,5119,0.6936870524979389,0.31275639773393243,0.3289705020511819,0.0
+biovil,brightness_increase,0.7,white,Pneumothorax,0,5120,0.10817107134779472,0.4666015625,0.3791015625,0.323046875
+biovil,brightness_increase,0.7,white,Pneumothorax,1,5119,0.29477926796940623,0.5018558312170346,0.3322914631764016,0.24750927915608517
+biovil,brightness_increase,0.7,white,Pneumothorax,2,5119,0.4413245847735611,0.6010939636647783,0.4075014651299082,0.1935924985348701
+biovil,brightness_increase,0.7,white,Pneumothorax,3,5119,0.5671551313169537,0.7546395780425864,0.5268607149833952,0.10509865208048447
+biovil,brightness_increase,0.7,white,Pneumothorax,4,5119,0.7050298980353027,0.7616722016018753,0.6026567689001758,0.012307091228755616
+biovil,brightness_increase,0.7,white,Consolidation,0,5120,0.07030834746851124,0.581640625,0.439453125,0.412109375
+biovil,brightness_increase,0.7,white,Consolidation,1,5119,0.20970727172455486,0.5419027153740965,0.44950185583121705,0.15803867942957608
+biovil,brightness_increase,0.7,white,Consolidation,2,5119,0.37857038571476564,0.332682164485251,0.3516311779644462,0.0033209611252197693
+biovil,brightness_increase,0.7,white,Consolidation,3,5119,0.5479047085690814,0.2729048642312952,0.2947841375268607,0.0001953506544246923
+biovil,brightness_increase,0.7,white,Consolidation,4,5119,0.7317984870473012,0.5659308458683336,0.6026567689001758,0.0
+biovil,brightness_increase,0.7,white,Edema,0,5120,0.053397283045896395,0.434375,0.3861328125,0.3181640625
+biovil,brightness_increase,0.7,white,Edema,1,5119,0.16283715616718838,0.31842156671224847,0.3434264504786091,0.08673569056456339
+biovil,brightness_increase,0.7,white,Edema,2,5119,0.2991210374705693,0.26567689001758155,0.3131470990427818,0.012111740574330924
+biovil,brightness_increase,0.7,white,Edema,3,5119,0.47393998839597384,0.29165852705606565,0.29673764407110764,0.0007814026176987692
+biovil,brightness_increase,0.7,white,Edema,4,5119,0.6814838623192285,0.4817347138112913,0.47665559679624925,0.0
+biovil,brightness_increase,0.7,white,Emphysema,0,5120,0.046019837703124164,0.5216796875,0.531640625,0.3869140625
+biovil,brightness_increase,0.7,white,Emphysema,1,5119,0.13653426767369686,0.5579214690369213,0.5641726899785114,0.19222504395389725
+biovil,brightness_increase,0.7,white,Emphysema,2,5119,0.23282011081416534,0.5729634694276226,0.5782379370970893,0.05899589763625708
+biovil,brightness_increase,0.7,white,Emphysema,3,5119,0.3574410668150012,0.5084977534674742,0.5163117796444618,0.006446571596014847
+biovil,brightness_increase,0.7,white,Emphysema,4,5119,0.5694384800586735,0.33483102168392265,0.32408673569056456,0.0
+biovil,brightness_increase,0.7,white,Fibrosis,0,5120,0.05188814666547885,0.553515625,0.5880859375,0.358203125
+biovil,brightness_increase,0.7,white,Fibrosis,1,5119,0.1589123295872114,0.5995311584293808,0.6890017581558898,0.13088493846454385
+biovil,brightness_increase,0.7,white,Fibrosis,2,5119,0.299188254945723,0.5426841179917953,0.6292244579019339,0.029302598163703848
+biovil,brightness_increase,0.7,white,Fibrosis,3,5119,0.4501405912864878,0.4750927915608517,0.5407306114475483,0.003125610470795077
+biovil,brightness_increase,0.7,white,Fibrosis,4,5119,0.6586915515519323,0.259034967767142,0.2951748388357101,0.0
+biovil,brightness_increase,0.7,white,Pleural Thickening,0,5120,0.06071265483132839,0.4822265625,0.48125,0.301171875
+biovil,brightness_increase,0.7,white,Pleural Thickening,1,5119,0.18437401876253354,0.47665559679624925,0.46884157061926157,0.09708927524907209
+biovil,brightness_increase,0.7,white,Pleural Thickening,2,5119,0.32525594595236074,0.5719867161554991,0.5676890017581558,0.028716546200429773
+biovil,brightness_increase,0.7,white,Pleural Thickening,3,5119,0.4594912373464741,0.5436608712639187,0.5477632350068373,0.0029302598163703846
+biovil,brightness_increase,0.7,white,Pleural Thickening,4,5119,0.6294384761955553,0.29107247509279155,0.3082633326821645,0.0
+biovil,brightness_increase,0.7,white,Hernia,0,5120,0.0376804136083712,0.5013671875,0.5275390625,0.316015625
+biovil,brightness_increase,0.7,white,Hernia,1,5119,0.1257873609952241,0.4758741941785505,0.5167024809533112,0.15842938073842547
+biovil,brightness_increase,0.7,white,Hernia,2,5119,0.2337566364973049,0.4430552842352022,0.47665559679624925,0.07169369017386208
+biovil,brightness_increase,0.7,white,Hernia,3,5119,0.3934870371911115,0.452041414338738,0.4827114670834147,0.025004883766360616
+biovil,brightness_increase,0.7,white,Hernia,4,5119,0.6636819591449662,0.14983395194373902,0.11799179527251416,0.0027349091619456923
+biovil,brightness_increase,0.7,white,No Finding,0,5120,0.07563564749807045,0.55625,0.5927734375,0.304296875
+biovil,brightness_increase,0.7,white,No Finding,1,5119,0.19660383111173332,0.613987106856808,0.6569642508302402,0.14397343231099824
+biovil,brightness_increase,0.7,white,No Finding,2,5119,0.301774143453146,0.5559679624926743,0.6282477046298105,0.0636843133424497
+biovil,brightness_increase,0.7,white,No Finding,3,5119,0.4468854983276105,0.4831021683922641,0.5108419613205705,0.01933971478804454
+biovil,brightness_increase,0.7,white,No Finding,4,5119,0.6896189286444357,0.24243016214104318,0.2039460832193788,0.0001953506544246923
+biovil,brightness_increase,0.75,white,Atelectasis,0,5120,0.0498772017389246,0.5693359375,0.6775390625,0.2263671875
+biovil,brightness_increase,0.75,white,Atelectasis,1,5119,0.13918743070781697,0.6286384059386599,0.7782770072279742,0.06563781988669662
+biovil,brightness_increase,0.75,white,Atelectasis,2,5119,0.24009433547322337,0.5899589763625708,0.7360812658722407,0.04453994920882985
+biovil,brightness_increase,0.75,white,Atelectasis,3,5119,0.38352442809757264,0.4815393631568666,0.49697206485641726,0.04649345575307677
+biovil,brightness_increase,0.75,white,Atelectasis,4,5119,0.6584311273440316,0.22289509669857394,0.1252197694862278,0.005079117015042001
+biovil,brightness_increase,0.75,white,Cardiomegaly,0,5120,0.032392868544472,0.537109375,0.540234375,0.3408203125
+biovil,brightness_increase,0.75,white,Cardiomegaly,1,5119,0.09877221511391818,0.5565540144559484,0.5704239109201016,0.13811291267825748
+biovil,brightness_increase,0.75,white,Cardiomegaly,2,5119,0.1807991440606051,0.5794100410236375,0.6065637819886697,0.04649345575307677
+biovil,brightness_increase,0.75,white,Cardiomegaly,3,5119,0.34685924181681727,0.5061535456143778,0.5118187145926939,0.012893143192029694
+biovil,brightness_increase,0.75,white,Cardiomegaly,4,5119,0.684772704286084,0.10099628833756594,0.0840007814026177,0.000586051963274077
+biovil,brightness_increase,0.75,white,Effusion,0,5120,0.07946554341116885,0.6314453125,0.6390625,0.2341796875
+biovil,brightness_increase,0.75,white,Effusion,1,5119,0.22097370231042476,0.6821644852510256,0.6682945887868724,0.086344989255714
+biovil,brightness_increase,0.75,white,Effusion,2,5119,0.3489137314551595,0.5633912873608127,0.5426841179917953,0.02109787067786677
+biovil,brightness_increase,0.75,white,Effusion,3,5119,0.4928673988404843,0.48056260988474314,0.46962297323696034,0.002344207853096308
+biovil,brightness_increase,0.75,white,Effusion,4,5119,0.6807991278246069,0.36003125610470793,0.34948232076577457,0.000586051963274077
+biovil,brightness_increase,0.75,white,Infiltration,0,5120,0.0391904086486926,0.5337890625,0.5734375,0.294921875
+biovil,brightness_increase,0.75,white,Infiltration,1,5119,0.13732748014747923,0.6147685094745068,0.6977925376050009,0.09943348310216839
+biovil,brightness_increase,0.75,white,Infiltration,2,5119,0.29159142258302134,0.6438757569837859,0.707950771635085,0.025590935729634695
+biovil,brightness_increase,0.75,white,Infiltration,3,5119,0.47615755855239017,0.6091033404961906,0.6216057823793709,0.004688415706192616
+biovil,brightness_increase,0.75,white,Infiltration,4,5119,0.6663574267810227,0.3336589177573745,0.33190076186755224,0.0
+biovil,brightness_increase,0.75,white,Mass,0,5120,0.07929365054602086,0.6134765625,0.6205078125,0.2041015625
+biovil,brightness_increase,0.75,white,Mass,1,5119,0.23669206370215196,0.7501465129908185,0.7542488767337371,0.03438171517874585
+biovil,brightness_increase,0.75,white,Mass,2,5119,0.37686960975745654,0.7018949013479195,0.6972064856417269,0.007814026176987694
+biovil,brightness_increase,0.75,white,Mass,3,5119,0.5014070404659946,0.6255127954678649,0.6505176792342254,0.0001953506544246923
+biovil,brightness_increase,0.75,white,Mass,4,5119,0.6568848907870722,0.4637624536042196,0.4942371556944716,0.0
+biovil,brightness_increase,0.75,white,Nodule,0,5120,0.049084744468198126,0.4947265625,0.50703125,0.248828125
+biovil,brightness_increase,0.75,white,Nodule,1,5119,0.14583648549341385,0.4817347138112913,0.518069935534284,0.07501465129908186
+biovil,brightness_increase,0.75,white,Nodule,2,5119,0.24609393063985513,0.4932604024223481,0.5243211564758742,0.03418636452432116
+biovil,brightness_increase,0.75,white,Nodule,3,5119,0.3640909834663988,0.44344598554405157,0.4553623754639578,0.01601875366282477
+biovil,brightness_increase,0.75,white,Nodule,4,5119,0.5437977172777108,0.4295760890798984,0.4559484274272319,0.0015628052353975385
+biovil,brightness_increase,0.75,white,Pneumonia,0,5120,0.10248312573207356,0.672265625,0.67421875,0.2794921875
+biovil,brightness_increase,0.75,white,Pneumonia,1,5119,0.25369820652858927,0.763821058800547,0.7585465911310803,0.1322523930455167
+biovil,brightness_increase,0.75,white,Pneumonia,2,5119,0.39797614761366495,0.70482516116429,0.7143973432310998,0.01855831217034577
+biovil,brightness_increase,0.75,white,Pneumonia,3,5119,0.5430916441993747,0.575893729243993,0.5770658331705412,0.0007814026176987692
+biovil,brightness_increase,0.75,white,Pneumonia,4,5119,0.6936870524979389,0.40066419222504396,0.4014455948427427,0.0
+biovil,brightness_increase,0.75,white,Pneumothorax,0,5120,0.10817107134779472,0.4685546875,0.4240234375,0.2611328125
+biovil,brightness_increase,0.75,white,Pneumothorax,1,5119,0.29477926796940623,0.5258839617112717,0.4246923227192811,0.18167610861496386
+biovil,brightness_increase,0.75,white,Pneumothorax,2,5119,0.4413245847735611,0.6389919906231686,0.5372142996679039,0.14827114670834146
+biovil,brightness_increase,0.75,white,Pneumothorax,3,5119,0.5671551313169537,0.8155889822230904,0.715569447157648,0.08067982027739792
+biovil,brightness_increase,0.75,white,Pneumothorax,4,5119,0.7050298980353027,0.8458683336589178,0.7845282281695644,0.008595428794686463
+biovil,brightness_increase,0.75,white,Consolidation,0,5120,0.07030834746851124,0.606640625,0.55,0.3615234375
+biovil,brightness_increase,0.75,white,Consolidation,1,5119,0.20970727172455486,0.6114475483492869,0.594256690759914,0.12072670443445986
+biovil,brightness_increase,0.75,white,Consolidation,2,5119,0.37857038571476564,0.41590154327017,0.42781793319007616,0.0025395585075210004
+biovil,brightness_increase,0.75,white,Consolidation,3,5119,0.5479047085690814,0.3336589177573745,0.3412775932799375,0.0
+biovil,brightness_increase,0.75,white,Consolidation,4,5119,0.7317984870473012,0.7132252393045516,0.7267044344598554,0.0
+biovil,brightness_increase,0.75,white,Edema,0,5120,0.053397283045896395,0.4388671875,0.479296875,0.2873046875
+biovil,brightness_increase,0.75,white,Edema,1,5119,0.16283715616718838,0.34479390505958196,0.4047665559679625,0.06270756007032624
+biovil,brightness_increase,0.75,white,Edema,2,5119,0.2991210374705693,0.31510060558702874,0.35026372338347334,0.007618675522563001
+biovil,brightness_increase,0.75,white,Edema,3,5119,0.47393998839597384,0.345379957022856,0.3045516702480953,0.0007814026176987692
+biovil,brightness_increase,0.75,white,Edema,4,5119,0.6814838623192285,0.6313733151006056,0.5798007423324868,0.0
+biovil,brightness_increase,0.75,white,Emphysema,0,5120,0.046019837703124164,0.5345703125,0.5357421875,0.38359375
+biovil,brightness_increase,0.75,white,Emphysema,1,5119,0.13653426767369686,0.5874194178550498,0.5915217815979683,0.15940613401054893
+biovil,brightness_increase,0.75,white,Emphysema,2,5119,0.23282011081416534,0.6270756007032624,0.6389919906231686,0.03711662434069154
+biovil,brightness_increase,0.75,white,Emphysema,3,5119,0.3574410668150012,0.5913264309435436,0.6147685094745068,0.0029302598163703846
+biovil,brightness_increase,0.75,white,Emphysema,4,5119,0.5694384800586735,0.4221527642117601,0.4229341668294589,0.0
+biovil,brightness_increase,0.75,white,Fibrosis,0,5120,0.05188814666547885,0.5896484375,0.620703125,0.33359375
+biovil,brightness_increase,0.75,white,Fibrosis,1,5119,0.1589123295872114,0.6858761476850948,0.7681187731978902,0.10060558702871654
+biovil,brightness_increase,0.75,white,Fibrosis,2,5119,0.299188254945723,0.6511037311974995,0.7093182262160578,0.023246727876538385
+biovil,brightness_increase,0.75,white,Fibrosis,3,5119,0.4501405912864878,0.586638015237351,0.626684899394413,0.0021488571986716157
+biovil,brightness_increase,0.75,white,Fibrosis,4,5119,0.6586915515519323,0.3340496190662239,0.35768704825161163,0.0
+biovil,brightness_increase,0.75,white,Pleural Thickening,0,5120,0.06071265483132839,0.4888671875,0.489453125,0.26953125
+biovil,brightness_increase,0.75,white,Pleural Thickening,1,5119,0.18437401876253354,0.5026372338347334,0.5038093377612815,0.0611447548349287
+biovil,brightness_increase,0.75,white,Pleural Thickening,2,5119,0.32525594595236074,0.6440711076382106,0.6448525102559094,0.01582340300840008
+biovil,brightness_increase,0.75,white,Pleural Thickening,3,5119,0.4594912373464741,0.6438757569837859,0.6690759914045712,0.0019535065442469234
+biovil,brightness_increase,0.75,white,Pleural Thickening,4,5119,0.6294384761955553,0.401250244188318,0.42547372533697986,0.0
+biovil,brightness_increase,0.75,white,Hernia,0,5120,0.0376804136083712,0.518359375,0.535546875,0.267578125
+biovil,brightness_increase,0.75,white,Hernia,1,5119,0.1257873609952241,0.49208829849579994,0.5428794686462199,0.07560070326235593
+biovil,brightness_increase,0.75,white,Hernia,2,5119,0.2337566364973049,0.4915022465325259,0.5395585075210002,0.026958390310607542
+biovil,brightness_increase,0.75,white,Hernia,3,5119,0.3934870371911115,0.546005079117015,0.5940613401054894,0.01601875366282477
+biovil,brightness_increase,0.75,white,Hernia,4,5119,0.6636819591449662,0.17327603047470208,0.16936901738620824,0.0007814026176987692
+biovil,brightness_increase,0.75,white,No Finding,0,5120,0.07563564749807045,0.6275390625,0.676171875,0.2685546875
+biovil,brightness_increase,0.75,white,No Finding,1,5119,0.19660383111173332,0.7431138894315296,0.8030865403399101,0.1119359249853487
+biovil,brightness_increase,0.75,white,No Finding,2,5119,0.301774143453146,0.7050205118187146,0.7808165657354952,0.04805626098847431
+biovil,brightness_increase,0.75,white,No Finding,3,5119,0.4468854983276105,0.6227778863059191,0.6507130298886501,0.009962883375659308
+biovil,brightness_increase,0.75,white,No Finding,4,5119,0.6896189286444357,0.2924399296737644,0.2627466302012112,0.0001953506544246923
+biovil,brightness_increase,0.8,white,Atelectasis,0,5120,0.0498772017389246,0.6353515625,0.68984375,0.196484375
+biovil,brightness_increase,0.8,white,Atelectasis,1,5119,0.13918743070781697,0.738425473725337,0.8142215276421176,0.0382887282672397
+biovil,brightness_increase,0.8,white,Atelectasis,2,5119,0.24009433547322337,0.7128345379957023,0.8023051377222113,0.02520023442078531
+biovil,brightness_increase,0.8,white,Atelectasis,3,5119,0.38352442809757264,0.5784332877515139,0.5801914436413362,0.029302598163703848
+biovil,brightness_increase,0.8,white,Atelectasis,4,5119,0.6584311273440316,0.22445790193397147,0.15706192615745262,0.0033209611252197693
+biovil,brightness_increase,0.8,white,Cardiomegaly,0,5120,0.032392868544472,0.543359375,0.54140625,0.29609375
+biovil,brightness_increase,0.8,white,Cardiomegaly,1,5119,0.09877221511391818,0.5755030279351436,0.5756983785895683,0.07501465129908186
+biovil,brightness_increase,0.8,white,Cardiomegaly,2,5119,0.1807991440606051,0.6151592107833561,0.626684899394413,0.018949013479195156
+biovil,brightness_increase,0.8,white,Cardiomegaly,3,5119,0.34685924181681727,0.5422934166829458,0.5454190271537409,0.004883766360617308
+biovil,brightness_increase,0.8,white,Cardiomegaly,4,5119,0.684772704286084,0.09572182066809924,0.08868919710881032,0.0
+biovil,brightness_increase,0.8,white,Effusion,0,5120,0.07946554341116885,0.6439453125,0.6541015625,0.153125
+biovil,brightness_increase,0.8,white,Effusion,1,5119,0.22097370231042476,0.7151787458487986,0.7247509279156085,0.04336784528228169
+biovil,brightness_increase,0.8,white,Effusion,2,5119,0.3489137314551595,0.6051963274076968,0.6051963274076968,0.009376831412385232
+biovil,brightness_increase,0.8,white,Effusion,3,5119,0.4928673988404843,0.5297909747997656,0.5258839617112717,0.0009767532721234617
+biovil,brightness_increase,0.8,white,Effusion,4,5119,0.6807991278246069,0.4174643485055675,0.4071107638210588,0.0
+biovil,brightness_increase,0.8,white,Infiltration,0,5120,0.0391904086486926,0.55859375,0.5833984375,0.228125
+biovil,brightness_increase,0.8,white,Infiltration,1,5119,0.13732748014747923,0.6858761476850948,0.7249462785700332,0.057433092400859545
+biovil,brightness_increase,0.8,white,Infiltration,2,5119,0.29159142258302134,0.7308067982027739,0.759327993748779,0.010744285993358077
+biovil,brightness_increase,0.8,white,Infiltration,3,5119,0.47615755855239017,0.6565735495213909,0.6557921469036921,0.001172103926548154
+biovil,brightness_increase,0.8,white,Infiltration,4,5119,0.6663574267810227,0.36999413948036725,0.3662824770462981,0.0
+biovil,brightness_increase,0.8,white,Mass,0,5120,0.07929365054602086,0.628515625,0.6310546875,0.155078125
+biovil,brightness_increase,0.8,white,Mass,1,5119,0.23669206370215196,0.7823793709708927,0.7898026958390311,0.014065247118577847
+biovil,brightness_increase,0.8,white,Mass,2,5119,0.37686960975745654,0.7481930064465716,0.7573744872045322,0.0033209611252197693
+biovil,brightness_increase,0.8,white,Mass,3,5119,0.5014070404659946,0.6995506934948232,0.7114670834147294,0.0
+biovil,brightness_increase,0.8,white,Mass,4,5119,0.6568848907870722,0.5489353389333854,0.5579214690369213,0.0
+biovil,brightness_increase,0.8,white,Nodule,0,5120,0.049084744468198126,0.506640625,0.51484375,0.1798828125
+biovil,brightness_increase,0.8,white,Nodule,1,5119,0.14583648549341385,0.5215862473139286,0.5374096503223286,0.03184215667122485
+biovil,brightness_increase,0.8,white,Nodule,2,5119,0.24609393063985513,0.5344793905059582,0.5559679624926743,0.009962883375659308
+biovil,brightness_increase,0.8,white,Nodule,3,5119,0.3640909834663988,0.48329751904668883,0.5004883766360617,0.003907013088493847
+biovil,brightness_increase,0.8,white,Nodule,4,5119,0.5437977172777108,0.5284235202187927,0.5436608712639187,0.0003907013088493846
+biovil,brightness_increase,0.8,white,Pneumonia,0,5120,0.10248312573207356,0.7029296875,0.708203125,0.187890625
+biovil,brightness_increase,0.8,white,Pneumonia,1,5119,0.25369820652858927,0.8189099433483102,0.8331705411213127,0.07227974213713616
+biovil,brightness_increase,0.8,white,Pneumonia,2,5119,0.39797614761366495,0.7651885133815198,0.77143973432311,0.008204727485837077
+biovil,brightness_increase,0.8,white,Pneumonia,3,5119,0.5430916441993747,0.6110568470404376,0.6126196522758351,0.0001953506544246923
+biovil,brightness_increase,0.8,white,Pneumonia,4,5119,0.6936870524979389,0.446962297323696,0.44676694666927136,0.0
+biovil,brightness_increase,0.8,white,Pneumothorax,0,5120,0.10817107134779472,0.4716796875,0.46171875,0.1849609375
+biovil,brightness_increase,0.8,white,Pneumothorax,1,5119,0.29477926796940623,0.5336979878882594,0.5016604805626099,0.10060558702871654
+biovil,brightness_increase,0.8,white,Pneumothorax,2,5119,0.4413245847735611,0.6516897831607736,0.6286384059386599,0.07735885915217816
+biovil,brightness_increase,0.8,white,Pneumothorax,3,5119,0.5671551313169537,0.835514748974409,0.834928697011135,0.032428208634498926
+biovil,brightness_increase,0.8,white,Pneumothorax,4,5119,0.7050298980353027,0.8759523344403204,0.8802500488376636,0.0029302598163703846
+biovil,brightness_increase,0.8,white,Consolidation,0,5120,0.07030834746851124,0.624609375,0.623828125,0.28515625
+biovil,brightness_increase,0.8,white,Consolidation,1,5119,0.20970727172455486,0.6688806407501465,0.677476069544833,0.07345184606368431
+biovil,brightness_increase,0.8,white,Consolidation,2,5119,0.37857038571476564,0.4633717522953702,0.4709904278179332,0.0015628052353975385
+biovil,brightness_increase,0.8,white,Consolidation,3,5119,0.5479047085690814,0.3692127368626685,0.3713615940613401,0.0
+biovil,brightness_increase,0.8,white,Consolidation,4,5119,0.7317984870473012,0.7661652666536433,0.7665559679624927,0.0
+biovil,brightness_increase,0.8,white,Edema,0,5120,0.053397283045896395,0.450390625,0.516015625,0.243359375
+biovil,brightness_increase,0.8,white,Edema,1,5119,0.16283715616718838,0.3660871263918734,0.4397343231099824,0.038093377612815005
+biovil,brightness_increase,0.8,white,Edema,2,5119,0.2991210374705693,0.3485055674936511,0.3821058800546982,0.0033209611252197693
+biovil,brightness_increase,0.8,white,Edema,3,5119,0.47393998839597384,0.38366868529009573,0.3490916194569252,0.0001953506544246923
+biovil,brightness_increase,0.8,white,Edema,4,5119,0.6814838623192285,0.6929087712443837,0.6282477046298105,0.0
+biovil,brightness_increase,0.8,white,Emphysema,0,5120,0.046019837703124164,0.53671875,0.536328125,0.3505859375
+biovil,brightness_increase,0.8,white,Emphysema,1,5119,0.13653426767369686,0.5981637038484079,0.5991404571205313,0.11896854854463762
+biovil,brightness_increase,0.8,white,Emphysema,2,5119,0.23282011081416534,0.6546200429771439,0.657745653447939,0.019730416096893924
+biovil,brightness_increase,0.8,white,Emphysema,3,5119,0.3574410668150012,0.6430943543660871,0.652080484469623,0.0007814026176987692
+biovil,brightness_increase,0.8,white,Emphysema,4,5119,0.5694384800586735,0.4813440125024419,0.4813440125024419,0.0
+biovil,brightness_increase,0.8,white,Fibrosis,0,5120,0.05188814666547885,0.6099609375,0.633203125,0.2916015625
+biovil,brightness_increase,0.8,white,Fibrosis,1,5119,0.1589123295872114,0.756202383277984,0.7970306700527446,0.06309826137917562
+biovil,brightness_increase,0.8,white,Fibrosis,2,5119,0.299188254945723,0.7163508497753468,0.7431138894315296,0.009181480757960539
+biovil,brightness_increase,0.8,white,Fibrosis,3,5119,0.4501405912864878,0.6423129517483883,0.6557921469036921,0.001172103926548154
+biovil,brightness_increase,0.8,white,Fibrosis,4,5119,0.6586915515519323,0.38073842547372533,0.39499902324672787,0.0
+biovil,brightness_increase,0.8,white,Pleural Thickening,0,5120,0.06071265483132839,0.489453125,0.490625,0.2154296875
+biovil,brightness_increase,0.8,white,Pleural Thickening,1,5119,0.18437401876253354,0.5118187145926939,0.5126001172103927,0.030670052744676695
+biovil,brightness_increase,0.8,white,Pleural Thickening,2,5119,0.32525594595236074,0.6778667708536824,0.6837272904864231,0.006055870287165462
+biovil,brightness_increase,0.8,white,Pleural Thickening,3,5119,0.4594912373464741,0.7167415510841961,0.7294393436218012,0.000586051963274077
+biovil,brightness_increase,0.8,white,Pleural Thickening,4,5119,0.6294384761955553,0.49189294784137527,0.49833951943739013,0.0
+biovil,brightness_increase,0.8,white,Hernia,0,5120,0.0376804136083712,0.529296875,0.537890625,0.2154296875
+biovil,brightness_increase,0.8,white,Hernia,1,5119,0.1257873609952241,0.5338933385426842,0.553623754639578,0.028325844891580385
+biovil,brightness_increase,0.8,white,Hernia,2,5119,0.2337566364973049,0.5413166634108224,0.5596796249267435,0.008009376831412385
+biovil,brightness_increase,0.8,white,Hernia,3,5119,0.3934870371911115,0.6223871849970697,0.655206094940418,0.005665168978316077
+biovil,brightness_increase,0.8,white,Hernia,4,5119,0.6636819591449662,0.21039265481539363,0.23012307091228756,0.0
+biovil,brightness_increase,0.8,white,No Finding,0,5120,0.07563564749807045,0.6775390625,0.7107421875,0.2046875
+biovil,brightness_increase,0.8,white,No Finding,1,5119,0.19660383111173332,0.814612228950967,0.8747802305137722,0.0611447548349287
+biovil,brightness_increase,0.8,white,No Finding,2,5119,0.301774143453146,0.8175424887673374,0.8593475288142215,0.023051377222113693
+biovil,brightness_increase,0.8,white,No Finding,3,5119,0.4468854983276105,0.7241648759523345,0.7454580972846259,0.0029302598163703846
+biovil,brightness_increase,0.8,white,No Finding,4,5119,0.6896189286444357,0.32252393045516703,0.31197499511623367,0.0
+biovil,brightness_increase,0.85,white,Atelectasis,0,5120,0.0498772017389246,0.664453125,0.6927734375,0.1537109375
+biovil,brightness_increase,0.85,white,Atelectasis,1,5119,0.13918743070781697,0.7882398906036335,0.8255518655987497,0.012307091228755616
+biovil,brightness_increase,0.85,white,Atelectasis,2,5119,0.24009433547322337,0.7763235006837272,0.8220355538191053,0.004493065051767923
+biovil,brightness_increase,0.85,white,Atelectasis,3,5119,0.38352442809757264,0.608907989841766,0.6327407696815784,0.004688415706192616
+biovil,brightness_increase,0.85,white,Atelectasis,4,5119,0.6584311273440316,0.18929478413752687,0.18167610861496386,0.0
+biovil,brightness_increase,0.85,white,Cardiomegaly,0,5120,0.032392868544472,0.5392578125,0.5416015625,0.242578125
+biovil,brightness_increase,0.85,white,Cardiomegaly,1,5119,0.09877221511391818,0.5762844305528424,0.5770658331705412,0.031256104707950774
+biovil,brightness_increase,0.85,white,Cardiomegaly,2,5119,0.1807991440606051,0.6284430552842352,0.631764016409455,0.006837272904864231
+biovil,brightness_increase,0.85,white,Cardiomegaly,3,5119,0.34685924181681727,0.5542098066028521,0.5567493651103731,0.000586051963274077
+biovil,brightness_increase,0.85,white,Cardiomegaly,4,5119,0.684772704286084,0.09201015823403008,0.09201015823403008,0.0
+biovil,brightness_increase,0.85,white,Effusion,0,5120,0.07946554341116885,0.6490234375,0.6525390625,0.0849609375
+biovil,brightness_increase,0.85,white,Effusion,1,5119,0.22097370231042476,0.7298300449306505,0.7364719671810901,0.009767532721234616
+biovil,brightness_increase,0.85,white,Effusion,2,5119,0.3489137314551595,0.6202383277983982,0.6268802500488376,0.003711662434069154
+biovil,brightness_increase,0.85,white,Effusion,3,5119,0.4928673988404843,0.5485446376245361,0.550498144168783,0.0003907013088493846
+biovil,brightness_increase,0.85,white,Effusion,4,5119,0.6807991278246069,0.44422738816175034,0.4426645829263528,0.0
+biovil,brightness_increase,0.85,white,Infiltration,0,5120,0.0391904086486926,0.573046875,0.582421875,0.147265625
+biovil,brightness_increase,0.85,white,Infiltration,1,5119,0.13732748014747923,0.7188904082828678,0.733346356710295,0.02109787067786677
+biovil,brightness_increase,0.85,white,Infiltration,2,5119,0.29159142258302134,0.7659699159992186,0.7761281500293026,0.0033209611252197693
+biovil,brightness_increase,0.85,white,Infiltration,3,5119,0.47615755855239017,0.6651689783160774,0.6690759914045712,0.0003907013088493846
+biovil,brightness_increase,0.85,white,Infiltration,4,5119,0.6663574267810227,0.3754639578042586,0.3764407110763821,0.0
+biovil,brightness_increase,0.85,white,Mass,0,5120,0.07929365054602086,0.631640625,0.63203125,0.1060546875
+biovil,brightness_increase,0.85,white,Mass,1,5119,0.23669206370215196,0.794295760890799,0.7983981246337175,0.0042977143973432315
+biovil,brightness_increase,0.85,white,Mass,2,5119,0.37686960975745654,0.7685094745067396,0.7730025395585075,0.0003907013088493846
+biovil,brightness_increase,0.85,white,Mass,3,5119,0.5014070404659946,0.7210392654815394,0.7229927720257863,0.0
+biovil,brightness_increase,0.85,white,Mass,4,5119,0.6568848907870722,0.5737448720453213,0.5751123266262942,0.0
+biovil,brightness_increase,0.85,white,Nodule,0,5120,0.049084744468198126,0.5119140625,0.515234375,0.1162109375
+biovil,brightness_increase,0.85,white,Nodule,1,5119,0.14583648549341385,0.5352607931236569,0.5405352607931236,0.006055870287165462
+biovil,brightness_increase,0.85,white,Nodule,2,5119,0.24609393063985513,0.5540144559484275,0.561242430162141,0.0007814026176987692
+biovil,brightness_increase,0.85,white,Nodule,3,5119,0.3640909834663988,0.5086931041218988,0.5126001172103927,0.000586051963274077
+biovil,brightness_increase,0.85,white,Nodule,4,5119,0.5437977172777108,0.5786286384059387,0.5837077554209806,0.0
+biovil,brightness_increase,0.85,white,Pneumonia,0,5120,0.10248312573207356,0.7154296875,0.7177734375,0.10390625
+biovil,brightness_increase,0.85,white,Pneumonia,1,5119,0.25369820652858927,0.8407892166438757,0.8482125415120141,0.02090252002344208
+biovil,brightness_increase,0.85,white,Pneumonia,2,5119,0.39797614761366495,0.7845282281695644,0.7868724360226607,0.0019535065442469234
+biovil,brightness_increase,0.85,white,Pneumonia,3,5119,0.5430916441993747,0.6229732369603438,0.6243406915413167,0.0
+biovil,brightness_increase,0.85,white,Pneumonia,4,5119,0.6936870524979389,0.4604414924789998,0.4604414924789998,0.0
+biovil,brightness_increase,0.85,white,Pneumothorax,0,5120,0.10817107134779472,0.4744140625,0.4744140625,0.1232421875
+biovil,brightness_increase,0.85,white,Pneumothorax,1,5119,0.29477926796940623,0.5381910529400273,0.538386403594452,0.032428208634498926
+biovil,brightness_increase,0.85,white,Pneumothorax,2,5119,0.4413245847735611,0.6641922250439539,0.6706387966399687,0.016604805626098847
+biovil,brightness_increase,0.85,white,Pneumothorax,3,5119,0.5671551313169537,0.8536823598359055,0.8716546200429771,0.003907013088493847
+biovil,brightness_increase,0.85,white,Pneumothorax,4,5119,0.7050298980353027,0.8913850361398711,0.9064270365305723,0.0001953506544246923
+biovil,brightness_increase,0.85,white,Consolidation,0,5120,0.07030834746851124,0.63046875,0.6375,0.174609375
+biovil,brightness_increase,0.85,white,Consolidation,1,5119,0.20970727172455486,0.6921273686266849,0.7022856026567689,0.03184215667122485
+biovil,brightness_increase,0.85,white,Consolidation,2,5119,0.37857038571476564,0.4780230513772221,0.4838835710099629,0.0
+biovil,brightness_increase,0.85,white,Consolidation,3,5119,0.5479047085690814,0.3801523735104513,0.3842547372533698,0.0
+biovil,brightness_increase,0.85,white,Consolidation,4,5119,0.7317984870473012,0.7761281500293026,0.7757374487204532,0.0
+biovil,brightness_increase,0.85,white,Edema,0,5120,0.053397283045896395,0.4478515625,0.48984375,0.2001953125
+biovil,brightness_increase,0.85,white,Edema,1,5119,0.16283715616718838,0.35495213908966594,0.44676694666927136,0.015628052353975387
+biovil,brightness_increase,0.85,white,Edema,2,5119,0.2991210374705693,0.35084977534674744,0.4182457511232663,0.0015628052353975385
+biovil,brightness_increase,0.85,white,Edema,3,5119,0.47393998839597384,0.38835710099628834,0.3998827896073452,0.0
+biovil,brightness_increase,0.85,white,Edema,4,5119,0.6814838623192285,0.7040437585465912,0.6559874975581168,0.0
+biovil,brightness_increase,0.85,white,Emphysema,0,5120,0.046019837703124164,0.536328125,0.53671875,0.297265625
+biovil,brightness_increase,0.85,white,Emphysema,1,5119,0.13653426767369686,0.5995311584293808,0.5999218597382301,0.05782379370970893
+biovil,brightness_increase,0.85,white,Emphysema,2,5119,0.23282011081416534,0.6589177573744872,0.6602852119554601,0.007423324868138308
+biovil,brightness_increase,0.85,white,Emphysema,3,5119,0.3574410668150012,0.657745653447939,0.6600898613010353,0.0001953506544246923
+biovil,brightness_increase,0.85,white,Emphysema,4,5119,0.5694384800586735,0.4963860128931432,0.4963860128931432,0.0
+biovil,brightness_increase,0.85,white,Fibrosis,0,5120,0.05188814666547885,0.6302734375,0.6357421875,0.23046875
+biovil,brightness_increase,0.85,white,Fibrosis,1,5119,0.1589123295872114,0.7911701504200039,0.8026958390310608,0.02949794881812854
+biovil,brightness_increase,0.85,white,Fibrosis,2,5119,0.299188254945723,0.7460441492479,0.7513186169173667,0.0025395585075210004
+biovil,brightness_increase,0.85,white,Fibrosis,3,5119,0.4501405912864878,0.6614573158820082,0.667317835514749,0.0001953506544246923
+biovil,brightness_increase,0.85,white,Fibrosis,4,5119,0.6586915515519323,0.4026176987692909,0.4075014651299082,0.0
+biovil,brightness_increase,0.85,white,Pleural Thickening,0,5120,0.06071265483132839,0.4908203125,0.4908203125,0.147265625
+biovil,brightness_increase,0.85,white,Pleural Thickening,1,5119,0.18437401876253354,0.5137722211369408,0.514944325063489,0.009572182066809924
+biovil,brightness_increase,0.85,white,Pleural Thickening,2,5119,0.32525594595236074,0.690173862082438,0.6934948232076578,0.0017581558898222308
+biovil,brightness_increase,0.85,white,Pleural Thickening,3,5119,0.4594912373464741,0.7376440711076382,0.7405743309240086,0.0001953506544246923
+biovil,brightness_increase,0.85,white,Pleural Thickening,4,5119,0.6294384761955553,0.5165071302988865,0.5174838835710099,0.0
+biovil,brightness_increase,0.85,white,Hernia,0,5120,0.0376804136083712,0.53671875,0.5380859375,0.160546875
+biovil,brightness_increase,0.85,white,Hernia,1,5119,0.1257873609952241,0.5530377026763039,0.5557726118382497,0.00840007814026177
+biovil,brightness_increase,0.85,white,Hernia,2,5119,0.2337566364973049,0.5606563781988669,0.5649540925962102,0.001172103926548154
+biovil,brightness_increase,0.85,white,Hernia,3,5119,0.3934870371911115,0.665364328970502,0.6766946669271342,0.0007814026176987692
+biovil,brightness_increase,0.85,white,Hernia,4,5119,0.6636819591449662,0.24887673373705801,0.25571400664192223,0.0
+biovil,brightness_increase,0.85,white,No Finding,0,5120,0.07563564749807045,0.704296875,0.719140625,0.1357421875
+biovil,brightness_increase,0.85,white,No Finding,1,5119,0.19660383111173332,0.8677476069544833,0.8911896854854464,0.017386208243797618
+biovil,brightness_increase,0.85,white,No Finding,2,5119,0.301774143453146,0.8622777886305919,0.8843524125805822,0.0042977143973432315
+biovil,brightness_increase,0.85,white,No Finding,3,5119,0.4468854983276105,0.7690955264700137,0.7825747216253175,0.0001953506544246923
+biovil,brightness_increase,0.85,white,No Finding,4,5119,0.6896189286444357,0.3285798007423325,0.3334635671029498,0.0
+biovil,brightness_increase,0.9,white,Atelectasis,0,5120,0.0498772017389246,0.6912109375,0.6931640625,0.13359375
+biovil,brightness_increase,0.9,white,Atelectasis,1,5119,0.13918743070781697,0.8226216057823794,0.8275053721429967,0.0029302598163703846
+biovil,brightness_increase,0.9,white,Atelectasis,2,5119,0.24009433547322337,0.8155889822230904,0.8230123070912287,0.0001953506544246923
+biovil,brightness_increase,0.9,white,Atelectasis,3,5119,0.38352442809757264,0.6389919906231686,0.6440711076382106,0.0001953506544246923
+biovil,brightness_increase,0.9,white,Atelectasis,4,5119,0.6584311273440316,0.18909943348310218,0.1908575893729244,0.0
+biovil,brightness_increase,0.9,white,Cardiomegaly,0,5120,0.032392868544472,0.541015625,0.5416015625,0.2154296875
+biovil,brightness_increase,0.9,white,Cardiomegaly,1,5119,0.09877221511391818,0.5778472357882399,0.5770658331705412,0.008009376831412385
+biovil,brightness_increase,0.9,white,Cardiomegaly,2,5119,0.1807991440606051,0.6327407696815784,0.632350068372729,0.0007814026176987692
+biovil,brightness_increase,0.9,white,Cardiomegaly,3,5119,0.34685924181681727,0.5590935729634694,0.5590935729634694,0.0
+biovil,brightness_increase,0.9,white,Cardiomegaly,4,5119,0.684772704286084,0.09240085954287947,0.09240085954287947,0.0
+biovil,brightness_increase,0.9,white,Effusion,0,5120,0.07946554341116885,0.6505859375,0.6505859375,0.0486328125
+biovil,brightness_increase,0.9,white,Effusion,1,5119,0.22097370231042476,0.7351045126001172,0.7366673178355148,0.0007814026176987692
+biovil,brightness_increase,0.9,white,Effusion,2,5119,0.3489137314551595,0.6274663020121117,0.6290291072475093,0.0007814026176987692
+biovil,brightness_increase,0.9,white,Effusion,3,5119,0.4928673988404843,0.5544051572572768,0.5557726118382497,0.0
+biovil,brightness_increase,0.9,white,Effusion,4,5119,0.6807991278246069,0.452041414338738,0.4526274663020121,0.0
+biovil,brightness_increase,0.9,white,Infiltration,0,5120,0.0391904086486926,0.5810546875,0.5833984375,0.069921875
+biovil,brightness_increase,0.9,white,Infiltration,1,5119,0.13732748014747923,0.7317835514748975,0.733346356710295,0.0021488571986716157
+biovil,brightness_increase,0.9,white,Infiltration,2,5119,0.29159142258302134,0.7782770072279742,0.7798398124633718,0.0
+biovil,brightness_increase,0.9,white,Infiltration,3,5119,0.47615755855239017,0.6712248486032428,0.6712248486032428,0.0
+biovil,brightness_increase,0.9,white,Infiltration,4,5119,0.6663574267810227,0.3797616722016019,0.3797616722016019,0.0
+biovil,brightness_increase,0.9,white,Mass,0,5120,0.07929365054602086,0.6326171875,0.632421875,0.0748046875
+biovil,brightness_increase,0.9,white,Mass,1,5119,0.23669206370215196,0.7993748779058409,0.7995702285602657,0.0009767532721234617
+biovil,brightness_increase,0.9,white,Mass,2,5119,0.37686960975745654,0.7737839421762063,0.7747606954483297,0.0
+biovil,brightness_increase,0.9,white,Mass,3,5119,0.5014070404659946,0.7241648759523345,0.7243602266067591,0.0
+biovil,brightness_increase,0.9,white,Mass,4,5119,0.6568848907870722,0.5774565344793905,0.5774565344793905,0.0
+biovil,brightness_increase,0.9,white,Nodule,0,5120,0.049084744468198126,0.5150390625,0.5150390625,0.0662109375
+biovil,brightness_increase,0.9,white,Nodule,1,5119,0.14583648549341385,0.5401445594842743,0.5411213127563977,0.0007814026176987692
+biovil,brightness_increase,0.9,white,Nodule,2,5119,0.24609393063985513,0.5610470795077164,0.5620238327798398,0.0
+biovil,brightness_increase,0.9,white,Nodule,3,5119,0.3640909834663988,0.5137722211369408,0.5139675717913655,0.0
+biovil,brightness_increase,0.9,white,Nodule,4,5119,0.5437977172777108,0.5893729243992968,0.5893729243992968,0.0
+biovil,brightness_increase,0.9,white,Pneumonia,0,5120,0.10248312573207356,0.71953125,0.71953125,0.0341796875
+biovil,brightness_increase,0.9,white,Pneumonia,1,5119,0.25369820652858927,0.8499706974018363,0.850752100019535,0.0021488571986716157
+biovil,brightness_increase,0.9,white,Pneumonia,2,5119,0.39797614761366495,0.7894119945301816,0.7896073451846064,0.0
+biovil,brightness_increase,0.9,white,Pneumonia,3,5119,0.5430916441993747,0.626684899394413,0.626684899394413,0.0
+biovil,brightness_increase,0.9,white,Pneumonia,4,5119,0.6936870524979389,0.46395780425864425,0.46395780425864425,0.0
+biovil,brightness_increase,0.9,white,Pneumothorax,0,5120,0.10817107134779472,0.473828125,0.4751953125,0.0650390625
+biovil,brightness_increase,0.9,white,Pneumothorax,1,5119,0.29477926796940623,0.5409259621019731,0.5446376245360421,0.0013674545809728462
+biovil,brightness_increase,0.9,white,Pneumothorax,2,5119,0.4413245847735611,0.6725923031842157,0.6770853682359836,0.001172103926548154
+biovil,brightness_increase,0.9,white,Pneumothorax,3,5119,0.5671551313169537,0.8691150615354561,0.8790779449111155,0.0
+biovil,brightness_increase,0.9,white,Pneumothorax,4,5119,0.7050298980353027,0.9023246727876538,0.9115061535456144,0.0
+biovil,brightness_increase,0.9,white,Consolidation,0,5120,0.07030834746851124,0.6388671875,0.6404296875,0.078125
+biovil,brightness_increase,0.9,white,Consolidation,1,5119,0.20970727172455486,0.7020902520023442,0.7042391092010158,0.005079117015042001
+biovil,brightness_increase,0.9,white,Consolidation,2,5119,0.37857038571476564,0.484469622973237,0.48661848017190856,0.0
+biovil,brightness_increase,0.9,white,Consolidation,3,5119,0.5479047085690814,0.38366868529009573,0.38562219183434265,0.0
+biovil,brightness_increase,0.9,white,Consolidation,4,5119,0.7317984870473012,0.7784723578823989,0.7786677085368235,0.0
+biovil,brightness_increase,0.9,white,Edema,0,5120,0.053397283045896395,0.4443359375,0.4501953125,0.1375
+biovil,brightness_increase,0.9,white,Edema,1,5119,0.16283715616718838,0.34752881422152765,0.401250244188318,0.002344207853096308
+biovil,brightness_increase,0.9,white,Edema,2,5119,0.2991210374705693,0.34655206094940416,0.4174643485055675,0.0
+biovil,brightness_increase,0.9,white,Edema,3,5119,0.47393998839597384,0.3901152568861106,0.42312951748388355,0.0
+biovil,brightness_increase,0.9,white,Edema,4,5119,0.6814838623192285,0.7046298105098652,0.687634303574917,0.0
+biovil,brightness_increase,0.9,white,Emphysema,0,5120,0.046019837703124164,0.53671875,0.5369140625,0.2345703125
+biovil,brightness_increase,0.9,white,Emphysema,1,5119,0.13653426767369686,0.6003125610470795,0.6003125610470795,0.025590935729634695
+biovil,brightness_increase,0.9,white,Emphysema,2,5119,0.23282011081416534,0.6608712639187341,0.6608712639187341,0.0019535065442469234
+biovil,brightness_increase,0.9,white,Emphysema,3,5119,0.3574410668150012,0.6602852119554601,0.6602852119554601,0.0
+biovil,brightness_increase,0.9,white,Emphysema,4,5119,0.5694384800586735,0.49775346747411603,0.49775346747411603,0.0
+biovil,brightness_increase,0.9,white,Fibrosis,0,5120,0.05188814666547885,0.6365234375,0.63671875,0.1701171875
+biovil,brightness_increase,0.9,white,Fibrosis,1,5119,0.1589123295872114,0.8030865403399101,0.8042586442664583,0.007423324868138308
+biovil,brightness_increase,0.9,white,Fibrosis,2,5119,0.299188254945723,0.7515139675717913,0.7515139675717913,0.000586051963274077
+biovil,brightness_increase,0.9,white,Fibrosis,3,5119,0.4501405912864878,0.6690759914045712,0.6690759914045712,0.0
+biovil,brightness_increase,0.9,white,Fibrosis,4,5119,0.6586915515519323,0.4096503223285798,0.4096503223285798,0.0
+biovil,brightness_increase,0.9,white,Pleural Thickening,0,5120,0.06071265483132839,0.490625,0.4908203125,0.1044921875
+biovil,brightness_increase,0.9,white,Pleural Thickening,1,5119,0.18437401876253354,0.5151396757179136,0.514944325063489,0.0009767532721234617
+biovil,brightness_increase,0.9,white,Pleural Thickening,2,5119,0.32525594595236074,0.6948622777886306,0.6950576284430553,0.0003907013088493846
+biovil,brightness_increase,0.9,white,Pleural Thickening,3,5119,0.4594912373464741,0.7411603828872827,0.7411603828872827,0.0
+biovil,brightness_increase,0.9,white,Pleural Thickening,4,5119,0.6294384761955553,0.5192420394608321,0.5192420394608321,0.0
+biovil,brightness_increase,0.9,white,Hernia,0,5120,0.0376804136083712,0.537890625,0.5380859375,0.1361328125
+biovil,brightness_increase,0.9,white,Hernia,1,5119,0.1257873609952241,0.5557726118382497,0.5559679624926743,0.002344207853096308
+biovil,brightness_increase,0.9,white,Hernia,2,5119,0.2337566364973049,0.5651494432506349,0.5651494432506349,0.0001953506544246923
+biovil,brightness_increase,0.9,white,Hernia,3,5119,0.3934870371911115,0.6790388747802305,0.6790388747802305,0.0003907013088493846
+biovil,brightness_increase,0.9,white,Hernia,4,5119,0.6636819591449662,0.2598163703848408,0.2598163703848408,0.0
+biovil,brightness_increase,0.9,white,No Finding,0,5120,0.07563564749807045,0.71796875,0.721875,0.0849609375
+biovil,brightness_increase,0.9,white,No Finding,1,5119,0.19660383111173332,0.890798984176597,0.8945106466106661,0.0003907013088493846
+biovil,brightness_increase,0.9,white,No Finding,2,5119,0.301774143453146,0.885719867161555,0.8880640750146513,0.0
+biovil,brightness_increase,0.9,white,No Finding,3,5119,0.4468854983276105,0.7870677866770853,0.7888259425669076,0.0
+biovil,brightness_increase,0.9,white,No Finding,4,5119,0.6896189286444357,0.33444032037507326,0.3360031256104708,0.0
+biovil,brightness_increase,0.95,white,Atelectasis,0,5120,0.0498772017389246,0.6931640625,0.6931640625,0.12265625
+biovil,brightness_increase,0.95,white,Atelectasis,1,5119,0.13918743070781697,0.8277007227974214,0.827896073451846,0.0003907013088493846
+biovil,brightness_increase,0.95,white,Atelectasis,2,5119,0.24009433547322337,0.8234030084000782,0.8234030084000782,0.0001953506544246923
+biovil,brightness_increase,0.95,white,Atelectasis,3,5119,0.38352442809757264,0.6442664582926353,0.6442664582926353,0.0
+biovil,brightness_increase,0.95,white,Atelectasis,4,5119,0.6584311273440316,0.1908575893729244,0.1908575893729244,0.0
+biovil,brightness_increase,0.95,white,Cardiomegaly,0,5120,0.032392868544472,0.541796875,0.5416015625,0.2013671875
+biovil,brightness_increase,0.95,white,Cardiomegaly,1,5119,0.09877221511391818,0.5770658331705412,0.5770658331705412,0.005860519632740769
+biovil,brightness_increase,0.95,white,Cardiomegaly,2,5119,0.1807991440606051,0.632350068372729,0.632350068372729,0.0003907013088493846
+biovil,brightness_increase,0.95,white,Cardiomegaly,3,5119,0.34685924181681727,0.5590935729634694,0.5590935729634694,0.0
+biovil,brightness_increase,0.95,white,Cardiomegaly,4,5119,0.684772704286084,0.09240085954287947,0.09240085954287947,0.0
+biovil,brightness_increase,0.95,white,Effusion,0,5120,0.07946554341116885,0.6505859375,0.6505859375,0.041796875
+biovil,brightness_increase,0.95,white,Effusion,1,5119,0.22097370231042476,0.7366673178355148,0.7366673178355148,0.0
+biovil,brightness_increase,0.95,white,Effusion,2,5119,0.3489137314551595,0.6292244579019339,0.6292244579019339,0.0
+biovil,brightness_increase,0.95,white,Effusion,3,5119,0.4928673988404843,0.5553819105294002,0.5553819105294002,0.0
+biovil,brightness_increase,0.95,white,Effusion,4,5119,0.6807991278246069,0.4528228169564368,0.4528228169564368,0.0
+biovil,brightness_increase,0.95,white,Infiltration,0,5120,0.0391904086486926,0.5833984375,0.583203125,0.065625
+biovil,brightness_increase,0.95,white,Infiltration,1,5119,0.13732748014747923,0.733346356710295,0.733346356710295,0.0001953506544246923
+biovil,brightness_increase,0.95,white,Infiltration,2,5119,0.29159142258302134,0.7798398124633718,0.7798398124633718,0.0
+biovil,brightness_increase,0.95,white,Infiltration,3,5119,0.47615755855239017,0.6714201992576675,0.6714201992576675,0.0
+biovil,brightness_increase,0.95,white,Infiltration,4,5119,0.6663574267810227,0.3797616722016019,0.3797616722016019,0.0
+biovil,brightness_increase,0.95,white,Mass,0,5120,0.07929365054602086,0.632421875,0.632421875,0.066796875
+biovil,brightness_increase,0.95,white,Mass,1,5119,0.23669206370215196,0.8003516311779645,0.8003516311779645,0.0001953506544246923
+biovil,brightness_increase,0.95,white,Mass,2,5119,0.37686960975745654,0.7747606954483297,0.7747606954483297,0.0
+biovil,brightness_increase,0.95,white,Mass,3,5119,0.5014070404659946,0.7245555772611838,0.7245555772611838,0.0
+biovil,brightness_increase,0.95,white,Mass,4,5119,0.6568848907870722,0.5774565344793905,0.5774565344793905,0.0
+biovil,brightness_increase,0.95,white,Nodule,0,5120,0.049084744468198126,0.5150390625,0.5150390625,0.0384765625
+biovil,brightness_increase,0.95,white,Nodule,1,5119,0.14583648549341385,0.5411213127563977,0.5411213127563977,0.0
+biovil,brightness_increase,0.95,white,Nodule,2,5119,0.24609393063985513,0.5618284821254151,0.5618284821254151,0.0
+biovil,brightness_increase,0.95,white,Nodule,3,5119,0.3640909834663988,0.5139675717913655,0.5139675717913655,0.0
+biovil,brightness_increase,0.95,white,Nodule,4,5119,0.5437977172777108,0.5893729243992968,0.5893729243992968,0.0
+biovil,brightness_increase,0.95,white,Pneumonia,0,5120,0.10248312573207356,0.719921875,0.7201171875,0.01015625
+biovil,brightness_increase,0.95,white,Pneumonia,1,5119,0.25369820652858927,0.8511428013283845,0.8511428013283845,0.0
+biovil,brightness_increase,0.95,white,Pneumonia,2,5119,0.39797614761366495,0.7896073451846064,0.7896073451846064,0.0
+biovil,brightness_increase,0.95,white,Pneumonia,3,5119,0.5430916441993747,0.626684899394413,0.626684899394413,0.0
+biovil,brightness_increase,0.95,white,Pneumonia,4,5119,0.6936870524979389,0.46395780425864425,0.46395780425864425,0.0
+biovil,brightness_increase,0.95,white,Pneumothorax,0,5120,0.10817107134779472,0.475,0.475,0.04453125
+biovil,brightness_increase,0.95,white,Pneumothorax,1,5119,0.29477926796940623,0.5442469232271928,0.5446376245360421,0.0
+biovil,brightness_increase,0.95,white,Pneumothorax,2,5119,0.4413245847735611,0.677476069544833,0.6780621215081071,0.0
+biovil,brightness_increase,0.95,white,Pneumothorax,3,5119,0.5671551313169537,0.878687243602266,0.8802500488376636,0.0
+biovil,brightness_increase,0.95,white,Pneumothorax,4,5119,0.7050298980353027,0.9097479976557922,0.9109201015823403,0.0
+biovil,brightness_increase,0.95,white,Consolidation,0,5120,0.07030834746851124,0.64140625,0.64140625,0.0517578125
+biovil,brightness_increase,0.95,white,Consolidation,1,5119,0.20970727172455486,0.7040437585465912,0.7042391092010158,0.0001953506544246923
+biovil,brightness_increase,0.95,white,Consolidation,2,5119,0.37857038571476564,0.48486032428208636,0.485055674936511,0.0
+biovil,brightness_increase,0.95,white,Consolidation,3,5119,0.5479047085690814,0.3842547372533698,0.38464543856221917,0.0
+biovil,brightness_increase,0.95,white,Consolidation,4,5119,0.7317984870473012,0.7784723578823989,0.7784723578823989,0.0
+biovil,brightness_increase,0.95,white,Edema,0,5120,0.053397283045896395,0.4423828125,0.4421875,0.0978515625
+biovil,brightness_increase,0.95,white,Edema,1,5119,0.16283715616718838,0.34733346356710293,0.35280328189099436,0.0003907013088493846
+biovil,brightness_increase,0.95,white,Edema,2,5119,0.2991210374705693,0.34752881422152765,0.3711662434069154,0.0
+biovil,brightness_increase,0.95,white,Edema,3,5119,0.47393998839597384,0.39050595819496,0.4078921664387576,0.0
+biovil,brightness_increase,0.95,white,Edema,4,5119,0.6814838623192285,0.7050205118187146,0.7058019144364134,0.0
+biovil,brightness_increase,0.95,white,Emphysema,0,5120,0.046019837703124164,0.537109375,0.537109375,0.1919921875
+biovil,brightness_increase,0.95,white,Emphysema,1,5119,0.13653426767369686,0.6003125610470795,0.6003125610470795,0.011721039265481539
+biovil,brightness_increase,0.95,white,Emphysema,2,5119,0.23282011081416534,0.6608712639187341,0.6608712639187341,0.0001953506544246923
+biovil,brightness_increase,0.95,white,Emphysema,3,5119,0.3574410668150012,0.6602852119554601,0.6602852119554601,0.0
+biovil,brightness_increase,0.95,white,Emphysema,4,5119,0.5694384800586735,0.49775346747411603,0.49775346747411603,0.0
+biovil,brightness_increase,0.95,white,Fibrosis,0,5120,0.05188814666547885,0.6365234375,0.6365234375,0.1302734375
+biovil,brightness_increase,0.95,white,Fibrosis,1,5119,0.1589123295872114,0.8042586442664583,0.8042586442664583,0.0007814026176987692
+biovil,brightness_increase,0.95,white,Fibrosis,2,5119,0.299188254945723,0.7515139675717913,0.7515139675717913,0.0
+biovil,brightness_increase,0.95,white,Fibrosis,3,5119,0.4501405912864878,0.6690759914045712,0.6690759914045712,0.0
+biovil,brightness_increase,0.95,white,Fibrosis,4,5119,0.6586915515519323,0.4096503223285798,0.4096503223285798,0.0
+biovil,brightness_increase,0.95,white,Pleural Thickening,0,5120,0.06071265483132839,0.4908203125,0.4908203125,0.09609375
+biovil,brightness_increase,0.95,white,Pleural Thickening,1,5119,0.18437401876253354,0.5151396757179136,0.5151396757179136,0.0001953506544246923
+biovil,brightness_increase,0.95,white,Pleural Thickening,2,5119,0.32525594595236074,0.6950576284430553,0.6950576284430553,0.0
+biovil,brightness_increase,0.95,white,Pleural Thickening,3,5119,0.4594912373464741,0.7411603828872827,0.7411603828872827,0.0
+biovil,brightness_increase,0.95,white,Pleural Thickening,4,5119,0.6294384761955553,0.5194373901152569,0.5194373901152569,0.0
+biovil,brightness_increase,0.95,white,Hernia,0,5120,0.0376804136083712,0.53828125,0.53828125,0.12578125
+biovil,brightness_increase,0.95,white,Hernia,1,5119,0.1257873609952241,0.5559679624926743,0.5559679624926743,0.0013674545809728462
+biovil,brightness_increase,0.95,white,Hernia,2,5119,0.2337566364973049,0.5651494432506349,0.5651494432506349,0.0
+biovil,brightness_increase,0.95,white,Hernia,3,5119,0.3934870371911115,0.6790388747802305,0.6790388747802305,0.0
+biovil,brightness_increase,0.95,white,Hernia,4,5119,0.6636819591449662,0.2598163703848408,0.2598163703848408,0.0
+biovil,brightness_increase,0.95,white,No Finding,0,5120,0.07563564749807045,0.7220703125,0.722265625,0.0490234375
+biovil,brightness_increase,0.95,white,No Finding,1,5119,0.19660383111173332,0.8947059972650908,0.8949013479195155,0.0
+biovil,brightness_increase,0.95,white,No Finding,2,5119,0.301774143453146,0.8880640750146513,0.8880640750146513,0.0
+biovil,brightness_increase,0.95,white,No Finding,3,5119,0.4468854983276105,0.7888259425669076,0.7888259425669076,0.0
+biovil,brightness_increase,0.95,white,No Finding,4,5119,0.6896189286444357,0.33522172299277203,0.33522172299277203,0.0
+biovil,brightness_increase,1.0,white,Atelectasis,0,5120,0.0498772017389246,0.6931640625,0.6931640625,0.000390625
+biovil,brightness_increase,1.0,white,Atelectasis,1,5119,0.13918743070781697,0.827896073451846,0.827896073451846,0.0
+biovil,brightness_increase,1.0,white,Atelectasis,2,5119,0.24009433547322337,0.8234030084000782,0.8234030084000782,0.0
+biovil,brightness_increase,1.0,white,Atelectasis,3,5119,0.38352442809757264,0.6442664582926353,0.6442664582926353,0.0
+biovil,brightness_increase,1.0,white,Atelectasis,4,5119,0.6584311273440316,0.1908575893729244,0.1908575893729244,0.0
+biovil,brightness_increase,1.0,white,Cardiomegaly,0,5120,0.032392868544472,0.5416015625,0.5416015625,0.0
+biovil,brightness_increase,1.0,white,Cardiomegaly,1,5119,0.09877221511391818,0.5770658331705412,0.5770658331705412,0.0
+biovil,brightness_increase,1.0,white,Cardiomegaly,2,5119,0.1807991440606051,0.632350068372729,0.632350068372729,0.0
+biovil,brightness_increase,1.0,white,Cardiomegaly,3,5119,0.34685924181681727,0.5590935729634694,0.5590935729634694,0.0
+biovil,brightness_increase,1.0,white,Cardiomegaly,4,5119,0.684772704286084,0.09240085954287947,0.09240085954287947,0.0
+biovil,brightness_increase,1.0,white,Effusion,0,5120,0.07946554341116885,0.6505859375,0.6505859375,0.0
+biovil,brightness_increase,1.0,white,Effusion,1,5119,0.22097370231042476,0.7366673178355148,0.7366673178355148,0.0
+biovil,brightness_increase,1.0,white,Effusion,2,5119,0.3489137314551595,0.6292244579019339,0.6292244579019339,0.0
+biovil,brightness_increase,1.0,white,Effusion,3,5119,0.4928673988404843,0.5553819105294002,0.5553819105294002,0.0
+biovil,brightness_increase,1.0,white,Effusion,4,5119,0.6807991278246069,0.4528228169564368,0.4528228169564368,0.0
+biovil,brightness_increase,1.0,white,Infiltration,0,5120,0.0391904086486926,0.583203125,0.583203125,0.000390625
+biovil,brightness_increase,1.0,white,Infiltration,1,5119,0.13732748014747923,0.733346356710295,0.733346356710295,0.0
+biovil,brightness_increase,1.0,white,Infiltration,2,5119,0.29159142258302134,0.7798398124633718,0.7798398124633718,0.0
+biovil,brightness_increase,1.0,white,Infiltration,3,5119,0.47615755855239017,0.6714201992576675,0.6714201992576675,0.0
+biovil,brightness_increase,1.0,white,Infiltration,4,5119,0.6663574267810227,0.3797616722016019,0.3797616722016019,0.0
+biovil,brightness_increase,1.0,white,Mass,0,5120,0.07929365054602086,0.632421875,0.632421875,0.0
+biovil,brightness_increase,1.0,white,Mass,1,5119,0.23669206370215196,0.8003516311779645,0.8003516311779645,0.0
+biovil,brightness_increase,1.0,white,Mass,2,5119,0.37686960975745654,0.7747606954483297,0.7747606954483297,0.0
+biovil,brightness_increase,1.0,white,Mass,3,5119,0.5014070404659946,0.7245555772611838,0.7245555772611838,0.0
+biovil,brightness_increase,1.0,white,Mass,4,5119,0.6568848907870722,0.5774565344793905,0.5774565344793905,0.0
+biovil,brightness_increase,1.0,white,Nodule,0,5120,0.049084744468198126,0.5150390625,0.5150390625,0.0005859375
+biovil,brightness_increase,1.0,white,Nodule,1,5119,0.14583648549341385,0.5411213127563977,0.5411213127563977,0.0
+biovil,brightness_increase,1.0,white,Nodule,2,5119,0.24609393063985513,0.5618284821254151,0.5618284821254151,0.0
+biovil,brightness_increase,1.0,white,Nodule,3,5119,0.3640909834663988,0.5139675717913655,0.5139675717913655,0.0
+biovil,brightness_increase,1.0,white,Nodule,4,5119,0.5437977172777108,0.5893729243992968,0.5893729243992968,0.0
+biovil,brightness_increase,1.0,white,Pneumonia,0,5120,0.10248312573207356,0.7201171875,0.7201171875,0.0001953125
+biovil,brightness_increase,1.0,white,Pneumonia,1,5119,0.25369820652858927,0.8511428013283845,0.8511428013283845,0.0
+biovil,brightness_increase,1.0,white,Pneumonia,2,5119,0.39797614761366495,0.7896073451846064,0.7896073451846064,0.0
+biovil,brightness_increase,1.0,white,Pneumonia,3,5119,0.5430916441993747,0.626684899394413,0.626684899394413,0.0
+biovil,brightness_increase,1.0,white,Pneumonia,4,5119,0.6936870524979389,0.46395780425864425,0.46395780425864425,0.0
+biovil,brightness_increase,1.0,white,Pneumothorax,0,5120,0.10817107134779472,0.475,0.475,0.0
+biovil,brightness_increase,1.0,white,Pneumothorax,1,5119,0.29477926796940623,0.5446376245360421,0.5446376245360421,0.0
+biovil,brightness_increase,1.0,white,Pneumothorax,2,5119,0.4413245847735611,0.6780621215081071,0.6780621215081071,0.0
+biovil,brightness_increase,1.0,white,Pneumothorax,3,5119,0.5671551313169537,0.8802500488376636,0.8802500488376636,0.0
+biovil,brightness_increase,1.0,white,Pneumothorax,4,5119,0.7050298980353027,0.9105294002734909,0.9105294002734909,0.0
+biovil,brightness_increase,1.0,white,Consolidation,0,5120,0.07030834746851124,0.64140625,0.64140625,0.0001953125
+biovil,brightness_increase,1.0,white,Consolidation,1,5119,0.20970727172455486,0.7042391092010158,0.7042391092010158,0.0
+biovil,brightness_increase,1.0,white,Consolidation,2,5119,0.37857038571476564,0.48486032428208636,0.48486032428208636,0.0
+biovil,brightness_increase,1.0,white,Consolidation,3,5119,0.5479047085690814,0.3842547372533698,0.3842547372533698,0.0
+biovil,brightness_increase,1.0,white,Consolidation,4,5119,0.7317984870473012,0.7784723578823989,0.7784723578823989,0.0
+biovil,brightness_increase,1.0,white,Edema,0,5120,0.053397283045896395,0.441796875,0.441796875,0.0
+biovil,brightness_increase,1.0,white,Edema,1,5119,0.16283715616718838,0.34479390505958196,0.34479390505958196,0.0
+biovil,brightness_increase,1.0,white,Edema,2,5119,0.2991210374705693,0.3463567102949795,0.3463567102949795,0.0
+biovil,brightness_increase,1.0,white,Edema,3,5119,0.47393998839597384,0.3895292049228365,0.3895292049228365,0.0
+biovil,brightness_increase,1.0,white,Edema,4,5119,0.6814838623192285,0.7058019144364134,0.7058019144364134,0.0
+biovil,brightness_increase,1.0,white,Emphysema,0,5120,0.046019837703124164,0.537109375,0.537109375,0.0009765625
+biovil,brightness_increase,1.0,white,Emphysema,1,5119,0.13653426767369686,0.6003125610470795,0.6003125610470795,0.0
+biovil,brightness_increase,1.0,white,Emphysema,2,5119,0.23282011081416534,0.6608712639187341,0.6608712639187341,0.0
+biovil,brightness_increase,1.0,white,Emphysema,3,5119,0.3574410668150012,0.6602852119554601,0.6602852119554601,0.0
+biovil,brightness_increase,1.0,white,Emphysema,4,5119,0.5694384800586735,0.49775346747411603,0.49775346747411603,0.0
+biovil,brightness_increase,1.0,white,Fibrosis,0,5120,0.05188814666547885,0.6365234375,0.6365234375,0.0001953125
+biovil,brightness_increase,1.0,white,Fibrosis,1,5119,0.1589123295872114,0.8042586442664583,0.8042586442664583,0.0
+biovil,brightness_increase,1.0,white,Fibrosis,2,5119,0.299188254945723,0.7515139675717913,0.7515139675717913,0.0
+biovil,brightness_increase,1.0,white,Fibrosis,3,5119,0.4501405912864878,0.6690759914045712,0.6690759914045712,0.0
+biovil,brightness_increase,1.0,white,Fibrosis,4,5119,0.6586915515519323,0.4096503223285798,0.4096503223285798,0.0
+biovil,brightness_increase,1.0,white,Pleural Thickening,0,5120,0.06071265483132839,0.4908203125,0.4908203125,0.000390625
+biovil,brightness_increase,1.0,white,Pleural Thickening,1,5119,0.18437401876253354,0.5151396757179136,0.5151396757179136,0.0
+biovil,brightness_increase,1.0,white,Pleural Thickening,2,5119,0.32525594595236074,0.6950576284430553,0.6950576284430553,0.0
+biovil,brightness_increase,1.0,white,Pleural Thickening,3,5119,0.4594912373464741,0.7411603828872827,0.7411603828872827,0.0
+biovil,brightness_increase,1.0,white,Pleural Thickening,4,5119,0.6294384761955553,0.5194373901152569,0.5194373901152569,0.0
+biovil,brightness_increase,1.0,white,Hernia,0,5120,0.0376804136083712,0.53828125,0.53828125,0.000390625
+biovil,brightness_increase,1.0,white,Hernia,1,5119,0.1257873609952241,0.5559679624926743,0.5559679624926743,0.0
+biovil,brightness_increase,1.0,white,Hernia,2,5119,0.2337566364973049,0.5651494432506349,0.5651494432506349,0.0
+biovil,brightness_increase,1.0,white,Hernia,3,5119,0.3934870371911115,0.6790388747802305,0.6790388747802305,0.0
+biovil,brightness_increase,1.0,white,Hernia,4,5119,0.6636819591449662,0.2598163703848408,0.2598163703848408,0.0
+biovil,brightness_increase,1.0,white,No Finding,0,5120,0.07563564749807045,0.722265625,0.722265625,0.0
+biovil,brightness_increase,1.0,white,No Finding,1,5119,0.19660383111173332,0.8949013479195155,0.8949013479195155,0.0
+biovil,brightness_increase,1.0,white,No Finding,2,5119,0.301774143453146,0.8880640750146513,0.8880640750146513,0.0
+biovil,brightness_increase,1.0,white,No Finding,3,5119,0.4468854983276105,0.7888259425669076,0.7888259425669076,0.0
+biovil,brightness_increase,1.0,white,No Finding,4,5119,0.6896189286444357,0.33522172299277203,0.33522172299277203,0.0

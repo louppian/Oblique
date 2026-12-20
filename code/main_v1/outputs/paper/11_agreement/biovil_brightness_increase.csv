@@ -1,0 +1,316 @@
+model,path,level,reference,item,preference,agreement
+biovil,brightness_increase,0.0,white,Atelectasis,-0.07220344062804843,0.3640803250507892
+biovil,brightness_increase,0.0,white,Cardiomegaly,-0.29590414772011825,0.5194952336302547
+biovil,brightness_increase,0.0,white,Effusion,-0.07718176504897042,0.3950617283950617
+biovil,brightness_increase,0.0,white,Infiltration,-0.09421234508905707,0.3704875761837787
+biovil,brightness_increase,0.0,white,Mass,-0.24479987330807979,0.2980934521018909
+biovil,brightness_increase,0.0,white,Nodule,-0.05740372827756586,0.455735271136115
+biovil,brightness_increase,0.0,white,Pneumonia,-0.14152072413943137,0.3096968276293171
+biovil,brightness_increase,0.0,white,Pneumothorax,-0.05796438158312956,0.30231286138459135
+biovil,brightness_increase,0.0,white,Consolidation,-0.07609456328872796,0.4013517737146429
+biovil,brightness_increase,0.0,white,Edema,-0.017329648791195966,0.5543444288170026
+biovil,brightness_increase,0.0,white,Emphysema,-0.29311853721542186,0.4087357399593686
+biovil,brightness_increase,0.0,white,Fibrosis,-0.33338514216569176,0.34579621815908734
+biovil,brightness_increase,0.0,white,Pleural Thickening,-0.35201706134133726,0.40768088763869353
+biovil,brightness_increase,0.0,white,Hernia,-0.3401117105674607,0.48034849195186746
+biovil,brightness_increase,0.0,white,No Finding,0.054599475664708665,0.27414439756211906
+biovil,brightness_increase,0.05,white,Atelectasis,-0.07220344062804843,0.36329895296140025
+biovil,brightness_increase,0.05,white,Cardiomegaly,-0.29590414772011825,0.524574152211283
+biovil,brightness_increase,0.05,white,Effusion,-0.07718176504897042,0.3969760900140647
+biovil,brightness_increase,0.05,white,Infiltration,-0.09421234508905707,0.3731442412877012
+biovil,brightness_increase,0.05,white,Mass,-0.24479987330807979,0.2987185497734021
+biovil,brightness_increase,0.05,white,Nodule,-0.05740372827756586,0.4524535083606814
+biovil,brightness_increase,0.05,white,Pneumonia,-0.14152072413943137,0.31086888576340055
+biovil,brightness_increase,0.05,white,Pneumothorax,-0.05796438158312956,0.30422722300359434
+biovil,brightness_increase,0.05,white,Consolidation,-0.07609456328872796,0.4033833411470542
+biovil,brightness_increase,0.05,white,Edema,-0.017329648791195966,0.5550867323019222
+biovil,brightness_increase,0.05,white,Emphysema,-0.29311853721542186,0.4049851539303016
+biovil,brightness_increase,0.05,white,Fibrosis,-0.33338514216569176,0.34450695421159555
+biovil,brightness_increase,0.05,white,Pleural Thickening,-0.35201706134133726,0.4057665260196906
+biovil,brightness_increase,0.05,white,Hernia,-0.3401117105674607,0.481090795436787
+biovil,brightness_increase,0.05,white,No Finding,0.054599475664708665,0.27758243475543054
+biovil,brightness_increase,0.1,white,Atelectasis,-0.07220344062804843,0.3640803250507892
+biovil,brightness_increase,0.1,white,Cardiomegaly,-0.29590414772011825,0.5300437568370058
+biovil,brightness_increase,0.1,white,Effusion,-0.07718176504897042,0.39846069698390374
+biovil,brightness_increase,0.1,white,Infiltration,-0.09421234508905707,0.37810595405532116
+biovil,brightness_increase,0.1,white,Mass,-0.24479987330807979,0.29860134395999377
+biovil,brightness_increase,0.1,white,Nodule,-0.05740372827756586,0.45163306766682293
+biovil,brightness_increase,0.1,white,Pneumonia,-0.14152072413943137,0.31297859040475073
+biovil,brightness_increase,0.1,white,Pneumothorax,-0.05796438158312956,0.30543834974214723
+biovil,brightness_increase,0.1,white,Consolidation,-0.07609456328872796,0.4064306922956712
+biovil,brightness_increase,0.1,white,Edema,-0.017329648791195966,0.5568448195030473
+biovil,brightness_increase,0.1,white,Emphysema,-0.29311853721542186,0.40455539928113765
+biovil,brightness_increase,0.1,white,Fibrosis,-0.33338514216569176,0.34610876699484294
+biovil,brightness_increase,0.1,white,Pleural Thickening,-0.35201706134133726,0.40572745741522115
+biovil,brightness_increase,0.1,white,Hernia,-0.3401117105674607,0.48195030473511485
+biovil,brightness_increase,0.1,white,No Finding,0.054599475664708665,0.2811376777621503
+biovil,brightness_increase,0.15,white,Atelectasis,-0.07220344062804843,0.3657602750429755
+biovil,brightness_increase,0.15,white,Cardiomegaly,-0.29590414772011825,0.5350445382090951
+biovil,brightness_increase,0.15,white,Effusion,-0.07718176504897042,0.3994764807001094
+biovil,brightness_increase,0.15,white,Infiltration,-0.09421234508905707,0.38314580403188
+biovil,brightness_increase,0.15,white,Mass,-0.24479987330807979,0.29965619628066886
+biovil,brightness_increase,0.15,white,Nodule,-0.05740372827756586,0.4523753711517425
+biovil,brightness_increase,0.15,white,Pneumonia,-0.14152072413943137,0.3155571182997343
+biovil,brightness_increase,0.15,white,Pneumothorax,-0.05796438158312956,0.3064150648538834
+biovil,brightness_increase,0.15,white,Consolidation,-0.07609456328872796,0.41139240506329117
+biovil,brightness_increase,0.15,white,Edema,-0.017329648791195966,0.562392561337709
+biovil,brightness_increase,0.15,white,Emphysema,-0.29311853721542186,0.40725113298952964
+biovil,brightness_increase,0.15,white,Fibrosis,-0.33338514216569176,0.35107047976246286
+biovil,brightness_increase,0.15,white,Pleural Thickening,-0.35201706134133726,0.4047507423034849
+biovil,brightness_increase,0.15,white,Hernia,-0.3401117105674607,0.4829660884513205
+biovil,brightness_increase,0.15,white,No Finding,0.054599475664708665,0.28328645100797
+biovil,brightness_increase,0.2,white,Atelectasis,-0.07220344062804843,0.3694327238631036
+biovil,brightness_increase,0.2,white,Cardiomegaly,-0.29590414772011825,0.5398890451633067
+biovil,brightness_increase,0.2,white,Effusion,-0.07718176504897042,0.399789029535865
+biovil,brightness_increase,0.2,white,Infiltration,-0.09421234508905707,0.38974839818721674
+biovil,brightness_increase,0.2,white,Mass,-0.24479987330807979,0.301062666041569
+biovil,brightness_increase,0.2,white,Nodule,-0.05740372827756586,0.45327394905453977
+biovil,brightness_increase,0.2,white,Pneumonia,-0.14152072413943137,0.32001093920925144
+biovil,brightness_increase,0.2,white,Pneumothorax,-0.05796438158312956,0.30957962181590876
+biovil,brightness_increase,0.2,white,Consolidation,-0.07609456328872796,0.4181512736365057
+biovil,brightness_increase,0.2,white,Edema,-0.017329648791195966,0.568057508985779
+biovil,brightness_increase,0.2,white,Emphysema,-0.29311853721542186,0.4121737771526801
+biovil,brightness_increase,0.2,white,Fibrosis,-0.33338514216569176,0.3573605250820441
+biovil,brightness_increase,0.2,white,Pleural Thickening,-0.35201706134133726,0.40412564463197376
+biovil,brightness_increase,0.2,white,Hernia,-0.3401117105674607,0.48402094077199564
+biovil,brightness_increase,0.2,white,No Finding,0.054599475664708665,0.28613845913423974
+biovil,brightness_increase,0.25,white,Atelectasis,-0.07220344062804843,0.3716205657133927
+biovil,brightness_increase,0.25,white,Cardiomegaly,-0.29590414772011825,0.5443819346772933
+biovil,brightness_increase,0.25,white,Effusion,-0.07718176504897042,0.40006250976715113
+biovil,brightness_increase,0.25,white,Infiltration,-0.09421234508905707,0.397523050476637
+biovil,brightness_increase,0.25,white,Mass,-0.24479987330807979,0.30246913580246915
+biovil,brightness_increase,0.25,white,Nodule,-0.05740372827756586,0.45569620253164556
+biovil,brightness_increase,0.25,white,Pneumonia,-0.14152072413943137,0.32536333802156586
+biovil,brightness_increase,0.25,white,Pneumothorax,-0.05796438158312956,0.3125488357555868
+biovil,brightness_increase,0.25,white,Consolidation,-0.07609456328872796,0.4256524456946398
+biovil,brightness_increase,0.25,white,Edema,-0.017329648791195966,0.5733317705891545
+biovil,brightness_increase,0.25,white,Emphysema,-0.29311853721542186,0.4171745585247695
+biovil,brightness_increase,0.25,white,Fibrosis,-0.33338514216569176,0.363455227379278
+biovil,brightness_increase,0.25,white,Pleural Thickening,-0.35201706134133726,0.40291451789342086
+biovil,brightness_increase,0.25,white,Hernia,-0.3401117105674607,0.48636505704016253
+biovil,brightness_increase,0.25,white,No Finding,0.054599475664708665,0.2883263009845288
+biovil,brightness_increase,0.3,white,Atelectasis,-0.07220344062804843,0.37060478199718705
+biovil,brightness_increase,0.3,white,Cardiomegaly,-0.29590414772011825,0.5469213939678075
+biovil,brightness_increase,0.3,white,Effusion,-0.07718176504897042,0.4014299109235818
+biovil,brightness_increase,0.3,white,Infiltration,-0.09421234508905707,0.4000234411626817
+biovil,brightness_increase,0.3,white,Mass,-0.24479987330807979,0.30149242069073295
+biovil,brightness_increase,0.3,white,Nodule,-0.05740372827756586,0.4533130176590092
+biovil,brightness_increase,0.3,white,Pneumonia,-0.14152072413943137,0.3302859821847164
+biovil,brightness_increase,0.3,white,Pneumothorax,-0.05796438158312956,0.3194249101422097
+biovil,brightness_increase,0.3,white,Consolidation,-0.07609456328872796,0.4365916549460853
+biovil,brightness_increase,0.3,white,Edema,-0.017329648791195966,0.5802859821847164
+biovil,brightness_increase,0.3,white,Emphysema,-0.29311853721542186,0.42076887013595876
+biovil,brightness_increase,0.3,white,Fibrosis,-0.33338514216569176,0.36892483200500076
+biovil,brightness_increase,0.3,white,Pleural Thickening,-0.35201706134133726,0.4004141272073761
+biovil,brightness_increase,0.3,white,Hernia,-0.3401117105674607,0.48249726519768715
+biovil,brightness_increase,0.3,white,No Finding,0.054599475664708665,0.28965463353649007
+biovil,brightness_increase,0.35,white,Atelectasis,-0.07220344062804843,0.3659946866697922
+biovil,brightness_increase,0.35,white,Cardiomegaly,-0.29590414772011825,0.5503984997655884
+biovil,brightness_increase,0.35,white,Effusion,-0.07718176504897042,0.4036958899828098
+biovil,brightness_increase,0.35,white,Infiltration,-0.09421234508905707,0.40436005625879046
+biovil,brightness_increase,0.35,white,Mass,-0.24479987330807979,0.3005157055789967
+biovil,brightness_increase,0.35,white,Nodule,-0.05740372827756586,0.4487810595405532
+biovil,brightness_increase,0.35,white,Pneumonia,-0.14152072413943137,0.3375918112205032
+biovil,brightness_increase,0.35,white,Pneumothorax,-0.05796438158312956,0.3325910298484138
+biovil,brightness_increase,0.35,white,Consolidation,-0.07609456328872796,0.44858571651820595
+biovil,brightness_increase,0.35,white,Edema,-0.017329648791195966,0.5885685263322394
+biovil,brightness_increase,0.35,white,Emphysema,-0.29311853721542186,0.4267854352242538
+biovil,brightness_increase,0.35,white,Fibrosis,-0.33338514216569176,0.37310517268323173
+biovil,brightness_increase,0.35,white,Pleural Thickening,-0.35201706134133726,0.3943194249101422
+biovil,brightness_increase,0.35,white,Hernia,-0.3401117105674607,0.47319893733395846
+biovil,brightness_increase,0.35,white,No Finding,0.054599475664708665,0.2909829660884513
+biovil,brightness_increase,0.4,white,Atelectasis,-0.07220344062804843,0.36204875761837785
+biovil,brightness_increase,0.4,white,Cardiomegaly,-0.29590414772011825,0.5563369276449445
+biovil,brightness_increase,0.4,white,Effusion,-0.07718176504897042,0.41115799343647447
+biovil,brightness_increase,0.4,white,Infiltration,-0.09421234508905707,0.4098296608845132
+biovil,brightness_increase,0.4,white,Mass,-0.24479987330807979,0.30399281137677764
+biovil,brightness_increase,0.4,white,Nodule,-0.05740372827756586,0.44233473980309423
+biovil,brightness_increase,0.4,white,Pneumonia,-0.14152072413943137,0.3540787623066104
+biovil,brightness_increase,0.4,white,Pneumothorax,-0.05796438158312956,0.3541568995155493
+biovil,brightness_increase,0.4,white,Consolidation,-0.07609456328872796,0.46667448038756054
+biovil,brightness_increase,0.4,white,Edema,-0.017329648791195966,0.5998202844194406
+biovil,brightness_increase,0.4,white,Emphysema,-0.29311853721542186,0.4389357712142522
+biovil,brightness_increase,0.4,white,Fibrosis,-0.33338514216569176,0.3831067354274105
+biovil,brightness_increase,0.4,white,Pleural Thickening,-0.35201706134133726,0.3968198155961869
+biovil,brightness_increase,0.4,white,Hernia,-0.3401117105674607,0.46272855133614627
+biovil,brightness_increase,0.4,white,No Finding,0.054599475664708665,0.2964525707141741
+biovil,brightness_increase,0.45,white,Atelectasis,-0.07220344062804843,0.36146272855133615
+biovil,brightness_increase,0.45,white,Cardiomegaly,-0.29590414772011825,0.563173933427098
+biovil,brightness_increase,0.45,white,Effusion,-0.07718176504897042,0.42537896546335363
+biovil,brightness_increase,0.45,white,Infiltration,-0.09421234508905707,0.42494921081418974
+biovil,brightness_increase,0.45,white,Mass,-0.24479987330807979,0.3152445694639788
+biovil,brightness_increase,0.45,white,Nodule,-0.05740372827756586,0.4365916549460853
+biovil,brightness_increase,0.45,white,Pneumonia,-0.14152072413943137,0.3765432098765432
+biovil,brightness_increase,0.45,white,Pneumothorax,-0.05796438158312956,0.37826222847319896
+biovil,brightness_increase,0.45,white,Consolidation,-0.07609456328872796,0.49058446632286296
+biovil,brightness_increase,0.45,white,Edema,-0.017329648791195966,0.6162290982966089
+biovil,brightness_increase,0.45,white,Emphysema,-0.29311853721542186,0.4595249257696515
+biovil,brightness_increase,0.45,white,Fibrosis,-0.33338514216569176,0.3989685888420066
+biovil,brightness_increase,0.45,white,Pleural Thickening,-0.35201706134133726,0.3982653539615565
+biovil,brightness_increase,0.45,white,Hernia,-0.3401117105674607,0.4572589467104235
+biovil,brightness_increase,0.45,white,No Finding,0.054599475664708665,0.3117283950617284
+biovil,brightness_increase,0.5,white,Atelectasis,-0.07220344062804843,0.3678309110798562
+biovil,brightness_increase,0.5,white,Cardiomegaly,-0.29590414772011825,0.5888420065635256
+biovil,brightness_increase,0.5,white,Effusion,-0.07718176504897042,0.45272698859196747
+biovil,brightness_increase,0.5,white,Infiltration,-0.09421234508905707,0.44975777465228944
+biovil,brightness_increase,0.5,white,Mass,-0.24479987330807979,0.3427879356149398
+biovil,brightness_increase,0.5,white,Nodule,-0.05740372827756586,0.4483513048913893
+biovil,brightness_increase,0.5,white,Pneumonia,-0.14152072413943137,0.41947960618846697
+biovil,brightness_increase,0.5,white,Pneumothorax,-0.05796438158312956,0.4216283794342866
+biovil,brightness_increase,0.5,white,Consolidation,-0.07609456328872796,0.5277387091733083
+biovil,brightness_increase,0.5,white,Edema,-0.017329648791195966,0.637677762150336
+biovil,brightness_increase,0.5,white,Emphysema,-0.29311853721542186,0.5042194092827004
+biovil,brightness_increase,0.5,white,Fibrosis,-0.33338514216569176,0.43678699796843257
+biovil,brightness_increase,0.5,white,Pleural Thickening,-0.35201706134133726,0.41846382247226127
+biovil,brightness_increase,0.5,white,Hernia,-0.3401117105674607,0.4612048757618378
+biovil,brightness_increase,0.5,white,No Finding,0.054599475664708665,0.3412642600406314
+biovil,brightness_increase,0.55,white,Atelectasis,-0.07220344062804843,0.38869354586654165
+biovil,brightness_increase,0.55,white,Cardiomegaly,-0.29590414772011825,0.6139240506329114
+biovil,brightness_increase,0.55,white,Effusion,-0.07718176504897042,0.502617596499453
+biovil,brightness_increase,0.55,white,Infiltration,-0.09421234508905707,0.48667760587591813
+biovil,brightness_increase,0.55,white,Mass,-0.24479987330807979,0.3963509923425535
+biovil,brightness_increase,0.55,white,Nodule,-0.05740372827756586,0.48605250820440693
+biovil,brightness_increase,0.55,white,Pneumonia,-0.14152072413943137,0.48144241287701206
+biovil,brightness_increase,0.55,white,Pneumothorax,-0.05796438158312956,0.5071104860134396
+biovil,brightness_increase,0.55,white,Consolidation,-0.07609456328872796,0.5745819659321769
+biovil,brightness_increase,0.55,white,Edema,-0.017329648791195966,0.6572511329895296
+biovil,brightness_increase,0.55,white,Emphysema,-0.29311853721542186,0.5743475543053602
+biovil,brightness_increase,0.55,white,Fibrosis,-0.33338514216569176,0.487107360525082
+biovil,brightness_increase,0.55,white,Pleural Thickening,-0.35201706134133726,0.4637443350523519
+biovil,brightness_increase,0.55,white,Hernia,-0.3401117105674607,0.4859353023909986
+biovil,brightness_increase,0.55,white,No Finding,0.054599475664708665,0.38716987029223315
+biovil,brightness_increase,0.6,white,Atelectasis,-0.07220344062804843,0.42006563525550866
+biovil,brightness_increase,0.6,white,Cardiomegaly,-0.29590414772011825,0.6546726050945461
+biovil,brightness_increase,0.6,white,Effusion,-0.07718176504897042,0.5802859821847164
+biovil,brightness_increase,0.6,white,Infiltration,-0.09421234508905707,0.5411392405063291
+biovil,brightness_increase,0.6,white,Mass,-0.24479987330807979,0.49820284419440536
+biovil,brightness_increase,0.6,white,Nodule,-0.05740372827756586,0.5509454602281606
+biovil,brightness_increase,0.6,white,Pneumonia,-0.14152072413943137,0.5790748554461634
+biovil,brightness_increase,0.6,white,Pneumothorax,-0.05796438158312956,0.6508048132520706
+biovil,brightness_increase,0.6,white,Consolidation,-0.07609456328872796,0.638459134239725
+biovil,brightness_increase,0.6,white,Edema,-0.017329648791195966,0.6847944991404907
+biovil,brightness_increase,0.6,white,Emphysema,-0.29311853721542186,0.6701047038599781
+biovil,brightness_increase,0.6,white,Fibrosis,-0.33338514216569176,0.5521565869667135
+biovil,brightness_increase,0.6,white,Pleural Thickening,-0.35201706134133726,0.5596577590248476
+biovil,brightness_increase,0.6,white,Hernia,-0.3401117105674607,0.5469995311767464
+biovil,brightness_increase,0.6,white,No Finding,0.054599475664708665,0.46729957805907174
+biovil,brightness_increase,0.65,white,Atelectasis,-0.07220344062804843,0.4583919362400375
+biovil,brightness_increase,0.65,white,Cardiomegaly,-0.29590414772011825,0.7096421315830599
+biovil,brightness_increase,0.65,white,Effusion,-0.07718176504897042,0.6804578840443819
+biovil,brightness_increase,0.65,white,Infiltration,-0.09421234508905707,0.6020081262697297
+biovil,brightness_increase,0.65,white,Mass,-0.24479987330807979,0.624433505235193
+biovil,brightness_increase,0.65,white,Nodule,-0.05740372827756586,0.6257618377871542
+biovil,brightness_increase,0.65,white,Pneumonia,-0.14152072413943137,0.684989842162838
+biovil,brightness_increase,0.65,white,Pneumothorax,-0.05796438158312956,0.7883653695889983
+biovil,brightness_increase,0.65,white,Consolidation,-0.07609456328872796,0.717065166432255
+biovil,brightness_increase,0.65,white,Edema,-0.017329648791195966,0.7169479606188467
+biovil,brightness_increase,0.65,white,Emphysema,-0.29311853721542186,0.7671120487576184
+biovil,brightness_increase,0.65,white,Fibrosis,-0.33338514216569176,0.6299421784653852
+biovil,brightness_increase,0.65,white,Pleural Thickening,-0.35201706134133726,0.6776058759181122
+biovil,brightness_increase,0.65,white,Hernia,-0.3401117105674607,0.6290045319581185
+biovil,brightness_increase,0.65,white,No Finding,0.054599475664708665,0.5571573683388029
+biovil,brightness_increase,0.7,white,Atelectasis,-0.07220344062804843,0.5414127207376153
+biovil,brightness_increase,0.7,white,Cardiomegaly,-0.29590414772011825,0.8086029067041726
+biovil,brightness_increase,0.7,white,Effusion,-0.07718176504897042,0.8054383497421472
+biovil,brightness_increase,0.7,white,Infiltration,-0.09421234508905707,0.7123378652914518
+biovil,brightness_increase,0.7,white,Mass,-0.24479987330807979,0.7812548835755587
+biovil,brightness_increase,0.7,white,Nodule,-0.05740372827756586,0.7345288326300985
+biovil,brightness_increase,0.7,white,Pneumonia,-0.14152072413943137,0.8142287857477731
+biovil,brightness_increase,0.7,white,Pneumothorax,-0.05796438158312956,0.9025238318487263
+biovil,brightness_increase,0.7,white,Consolidation,-0.07609456328872796,0.8216908892014377
+biovil,brightness_increase,0.7,white,Edema,-0.017329648791195966,0.7718393498984216
+biovil,brightness_increase,0.7,white,Emphysema,-0.29311853721542186,0.8744725738396625
+biovil,brightness_increase,0.7,white,Fibrosis,-0.33338514216569176,0.7497265197687139
+biovil,brightness_increase,0.7,white,Pleural Thickening,-0.35201706134133726,0.8245428973277075
+biovil,brightness_increase,0.7,white,Hernia,-0.3401117105674607,0.7497655883731833
+biovil,brightness_increase,0.7,white,No Finding,0.054599475664708665,0.6869823409907798
+biovil,brightness_increase,0.75,white,Atelectasis,-0.07220344062804843,0.6851851851851852
+biovil,brightness_increase,0.75,white,Cardiomegaly,-0.29590414772011825,0.9057665260196905
+biovil,brightness_increase,0.75,white,Effusion,-0.07718176504897042,0.9052195655571184
+biovil,brightness_increase,0.75,white,Infiltration,-0.09421234508905707,0.8390764181903423
+biovil,brightness_increase,0.75,white,Mass,-0.24479987330807979,0.9103766213470855
+biovil,brightness_increase,0.75,white,Nodule,-0.05740372827756586,0.8591967494921081
+biovil,brightness_increase,0.75,white,Pneumonia,-0.14152072413943137,0.9192061259571808
+biovil,brightness_increase,0.75,white,Pneumothorax,-0.05796438158312956,0.9535474292858259
+biovil,brightness_increase,0.75,white,Consolidation,-0.07609456328872796,0.9153383341147054
+biovil,brightness_increase,0.75,white,Edema,-0.017329648791195966,0.8576340053133302
+biovil,brightness_increase,0.75,white,Emphysema,-0.29311853721542186,0.9530395374277231
+biovil,brightness_increase,0.75,white,Fibrosis,-0.33338514216569176,0.8673620878262228
+biovil,brightness_increase,0.75,white,Pleural Thickening,-0.35201706134133726,0.9292076887013596
+biovil,brightness_increase,0.75,white,Hernia,-0.3401117105674607,0.8664635099234256
+biovil,brightness_increase,0.75,white,No Finding,0.054599475664708665,0.8266916705735271
+biovil,brightness_increase,0.8,white,Atelectasis,-0.07220344062804843,0.8198546647913737
+biovil,brightness_increase,0.8,white,Cardiomegaly,-0.29590414772011825,0.9666354117830911
+biovil,brightness_increase,0.8,white,Effusion,-0.07718176504897042,0.9642522269104548
+biovil,brightness_increase,0.8,white,Infiltration,-0.09421234508905707,0.9327238631036099
+biovil,brightness_increase,0.8,white,Mass,-0.24479987330807979,0.9761681512736365
+biovil,brightness_increase,0.8,white,Nodule,-0.05740372827756586,0.9504610095327395
+biovil,brightness_increase,0.8,white,Pneumonia,-0.14152072413943137,0.9741756524456946
+biovil,brightness_increase,0.8,white,Pneumothorax,-0.05796438158312956,0.9700734489764026
+biovil,brightness_increase,0.8,white,Consolidation,-0.07609456328872796,0.9686279106110329
+biovil,brightness_increase,0.8,white,Edema,-0.017329648791195966,0.9232692608220034
+biovil,brightness_increase,0.8,white,Emphysema,-0.29311853721542186,0.9903500546960463
+biovil,brightness_increase,0.8,white,Fibrosis,-0.33338514216569176,0.9513595874355368
+biovil,brightness_increase,0.8,white,Pleural Thickening,-0.35201706134133726,0.9832005000781372
+biovil,brightness_increase,0.8,white,Hernia,-0.3401117105674607,0.951633067666823
+biovil,brightness_increase,0.8,white,No Finding,0.054599475664708665,0.9244022503516175
+biovil,brightness_increase,0.85,white,Atelectasis,-0.07220344062804843,0.934989842162838
+biovil,brightness_increase,0.85,white,Cardiomegaly,-0.29590414772011825,0.993553680262541
+biovil,brightness_increase,0.85,white,Effusion,-0.07718176504897042,0.9910923581809657
+biovil,brightness_increase,0.85,white,Infiltration,-0.09421234508905707,0.9828488826379121
+biovil,brightness_increase,0.85,white,Mass,-0.24479987330807979,0.9957024535083607
+biovil,brightness_increase,0.85,white,Nodule,-0.05740372827756586,0.9914830442256602
+biovil,brightness_increase,0.85,white,Pneumonia,-0.14152072413943137,0.9941397093295827
+biovil,brightness_increase,0.85,white,Pneumothorax,-0.05796438158312956,0.980739177996562
+biovil,brightness_increase,0.85,white,Consolidation,-0.07609456328872796,0.9901547116736991
+biovil,brightness_increase,0.85,white,Edema,-0.017329648791195966,0.9703469292076887
+biovil,brightness_increase,0.85,white,Emphysema,-0.29311853721542186,0.998515393030161
+biovil,brightness_increase,0.85,white,Fibrosis,-0.33338514216569176,0.9903891233005157
+biovil,brightness_increase,0.85,white,Pleural Thickening,-0.35201706134133726,0.9972261290826692
+biovil,brightness_increase,0.85,white,Hernia,-0.3401117105674607,0.9925769651508048
+biovil,brightness_increase,0.85,white,No Finding,0.054599475664708665,0.9768713861540865
+biovil,brightness_increase,0.9,white,Atelectasis,-0.07220344062804843,0.9947257383966245
+biovil,brightness_increase,0.9,white,Cardiomegaly,-0.29590414772011825,0.9993358337240194
+biovil,brightness_increase,0.9,white,Effusion,-0.07718176504897042,0.9989842162837943
+biovil,brightness_increase,0.9,white,Infiltration,-0.09421234508905707,0.9982809814033443
+biovil,brightness_increase,0.9,white,Mass,-0.24479987330807979,0.9994921081418972
+biovil,brightness_increase,0.9,white,Nodule,-0.05740372827756586,0.9993749023284888
+biovil,brightness_increase,0.9,white,Pneumonia,-0.14152072413943137,0.9995311767463666
+biovil,brightness_increase,0.9,white,Pneumothorax,-0.05796438158312956,0.9911704953899046
+biovil,brightness_increase,0.9,white,Consolidation,-0.07609456328872796,0.9986325988435693
+biovil,brightness_increase,0.9,white,Edema,-0.017329648791195966,0.995116424441319
+biovil,brightness_increase,0.9,white,Emphysema,-0.29311853721542186,0.9999218627910611
+biovil,brightness_increase,0.9,white,Fibrosis,-0.33338514216569176,0.9996093139553055
+biovil,brightness_increase,0.9,white,Pleural Thickening,-0.35201706134133726,0.9998046569776528
+biovil,brightness_increase,0.9,white,Hernia,-0.3401117105674607,0.9998827941865917
+biovil,brightness_increase,0.9,white,No Finding,0.054599475664708665,0.9967182372245663
+biovil,brightness_increase,0.95,white,Atelectasis,-0.07220344062804843,0.9999609313955306
+biovil,brightness_increase,0.95,white,Cardiomegaly,-0.29590414772011825,0.9999609313955306
+biovil,brightness_increase,0.95,white,Effusion,-0.07718176504897042,1.0
+biovil,brightness_increase,0.95,white,Infiltration,-0.09421234508905707,0.9999609313955306
+biovil,brightness_increase,0.95,white,Mass,-0.24479987330807979,1.0
+biovil,brightness_increase,0.95,white,Nodule,-0.05740372827756586,1.0
+biovil,brightness_increase,0.95,white,Pneumonia,-0.14152072413943137,0.9999609313955306
+biovil,brightness_increase,0.95,white,Pneumothorax,-0.05796438158312956,0.9991014220972027
+biovil,brightness_increase,0.95,white,Consolidation,-0.07609456328872796,0.9999609313955306
+biovil,brightness_increase,0.95,white,Edema,-0.017329648791195966,0.9980075011720582
+biovil,brightness_increase,0.95,white,Emphysema,-0.29311853721542186,1.0
+biovil,brightness_increase,0.95,white,Fibrosis,-0.33338514216569176,1.0
+biovil,brightness_increase,0.95,white,Pleural Thickening,-0.35201706134133726,1.0
+biovil,brightness_increase,0.95,white,Hernia,-0.3401117105674607,1.0
+biovil,brightness_increase,0.95,white,No Finding,0.054599475664708665,0.9999218627910611
+biovil,brightness_increase,1.0,white,Atelectasis,-0.07220344062804843,1.0
+biovil,brightness_increase,1.0,white,Cardiomegaly,-0.29590414772011825,1.0
+biovil,brightness_increase,1.0,white,Effusion,-0.07718176504897042,1.0
+biovil,brightness_increase,1.0,white,Infiltration,-0.09421234508905707,1.0
+biovil,brightness_increase,1.0,white,Mass,-0.24479987330807979,1.0
+biovil,brightness_increase,1.0,white,Nodule,-0.05740372827756586,1.0
+biovil,brightness_increase,1.0,white,Pneumonia,-0.14152072413943137,1.0
+biovil,brightness_increase,1.0,white,Pneumothorax,-0.05796438158312956,1.0
+biovil,brightness_increase,1.0,white,Consolidation,-0.07609456328872796,1.0
+biovil,brightness_increase,1.0,white,Edema,-0.017329648791195966,1.0
+biovil,brightness_increase,1.0,white,Emphysema,-0.29311853721542186,1.0
+biovil,brightness_increase,1.0,white,Fibrosis,-0.33338514216569176,1.0
+biovil,brightness_increase,1.0,white,Pleural Thickening,-0.35201706134133726,1.0
+biovil,brightness_increase,1.0,white,Hernia,-0.3401117105674607,1.0
+biovil,brightness_increase,1.0,white,No Finding,0.054599475664708665,1.0

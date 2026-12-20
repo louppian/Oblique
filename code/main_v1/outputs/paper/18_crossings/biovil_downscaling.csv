@@ -1,0 +1,1576 @@
+model,path,level,reference,item,distance_bin,n,initial_distance,flip,inside_flip,outside_flip
+biovil,downscaling,1024,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Effusion,0,5120,0.07946554341116885,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Infiltration,0,5120,0.0391904086486926,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Infiltration,1,5119,0.13732748014747923,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Mass,0,5120,0.07929365054602086,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Mass,1,5119,0.23669206370215196,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Nodule,0,5120,0.049084744468198126,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Nodule,1,5119,0.14583648549341385,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Consolidation,0,5120,0.07030834746851124,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Edema,0,5120,0.053397283045896395,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Emphysema,0,5120,0.046019837703124164,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Emphysema,1,5119,0.13653426767369686,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Hernia,0,5120,0.0376804136083712,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,No Finding,0,5120,0.07563564749807045,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,No Finding,1,5119,0.19660383111173332,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,downscaling,1024,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.023828125,0.0009765625,0.0234375
+biovil,downscaling,768,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.0251953125,0.0048828125,0.0255859375
+biovil,downscaling,768,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Effusion,0,5120,0.07946554341116885,0.0142578125,0.00234375,0.0138671875
+biovil,downscaling,768,solid_gray,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Infiltration,0,5120,0.0391904086486926,0.0283203125,0.0076171875,0.025390625
+biovil,downscaling,768,solid_gray,Infiltration,1,5119,0.13732748014747923,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Mass,0,5120,0.07929365054602086,0.0306640625,0.010546875,0.023046875
+biovil,downscaling,768,solid_gray,Mass,1,5119,0.23669206370215196,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Nodule,0,5120,0.049084744468198126,0.0412109375,0.0091796875,0.0390625
+biovil,downscaling,768,solid_gray,Nodule,1,5119,0.14583648549341385,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.0181640625,0.0046875,0.0169921875
+biovil,downscaling,768,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.026171875,0.00859375,0.0171875
+biovil,downscaling,768,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Consolidation,0,5120,0.07030834746851124,0.0193359375,0.0046875,0.017578125
+biovil,downscaling,768,solid_gray,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Edema,0,5120,0.053397283045896395,0.01953125,0.0009765625,0.0189453125
+biovil,downscaling,768,solid_gray,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Emphysema,0,5120,0.046019837703124164,0.0373046875,0.01640625,0.0306640625
+biovil,downscaling,768,solid_gray,Emphysema,1,5119,0.13653426767369686,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.0224609375,0.0076171875,0.0205078125
+biovil,downscaling,768,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.0345703125,0.0138671875,0.0279296875
+biovil,downscaling,768,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Hernia,0,5120,0.0376804136083712,0.0375,0.0046875,0.0353515625
+biovil,downscaling,768,solid_gray,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,No Finding,0,5120,0.07563564749807045,0.0228515625,0.00390625,0.0208984375
+biovil,downscaling,768,solid_gray,No Finding,1,5119,0.19660383111173332,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,downscaling,768,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.0283203125,0.0015625,0.0283203125
+biovil,downscaling,640,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.026953125,0.00546875,0.0271484375
+biovil,downscaling,640,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0001953506544246923,0.0,0.0
+biovil,downscaling,640,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Effusion,0,5120,0.07946554341116885,0.018359375,0.003125,0.0158203125
+biovil,downscaling,640,solid_gray,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Infiltration,0,5120,0.0391904086486926,0.0287109375,0.0078125,0.0265625
+biovil,downscaling,640,solid_gray,Infiltration,1,5119,0.13732748014747923,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Mass,0,5120,0.07929365054602086,0.0333984375,0.0111328125,0.02578125
+biovil,downscaling,640,solid_gray,Mass,1,5119,0.23669206370215196,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Nodule,0,5120,0.049084744468198126,0.043359375,0.009765625,0.0369140625
+biovil,downscaling,640,solid_gray,Nodule,1,5119,0.14583648549341385,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.022265625,0.006640625,0.0189453125
+biovil,downscaling,640,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.0279296875,0.0099609375,0.021875
+biovil,downscaling,640,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Consolidation,0,5120,0.07030834746851124,0.02265625,0.00546875,0.01953125
+biovil,downscaling,640,solid_gray,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Edema,0,5120,0.053397283045896395,0.020703125,0.0015625,0.0203125
+biovil,downscaling,640,solid_gray,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Emphysema,0,5120,0.046019837703124164,0.044921875,0.0150390625,0.0373046875
+biovil,downscaling,640,solid_gray,Emphysema,1,5119,0.13653426767369686,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.0326171875,0.008203125,0.0271484375
+biovil,downscaling,640,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.0416015625,0.0134765625,0.0306640625
+biovil,downscaling,640,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Hernia,0,5120,0.0376804136083712,0.0419921875,0.0068359375,0.039453125
+biovil,downscaling,640,solid_gray,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,No Finding,0,5120,0.07563564749807045,0.021484375,0.0048828125,0.01796875
+biovil,downscaling,640,solid_gray,No Finding,1,5119,0.19660383111173332,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,downscaling,640,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.02734375,0.0015625,0.0265625
+biovil,downscaling,512,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.0326171875,0.006640625,0.03125
+biovil,downscaling,512,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Effusion,0,5120,0.07946554341116885,0.0185546875,0.0029296875,0.0171875
+biovil,downscaling,512,solid_gray,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Infiltration,0,5120,0.0391904086486926,0.0345703125,0.01015625,0.030078125
+biovil,downscaling,512,solid_gray,Infiltration,1,5119,0.13732748014747923,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Mass,0,5120,0.07929365054602086,0.033984375,0.0111328125,0.026953125
+biovil,downscaling,512,solid_gray,Mass,1,5119,0.23669206370215196,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Nodule,0,5120,0.049084744468198126,0.0400390625,0.0111328125,0.034765625
+biovil,downscaling,512,solid_gray,Nodule,1,5119,0.14583648549341385,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.0208984375,0.00625,0.015234375
+biovil,downscaling,512,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.026953125,0.0095703125,0.0205078125
+biovil,downscaling,512,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Consolidation,0,5120,0.07030834746851124,0.019140625,0.0060546875,0.0173828125
+biovil,downscaling,512,solid_gray,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Edema,0,5120,0.053397283045896395,0.023828125,0.0017578125,0.023046875
+biovil,downscaling,512,solid_gray,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Emphysema,0,5120,0.046019837703124164,0.0474609375,0.01875,0.0369140625
+biovil,downscaling,512,solid_gray,Emphysema,1,5119,0.13653426767369686,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.027734375,0.0091796875,0.0224609375
+biovil,downscaling,512,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.04296875,0.015625,0.0302734375
+biovil,downscaling,512,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Hernia,0,5120,0.0376804136083712,0.0421875,0.0072265625,0.041015625
+biovil,downscaling,512,solid_gray,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,No Finding,0,5120,0.07563564749807045,0.0291015625,0.005859375,0.02578125
+biovil,downscaling,512,solid_gray,No Finding,1,5119,0.19660383111173332,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,downscaling,512,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Effusion,0,5120,0.07946554341116885,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Infiltration,0,5120,0.0391904086486926,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Infiltration,1,5119,0.13732748014747923,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Mass,0,5120,0.07929365054602086,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Mass,1,5119,0.23669206370215196,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Nodule,0,5120,0.049084744468198126,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Nodule,1,5119,0.14583648549341385,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Consolidation,0,5120,0.07030834746851124,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Edema,0,5120,0.053397283045896395,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Emphysema,0,5120,0.046019837703124164,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Emphysema,1,5119,0.13653426767369686,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Hernia,0,5120,0.0376804136083712,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,No Finding,0,5120,0.07563564749807045,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,No Finding,1,5119,0.19660383111173332,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,downscaling,480,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.0388671875,0.0017578125,0.03828125
+biovil,downscaling,448,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.0474609375,0.0111328125,0.049609375
+biovil,downscaling,448,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Effusion,0,5120,0.07946554341116885,0.033203125,0.0048828125,0.0302734375
+biovil,downscaling,448,solid_gray,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Infiltration,0,5120,0.0391904086486926,0.0548828125,0.0138671875,0.04921875
+biovil,downscaling,448,solid_gray,Infiltration,1,5119,0.13732748014747923,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Infiltration,2,5119,0.29159142258302134,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Mass,0,5120,0.07929365054602086,0.0498046875,0.0169921875,0.038671875
+biovil,downscaling,448,solid_gray,Mass,1,5119,0.23669206370215196,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Mass,2,5119,0.37686960975745654,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Nodule,0,5120,0.049084744468198126,0.05703125,0.01953125,0.0521484375
+biovil,downscaling,448,solid_gray,Nodule,1,5119,0.14583648549341385,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Nodule,2,5119,0.24609393063985513,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.0330078125,0.0119140625,0.0255859375
+biovil,downscaling,448,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.0470703125,0.0150390625,0.035546875
+biovil,downscaling,448,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Consolidation,0,5120,0.07030834746851124,0.0314453125,0.0080078125,0.0279296875
+biovil,downscaling,448,solid_gray,Consolidation,1,5119,0.20970727172455486,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Edema,0,5120,0.053397283045896395,0.03671875,0.0015625,0.0365234375
+biovil,downscaling,448,solid_gray,Edema,1,5119,0.16283715616718838,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Edema,2,5119,0.2991210374705693,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Emphysema,0,5120,0.046019837703124164,0.07265625,0.0291015625,0.0580078125
+biovil,downscaling,448,solid_gray,Emphysema,1,5119,0.13653426767369686,0.0001953506544246923,0.0,0.0
+biovil,downscaling,448,solid_gray,Emphysema,2,5119,0.23282011081416534,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.0408203125,0.0150390625,0.0359375
+biovil,downscaling,448,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.0003907013088493846,0.0,0.0
+biovil,downscaling,448,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.0658203125,0.02265625,0.0498046875
+biovil,downscaling,448,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Hernia,0,5120,0.0376804136083712,0.06953125,0.0115234375,0.0669921875
+biovil,downscaling,448,solid_gray,Hernia,1,5119,0.1257873609952241,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,No Finding,0,5120,0.07563564749807045,0.0388671875,0.01171875,0.0337890625
+biovil,downscaling,448,solid_gray,No Finding,1,5119,0.19660383111173332,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,downscaling,448,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.0806640625,0.0041015625,0.0775390625
+biovil,downscaling,384,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0007814026176987692,0.0,0.000586051963274077
+biovil,downscaling,384,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0001953506544246923,0.0,0.0001953506544246923
+biovil,downscaling,384,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.0966796875,0.025,0.10078125
+biovil,downscaling,384,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0009767532721234617,0.0001953506544246923,0.0013674545809728462
+biovil,downscaling,384,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,downscaling,384,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0007814026176987692,0.0,0.0003907013088493846
+biovil,downscaling,384,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Effusion,0,5120,0.07946554341116885,0.065625,0.009765625,0.0591796875
+biovil,downscaling,384,solid_gray,Effusion,1,5119,0.22097370231042476,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Effusion,2,5119,0.3489137314551595,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Infiltration,0,5120,0.0391904086486926,0.1201171875,0.0314453125,0.11640625
+biovil,downscaling,384,solid_gray,Infiltration,1,5119,0.13732748014747923,0.0042977143973432315,0.0,0.0027349091619456923
+biovil,downscaling,384,solid_gray,Infiltration,2,5119,0.29159142258302134,0.0003907013088493846,0.0,0.0003907013088493846
+biovil,downscaling,384,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Mass,0,5120,0.07929365054602086,0.0845703125,0.0341796875,0.06015625
+biovil,downscaling,384,solid_gray,Mass,1,5119,0.23669206370215196,0.000586051963274077,0.0,0.0
+biovil,downscaling,384,solid_gray,Mass,2,5119,0.37686960975745654,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,downscaling,384,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Nodule,0,5120,0.049084744468198126,0.11640625,0.0396484375,0.0984375
+biovil,downscaling,384,solid_gray,Nodule,1,5119,0.14583648549341385,0.0025395585075210004,0.0,0.0013674545809728462
+biovil,downscaling,384,solid_gray,Nodule,2,5119,0.24609393063985513,0.0001953506544246923,0.0,0.0
+biovil,downscaling,384,solid_gray,Nodule,3,5119,0.3640909834663988,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Nodule,4,5119,0.5437977172777108,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.0587890625,0.0212890625,0.047265625
+biovil,downscaling,384,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,downscaling,384,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.0943359375,0.0306640625,0.071484375
+biovil,downscaling,384,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.0001953506544246923,0.0,0.0001953506544246923
+biovil,downscaling,384,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0001953506544246923,0.0,0.0
+biovil,downscaling,384,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Consolidation,0,5120,0.07030834746851124,0.0703125,0.0169921875,0.064453125
+biovil,downscaling,384,solid_gray,Consolidation,1,5119,0.20970727172455486,0.0017581558898222308,0.0,0.0007814026176987692
+biovil,downscaling,384,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0001953506544246923,0.0,0.0
+biovil,downscaling,384,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Edema,0,5120,0.053397283045896395,0.086328125,0.004296875,0.084765625
+biovil,downscaling,384,solid_gray,Edema,1,5119,0.16283715616718838,0.0025395585075210004,0.0,0.0021488571986716157
+biovil,downscaling,384,solid_gray,Edema,2,5119,0.2991210374705693,0.000586051963274077,0.0,0.0001953506544246923
+biovil,downscaling,384,solid_gray,Edema,3,5119,0.47393998839597384,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Emphysema,0,5120,0.046019837703124164,0.14375,0.05390625,0.116796875
+biovil,downscaling,384,solid_gray,Emphysema,1,5119,0.13653426767369686,0.007423324868138308,0.0007814026176987692,0.0025395585075210004
+biovil,downscaling,384,solid_gray,Emphysema,2,5119,0.23282011081416534,0.001172103926548154,0.0,0.0
+biovil,downscaling,384,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.0869140625,0.03046875,0.0765625
+biovil,downscaling,384,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.003907013088493847,0.0,0.002344207853096308
+biovil,downscaling,384,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.142578125,0.0427734375,0.1072265625
+biovil,downscaling,384,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.0035163117796444617,0.0001953506544246923,0.000586051963274077
+biovil,downscaling,384,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Hernia,0,5120,0.0376804136083712,0.1419921875,0.0302734375,0.1279296875
+biovil,downscaling,384,solid_gray,Hernia,1,5119,0.1257873609952241,0.003907013088493847,0.0,0.0019535065442469234
+biovil,downscaling,384,solid_gray,Hernia,2,5119,0.2337566364973049,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,No Finding,0,5120,0.07563564749807045,0.078515625,0.01953125,0.0705078125
+biovil,downscaling,384,solid_gray,No Finding,1,5119,0.19660383111173332,0.0015628052353975385,0.0,0.000586051963274077
+biovil,downscaling,384,solid_gray,No Finding,2,5119,0.301774143453146,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,No Finding,3,5119,0.4468854983276105,0.0,0.0,0.0
+biovil,downscaling,384,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.1345703125,0.008203125,0.1314453125
+biovil,downscaling,320,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.006251220941590154,0.0,0.005079117015042001
+biovil,downscaling,320,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.0017581558898222308,0.0,0.000586051963274077
+biovil,downscaling,320,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,downscaling,320,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.1619140625,0.0572265625,0.1623046875
+biovil,downscaling,320,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.009962883375659308,0.0013674545809728462,0.010744285993358077
+biovil,downscaling,320,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.003907013088493847,0.0001953506544246923,0.003711662434069154
+biovil,downscaling,320,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.0017581558898222308,0.0001953506544246923,0.0007814026176987692
+biovil,downscaling,320,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Effusion,0,5120,0.07946554341116885,0.11328125,0.01640625,0.0998046875
+biovil,downscaling,320,solid_gray,Effusion,1,5119,0.22097370231042476,0.001172103926548154,0.0,0.0007814026176987692
+biovil,downscaling,320,solid_gray,Effusion,2,5119,0.3489137314551595,0.0001953506544246923,0.0,0.0
+biovil,downscaling,320,solid_gray,Effusion,3,5119,0.4928673988404843,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Infiltration,0,5120,0.0391904086486926,0.201171875,0.05234375,0.1908203125
+biovil,downscaling,320,solid_gray,Infiltration,1,5119,0.13732748014747923,0.026372338347333463,0.0,0.019535065442469232
+biovil,downscaling,320,solid_gray,Infiltration,2,5119,0.29159142258302134,0.007032623559288923,0.0,0.004102363742918539
+biovil,downscaling,320,solid_gray,Infiltration,3,5119,0.47615755855239017,0.0013674545809728462,0.0,0.0001953506544246923
+biovil,downscaling,320,solid_gray,Infiltration,4,5119,0.6663574267810227,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Mass,0,5120,0.07929365054602086,0.1265625,0.0603515625,0.094921875
+biovil,downscaling,320,solid_gray,Mass,1,5119,0.23669206370215196,0.008204727485837077,0.0001953506544246923,0.000586051963274077
+biovil,downscaling,320,solid_gray,Mass,2,5119,0.37686960975745654,0.0013674545809728462,0.0001953506544246923,0.000586051963274077
+biovil,downscaling,320,solid_gray,Mass,3,5119,0.5014070404659946,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Mass,4,5119,0.6568848907870722,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Nodule,0,5120,0.049084744468198126,0.1892578125,0.0689453125,0.1671875
+biovil,downscaling,320,solid_gray,Nodule,1,5119,0.14583648549341385,0.01758155889822231,0.0003907013088493846,0.010744285993358077
+biovil,downscaling,320,solid_gray,Nodule,2,5119,0.24609393063985513,0.0033209611252197693,0.0001953506544246923,0.001172103926548154
+biovil,downscaling,320,solid_gray,Nodule,3,5119,0.3640909834663988,0.0003907013088493846,0.0,0.0
+biovil,downscaling,320,solid_gray,Nodule,4,5119,0.5437977172777108,0.0001953506544246923,0.0,0.0
+biovil,downscaling,320,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.097265625,0.037109375,0.077734375
+biovil,downscaling,320,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.004493065051767923,0.0,0.001172103926548154
+biovil,downscaling,320,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.0021488571986716157,0.0,0.0003907013088493846
+biovil,downscaling,320,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.1515625,0.048046875,0.117578125
+biovil,downscaling,320,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.005079117015042001,0.0,0.0015628052353975385
+biovil,downscaling,320,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.0007814026176987692,0.0,0.0
+biovil,downscaling,320,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,downscaling,320,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Consolidation,0,5120,0.07030834746851124,0.1193359375,0.03203125,0.1111328125
+biovil,downscaling,320,solid_gray,Consolidation,1,5119,0.20970727172455486,0.009181480757960539,0.0,0.005079117015042001
+biovil,downscaling,320,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0017581558898222308,0.0,0.000586051963274077
+biovil,downscaling,320,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0001953506544246923,0.0,0.0
+biovil,downscaling,320,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Edema,0,5120,0.053397283045896395,0.1421875,0.0095703125,0.1421875
+biovil,downscaling,320,solid_gray,Edema,1,5119,0.16283715616718838,0.009962883375659308,0.0,0.008009376831412385
+biovil,downscaling,320,solid_gray,Edema,2,5119,0.2991210374705693,0.003125610470795077,0.0,0.0019535065442469234
+biovil,downscaling,320,solid_gray,Edema,3,5119,0.47393998839597384,0.0003907013088493846,0.0,0.0
+biovil,downscaling,320,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Emphysema,0,5120,0.046019837703124164,0.22421875,0.096875,0.1916015625
+biovil,downscaling,320,solid_gray,Emphysema,1,5119,0.13653426767369686,0.04668880640750146,0.003907013088493847,0.016604805626098847
+biovil,downscaling,320,solid_gray,Emphysema,2,5119,0.23282011081416534,0.011134987302207463,0.0001953506544246923,0.001172103926548154
+biovil,downscaling,320,solid_gray,Emphysema,3,5119,0.3574410668150012,0.0021488571986716157,0.0,0.0
+biovil,downscaling,320,solid_gray,Emphysema,4,5119,0.5694384800586735,0.0001953506544246923,0.0,0.0
+biovil,downscaling,320,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.1556640625,0.0640625,0.1306640625
+biovil,downscaling,320,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.015432701699550693,0.0003907013088493846,0.010548935338933385
+biovil,downscaling,320,solid_gray,Fibrosis,2,5119,0.299188254945723,0.0033209611252197693,0.0,0.0015628052353975385
+biovil,downscaling,320,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0013674545809728462,0.0,0.0
+biovil,downscaling,320,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.226953125,0.0875,0.1734375
+biovil,downscaling,320,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.026567689001758155,0.0009767532721234617,0.007423324868138308
+biovil,downscaling,320,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.002344207853096308,0.0,0.0001953506544246923
+biovil,downscaling,320,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Hernia,0,5120,0.0376804136083712,0.2173828125,0.0556640625,0.2001953125
+biovil,downscaling,320,solid_gray,Hernia,1,5119,0.1257873609952241,0.025590935729634695,0.0009767532721234617,0.01582340300840008
+biovil,downscaling,320,solid_gray,Hernia,2,5119,0.2337566364973049,0.0025395585075210004,0.0,0.0003907013088493846
+biovil,downscaling,320,solid_gray,Hernia,3,5119,0.3934870371911115,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,Hernia,4,5119,0.6636819591449662,0.0,0.0,0.0
+biovil,downscaling,320,solid_gray,No Finding,0,5120,0.07563564749807045,0.13359375,0.0322265625,0.1244140625
+biovil,downscaling,320,solid_gray,No Finding,1,5119,0.19660383111173332,0.011916389919906232,0.0,0.007814026176987694
+biovil,downscaling,320,solid_gray,No Finding,2,5119,0.301774143453146,0.004688415706192616,0.0,0.0017581558898222308
+biovil,downscaling,320,solid_gray,No Finding,3,5119,0.4468854983276105,0.001172103926548154,0.0,0.0001953506544246923
+biovil,downscaling,320,solid_gray,No Finding,4,5119,0.6896189286444357,0.0,0.0,0.0
+biovil,downscaling,256,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.1896484375,0.0197265625,0.18125
+biovil,downscaling,256,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.026567689001758155,0.0,0.016604805626098847
+biovil,downscaling,256,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.006837272904864231,0.0,0.0033209611252197693
+biovil,downscaling,256,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.0021488571986716157,0.0001953506544246923,0.000586051963274077
+biovil,downscaling,256,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0001953506544246923,0.0,0.0
+biovil,downscaling,256,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.2431640625,0.1041015625,0.2435546875
+biovil,downscaling,256,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.03438171517874585,0.007618675522563001,0.03281890994334831
+biovil,downscaling,256,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.008009376831412385,0.002344207853096308,0.006251220941590154
+biovil,downscaling,256,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.004102363742918539,0.0007814026176987692,0.002344207853096308
+biovil,downscaling,256,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0009767532721234617,0.0,0.0001953506544246923
+biovil,downscaling,256,solid_gray,Effusion,0,5120,0.07946554341116885,0.1859375,0.03359375,0.1599609375
+biovil,downscaling,256,solid_gray,Effusion,1,5119,0.22097370231042476,0.016604805626098847,0.0,0.005274467669466693
+biovil,downscaling,256,solid_gray,Effusion,2,5119,0.3489137314551595,0.005469818323891385,0.0013674545809728462,0.0001953506544246923
+biovil,downscaling,256,solid_gray,Effusion,3,5119,0.4928673988404843,0.0007814026176987692,0.0001953506544246923,0.0
+biovil,downscaling,256,solid_gray,Effusion,4,5119,0.6807991278246069,0.0,0.0,0.0
+biovil,downscaling,256,solid_gray,Infiltration,0,5120,0.0391904086486926,0.27109375,0.094921875,0.2482421875
+biovil,downscaling,256,solid_gray,Infiltration,1,5119,0.13732748014747923,0.06348896268802501,0.0015628052353975385,0.04629810509865208
+biovil,downscaling,256,solid_gray,Infiltration,2,5119,0.29159142258302134,0.023246727876538385,0.0003907013088493846,0.01093963664778277
+biovil,downscaling,256,solid_gray,Infiltration,3,5119,0.47615755855239017,0.007814026176987694,0.0009767532721234617,0.0015628052353975385
+biovil,downscaling,256,solid_gray,Infiltration,4,5119,0.6663574267810227,0.003125610470795077,0.0001953506544246923,0.0
+biovil,downscaling,256,solid_gray,Mass,0,5120,0.07929365054602086,0.2009765625,0.0982421875,0.1490234375
+biovil,downscaling,256,solid_gray,Mass,1,5119,0.23669206370215196,0.03594452041414339,0.007032623559288923,0.007814026176987694
+biovil,downscaling,256,solid_gray,Mass,2,5119,0.37686960975745654,0.014846649736276616,0.0027349091619456923,0.0007814026176987692
+biovil,downscaling,256,solid_gray,Mass,3,5119,0.5014070404659946,0.009767532721234616,0.0025395585075210004,0.0
+biovil,downscaling,256,solid_gray,Mass,4,5119,0.6568848907870722,0.006055870287165462,0.0017581558898222308,0.0
+biovil,downscaling,256,solid_gray,Nodule,0,5120,0.049084744468198126,0.2955078125,0.117578125,0.2697265625
+biovil,downscaling,256,solid_gray,Nodule,1,5119,0.14583648549341385,0.08868919710881032,0.008986130103535847,0.060754053526079314
+biovil,downscaling,256,solid_gray,Nodule,2,5119,0.24609393063985513,0.03379566321547177,0.0029302598163703846,0.018362961515921077
+biovil,downscaling,256,solid_gray,Nodule,3,5119,0.3640909834663988,0.013869896464153155,0.0009767532721234617,0.0029302598163703846
+biovil,downscaling,256,solid_gray,Nodule,4,5119,0.5437977172777108,0.002344207853096308,0.0003907013088493846,0.0001953506544246923
+biovil,downscaling,256,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.15,0.0701171875,0.1208984375
+biovil,downscaling,256,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.019730416096893924,0.0007814026176987692,0.003907013088493847
+biovil,downscaling,256,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.013088493846454385,0.003125610470795077,0.001172103926548154
+biovil,downscaling,256,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.005860519632740769,0.0015628052353975385,0.0
+biovil,downscaling,256,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.0015628052353975385,0.0009767532721234617,0.0
+biovil,downscaling,256,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.2416015625,0.0951171875,0.18359375
+biovil,downscaling,256,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.041414338738034774,0.007032623559288923,0.008595428794686463
+biovil,downscaling,256,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.008790779449111155,0.0013674545809728462,0.0009767532721234617
+biovil,downscaling,256,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.0013674545809728462,0.0003907013088493846,0.0
+biovil,downscaling,256,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.0003907013088493846,0.0,0.0001953506544246923
+biovil,downscaling,256,solid_gray,Consolidation,0,5120,0.07030834746851124,0.1921875,0.0650390625,0.1703125
+biovil,downscaling,256,solid_gray,Consolidation,1,5119,0.20970727172455486,0.02617698769290877,0.0015628052353975385,0.012307091228755616
+biovil,downscaling,256,solid_gray,Consolidation,2,5119,0.37857038571476564,0.008790779449111155,0.0017581558898222308,0.0017581558898222308
+biovil,downscaling,256,solid_gray,Consolidation,3,5119,0.5479047085690814,0.0019535065442469234,0.0009767532721234617,0.0
+biovil,downscaling,256,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0001953506544246923,0.0,0.0
+biovil,downscaling,256,solid_gray,Edema,0,5120,0.053397283045896395,0.2138671875,0.0197265625,0.2056640625
+biovil,downscaling,256,solid_gray,Edema,1,5119,0.16283715616718838,0.03027935143582731,0.0003907013088493846,0.02109787067786677
+biovil,downscaling,256,solid_gray,Edema,2,5119,0.2991210374705693,0.007618675522563001,0.000586051963274077,0.003711662434069154
+biovil,downscaling,256,solid_gray,Edema,3,5119,0.47393998839597384,0.0021488571986716157,0.0,0.0003907013088493846
+biovil,downscaling,256,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0,0.0
+biovil,downscaling,256,solid_gray,Emphysema,0,5120,0.046019837703124164,0.28828125,0.1611328125,0.2517578125
+biovil,downscaling,256,solid_gray,Emphysema,1,5119,0.13653426767369686,0.11681969134596601,0.023442078530963077,0.05235397538581754
+biovil,downscaling,256,solid_gray,Emphysema,2,5119,0.23282011081416534,0.04629810509865208,0.004688415706192616,0.008595428794686463
+biovil,downscaling,256,solid_gray,Emphysema,3,5119,0.3574410668150012,0.019925766751318616,0.004102363742918539,0.000586051963274077
+biovil,downscaling,256,solid_gray,Emphysema,4,5119,0.5694384800586735,0.005079117015042001,0.0019535065442469234,0.0
+biovil,downscaling,256,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.217578125,0.1123046875,0.1814453125
+biovil,downscaling,256,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.04297714397343231,0.004493065051767923,0.02266067591326431
+biovil,downscaling,256,solid_gray,Fibrosis,2,5119,0.299188254945723,0.01699550693494823,0.002344207853096308,0.004102363742918539
+biovil,downscaling,256,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.006837272904864231,0.0007814026176987692,0.001172103926548154
+biovil,downscaling,256,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.003125610470795077,0.0009767532721234617,0.0
+biovil,downscaling,256,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.3107421875,0.1513671875,0.23359375
+biovil,downscaling,256,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.08107052158624731,0.008790779449111155,0.025395585075210003
+biovil,downscaling,256,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.024809533111935924,0.0033209611252197693,0.0015628052353975385
+biovil,downscaling,256,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.008790779449111155,0.0025395585075210004,0.0
+biovil,downscaling,256,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.0042977143973432315,0.0015628052353975385,0.0
+biovil,downscaling,256,solid_gray,Hernia,0,5120,0.0376804136083712,0.2833984375,0.10546875,0.26171875
+biovil,downscaling,256,solid_gray,Hernia,1,5119,0.1257873609952241,0.08341472943934362,0.005860519632740769,0.053916780621215084
+biovil,downscaling,256,solid_gray,Hernia,2,5119,0.2337566364973049,0.015432701699550693,0.0007814026176987692,0.005860519632740769
+biovil,downscaling,256,solid_gray,Hernia,3,5119,0.3934870371911115,0.005274467669466693,0.0001953506544246923,0.000586051963274077
+biovil,downscaling,256,solid_gray,Hernia,4,5119,0.6636819591449662,0.0009767532721234617,0.0,0.0
+biovil,downscaling,256,solid_gray,No Finding,0,5120,0.07563564749807045,0.1970703125,0.056640625,0.1794921875
+biovil,downscaling,256,solid_gray,No Finding,1,5119,0.19660383111173332,0.03867942957608908,0.0009767532721234617,0.026958390310607542
+biovil,downscaling,256,solid_gray,No Finding,2,5119,0.301774143453146,0.027153740965032234,0.0013674545809728462,0.013088493846454385
+biovil,downscaling,256,solid_gray,No Finding,3,5119,0.4468854983276105,0.01582340300840008,0.000586051963274077,0.0017581558898222308
+biovil,downscaling,256,solid_gray,No Finding,4,5119,0.6896189286444357,0.006251220941590154,0.0009767532721234617,0.0
+biovil,downscaling,224,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.225390625,0.0296875,0.210546875
+biovil,downscaling,224,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.049228364915022464,0.0003907013088493846,0.031451455362375466
+biovil,downscaling,224,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.017190857589372926,0.0001953506544246923,0.008595428794686463
+biovil,downscaling,224,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.007618675522563001,0.0015628052353975385,0.0013674545809728462
+biovil,downscaling,224,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.0021488571986716157,0.0021488571986716157,0.0
+biovil,downscaling,224,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.2970703125,0.1447265625,0.2890625
+biovil,downscaling,224,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.0763821058800547,0.017776909552647,0.058409845672983005
+biovil,downscaling,224,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.018362961515921077,0.009376831412385232,0.010548935338933385
+biovil,downscaling,224,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.008204727485837077,0.0021488571986716157,0.003125610470795077
+biovil,downscaling,224,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0017581558898222308,0.0013674545809728462,0.0
+biovil,downscaling,224,solid_gray,Effusion,0,5120,0.07946554341116885,0.234375,0.0609375,0.1966796875
+biovil,downscaling,224,solid_gray,Effusion,1,5119,0.22097370231042476,0.04629810509865208,0.004688415706192616,0.017386208243797618
+biovil,downscaling,224,solid_gray,Effusion,2,5119,0.3489137314551595,0.01758155889822231,0.009376831412385232,0.000586051963274077
+biovil,downscaling,224,solid_gray,Effusion,3,5119,0.4928673988404843,0.009962883375659308,0.007618675522563001,0.0
+biovil,downscaling,224,solid_gray,Effusion,4,5119,0.6807991278246069,0.002344207853096308,0.0017581558898222308,0.0
+biovil,downscaling,224,solid_gray,Infiltration,0,5120,0.0391904086486926,0.308984375,0.13984375,0.2720703125
+biovil,downscaling,224,solid_gray,Infiltration,1,5119,0.13732748014747923,0.10021488571986716,0.008204727485837077,0.06544246923227193
+biovil,downscaling,224,solid_gray,Infiltration,2,5119,0.29159142258302134,0.05118187145926939,0.003125610470795077,0.014651299081851924
+biovil,downscaling,224,solid_gray,Infiltration,3,5119,0.47615755855239017,0.025590935729634695,0.005860519632740769,0.0015628052353975385
+biovil,downscaling,224,solid_gray,Infiltration,4,5119,0.6663574267810227,0.012502441883180308,0.010744285993358077,0.0
+biovil,downscaling,224,solid_gray,Mass,0,5120,0.07929365054602086,0.2568359375,0.144921875,0.202734375
+biovil,downscaling,224,solid_gray,Mass,1,5119,0.23669206370215196,0.07618675522563001,0.025395585075210003,0.025786286384059387
+biovil,downscaling,224,solid_gray,Mass,2,5119,0.37686960975745654,0.052549326040242234,0.01582340300840008,0.003125610470795077
+biovil,downscaling,224,solid_gray,Mass,3,5119,0.5014070404659946,0.03399101386989646,0.016214104317249463,0.0
+biovil,downscaling,224,solid_gray,Mass,4,5119,0.6568848907870722,0.026567689001758155,0.015432701699550693,0.0
+biovil,downscaling,224,solid_gray,Nodule,0,5120,0.049084744468198126,0.360546875,0.1646484375,0.328125
+biovil,downscaling,224,solid_gray,Nodule,1,5119,0.14583648549341385,0.16350849775346749,0.025004883766360616,0.1119359249853487
+biovil,downscaling,224,solid_gray,Nodule,2,5119,0.24609393063985513,0.0890798984176597,0.012307091228755616,0.04903301426059777
+biovil,downscaling,224,solid_gray,Nodule,3,5119,0.3640909834663988,0.06153545614377808,0.009572182066809924,0.016409454971674155
+biovil,downscaling,224,solid_gray,Nodule,4,5119,0.5437977172777108,0.020121117405743308,0.007032623559288923,0.000586051963274077
+biovil,downscaling,224,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.19609375,0.097265625,0.1474609375
+biovil,downscaling,224,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.04532135182652862,0.009376831412385232,0.008790779449111155
+biovil,downscaling,224,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.03594452041414339,0.010548935338933385,0.0025395585075210004
+biovil,downscaling,224,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.026763039656182847,0.014651299081851924,0.0
+biovil,downscaling,224,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.014651299081851924,0.012307091228755616,0.0
+biovil,downscaling,224,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.3103515625,0.1642578125,0.227734375
+biovil,downscaling,224,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.11740574330924008,0.04981441687829654,0.027153740965032234
+biovil,downscaling,224,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.042586442664582926,0.016409454971674155,0.0027349091619456923
+biovil,downscaling,224,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.01093963664778277,0.0025395585075210004,0.0001953506544246923
+biovil,downscaling,224,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.003711662434069154,0.0001953506544246923,0.0001953506544246923
+biovil,downscaling,224,solid_gray,Consolidation,0,5120,0.07030834746851124,0.2517578125,0.0916015625,0.216015625
+biovil,downscaling,224,solid_gray,Consolidation,1,5119,0.20970727172455486,0.05997265090838054,0.009376831412385232,0.02598163703848408
+biovil,downscaling,224,solid_gray,Consolidation,2,5119,0.37857038571476564,0.02441883180308654,0.01504200039070131,0.0017581558898222308
+biovil,downscaling,224,solid_gray,Consolidation,3,5119,0.5479047085690814,0.00840007814026177,0.011525688611056847,0.0
+biovil,downscaling,224,solid_gray,Consolidation,4,5119,0.7317984870473012,0.0007814026176987692,0.0007814026176987692,0.0
+biovil,downscaling,224,solid_gray,Edema,0,5120,0.053397283045896395,0.2796875,0.0365234375,0.2705078125
+biovil,downscaling,224,solid_gray,Edema,1,5119,0.16283715616718838,0.073647196718109,0.003711662434069154,0.052549326040242234
+biovil,downscaling,224,solid_gray,Edema,2,5119,0.2991210374705693,0.021488571986716155,0.005079117015042001,0.010548935338933385
+biovil,downscaling,224,solid_gray,Edema,3,5119,0.47393998839597384,0.004493065051767923,0.0015628052353975385,0.0007814026176987692
+biovil,downscaling,224,solid_gray,Edema,4,5119,0.6814838623192285,0.0,0.0001953506544246923,0.0
+biovil,downscaling,224,solid_gray,Emphysema,0,5120,0.046019837703124164,0.3244140625,0.227734375,0.275
+biovil,downscaling,224,solid_gray,Emphysema,1,5119,0.13653426767369686,0.1578433287751514,0.058605196327407696,0.078726313733151
+biovil,downscaling,224,solid_gray,Emphysema,2,5119,0.23282011081416534,0.08693104121898808,0.02266067591326431,0.019535065442469232
+biovil,downscaling,224,solid_gray,Emphysema,3,5119,0.3574410668150012,0.053330728657941,0.020707169369017387,0.0017581558898222308
+biovil,downscaling,224,solid_gray,Emphysema,4,5119,0.5694384800586735,0.025786286384059387,0.014846649736276616,0.0
+biovil,downscaling,224,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.2701171875,0.1560546875,0.2126953125
+biovil,downscaling,224,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.07384254737253369,0.017972260207071693,0.03360031256104708
+biovil,downscaling,224,solid_gray,Fibrosis,2,5119,0.299188254945723,0.044930650517679235,0.011330337956632155,0.004493065051767923
+biovil,downscaling,224,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.024028130494237156,0.011330337956632155,0.0015628052353975385
+biovil,downscaling,224,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.017386208243797618,0.013088493846454385,0.0
+biovil,downscaling,224,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.3646484375,0.2193359375,0.29375
+biovil,downscaling,224,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.14553623754639577,0.034577065833170544,0.05215862473139285
+biovil,downscaling,224,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.0662238718499707,0.019730416096893924,0.003907013088493847
+biovil,downscaling,224,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.030670052744676695,0.013674545809728463,0.0
+biovil,downscaling,224,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.020121117405743308,0.013283844500879077,0.0
+biovil,downscaling,224,solid_gray,Hernia,0,5120,0.0376804136083712,0.3271484375,0.152734375,0.3041015625
+biovil,downscaling,224,solid_gray,Hernia,1,5119,0.1257873609952241,0.14924789998046492,0.014846649736276616,0.106661457315882
+biovil,downscaling,224,solid_gray,Hernia,2,5119,0.2337566364973049,0.04121898808361008,0.0021488571986716157,0.017776909552647
+biovil,downscaling,224,solid_gray,Hernia,3,5119,0.3934870371911115,0.026958390310607542,0.0017581558898222308,0.0035163117796444617
+biovil,downscaling,224,solid_gray,Hernia,4,5119,0.6636819591449662,0.011525688611056847,0.005469818323891385,0.0001953506544246923
+biovil,downscaling,224,solid_gray,No Finding,0,5120,0.07563564749807045,0.23359375,0.08515625,0.21171875
+biovil,downscaling,224,solid_gray,No Finding,1,5119,0.19660383111173332,0.05821449501855831,0.006251220941590154,0.03965618284821254
+biovil,downscaling,224,solid_gray,No Finding,2,5119,0.301774143453146,0.049423715569447156,0.0042977143973432315,0.024028130494237156
+biovil,downscaling,224,solid_gray,No Finding,3,5119,0.4468854983276105,0.05372142996679039,0.004688415706192616,0.007032623559288923
+biovil,downscaling,224,solid_gray,No Finding,4,5119,0.6896189286444357,0.03731197499511623,0.014846649736276616,0.0003907013088493846
+biovil,downscaling,192,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.2736328125,0.0505859375,0.2431640625
+biovil,downscaling,192,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.0763821058800547,0.006251220941590154,0.045712053135378
+biovil,downscaling,192,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.03731197499511623,0.007227974213713616,0.013283844500879077
+biovil,downscaling,192,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.032428208634498926,0.02109787067786677,0.002344207853096308
+biovil,downscaling,192,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.018753662824770465,0.027153740965032234,0.0
+biovil,downscaling,192,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.3599609375,0.1958984375,0.3392578125
+biovil,downscaling,192,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.1658527056065638,0.05235397538581754,0.12053135378003517
+biovil,downscaling,192,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.0687634303574917,0.03360031256104708,0.023832779839812464
+biovil,downscaling,192,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.02852119554600508,0.010158234030084002,0.004688415706192616
+biovil,downscaling,192,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0033209611252197693,0.029693299472553232,0.0
+biovil,downscaling,192,solid_gray,Effusion,0,5120,0.07946554341116885,0.309375,0.12421875,0.253125
+biovil,downscaling,192,solid_gray,Effusion,1,5119,0.22097370231042476,0.11076382105880055,0.03985153350263723,0.04219574135573354
+biovil,downscaling,192,solid_gray,Effusion,2,5119,0.3489137314551595,0.07013088493846455,0.06837272904864232,0.003907013088493847
+biovil,downscaling,192,solid_gray,Effusion,3,5119,0.4928673988404843,0.04532135182652862,0.04864231295174839,0.0001953506544246923
+biovil,downscaling,192,solid_gray,Effusion,4,5119,0.6807991278246069,0.020707169369017387,0.018362961515921077,0.0
+biovil,downscaling,192,solid_gray,Infiltration,0,5120,0.0391904086486926,0.3640625,0.2197265625,0.3064453125
+biovil,downscaling,192,solid_gray,Infiltration,1,5119,0.13732748014747923,0.16975971869505763,0.04453994920882985,0.09298691150615354
+biovil,downscaling,192,solid_gray,Infiltration,2,5119,0.29159142258302134,0.10998241844110178,0.02852119554600508,0.01933971478804454
+biovil,downscaling,192,solid_gray,Infiltration,3,5119,0.47615755855239017,0.08439148271146708,0.049228364915022464,0.002344207853096308
+biovil,downscaling,192,solid_gray,Infiltration,4,5119,0.6663574267810227,0.060949404180504006,0.08419613205704239,0.0
+biovil,downscaling,192,solid_gray,Mass,0,5120,0.07929365054602086,0.3171875,0.2150390625,0.26953125
+biovil,downscaling,192,solid_gray,Mass,1,5119,0.23669206370215196,0.1428013283844501,0.07286579410041023,0.06309826137917562
+biovil,downscaling,192,solid_gray,Mass,2,5119,0.37686960975745654,0.12912678257472163,0.07501465129908186,0.008790779449111155
+biovil,downscaling,192,solid_gray,Mass,3,5119,0.5014070404659946,0.12189880836100801,0.07774956046102754,0.0
+biovil,downscaling,192,solid_gray,Mass,4,5119,0.6568848907870722,0.093963664778277,0.06778667708536823,0.0
+biovil,downscaling,192,solid_gray,Nodule,0,5120,0.049084744468198126,0.4107421875,0.2541015625,0.3728515625
+biovil,downscaling,192,solid_gray,Nodule,1,5119,0.14583648549341385,0.2574721625317445,0.07853096307872631,0.1724946278570033
+biovil,downscaling,192,solid_gray,Nodule,2,5119,0.24609393063985513,0.18109005665168978,0.052549326040242234,0.09630787263137332
+biovil,downscaling,192,solid_gray,Nodule,3,5119,0.3640909834663988,0.16936901738620824,0.05235397538581754,0.050595819495995314
+biovil,downscaling,192,solid_gray,Nodule,4,5119,0.5437977172777108,0.08693104121898808,0.043953897245555776,0.0025395585075210004
+biovil,downscaling,192,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.254296875,0.1568359375,0.1826171875
+biovil,downscaling,192,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.09337761281500292,0.0382887282672397,0.017972260207071693
+biovil,downscaling,192,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.09122875561633131,0.05372142996679039,0.003125610470795077
+biovil,downscaling,192,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.1017776909552647,0.08478218402031647,0.0
+biovil,downscaling,192,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.07579605391678063,0.07403789802695838,0.0
+biovil,downscaling,192,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.384765625,0.3017578125,0.284765625
+biovil,downscaling,192,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.24848603242820863,0.16624340691541317,0.07521000195350655
+biovil,downscaling,192,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.15921078335612424,0.10841961320570424,0.006837272904864231
+biovil,downscaling,192,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.053330728657941,0.02520023442078531,0.002344207853096308
+biovil,downscaling,192,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.027153740965032234,0.008595428794686463,0.0001953506544246923
+biovil,downscaling,192,solid_gray,Consolidation,0,5120,0.07030834746851124,0.3255859375,0.15,0.276953125
+biovil,downscaling,192,solid_gray,Consolidation,1,5119,0.20970727172455486,0.13811291267825748,0.043172494627857,0.05762844305528424
+biovil,downscaling,192,solid_gray,Consolidation,2,5119,0.37857038571476564,0.0789216643875757,0.11056847040437585,0.004493065051767923
+biovil,downscaling,192,solid_gray,Consolidation,3,5119,0.5479047085690814,0.03653057237741746,0.06309826137917562,0.0001953506544246923
+biovil,downscaling,192,solid_gray,Consolidation,4,5119,0.7317984870473012,0.006251220941590154,0.010548935338933385,0.0
+biovil,downscaling,192,solid_gray,Edema,0,5120,0.053397283045896395,0.3423828125,0.104296875,0.331640625
+biovil,downscaling,192,solid_gray,Edema,1,5119,0.16283715616718838,0.14338738034772416,0.05040046884157062,0.10080093768314125
+biovil,downscaling,192,solid_gray,Edema,2,5119,0.2991210374705693,0.06466106661457316,0.03281890994334831,0.025395585075210003
+biovil,downscaling,192,solid_gray,Edema,3,5119,0.47393998839597384,0.019925766751318616,0.013088493846454385,0.0013674545809728462
+biovil,downscaling,192,solid_gray,Edema,4,5119,0.6814838623192285,0.0019535065442469234,0.0021488571986716157,0.0
+biovil,downscaling,192,solid_gray,Emphysema,0,5120,0.046019837703124164,0.380859375,0.3162109375,0.3060546875
+biovil,downscaling,192,solid_gray,Emphysema,1,5119,0.13653426767369686,0.23246727876538387,0.13557335417073646,0.11388943152959563
+biovil,downscaling,192,solid_gray,Emphysema,2,5119,0.23282011081416534,0.15921078335612424,0.07306114475483493,0.03535846845086931
+biovil,downscaling,192,solid_gray,Emphysema,3,5119,0.3574410668150012,0.14436413361984762,0.08517288532916585,0.006446571596014847
+biovil,downscaling,192,solid_gray,Emphysema,4,5119,0.5694384800586735,0.09357296346942762,0.06524711857784724,0.0001953506544246923
+biovil,downscaling,192,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.3224609375,0.23125,0.253125
+biovil,downscaling,192,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.1344012502441883,0.06036335221722993,0.044930650517679235
+biovil,downscaling,192,solid_gray,Fibrosis,2,5119,0.299188254945723,0.10998241844110178,0.061730806798202774,0.006641922250439539
+biovil,downscaling,192,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.0943543660871264,0.07560070326235593,0.0003907013088493846
+biovil,downscaling,192,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.07052158624731393,0.06641922250439539,0.0
+biovil,downscaling,192,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.43671875,0.309765625,0.3767578125
+biovil,downscaling,192,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.269193201797226,0.10841961320570424,0.12424301621410432
+biovil,downscaling,192,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.1529595624145341,0.07208439148271147,0.01601875366282477
+biovil,downscaling,192,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.10763821058800548,0.06583317054112131,0.0003907013088493846
+biovil,downscaling,192,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.09337761281500292,0.071107638210588,0.0
+biovil,downscaling,192,solid_gray,Hernia,0,5120,0.0376804136083712,0.3841796875,0.2240234375,0.358984375
+biovil,downscaling,192,solid_gray,Hernia,1,5119,0.1257873609952241,0.26294198085563586,0.04629810509865208,0.19769486227778862
+biovil,downscaling,192,solid_gray,Hernia,2,5119,0.2337566364973049,0.11740574330924008,0.01699550693494823,0.04649345575307677
+biovil,downscaling,192,solid_gray,Hernia,3,5119,0.3934870371911115,0.09064270365305724,0.028911896854854464,0.009572182066809924
+biovil,downscaling,192,solid_gray,Hernia,4,5119,0.6636819591449662,0.07853096307872631,0.05547958585661262,0.0003907013088493846
+biovil,downscaling,192,solid_gray,No Finding,0,5120,0.07563564749807045,0.2619140625,0.1384765625,0.2328125
+biovil,downscaling,192,solid_gray,No Finding,1,5119,0.19660383111173332,0.08732174252783746,0.027544442273881618,0.051767923422543466
+biovil,downscaling,192,solid_gray,No Finding,2,5119,0.301774143453146,0.08478218402031647,0.023442078530963077,0.033014260597773
+biovil,downscaling,192,solid_gray,No Finding,3,5119,0.4468854983276105,0.11428013283844501,0.027935143582731,0.011525688611056847
+biovil,downscaling,192,solid_gray,No Finding,4,5119,0.6896189286444357,0.1889040828286775,0.11896854854463762,0.0007814026176987692
+biovil,downscaling,160,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.314453125,0.1505859375,0.2732421875
+biovil,downscaling,160,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.14651299081851923,0.0840007814026177,0.07403789802695838
+biovil,downscaling,160,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.10529400273490916,0.09220550888845477,0.019535065442469232
+biovil,downscaling,160,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.14338738034772416,0.17112717327603047,0.004883766360617308
+biovil,downscaling,160,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.13615940613401054,0.1887087321742528,0.0
+biovil,downscaling,160,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.4259765625,0.3107421875,0.393359375
+biovil,downscaling,160,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.3166634108224263,0.17229927720257862,0.21527642117601095
+biovil,downscaling,160,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.26587224067200627,0.15100605587028718,0.06993553428403985
+biovil,downscaling,160,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.157452627466302,0.1318616917366673,0.006641922250439539
+biovil,downscaling,160,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.021683922641140847,0.2422348114866185,0.0
+biovil,downscaling,160,solid_gray,Effusion,0,5120,0.07946554341116885,0.37265625,0.2568359375,0.3056640625
+biovil,downscaling,160,solid_gray,Effusion,1,5119,0.22097370231042476,0.24379761672201603,0.1504200039070131,0.08478218402031647
+biovil,downscaling,160,solid_gray,Effusion,2,5119,0.3489137314551595,0.25161164289900373,0.24282086344989257,0.012307091228755616
+biovil,downscaling,160,solid_gray,Effusion,3,5119,0.4928673988404843,0.21195546005079116,0.20785309630787263,0.000586051963274077
+biovil,downscaling,160,solid_gray,Effusion,4,5119,0.6807991278246069,0.14104317249462786,0.147294393436218,0.0
+biovil,downscaling,160,solid_gray,Infiltration,0,5120,0.0391904086486926,0.4435546875,0.3263671875,0.373046875
+biovil,downscaling,160,solid_gray,Infiltration,1,5119,0.13732748014747923,0.2824770462981051,0.15667122484860324,0.13068958781011916
+biovil,downscaling,160,solid_gray,Infiltration,2,5119,0.29159142258302134,0.21273686266848993,0.1324477436999414,0.028325844891580385
+biovil,downscaling,160,solid_gray,Infiltration,3,5119,0.47615755855239017,0.20199257667513187,0.22016018753662825,0.0019535065442469234
+biovil,downscaling,160,solid_gray,Infiltration,4,5119,0.6663574267810227,0.20511818714592694,0.30943543660871264,0.0
+biovil,downscaling,160,solid_gray,Mass,0,5120,0.07929365054602086,0.361328125,0.3265625,0.3359375
+biovil,downscaling,160,solid_gray,Mass,1,5119,0.23669206370215196,0.2014065247118578,0.16702480953311194,0.09826137917562024
+biovil,downscaling,160,solid_gray,Mass,2,5119,0.37686960975745654,0.2238718499706974,0.19456925180699355,0.011134987302207463
+biovil,downscaling,160,solid_gray,Mass,3,5119,0.5014070404659946,0.2617698769290877,0.22816956436804064,0.0003907013088493846
+biovil,downscaling,160,solid_gray,Mass,4,5119,0.6568848907870722,0.27798398124633716,0.2518069935534284,0.0
+biovil,downscaling,160,solid_gray,Nodule,0,5120,0.049084744468198126,0.459375,0.3796875,0.416015625
+biovil,downscaling,160,solid_gray,Nodule,1,5119,0.14583648549341385,0.3864035944520414,0.23774174643485055,0.2471185778472358
+biovil,downscaling,160,solid_gray,Nodule,2,5119,0.24609393063985513,0.3082633326821645,0.18616917366673177,0.09454971674155109
+biovil,downscaling,160,solid_gray,Nodule,3,5119,0.3640909834663988,0.3096307872631373,0.20336003125610472,0.02617698769290877
+biovil,downscaling,160,solid_gray,Nodule,4,5119,0.5437977172777108,0.19495995311584294,0.15588982223090447,0.0001953506544246923
+biovil,downscaling,160,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.300390625,0.2318359375,0.2046875
+biovil,downscaling,160,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.17659699159992187,0.10627075600703262,0.03027935143582731
+biovil,downscaling,160,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.2004297714397343,0.14983395194373902,0.0042977143973432315
+biovil,downscaling,160,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.27075600703262354,0.2631373315100606,0.0003907013088493846
+biovil,downscaling,160,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.26118382496581366,0.29947255323305333,0.0
+biovil,downscaling,160,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.4890625,0.4775390625,0.3583984375
+biovil,downscaling,160,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.42098066028521197,0.37487790584098457,0.17679234225434656
+biovil,downscaling,160,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.319984371947646,0.2631373315100606,0.023246727876538385
+biovil,downscaling,160,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.1554991209220551,0.08947059972650909,0.013088493846454385
+biovil,downscaling,160,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.1375268607149834,0.060949404180504006,0.0029302598163703846
+biovil,downscaling,160,solid_gray,Consolidation,0,5120,0.07030834746851124,0.408984375,0.2470703125,0.340234375
+biovil,downscaling,160,solid_gray,Consolidation,1,5119,0.20970727172455486,0.2861887087321743,0.142215276421176,0.11349873022074623
+biovil,downscaling,160,solid_gray,Consolidation,2,5119,0.37857038571476564,0.264114084782184,0.33756593084586833,0.011330337956632155
+biovil,downscaling,160,solid_gray,Consolidation,3,5119,0.5479047085690814,0.1629224457901934,0.28403985153350264,0.0001953506544246923
+biovil,downscaling,160,solid_gray,Consolidation,4,5119,0.7317984870473012,0.04883766360617308,0.08810314514553624,0.0
+biovil,downscaling,160,solid_gray,Edema,0,5120,0.053397283045896395,0.3982421875,0.23671875,0.380859375
+biovil,downscaling,160,solid_gray,Edema,1,5119,0.16283715616718838,0.2338347333463567,0.19886696620433678,0.1652666536432897
+biovil,downscaling,160,solid_gray,Edema,2,5119,0.2991210374705693,0.1603828872826724,0.1728853291658527,0.049423715569447156
+biovil,downscaling,160,solid_gray,Edema,3,5119,0.47393998839597384,0.07325649540925962,0.12014065247118579,0.0015628052353975385
+biovil,downscaling,160,solid_gray,Edema,4,5119,0.6814838623192285,0.028716546200429773,0.0636843133424497,0.0
+biovil,downscaling,160,solid_gray,Emphysema,0,5120,0.046019837703124164,0.4435546875,0.42109375,0.3826171875
+biovil,downscaling,160,solid_gray,Emphysema,1,5119,0.13653426767369686,0.35026372338347334,0.30670052744676696,0.1783551474897441
+biovil,downscaling,160,solid_gray,Emphysema,2,5119,0.23282011081416534,0.28130494237155695,0.22504395389724555,0.049228364915022464
+biovil,downscaling,160,solid_gray,Emphysema,3,5119,0.3574410668150012,0.28091424106270757,0.25336979878882593,0.006446571596014847
+biovil,downscaling,160,solid_gray,Emphysema,4,5119,0.5694384800586735,0.24145340886891972,0.24340691541316664,0.0
+biovil,downscaling,160,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.3712890625,0.3244140625,0.280078125
+biovil,downscaling,160,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.2062902910724751,0.15237351045126002,0.051767923422543466
+biovil,downscaling,160,solid_gray,Fibrosis,2,5119,0.299188254945723,0.21293221332291462,0.18968548544637626,0.007814026176987694
+biovil,downscaling,160,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.23207657745653448,0.24633717522953702,0.0007814026176987692
+biovil,downscaling,160,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.21156475874194178,0.25825356514944325,0.0
+biovil,downscaling,160,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.4892578125,0.4271484375,0.46328125
+biovil,downscaling,160,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.43680406329361204,0.2983004493065052,0.29146317640164093
+biovil,downscaling,160,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.2861887087321743,0.23012307091228756,0.032232857980074234
+biovil,downscaling,160,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.23598359054502832,0.20433678452822818,0.0003907013088493846
+biovil,downscaling,160,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.27935143582731004,0.2500488376636062,0.0
+biovil,downscaling,160,solid_gray,Hernia,0,5120,0.0376804136083712,0.44453125,0.337890625,0.428515625
+biovil,downscaling,160,solid_gray,Hernia,1,5119,0.1257873609952241,0.40769681578433287,0.1728853291658527,0.35221722992772025
+biovil,downscaling,160,solid_gray,Hernia,2,5119,0.2337566364973049,0.3330728657941004,0.10900566516897832,0.17972260207071694
+biovil,downscaling,160,solid_gray,Hernia,3,5119,0.3934870371911115,0.2363742918538777,0.15237351045126002,0.017386208243797618
+biovil,downscaling,160,solid_gray,Hernia,4,5119,0.6636819591449662,0.32486813830826333,0.25571400664192223,0.0001953506544246923
+biovil,downscaling,160,solid_gray,No Finding,0,5120,0.07563564749807045,0.3,0.2216796875,0.24609375
+biovil,downscaling,160,solid_gray,No Finding,1,5119,0.19660383111173332,0.13694080875170933,0.07950771635084977,0.05801914436413362
+biovil,downscaling,160,solid_gray,No Finding,2,5119,0.301774143453146,0.14397343231099824,0.08263332682164486,0.030670052744676695
+biovil,downscaling,160,solid_gray,No Finding,3,5119,0.4468854983276105,0.21039265481539363,0.1144754834928697,0.009376831412385232
+biovil,downscaling,160,solid_gray,No Finding,4,5119,0.6896189286444357,0.5170931822621606,0.42645047860910335,0.0
+biovil,downscaling,128,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.321875,0.2658203125,0.2837890625
+biovil,downscaling,128,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.1730806798202774,0.21781597968353195,0.09494041805040047
+biovil,downscaling,128,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.1529595624145341,0.21000195350654424,0.03613987106856808
+biovil,downscaling,128,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.24340691541316664,0.2832584489158039,0.007423324868138308
+biovil,downscaling,128,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.3207657745653448,0.38933385426841177,0.0
+biovil,downscaling,128,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.4490234375,0.3822265625,0.4037109375
+biovil,downscaling,128,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.39050595819496,0.2781793319007619,0.2389138503613987
+biovil,downscaling,128,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.3965618284821254,0.2820863449892557,0.0966985739402227
+biovil,downscaling,128,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.29966790388747805,0.28169564368040634,0.004883766360617308
+biovil,downscaling,128,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.05196327407696816,0.4225434655206095,0.0
+biovil,downscaling,128,solid_gray,Effusion,0,5120,0.07946554341116885,0.387109375,0.3123046875,0.307421875
+biovil,downscaling,128,solid_gray,Effusion,1,5119,0.22097370231042476,0.2969329947255323,0.2236764993162727,0.08829849579996094
+biovil,downscaling,128,solid_gray,Effusion,2,5119,0.3489137314551595,0.3383473334635671,0.3109982418441102,0.01093963664778277
+biovil,downscaling,128,solid_gray,Effusion,3,5119,0.4928673988404843,0.3354170736471967,0.33756593084586833,0.0007814026176987692
+biovil,downscaling,128,solid_gray,Effusion,4,5119,0.6807991278246069,0.314905254932604,0.3358077749560461,0.0
+biovil,downscaling,128,solid_gray,Infiltration,0,5120,0.0391904086486926,0.4728515625,0.37890625,0.412109375
+biovil,downscaling,128,solid_gray,Infiltration,1,5119,0.13732748014747923,0.3610080093768314,0.22777886305919126,0.1601875366282477
+biovil,downscaling,128,solid_gray,Infiltration,2,5119,0.29159142258302134,0.28364915022465326,0.223481148661848,0.02949794881812854
+biovil,downscaling,128,solid_gray,Infiltration,3,5119,0.47615755855239017,0.23930455167024808,0.3387380347724165,0.0009767532721234617
+biovil,downscaling,128,solid_gray,Infiltration,4,5119,0.6663574267810227,0.30005860519632743,0.5440515725727681,0.0
+biovil,downscaling,128,solid_gray,Mass,0,5120,0.07929365054602086,0.369140625,0.35859375,0.3521484375
+biovil,downscaling,128,solid_gray,Mass,1,5119,0.23669206370215196,0.20941590154327017,0.21781597968353195,0.10529400273490916
+biovil,downscaling,128,solid_gray,Mass,2,5119,0.37686960975745654,0.24028130494237157,0.2584489158038679,0.011721039265481539
+biovil,downscaling,128,solid_gray,Mass,3,5119,0.5014070404659946,0.2871654620042977,0.30201211174057435,0.0003907013088493846
+biovil,downscaling,128,solid_gray,Mass,4,5119,0.6568848907870722,0.4106270756007033,0.41668294588786875,0.0
+biovil,downscaling,128,solid_gray,Nodule,0,5120,0.049084744468198126,0.47265625,0.4390625,0.43359375
+biovil,downscaling,128,solid_gray,Nodule,1,5119,0.14583648549341385,0.4356319593670639,0.36022660675913265,0.2744676694666927
+biovil,downscaling,128,solid_gray,Nodule,2,5119,0.24609393063985513,0.3864035944520414,0.3190076186755226,0.09747997655792147
+biovil,downscaling,128,solid_gray,Nodule,3,5119,0.3640909834663988,0.403203750732565,0.3436218011330338,0.014846649736276616
+biovil,downscaling,128,solid_gray,Nodule,4,5119,0.5437977172777108,0.28071889040828285,0.26294198085563586,0.0
+biovil,downscaling,128,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.31328125,0.26875,0.1927734375
+biovil,downscaling,128,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.20902520023442078,0.1506153545614378,0.022074623949990234
+biovil,downscaling,128,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.24614182457511233,0.21840203164680602,0.0019535065442469234
+biovil,downscaling,128,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.3500683727290486,0.3711662434069154,0.000586051963274077
+biovil,downscaling,128,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.41082242625512794,0.49033014260597774,0.0
+biovil,downscaling,128,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.526171875,0.5072265625,0.4177734375
+biovil,downscaling,128,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.4682555186559875,0.42586442664582924,0.21566712248486034
+biovil,downscaling,128,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.3586638015237351,0.29673764407110764,0.02520023442078531
+biovil,downscaling,128,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.19925766751318616,0.11642899003711663,0.010548935338933385
+biovil,downscaling,128,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.2004297714397343,0.10529400273490916,0.000586051963274077
+biovil,downscaling,128,solid_gray,Consolidation,0,5120,0.07030834746851124,0.451171875,0.30078125,0.3888671875
+biovil,downscaling,128,solid_gray,Consolidation,1,5119,0.20970727172455486,0.36511037311975,0.2016018753662825,0.14045712053135379
+biovil,downscaling,128,solid_gray,Consolidation,2,5119,0.37857038571476564,0.358077749560461,0.4252783746825552,0.01680015628052354
+biovil,downscaling,128,solid_gray,Consolidation,3,5119,0.5479047085690814,0.27270951357687045,0.49697206485641726,0.0001953506544246923
+biovil,downscaling,128,solid_gray,Consolidation,4,5119,0.7317984870473012,0.10607540535260793,0.2211369408087517,0.0
+biovil,downscaling,128,solid_gray,Edema,0,5120,0.053397283045896395,0.4119140625,0.311328125,0.3865234375
+biovil,downscaling,128,solid_gray,Edema,1,5119,0.16283715616718838,0.2600117210392655,0.29341668294588785,0.17347138112912677
+biovil,downscaling,128,solid_gray,Edema,2,5119,0.2991210374705693,0.19202969329947256,0.30884938464543854,0.05215862473139285
+biovil,downscaling,128,solid_gray,Edema,3,5119,0.47393998839597384,0.1220941590154327,0.3012307091228756,0.0021488571986716157
+biovil,downscaling,128,solid_gray,Edema,4,5119,0.6814838623192285,0.066028521195546,0.2164485251025591,0.0
+biovil,downscaling,128,solid_gray,Emphysema,0,5120,0.046019837703124164,0.468359375,0.462109375,0.444921875
+biovil,downscaling,128,solid_gray,Emphysema,1,5119,0.13653426767369686,0.4028130494237156,0.39792928306309827,0.29908185192420395
+biovil,downscaling,128,solid_gray,Emphysema,2,5119,0.23282011081416534,0.33444032037507326,0.3313147099042782,0.10470795077163508
+biovil,downscaling,128,solid_gray,Emphysema,3,5119,0.3574410668150012,0.3293612033600313,0.3373705801914436,0.013674545809728463
+biovil,downscaling,128,solid_gray,Emphysema,4,5119,0.5694384800586735,0.41043172494627855,0.43875756983785896,0.0
+biovil,downscaling,128,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.3876953125,0.3658203125,0.2912109375
+biovil,downscaling,128,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.23266262941980856,0.21234616135964055,0.05684704043758547
+biovil,downscaling,128,solid_gray,Fibrosis,2,5119,0.299188254945723,0.24985348700918147,0.2678257472162532,0.007032623559288923
+biovil,downscaling,128,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.27388161750341866,0.33971478804454,0.001172103926548154
+biovil,downscaling,128,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.3438171517874585,0.5018558312170346,0.0
+biovil,downscaling,128,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.5068359375,0.4765625,0.498828125
+biovil,downscaling,128,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.48759523344403205,0.4252783746825552,0.4106270756007033
+biovil,downscaling,128,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.3205704239109201,0.32213322914631765,0.06739597577651885
+biovil,downscaling,128,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.26841179917952723,0.2754444227388162,0.0009767532721234617
+biovil,downscaling,128,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.4430552842352022,0.4243016214104317,0.0
+biovil,downscaling,128,solid_gray,Hernia,0,5120,0.0376804136083712,0.46171875,0.4044921875,0.4509765625
+biovil,downscaling,128,solid_gray,Hernia,1,5119,0.1257873609952241,0.44618089470599726,0.29908185192420395,0.40632936120336005
+biovil,downscaling,128,solid_gray,Hernia,2,5119,0.2337566364973049,0.42977143973432314,0.22875561633131472,0.28872826723969525
+biovil,downscaling,128,solid_gray,Hernia,3,5119,0.3934870371911115,0.3063098261379176,0.2443836686852901,0.03203750732564954
+biovil,downscaling,128,solid_gray,Hernia,4,5119,0.6636819591449662,0.5409259621019731,0.43621801133033794,0.000586051963274077
+biovil,downscaling,128,solid_gray,No Finding,0,5120,0.07563564749807045,0.3369140625,0.269921875,0.2466796875
+biovil,downscaling,128,solid_gray,No Finding,1,5119,0.19660383111173332,0.18597382301230708,0.12541512014065248,0.05880054698183239
+biovil,downscaling,128,solid_gray,No Finding,2,5119,0.301774143453146,0.20296932994725533,0.14045712053135379,0.026567689001758155
+biovil,downscaling,128,solid_gray,No Finding,3,5119,0.4468854983276105,0.27134205899589764,0.2084391482711467,0.005860519632740769
+biovil,downscaling,128,solid_gray,No Finding,4,5119,0.6896189286444357,0.6116428990037117,0.606368431334245,0.0
+biovil,downscaling,96,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.3310546875,0.4201171875,0.290625
+biovil,downscaling,96,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.18988083610080095,0.4147294393436218,0.11232662629419808
+biovil,downscaling,96,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.17640164094549718,0.37038484078921663,0.04610275444422739
+biovil,downscaling,96,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.25532330533307285,0.35827310021488573,0.007814026176987694
+biovil,downscaling,96,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.45086931041218986,0.5528423520218793,0.0001953506544246923
+biovil,downscaling,96,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.4767578125,0.4654296875,0.3822265625
+biovil,downscaling,96,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.4483297519046689,0.4262551279546786,0.20980660285211955
+biovil,downscaling,96,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.4881812854073061,0.43582731002148856,0.08243797616722016
+biovil,downscaling,96,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.4049619066223872,0.4250830240281305,0.004883766360617308
+biovil,downscaling,96,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.06055870287165462,0.5067395975776519,0.0
+biovil,downscaling,96,solid_gray,Effusion,0,5120,0.07946554341116885,0.3958984375,0.3779296875,0.2904296875
+biovil,downscaling,96,solid_gray,Effusion,1,5119,0.22097370231042476,0.3233053330728658,0.3203750732564954,0.07325649540925962
+biovil,downscaling,96,solid_gray,Effusion,2,5119,0.3489137314551595,0.33697987888259423,0.3610080093768314,0.007618675522563001
+biovil,downscaling,96,solid_gray,Effusion,3,5119,0.4928673988404843,0.35514748974409066,0.4145340886891971,0.000586051963274077
+biovil,downscaling,96,solid_gray,Effusion,4,5119,0.6807991278246069,0.4143387380347724,0.48232076577456534,0.0
+biovil,downscaling,96,solid_gray,Infiltration,0,5120,0.0391904086486926,0.5017578125,0.4185546875,0.41796875
+biovil,downscaling,96,solid_gray,Infiltration,1,5119,0.13732748014747923,0.4407110763821059,0.3178355147489744,0.1756202383277984
+biovil,downscaling,96,solid_gray,Infiltration,2,5119,0.29159142258302134,0.3690173862082438,0.33424496972064854,0.03418636452432116
+biovil,downscaling,96,solid_gray,Infiltration,3,5119,0.47615755855239017,0.26860714983395195,0.4831021683922641,0.0007814026176987692
+biovil,downscaling,96,solid_gray,Infiltration,4,5119,0.6663574267810227,0.33190076186755224,0.7038484078921664,0.0
+biovil,downscaling,96,solid_gray,Mass,0,5120,0.07929365054602086,0.373828125,0.38828125,0.35390625
+biovil,downscaling,96,solid_gray,Mass,1,5119,0.23669206370215196,0.21039265481539363,0.28892361789411997,0.09201015823403008
+biovil,downscaling,96,solid_gray,Mass,2,5119,0.37686960975745654,0.2520023442078531,0.3317054112131276,0.006837272904864231
+biovil,downscaling,96,solid_gray,Mass,3,5119,0.5014070404659946,0.2871654620042977,0.3613987106856808,0.0
+biovil,downscaling,96,solid_gray,Mass,4,5119,0.6568848907870722,0.43817151787458486,0.49501855831217034,0.0
+biovil,downscaling,96,solid_gray,Nodule,0,5120,0.049084744468198126,0.484375,0.465625,0.4609375
+biovil,downscaling,96,solid_gray,Nodule,1,5119,0.14583648549341385,0.45516702480953314,0.44715764797812074,0.3307286579410041
+biovil,downscaling,96,solid_gray,Nodule,2,5119,0.24609393063985513,0.43133424496972067,0.426645829263528,0.13537800351631177
+biovil,downscaling,96,solid_gray,Nodule,3,5119,0.3640909834663988,0.46688806407501465,0.4584879859347529,0.021683922641140847
+biovil,downscaling,96,solid_gray,Nodule,4,5119,0.5437977172777108,0.3760500097675327,0.3737058019144364,0.0
+biovil,downscaling,96,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.3525390625,0.316796875,0.182421875
+biovil,downscaling,96,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.26606759132643093,0.22172299277202578,0.01601875366282477
+biovil,downscaling,96,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.289509669857394,0.297128345379957,0.002344207853096308
+biovil,downscaling,96,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.3881617503418636,0.47020902520023444,0.0003907013088493846
+biovil,downscaling,96,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.5014651299081851,0.6005079117015042,0.0
+biovil,downscaling,96,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.5396484375,0.51015625,0.4775390625
+biovil,downscaling,96,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.4788044539949209,0.4256690759914046,0.19066223871849972
+biovil,downscaling,96,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.40359445204141436,0.31197499511623367,0.023246727876538385
+biovil,downscaling,96,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.27622582535651496,0.15842938073842547,0.0035163117796444617
+biovil,downscaling,96,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.2965422934166829,0.17112717327603047,0.0001953506544246923
+biovil,downscaling,96,solid_gray,Consolidation,0,5120,0.07030834746851124,0.521875,0.344921875,0.4685546875
+biovil,downscaling,96,solid_gray,Consolidation,1,5119,0.20970727172455486,0.4811486618480172,0.25395585075210003,0.20804844696229732
+biovil,downscaling,96,solid_gray,Consolidation,2,5119,0.37857038571476564,0.3848407892166439,0.44149247899980465,0.022074623949990234
+biovil,downscaling,96,solid_gray,Consolidation,3,5119,0.5479047085690814,0.3604219574135573,0.598749755811682,0.0003907013088493846
+biovil,downscaling,96,solid_gray,Consolidation,4,5119,0.7317984870473012,0.25532330533307285,0.5051767923422543,0.0
+biovil,downscaling,96,solid_gray,Edema,0,5120,0.053397283045896395,0.4296875,0.3541015625,0.4015625
+biovil,downscaling,96,solid_gray,Edema,1,5119,0.16283715616718838,0.3031842156671225,0.32154717718304354,0.20804844696229732
+biovil,downscaling,96,solid_gray,Edema,2,5119,0.2991210374705693,0.2648954873998828,0.3793709708927525,0.06739597577651885
+biovil,downscaling,96,solid_gray,Edema,3,5119,0.47393998839597384,0.2363742918538777,0.4887673373705802,0.0042977143973432315
+biovil,downscaling,96,solid_gray,Edema,4,5119,0.6814838623192285,0.24536042195741356,0.547958585661262,0.0
+biovil,downscaling,96,solid_gray,Emphysema,0,5120,0.046019837703124164,0.472265625,0.48203125,0.46015625
+biovil,downscaling,96,solid_gray,Emphysema,1,5119,0.13653426767369686,0.41082242625512794,0.48798593475288143,0.3711662434069154
+biovil,downscaling,96,solid_gray,Emphysema,2,5119,0.23282011081416534,0.34752881422152765,0.4244969720648564,0.19632740769681578
+biovil,downscaling,96,solid_gray,Emphysema,3,5119,0.3574410668150012,0.3514358273100215,0.4327016995506935,0.03438171517874585
+biovil,downscaling,96,solid_gray,Emphysema,4,5119,0.5694384800586735,0.5038093377612815,0.5276421176010939,0.0015628052353975385
+biovil,downscaling,96,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.4033203125,0.4154296875,0.29765625
+biovil,downscaling,96,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.2777886305919125,0.31412385231490525,0.050595819495995314
+biovil,downscaling,96,solid_gray,Fibrosis,2,5119,0.299188254945723,0.2754444227388162,0.3688220355538191,0.007032623559288923
+biovil,downscaling,96,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.27075600703262354,0.46884157061926157,0.0003907013088493846
+biovil,downscaling,96,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.4223481148661848,0.662824770462981,0.0
+biovil,downscaling,96,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.50859375,0.502734375,0.5009765625
+biovil,downscaling,96,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.4887673373705802,0.5112326626294198,0.43856221918343424
+biovil,downscaling,96,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.3311193592498535,0.4176596991599922,0.10294979488181286
+biovil,downscaling,96,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.2822816956436804,0.34557530767728073,0.0019535065442469234
+biovil,downscaling,96,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.4653252588396171,0.4836882203555382,0.0
+biovil,downscaling,96,solid_gray,Hernia,0,5120,0.0376804136083712,0.4701171875,0.4560546875,0.4576171875
+biovil,downscaling,96,solid_gray,Hernia,1,5119,0.1257873609952241,0.459660089861301,0.4452041414338738,0.42137136159406136
+biovil,downscaling,96,solid_gray,Hernia,2,5119,0.2337566364973049,0.4582926352803282,0.4141433873803477,0.3547567884352413
+biovil,downscaling,96,solid_gray,Hernia,3,5119,0.3934870371911115,0.32682164485251025,0.3330728657941004,0.04883766360617308
+biovil,downscaling,96,solid_gray,Hernia,4,5119,0.6636819591449662,0.61906622387185,0.5405352607931236,0.0009767532721234617
+biovil,downscaling,96,solid_gray,No Finding,0,5120,0.07563564749807045,0.3845703125,0.3177734375,0.2515625
+biovil,downscaling,96,solid_gray,No Finding,1,5119,0.19660383111173332,0.2613791756202383,0.20336003125610472,0.05704239109201016
+biovil,downscaling,96,solid_gray,No Finding,2,5119,0.301774143453146,0.29204922836491504,0.23070912287556164,0.024028130494237156
+biovil,downscaling,96,solid_gray,No Finding,3,5119,0.4468854983276105,0.3586638015237351,0.32877515139675717,0.005274467669466693
+biovil,downscaling,96,solid_gray,No Finding,4,5119,0.6896189286444357,0.5823403008400078,0.6372338347333464,0.0
+biovil,downscaling,64,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.3142578125,0.5328125,0.290234375
+biovil,downscaling,64,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.1760109396366478,0.5385817542488768,0.1144754834928697
+biovil,downscaling,64,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.17112717327603047,0.47470209025200233,0.04766555967962493
+biovil,downscaling,64,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.2775932799374878,0.3924594647392069,0.012893143192029694
+biovil,downscaling,64,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.5999218597382301,0.5667122484860324,0.000586051963274077
+biovil,downscaling,64,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.4953125,0.514453125,0.3904296875
+biovil,downscaling,64,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.4727485837077554,0.5081070521586247,0.19925766751318616
+biovil,downscaling,64,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.5157257276811877,0.5264700136745458,0.05977730025395585
+biovil,downscaling,64,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.4270365305723774,0.4838835710099629,0.004688415706192616
+biovil,downscaling,64,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.06798202773979292,0.4610275444422739,0.0001953506544246923
+biovil,downscaling,64,solid_gray,Effusion,0,5120,0.07946554341116885,0.409765625,0.44140625,0.253515625
+biovil,downscaling,64,solid_gray,Effusion,1,5119,0.22097370231042476,0.32701699550693497,0.4112131275639773,0.054112131275639776
+biovil,downscaling,64,solid_gray,Effusion,2,5119,0.3489137314551595,0.32213322914631765,0.4125805821449502,0.003907013088493847
+biovil,downscaling,64,solid_gray,Effusion,3,5119,0.4928673988404843,0.3590545028325845,0.45614377808165657,0.0
+biovil,downscaling,64,solid_gray,Effusion,4,5119,0.6807991278246069,0.4205899589763626,0.5331119359249854,0.0
+biovil,downscaling,64,solid_gray,Infiltration,0,5120,0.0391904086486926,0.49453125,0.454296875,0.3703125
+biovil,downscaling,64,solid_gray,Infiltration,1,5119,0.13732748014747923,0.4580972846259035,0.39558507521000197,0.12053135378003517
+biovil,downscaling,64,solid_gray,Infiltration,2,5119,0.29159142258302134,0.4121898808361008,0.43582731002148856,0.019925766751318616
+biovil,downscaling,64,solid_gray,Infiltration,3,5119,0.47615755855239017,0.33697987888259423,0.6225825356514945,0.0
+biovil,downscaling,64,solid_gray,Infiltration,4,5119,0.6663574267810227,0.42078530963078725,0.723774174643485,0.0
+biovil,downscaling,64,solid_gray,Mass,0,5120,0.07929365054602086,0.3783203125,0.422265625,0.3560546875
+biovil,downscaling,64,solid_gray,Mass,1,5119,0.23669206370215196,0.22504395389724555,0.38366868529009573,0.10744285993358078
+biovil,downscaling,64,solid_gray,Mass,2,5119,0.37686960975745654,0.2598163703848408,0.41707364719671813,0.016604805626098847
+biovil,downscaling,64,solid_gray,Mass,3,5119,0.5014070404659946,0.2947841375268607,0.4246923227192811,0.0001953506544246923
+biovil,downscaling,64,solid_gray,Mass,4,5119,0.6568848907870722,0.43953897245555773,0.5512795467864817,0.0
+biovil,downscaling,64,solid_gray,Nodule,0,5120,0.049084744468198126,0.4798828125,0.4873046875,0.4767578125
+biovil,downscaling,64,solid_gray,Nodule,1,5119,0.14583648549341385,0.4557530767728072,0.4957999609298691,0.38503613987106855
+biovil,downscaling,64,solid_gray,Nodule,2,5119,0.24609393063985513,0.44129712834537993,0.4862277788630592,0.19749951162336393
+biovil,downscaling,64,solid_gray,Nodule,3,5119,0.3640909834663988,0.48954873998827897,0.5161164289900371,0.04453994920882985
+biovil,downscaling,64,solid_gray,Nodule,4,5119,0.5437977172777108,0.4252783746825552,0.45126001172103924,0.0007814026176987692
+biovil,downscaling,64,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.3900390625,0.3802734375,0.1712890625
+biovil,downscaling,64,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.3406915413166634,0.32486813830826333,0.008986130103535847
+biovil,downscaling,64,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.3467474116038289,0.3975385817542489,0.0001953506544246923
+biovil,downscaling,64,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.4143387380347724,0.5602656768900176,0.0
+biovil,downscaling,64,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.5067395975776519,0.6563781988669662,0.0
+biovil,downscaling,64,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.546484375,0.514453125,0.46875
+biovil,downscaling,64,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.48290681773783944,0.408868919710881,0.1631177964446181
+biovil,downscaling,64,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.44891580386794294,0.3219378784918929,0.02520023442078531
+biovil,downscaling,64,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.3891385036139871,0.23481148661848017,0.0017581558898222308
+biovil,downscaling,64,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.4116038288728267,0.2594256690759914,0.0
+biovil,downscaling,64,solid_gray,Consolidation,0,5120,0.07030834746851124,0.54921875,0.3994140625,0.455078125
+biovil,downscaling,64,solid_gray,Consolidation,1,5119,0.20970727172455486,0.5430748193006446,0.3227192811095917,0.19183434264504787
+biovil,downscaling,64,solid_gray,Consolidation,2,5119,0.37857038571476564,0.4274272318812268,0.42645047860910335,0.014455948427427232
+biovil,downscaling,64,solid_gray,Consolidation,3,5119,0.5479047085690814,0.44129712834537993,0.6104707950771635,0.0
+biovil,downscaling,64,solid_gray,Consolidation,4,5119,0.7317984870473012,0.47919515530377027,0.7466302012111741,0.0
+biovil,downscaling,64,solid_gray,Edema,0,5120,0.053397283045896395,0.4341796875,0.371875,0.3908203125
+biovil,downscaling,64,solid_gray,Edema,1,5119,0.16283715616718838,0.33776128150029305,0.3180308654033991,0.21019730416096893
+biovil,downscaling,64,solid_gray,Edema,2,5119,0.2991210374705693,0.3182262160578238,0.39031060754053526,0.07677280718890409
+biovil,downscaling,64,solid_gray,Edema,3,5119,0.47393998839597384,0.32955655401445594,0.5659308458683336,0.006641922250439539
+biovil,downscaling,64,solid_gray,Edema,4,5119,0.6814838623192285,0.5071302988865013,0.758741941785505,0.0
+biovil,downscaling,64,solid_gray,Emphysema,0,5120,0.046019837703124164,0.4703125,0.5072265625,0.462890625
+biovil,downscaling,64,solid_gray,Emphysema,1,5119,0.13653426767369686,0.4145340886891971,0.5348700918148076,0.3899199062316859
+biovil,downscaling,64,solid_gray,Emphysema,2,5119,0.23282011081416534,0.3520218792732956,0.5102559093572964,0.2621605782379371
+biovil,downscaling,64,solid_gray,Emphysema,3,5119,0.3574410668150012,0.36589177573744874,0.5145536237546395,0.07774956046102754
+biovil,downscaling,64,solid_gray,Emphysema,4,5119,0.5694384800586735,0.5100605587028717,0.573354170736472,0.0033209611252197693
+biovil,downscaling,64,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.40546875,0.4796875,0.279296875
+biovil,downscaling,64,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.2848212541512014,0.4301621410431725,0.050595819495995314
+biovil,downscaling,64,solid_gray,Fibrosis,2,5119,0.299188254945723,0.29146317640164093,0.4778277007227974,0.008009376831412385
+biovil,downscaling,64,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.28911896854854463,0.5837077554209806,0.0007814026176987692
+biovil,downscaling,64,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.4676694666927134,0.7140066419222504,0.0
+biovil,downscaling,64,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.51015625,0.5103515625,0.5068359375
+biovil,downscaling,64,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.4817347138112913,0.5329165852705606,0.4479390505958195
+biovil,downscaling,64,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.33717522953701895,0.4965813635475679,0.14045712053135379
+biovil,downscaling,64,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.2902910724750928,0.44442273881617506,0.007423324868138308
+biovil,downscaling,64,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.4631764016409455,0.5317444813440125,0.0
+biovil,downscaling,64,solid_gray,Hernia,0,5120,0.0376804136083712,0.468359375,0.4998046875,0.4578125
+biovil,downscaling,64,solid_gray,Hernia,1,5119,0.1257873609952241,0.45751123266262944,0.5243211564758742,0.4252783746825552
+biovil,downscaling,64,solid_gray,Hernia,2,5119,0.2337566364973049,0.4524321156475874,0.5294002734909162,0.37038484078921663
+biovil,downscaling,64,solid_gray,Hernia,3,5119,0.3934870371911115,0.31373315100605587,0.39304551670248095,0.06661457315882008
+biovil,downscaling,64,solid_gray,Hernia,4,5119,0.6636819591449662,0.6077358859152178,0.5219769486227779,0.0019535065442469234
+biovil,downscaling,64,solid_gray,No Finding,0,5120,0.07563564749807045,0.4099609375,0.3939453125,0.2419921875
+biovil,downscaling,64,solid_gray,No Finding,1,5119,0.19660383111173332,0.31119359249853484,0.31138894315295956,0.0611447548349287
+biovil,downscaling,64,solid_gray,No Finding,2,5119,0.301774143453146,0.32701699550693497,0.33717522953701895,0.020707169369017387
+biovil,downscaling,64,solid_gray,No Finding,3,5119,0.4468854983276105,0.40437585465911313,0.4325063488962688,0.003907013088493847
+biovil,downscaling,64,solid_gray,No Finding,4,5119,0.6896189286444357,0.5221722992772025,0.5819495995311584,0.0
+biovil,downscaling,32,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.3150390625,0.6173828125,0.3017578125
+biovil,downscaling,32,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.18265286188708732,0.6415315491306895,0.14182457511232663
+biovil,downscaling,32,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.1805040046884157,0.5608517288532917,0.07540535260793124
+biovil,downscaling,32,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.3385426841179918,0.42352021879273294,0.024809533111935924
+biovil,downscaling,32,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.7233834733346357,0.6055870287165462,0.0007814026176987692
+biovil,downscaling,32,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.490234375,0.5396484375,0.4240234375
+biovil,downscaling,32,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.46219964836882205,0.5671029497948818,0.2922445790193397
+biovil,downscaling,32,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.446376245360422,0.6040242234811487,0.13049423715569447
+biovil,downscaling,32,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.36022660675913265,0.530767728071889,0.017972260207071693
+biovil,downscaling,32,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.08282867747606955,0.28306309826137915,0.0001953506544246923
+biovil,downscaling,32,solid_gray,Effusion,0,5120,0.07946554341116885,0.4310546875,0.50859375,0.24296875
+biovil,downscaling,32,solid_gray,Effusion,1,5119,0.22097370231042476,0.37429185387771047,0.5049814416878297,0.03613987106856808
+biovil,downscaling,32,solid_gray,Effusion,2,5119,0.3489137314551595,0.4014455948427427,0.4629810509865208,0.004883766360617308
+biovil,downscaling,32,solid_gray,Effusion,3,5119,0.4928673988404843,0.40613401054893533,0.5249072084391483,0.0
+biovil,downscaling,32,solid_gray,Effusion,4,5119,0.6807991278246069,0.3744872045321352,0.6249267435045908,0.0
+biovil,downscaling,32,solid_gray,Infiltration,0,5120,0.0391904086486926,0.4921875,0.5375,0.3576171875
+biovil,downscaling,32,solid_gray,Infiltration,1,5119,0.13732748014747923,0.4483297519046689,0.5860519632740769,0.08497753467474116
+biovil,downscaling,32,solid_gray,Infiltration,2,5119,0.29159142258302134,0.42820863449892554,0.6028521195546005,0.004102363742918539
+biovil,downscaling,32,solid_gray,Infiltration,3,5119,0.47615755855239017,0.36022660675913265,0.6493455753076772,0.0001953506544246923
+biovil,downscaling,32,solid_gray,Infiltration,4,5119,0.6663574267810227,0.41140847821840204,0.710490330142606,0.0
+biovil,downscaling,32,solid_gray,Mass,0,5120,0.07929365054602086,0.430078125,0.554296875,0.3470703125
+biovil,downscaling,32,solid_gray,Mass,1,5119,0.23669206370215196,0.3201797226020707,0.6186755225630006,0.11310802891189685
+biovil,downscaling,32,solid_gray,Mass,2,5119,0.37686960975745654,0.3219378784918929,0.5778472357882399,0.04610275444422739
+biovil,downscaling,32,solid_gray,Mass,3,5119,0.5014070404659946,0.3430357491697597,0.5628052353975386,0.004102363742918539
+biovil,downscaling,32,solid_gray,Mass,4,5119,0.6568848907870722,0.48954873998827897,0.672983004493065,0.0
+biovil,downscaling,32,solid_gray,Nodule,0,5120,0.049084744468198126,0.483203125,0.51953125,0.4828125
+biovil,downscaling,32,solid_gray,Nodule,1,5119,0.14583648549341385,0.4608321937878492,0.5276421176010939,0.42176206290291074
+biovil,downscaling,32,solid_gray,Nodule,2,5119,0.24609393063985513,0.44950185583121705,0.5348700918148076,0.25336979878882593
+biovil,downscaling,32,solid_gray,Nodule,3,5119,0.3640909834663988,0.4944325063488963,0.5266653643289705,0.0765774565344794
+biovil,downscaling,32,solid_gray,Nodule,4,5119,0.5437977172777108,0.4690369212736863,0.5315491306895878,0.005079117015042001
+biovil,downscaling,32,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.4705078125,0.5490234375,0.177734375
+biovil,downscaling,32,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.4399296737644071,0.5944520414143387,0.011916389919906232
+biovil,downscaling,32,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.45399492088298493,0.588591521781598,0.0001953506544246923
+biovil,downscaling,32,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.47470209025200233,0.637429185387771,0.0
+biovil,downscaling,32,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.5342840398515335,0.6921273686266849,0.0
+biovil,downscaling,32,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.598828125,0.5587890625,0.4263671875
+biovil,downscaling,32,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.6053916780621215,0.5094745067395976,0.1271732760304747
+biovil,downscaling,32,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.5624145340886892,0.43348310216839225,0.02852119554600508
+biovil,downscaling,32,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.5102559093572964,0.3565149443250635,0.0021488571986716157
+biovil,downscaling,32,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.5294002734909162,0.3610080093768314,0.0
+biovil,downscaling,32,solid_gray,Consolidation,0,5120,0.07030834746851124,0.5400390625,0.483984375,0.288671875
+biovil,downscaling,32,solid_gray,Consolidation,1,5119,0.20970727172455486,0.5635866380152373,0.46493455753076773,0.07071693690173862
+biovil,downscaling,32,solid_gray,Consolidation,2,5119,0.37857038571476564,0.5094745067395976,0.4557530767728072,0.007618675522563001
+biovil,downscaling,32,solid_gray,Consolidation,3,5119,0.5479047085690814,0.41140847821840204,0.6366477827700723,0.0
+biovil,downscaling,32,solid_gray,Consolidation,4,5119,0.7317984870473012,0.6243406915413167,0.8071889040828287,0.0
+biovil,downscaling,32,solid_gray,Edema,0,5120,0.053397283045896395,0.4287109375,0.4166015625,0.3314453125
+biovil,downscaling,32,solid_gray,Edema,1,5119,0.16283715616718838,0.3764407110763821,0.3223285798007423,0.157452627466302
+biovil,downscaling,32,solid_gray,Edema,2,5119,0.2991210374705693,0.3436218011330338,0.3875756983785896,0.06680992381324477
+biovil,downscaling,32,solid_gray,Edema,3,5119,0.47393998839597384,0.3590545028325845,0.561242430162141,0.009962883375659308
+biovil,downscaling,32,solid_gray,Edema,4,5119,0.6814838623192285,0.6034381715178746,0.7634303574916976,0.0
+biovil,downscaling,32,solid_gray,Emphysema,0,5120,0.046019837703124164,0.4599609375,0.5107421875,0.4599609375
+biovil,downscaling,32,solid_gray,Emphysema,1,5119,0.13653426767369686,0.39499902324672787,0.5456143778081657,0.3795663215471772
+biovil,downscaling,32,solid_gray,Emphysema,2,5119,0.23282011081416534,0.3483102168392264,0.5803867942957609,0.27329556554014456
+biovil,downscaling,32,solid_gray,Emphysema,3,5119,0.3574410668150012,0.3764407110763821,0.6075405352607931,0.12639187341277594
+biovil,downscaling,32,solid_gray,Emphysema,4,5119,0.5694384800586735,0.5067395975776519,0.6055870287165462,0.009572182066809924
+biovil,downscaling,32,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.426953125,0.57734375,0.3294921875
+biovil,downscaling,32,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.32174252783746826,0.6745458097284626,0.10998241844110178
+biovil,downscaling,32,solid_gray,Fibrosis,2,5119,0.299188254945723,0.3664778277007228,0.634303574916976,0.040046884157061924
+biovil,downscaling,32,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.40906427036530574,0.6452432115647587,0.004688415706192616
+biovil,downscaling,32,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.4680601680015628,0.7081461222895097,0.0
+biovil,downscaling,32,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.5111328125,0.503515625,0.4984375
+biovil,downscaling,32,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.4877905840984567,0.5315491306895878,0.40105489353389334
+biovil,downscaling,32,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.37253369798788827,0.586638015237351,0.13908966595038094
+biovil,downscaling,32,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.32486813830826333,0.6030474702090252,0.021488571986716155
+biovil,downscaling,32,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.47470209025200233,0.6243406915413167,0.0001953506544246923
+biovil,downscaling,32,solid_gray,Hernia,0,5120,0.0376804136083712,0.4734375,0.5283203125,0.4611328125
+biovil,downscaling,32,solid_gray,Hernia,1,5119,0.1257873609952241,0.46591131080289117,0.5368235983590545,0.43406915413166636
+biovil,downscaling,32,solid_gray,Hernia,2,5119,0.2337566364973049,0.4627857003320961,0.5608517288532917,0.3664778277007228
+biovil,downscaling,32,solid_gray,Hernia,3,5119,0.3934870371911115,0.32779839812463374,0.5237351045126001,0.06251220941590155
+biovil,downscaling,32,solid_gray,Hernia,4,5119,0.6636819591449662,0.6651689783160774,0.47724164875952335,0.0015628052353975385
+biovil,downscaling,32,solid_gray,No Finding,0,5120,0.07563564749807045,0.43671875,0.558203125,0.269140625
+biovil,downscaling,32,solid_gray,No Finding,1,5119,0.19660383111173332,0.3561242430162141,0.5506934948232076,0.053916780621215084
+biovil,downscaling,32,solid_gray,No Finding,2,5119,0.301774143453146,0.3924594647392069,0.5446376245360421,0.012697792537605002
+biovil,downscaling,32,solid_gray,No Finding,3,5119,0.4468854983276105,0.4559484274272319,0.5776518851338152,0.0027349091619456923
+biovil,downscaling,32,solid_gray,No Finding,4,5119,0.6896189286444357,0.5438562219183434,0.5907403789802695,0.0
+biovil,downscaling,16,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.525390625,0.69296875,0.2326171875
+biovil,downscaling,16,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.5530377026763039,0.8189099433483102,0.030865403399101387
+biovil,downscaling,16,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.5151396757179136,0.7753467474116038,0.001172103926548154
+biovil,downscaling,16,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.4377808165657355,0.5788239890603634,0.0
+biovil,downscaling,16,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.32447743699941395,0.4614182457511233,0.0
+biovil,downscaling,16,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.509765625,0.5416015625,0.4498046875
+biovil,downscaling,16,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.49599531158429383,0.5770658331705412,0.3594452041414339
+biovil,downscaling,16,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.5131861691736668,0.632350068372729,0.13049423715569447
+biovil,downscaling,16,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.4360226606759133,0.5571400664192225,0.007032623559288923
+biovil,downscaling,16,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.0789216643875757,0.08790779449111155,0.0
+biovil,downscaling,16,solid_gray,Effusion,0,5120,0.07946554341116885,0.6484375,0.6501953125,0.444921875
+biovil,downscaling,16,solid_gray,Effusion,1,5119,0.22097370231042476,0.731392850166048,0.7343231099824185,0.07677280718890409
+biovil,downscaling,16,solid_gray,Effusion,2,5119,0.3489137314551595,0.6245360421957413,0.6333268216448525,0.000586051963274077
+biovil,downscaling,16,solid_gray,Effusion,3,5119,0.4928673988404843,0.5495213908966595,0.5882008204727486,0.0
+biovil,downscaling,16,solid_gray,Effusion,4,5119,0.6807991278246069,0.446962297323696,0.5159210783356124,0.0
+biovil,downscaling,16,solid_gray,Infiltration,0,5120,0.0391904086486926,0.5205078125,0.583203125,0.399609375
+biovil,downscaling,16,solid_gray,Infiltration,1,5119,0.13732748014747923,0.4735299863254542,0.7329556554014456,0.1805040046884157
+biovil,downscaling,16,solid_gray,Infiltration,2,5119,0.29159142258302134,0.42938073842547375,0.7773002539558508,0.010158234030084002
+biovil,downscaling,16,solid_gray,Infiltration,3,5119,0.47615755855239017,0.3697987888259426,0.659699159992186,0.0
+biovil,downscaling,16,solid_gray,Infiltration,4,5119,0.6663574267810227,0.48232076577456534,0.3791756202383278,0.0
+biovil,downscaling,16,solid_gray,Mass,0,5120,0.07929365054602086,0.631640625,0.632421875,0.2341796875
+biovil,downscaling,16,solid_gray,Mass,1,5119,0.23669206370215196,0.7960539167806212,0.799960929869115,0.007423324868138308
+biovil,downscaling,16,solid_gray,Mass,2,5119,0.37686960975745654,0.7716350849775346,0.7747606954483297,0.0
+biovil,downscaling,16,solid_gray,Mass,3,5119,0.5014070404659946,0.7220160187536628,0.7243602266067591,0.0
+biovil,downscaling,16,solid_gray,Mass,4,5119,0.6568848907870722,0.5762844305528424,0.5784332877515139,0.0
+biovil,downscaling,16,solid_gray,Nodule,0,5120,0.049084744468198126,0.5076171875,0.51484375,0.4814453125
+biovil,downscaling,16,solid_gray,Nodule,1,5119,0.14583648549341385,0.520609494041805,0.5413166634108224,0.350459074037898
+biovil,downscaling,16,solid_gray,Nodule,2,5119,0.24609393063985513,0.5393631568665755,0.5616331314709905,0.0689587810119164
+biovil,downscaling,16,solid_gray,Nodule,3,5119,0.3640909834663988,0.5325258839617113,0.5135768704825161,0.0017581558898222308
+biovil,downscaling,16,solid_gray,Nodule,4,5119,0.5437977172777108,0.5944520414143387,0.5874194178550498,0.0
+biovil,downscaling,16,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.6931640625,0.7197265625,0.173046875
+biovil,downscaling,16,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.8161750341863645,0.8509474506739597,0.005665168978316077
+biovil,downscaling,16,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.7706583317054112,0.7888259425669076,0.0
+biovil,downscaling,16,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.6387966399687439,0.6303965618284821,0.0
+biovil,downscaling,16,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.5262746630201212,0.4813440125024419,0.0
+biovil,downscaling,16,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.514453125,0.47890625,0.2841796875
+biovil,downscaling,16,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.5784332877515139,0.5667122484860324,0.08673569056456339
+biovil,downscaling,16,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.6809923813244775,0.6893924594647393,0.015628052353975387
+biovil,downscaling,16,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.8523149052549326,0.8777104903301426,0.001172103926548154
+biovil,downscaling,16,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.8724360226606759,0.893924594647392,0.0
+biovil,downscaling,16,solid_gray,Consolidation,0,5120,0.07030834746851124,0.6158203125,0.6421875,0.20625
+biovil,downscaling,16,solid_gray,Consolidation,1,5119,0.20970727172455486,0.6446571596014846,0.7022856026567689,0.008790779449111155
+biovil,downscaling,16,solid_gray,Consolidation,2,5119,0.37857038571476564,0.47216253174448136,0.5014651299081851,0.0
+biovil,downscaling,16,solid_gray,Consolidation,3,5119,0.5479047085690814,0.42371556944715766,0.4172689978511428,0.0
+biovil,downscaling,16,solid_gray,Consolidation,4,5119,0.7317984870473012,0.6733737058019145,0.6682945887868724,0.0
+biovil,downscaling,16,solid_gray,Edema,0,5120,0.053397283045896395,0.4138671875,0.443359375,0.2046875
+biovil,downscaling,16,solid_gray,Edema,1,5119,0.16283715616718838,0.3383473334635671,0.35749169759718696,0.01680015628052354
+biovil,downscaling,16,solid_gray,Edema,2,5119,0.2991210374705693,0.3186169173666732,0.3662824770462981,0.000586051963274077
+biovil,downscaling,16,solid_gray,Edema,3,5119,0.47393998839597384,0.33756593084586833,0.40808751709318225,0.0
+biovil,downscaling,16,solid_gray,Edema,4,5119,0.6814838623192285,0.4840789216643876,0.46434850556749363,0.0
+biovil,downscaling,16,solid_gray,Emphysema,0,5120,0.046019837703124164,0.5373046875,0.537109375,0.3798828125
+biovil,downscaling,16,solid_gray,Emphysema,1,5119,0.13653426767369686,0.5993358077749561,0.5999218597382301,0.14358273100214886
+biovil,downscaling,16,solid_gray,Emphysema,2,5119,0.23282011081416534,0.6579410041023638,0.6606759132643094,0.015237351045126002
+biovil,downscaling,16,solid_gray,Emphysema,3,5119,0.3574410668150012,0.6583317054112131,0.6602852119554601,0.0001953506544246923
+biovil,downscaling,16,solid_gray,Emphysema,4,5119,0.5694384800586735,0.4957999609298691,0.49755811681969137,0.0
+biovil,downscaling,16,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.60859375,0.636328125,0.332421875
+biovil,downscaling,16,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.7526860714983395,0.8040632936120335,0.08614963860128931
+biovil,downscaling,16,solid_gray,Fibrosis,2,5119,0.299188254945723,0.7038484078921664,0.7509279156085172,0.004883766360617308
+biovil,downscaling,16,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.6348896268802501,0.6680992381324478,0.0
+biovil,downscaling,16,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.42078530963078725,0.4096503223285798,0.0
+biovil,downscaling,16,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.4904296875,0.4904296875,0.2921875
+biovil,downscaling,16,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.5151396757179136,0.5151396757179136,0.022074623949990234
+biovil,downscaling,16,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.6932994725532331,0.6948622777886306,0.0
+biovil,downscaling,16,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.7394022269974604,0.7411603828872827,0.0
+biovil,downscaling,16,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.5172885329165853,0.5192420394608321,0.0
+biovil,downscaling,16,solid_gray,Hernia,0,5120,0.0376804136083712,0.5373046875,0.53828125,0.3322265625
+biovil,downscaling,16,solid_gray,Hernia,1,5119,0.1257873609952241,0.5549912092205509,0.5557726118382497,0.08614963860128931
+biovil,downscaling,16,solid_gray,Hernia,2,5119,0.2337566364973049,0.561242430162141,0.5647587419417855,0.007227974213713616
+biovil,downscaling,16,solid_gray,Hernia,3,5119,0.3934870371911115,0.664778277007228,0.6780621215081071,0.0
+biovil,downscaling,16,solid_gray,Hernia,4,5119,0.6636819591449662,0.2568861105684704,0.2602070716936902,0.0
+biovil,downscaling,16,solid_gray,No Finding,0,5120,0.07563564749807045,0.4478515625,0.722265625,0.257421875
+biovil,downscaling,16,solid_gray,No Finding,1,5119,0.19660383111173332,0.37018949013479197,0.893924594647392,0.043172494627857
+biovil,downscaling,16,solid_gray,No Finding,2,5119,0.301774143453146,0.3875756983785896,0.8833756593084587,0.0025395585075210004
+biovil,downscaling,16,solid_gray,No Finding,3,5119,0.4468854983276105,0.4481344012502442,0.774565344793905,0.0
+biovil,downscaling,16,solid_gray,No Finding,4,5119,0.6896189286444357,0.5508888454776324,0.42273881617503417,0.0
+biovil,downscaling,8,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.44765625,0.69296875,0.2353515625
+biovil,downscaling,8,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.40808751709318225,0.8173471381129127,0.03770267630396562
+biovil,downscaling,8,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.40066419222504396,0.7534674741160383,0.0025395585075210004
+biovil,downscaling,8,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.3754639578042586,0.5323305333072865,0.0001953506544246923
+biovil,downscaling,8,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.48193006446571596,0.4963860128931432,0.0
+biovil,downscaling,8,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.471875,0.5416015625,0.45625
+biovil,downscaling,8,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.43582731002148856,0.5770658331705412,0.37097089275249073
+biovil,downscaling,8,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.45887868724360226,0.632350068372729,0.1449501855831217
+biovil,downscaling,8,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.3967571791365501,0.5577261183824965,0.00840007814026177
+biovil,downscaling,8,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.09298691150615354,0.08595428794686462,0.0
+biovil,downscaling,8,solid_gray,Effusion,0,5120,0.07946554341116885,0.6447265625,0.6505859375,0.4189453125
+biovil,downscaling,8,solid_gray,Effusion,1,5119,0.22097370231042476,0.7286579410041024,0.7352998632545419,0.09220550888845477
+biovil,downscaling,8,solid_gray,Effusion,2,5119,0.3489137314551595,0.6231685876147685,0.6212150810705216,0.0025395585075210004
+biovil,downscaling,8,solid_gray,Effusion,3,5119,0.4928673988404843,0.5465911310802891,0.5950380933776128,0.0
+biovil,downscaling,8,solid_gray,Effusion,4,5119,0.6807991278246069,0.44676694666927136,0.5805821449501856,0.0
+biovil,downscaling,8,solid_gray,Infiltration,0,5120,0.0391904086486926,0.4740234375,0.583203125,0.4115234375
+biovil,downscaling,8,solid_gray,Infiltration,1,5119,0.13732748014747923,0.38054307481930066,0.7329556554014456,0.2264114084782184
+biovil,downscaling,8,solid_gray,Infiltration,2,5119,0.29159142258302134,0.30142605977730025,0.777104903301426,0.026763039656182847
+biovil,downscaling,8,solid_gray,Infiltration,3,5119,0.47615755855239017,0.24262551279546787,0.6509083805430749,0.0
+biovil,downscaling,8,solid_gray,Infiltration,4,5119,0.6663574267810227,0.45223676499316273,0.37819886696620436,0.0
+biovil,downscaling,8,solid_gray,Mass,0,5120,0.07929365054602086,0.6322265625,0.632421875,0.2580078125
+biovil,downscaling,8,solid_gray,Mass,1,5119,0.23669206370215196,0.7993748779058409,0.799960929869115,0.010353584684508694
+biovil,downscaling,8,solid_gray,Mass,2,5119,0.37686960975745654,0.7743699941394804,0.774565344793905,0.0
+biovil,downscaling,8,solid_gray,Mass,3,5119,0.5014070404659946,0.7245555772611838,0.7245555772611838,0.0
+biovil,downscaling,8,solid_gray,Mass,4,5119,0.6568848907870722,0.5782379370970893,0.5801914436413362,0.0
+biovil,downscaling,8,solid_gray,Nodule,0,5120,0.049084744468198126,0.5099609375,0.51484375,0.481640625
+biovil,downscaling,8,solid_gray,Nodule,1,5119,0.14583648549341385,0.49775346747411603,0.5409259621019731,0.4168782965422934
+biovil,downscaling,8,solid_gray,Nodule,2,5119,0.24609393063985513,0.49130689587810117,0.5618284821254151,0.14065247118577848
+biovil,downscaling,8,solid_gray,Nodule,3,5119,0.3640909834663988,0.4928697011134987,0.5131861691736668,0.0021488571986716157
+biovil,downscaling,8,solid_gray,Nodule,4,5119,0.5437977172777108,0.5424887673373706,0.5874194178550498,0.0
+biovil,downscaling,8,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.664453125,0.719921875,0.2087890625
+biovil,downscaling,8,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.7706583317054112,0.8511428013283845,0.012111740574330924
+biovil,downscaling,8,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.7327603047470209,0.7886305919124829,0.0
+biovil,downscaling,8,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.6173080679820278,0.6243406915413167,0.0
+biovil,downscaling,8,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.5381910529400273,0.48954873998827897,0.0
+biovil,downscaling,8,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.4912109375,0.4783203125,0.2416015625
+biovil,downscaling,8,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.5463957804258645,0.5495213908966595,0.053916780621215084
+biovil,downscaling,8,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.674936511037312,0.6790388747802305,0.008986130103535847
+biovil,downscaling,8,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.8667708536823598,0.8771244383668685,0.0009767532721234617
+biovil,downscaling,8,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.9001758155889822,0.8990037116624341,0.0
+biovil,downscaling,8,solid_gray,Consolidation,0,5120,0.07030834746851124,0.6001953125,0.642578125,0.2447265625
+biovil,downscaling,8,solid_gray,Consolidation,1,5119,0.20970727172455486,0.6161359640554795,0.7040437585465912,0.01855831217034577
+biovil,downscaling,8,solid_gray,Consolidation,2,5119,0.37857038571476564,0.4366087126391873,0.47665559679624925,0.000586051963274077
+biovil,downscaling,8,solid_gray,Consolidation,3,5119,0.5479047085690814,0.4754834928697011,0.45184606368431335,0.0
+biovil,downscaling,8,solid_gray,Consolidation,4,5119,0.7317984870473012,0.5862473139285017,0.613987106856808,0.0
+biovil,downscaling,8,solid_gray,Edema,0,5120,0.053397283045896395,0.425390625,0.4419921875,0.2453125
+biovil,downscaling,8,solid_gray,Edema,1,5119,0.16283715616718838,0.3692127368626685,0.3426450478609103,0.03653057237741746
+biovil,downscaling,8,solid_gray,Edema,2,5119,0.2991210374705693,0.38073842547372533,0.36159406134010547,0.002344207853096308
+biovil,downscaling,8,solid_gray,Edema,3,5119,0.47393998839597384,0.42547372533697986,0.4274272318812268,0.0
+biovil,downscaling,8,solid_gray,Edema,4,5119,0.6814838623192285,0.4305528423520219,0.4270365305723774,0.0
+biovil,downscaling,8,solid_gray,Emphysema,0,5120,0.046019837703124164,0.5369140625,0.537109375,0.3865234375
+biovil,downscaling,8,solid_gray,Emphysema,1,5119,0.13653426767369686,0.6001172103926549,0.6001172103926549,0.1527642117601094
+biovil,downscaling,8,solid_gray,Emphysema,2,5119,0.23282011081416534,0.6606759132643094,0.6606759132643094,0.021293221332291463
+biovil,downscaling,8,solid_gray,Emphysema,3,5119,0.3574410668150012,0.6602852119554601,0.6602852119554601,0.0001953506544246923
+biovil,downscaling,8,solid_gray,Emphysema,4,5119,0.5694384800586735,0.49775346747411603,0.49775346747411603,0.0
+biovil,downscaling,8,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.6083984375,0.636328125,0.3517578125
+biovil,downscaling,8,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.738425473725337,0.8040632936120335,0.11525688611056847
+biovil,downscaling,8,solid_gray,Fibrosis,2,5119,0.299188254945723,0.6811877319789021,0.7513186169173667,0.011721039265481539
+biovil,downscaling,8,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.5966008986130104,0.6682945887868724,0.0
+biovil,downscaling,8,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.4756788435241258,0.41668294588786875,0.0
+biovil,downscaling,8,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.490234375,0.490625,0.3091796875
+biovil,downscaling,8,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.5151396757179136,0.5151396757179136,0.02441883180308654
+biovil,downscaling,8,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.6946669271342059,0.6946669271342059,0.0
+biovil,downscaling,8,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.740965032232858,0.740965032232858,0.0
+biovil,downscaling,8,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.5194373901152569,0.5194373901152569,0.0
+biovil,downscaling,8,solid_gray,Hernia,0,5120,0.0376804136083712,0.5388671875,0.53828125,0.3912109375
+biovil,downscaling,8,solid_gray,Hernia,1,5119,0.1257873609952241,0.5569447157647978,0.5557726118382497,0.17757374487204533
+biovil,downscaling,8,solid_gray,Hernia,2,5119,0.2337566364973049,0.5671029497948818,0.5649540925962102,0.02090252002344208
+biovil,downscaling,8,solid_gray,Hernia,3,5119,0.3934870371911115,0.677476069544833,0.6782574721625317,0.0
+biovil,downscaling,8,solid_gray,Hernia,4,5119,0.6636819591449662,0.2592303184215667,0.2664582926352803,0.0
+biovil,downscaling,8,solid_gray,No Finding,0,5120,0.07563564749807045,0.3423828125,0.7220703125,0.271875
+biovil,downscaling,8,solid_gray,No Finding,1,5119,0.19660383111173332,0.20531353780035164,0.8941199453018167,0.05919124829068177
+biovil,downscaling,8,solid_gray,No Finding,2,5119,0.301774143453146,0.22426255127954678,0.8833756593084587,0.005079117015042001
+biovil,downscaling,8,solid_gray,No Finding,3,5119,0.4468854983276105,0.2928306309826138,0.7743699941394804,0.0
+biovil,downscaling,8,solid_gray,No Finding,4,5119,0.6896189286444357,0.5368235983590545,0.37272904864231293,0.0
+biovil,downscaling,4,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.3265625,0.6865234375,0.3001953125
+biovil,downscaling,4,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.2064856417268998,0.7509279156085172,0.14553623754639577
+biovil,downscaling,4,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.2010158234030084,0.6561828482125415,0.06427036530572378
+biovil,downscaling,4,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.3627661652666536,0.5340886891971088,0.014651299081851924
+biovil,downscaling,4,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.7956632154717719,0.639968743895292,0.0
+biovil,downscaling,4,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.4576171875,0.5416015625,0.4583984375
+biovil,downscaling,4,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.4219574135573354,0.5768704825161164,0.4229341668294589
+biovil,downscaling,4,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.3697987888259426,0.6292244579019339,0.36589177573744874
+biovil,downscaling,4,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.44442273881617506,0.520023442078531,0.3303379566321547
+biovil,downscaling,4,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.9033014260597773,0.10861496386012894,0.025590935729634695
+biovil,downscaling,4,solid_gray,Effusion,0,5120,0.07946554341116885,0.561328125,0.673046875,0.34921875
+biovil,downscaling,4,solid_gray,Effusion,1,5119,0.22097370231042476,0.6114475483492869,0.713029888650127,0.10041023637429185
+biovil,downscaling,4,solid_gray,Effusion,2,5119,0.3489137314551595,0.5624145340886892,0.6565735495213909,0.009572182066809924
+biovil,downscaling,4,solid_gray,Effusion,3,5119,0.4928673988404843,0.5346747411603829,0.6546200429771439,0.0003907013088493846
+biovil,downscaling,4,solid_gray,Effusion,4,5119,0.6807991278246069,0.4932604024223481,0.6024614182457512,0.0
+biovil,downscaling,4,solid_gray,Infiltration,0,5120,0.0391904086486926,0.41875,0.5900390625,0.41640625
+biovil,downscaling,4,solid_gray,Infiltration,1,5119,0.13732748014747923,0.2678257472162532,0.7489744090642704,0.2600117210392655
+biovil,downscaling,4,solid_gray,Infiltration,2,5119,0.29159142258302134,0.223481148661848,0.7343231099824185,0.1428013283844501
+biovil,downscaling,4,solid_gray,Infiltration,3,5119,0.47615755855239017,0.33209611252197696,0.5237351045126001,0.011134987302207463
+biovil,downscaling,4,solid_gray,Infiltration,4,5119,0.6663574267810227,0.6219964836882204,0.5639773393240868,0.0003907013088493846
+biovil,downscaling,4,solid_gray,Mass,0,5120,0.07929365054602086,0.6322265625,0.6337890625,0.1736328125
+biovil,downscaling,4,solid_gray,Mass,1,5119,0.23669206370215196,0.7985934752881422,0.8028911896854855,0.0017581558898222308
+biovil,downscaling,4,solid_gray,Mass,2,5119,0.37686960975745654,0.7741746434850557,0.7792537605000976,0.0
+biovil,downscaling,4,solid_gray,Mass,3,5119,0.5014070404659946,0.7229927720257863,0.7440906427036531,0.0
+biovil,downscaling,4,solid_gray,Mass,4,5119,0.6568848907870722,0.5764797812072671,0.7306114475483493,0.0
+biovil,downscaling,4,solid_gray,Nodule,0,5120,0.049084744468198126,0.4890625,0.514453125,0.422265625
+biovil,downscaling,4,solid_gray,Nodule,1,5119,0.14583648549341385,0.490134791951553,0.5405352607931236,0.26997460441492477
+biovil,downscaling,4,solid_gray,Nodule,2,5119,0.24609393063985513,0.4780230513772221,0.555577261183825,0.099042781793319
+biovil,downscaling,4,solid_gray,Nodule,3,5119,0.3640909834663988,0.4493065051767923,0.4948232076577457,0.009962883375659308
+biovil,downscaling,4,solid_gray,Nodule,4,5119,0.5437977172777108,0.44383668685290095,0.540339910138699,0.0
+biovil,downscaling,4,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.5826171875,0.7263671875,0.2033203125
+biovil,downscaling,4,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.6540339910138699,0.855245165071303,0.020121117405743308
+biovil,downscaling,4,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.6516897831607736,0.7622582535651494,0.000586051963274077
+biovil,downscaling,4,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.6208243797616722,0.6159406134010549,0.0
+biovil,downscaling,4,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.6300058605196327,0.6151592107833561,0.0
+biovil,downscaling,4,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.4845703125,0.60234375,0.416015625
+biovil,downscaling,4,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.5467864817347138,0.6659503809337761,0.3584684508693104
+biovil,downscaling,4,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.6720062512209416,0.6753272123461613,0.24985348700918147
+biovil,downscaling,4,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.8681383082633327,0.7632350068372729,0.1017776909552647
+biovil,downscaling,4,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.8968548544637625,0.8290681773783942,0.003125610470795077
+biovil,downscaling,4,solid_gray,Consolidation,0,5120,0.07030834746851124,0.4970703125,0.676171875,0.290234375
+biovil,downscaling,4,solid_gray,Consolidation,1,5119,0.20970727172455486,0.49990232467278767,0.7382301230709123,0.09494041805040047
+biovil,downscaling,4,solid_gray,Consolidation,2,5119,0.37857038571476564,0.4967767142019926,0.5760890798984176,0.011330337956632155
+biovil,downscaling,4,solid_gray,Consolidation,3,5119,0.5479047085690814,0.5727681187731979,0.5811681969134597,0.0
+biovil,downscaling,4,solid_gray,Consolidation,4,5119,0.7317984870473012,0.4071107638210588,0.4002734909161946,0.0
+biovil,downscaling,4,solid_gray,Edema,0,5120,0.053397283045896395,0.5056640625,0.49140625,0.359765625
+biovil,downscaling,4,solid_gray,Edema,1,5119,0.16283715616718838,0.5551865598749756,0.5239304551670249,0.20199257667513187
+biovil,downscaling,4,solid_gray,Edema,2,5119,0.2991210374705693,0.5655401445594843,0.5651494432506349,0.07169369017386208
+biovil,downscaling,4,solid_gray,Edema,3,5119,0.47393998839597384,0.553623754639578,0.5094745067395976,0.006837272904864231
+biovil,downscaling,4,solid_gray,Edema,4,5119,0.6814838623192285,0.3510451260011721,0.3166634108224263,0.0
+biovil,downscaling,4,solid_gray,Emphysema,0,5120,0.046019837703124164,0.5365234375,0.537109375,0.312890625
+biovil,downscaling,4,solid_gray,Emphysema,1,5119,0.13653426767369686,0.5993358077749561,0.5993358077749561,0.051572572768118774
+biovil,downscaling,4,solid_gray,Emphysema,2,5119,0.23282011081416534,0.6604805626098847,0.6604805626098847,0.002344207853096308
+biovil,downscaling,4,solid_gray,Emphysema,3,5119,0.3574410668150012,0.6600898613010353,0.6604805626098847,0.0
+biovil,downscaling,4,solid_gray,Emphysema,4,5119,0.5694384800586735,0.49755811681969137,0.5004883766360617,0.0
+biovil,downscaling,4,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.498828125,0.6392578125,0.35859375
+biovil,downscaling,4,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.4709904278179332,0.8087517093182263,0.15354561437780817
+biovil,downscaling,4,solid_gray,Fibrosis,2,5119,0.299188254945723,0.4327016995506935,0.7382301230709123,0.046884157061926154
+biovil,downscaling,4,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.4356319593670639,0.6176987692908771,0.0021488571986716157
+biovil,downscaling,4,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.6122289509669857,0.5422934166829458,0.0
+biovil,downscaling,4,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.4900390625,0.4904296875,0.226953125
+biovil,downscaling,4,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.5145536237546395,0.5151396757179136,0.013869896464153155
+biovil,downscaling,4,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.6938855245165071,0.6950576284430553,0.0
+biovil,downscaling,4,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.7407696815784333,0.743504590740379,0.0
+biovil,downscaling,4,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.5194373901152569,0.5501074428599336,0.0
+biovil,downscaling,4,solid_gray,Hernia,0,5120,0.0376804136083712,0.52734375,0.53828125,0.4509765625
+biovil,downscaling,4,solid_gray,Hernia,1,5119,0.1257873609952241,0.5342840398515335,0.5549912092205509,0.34791951553037703
+biovil,downscaling,4,solid_gray,Hernia,2,5119,0.2337566364973049,0.535846845086931,0.561242430162141,0.11974995116233639
+biovil,downscaling,4,solid_gray,Hernia,3,5119,0.3934870371911115,0.6796249267435046,0.6643875756983786,0.003711662434069154
+biovil,downscaling,4,solid_gray,Hernia,4,5119,0.6636819591449662,0.59367063879664,0.41551084196132054,0.0
+biovil,downscaling,4,solid_gray,No Finding,0,5120,0.07563564749807045,0.29375,0.728125,0.2751953125
+biovil,downscaling,4,solid_gray,No Finding,1,5119,0.19660383111173332,0.13264309435436608,0.8820082047274859,0.09240085954287947
+biovil,downscaling,4,solid_gray,No Finding,2,5119,0.301774143453146,0.13166634108224262,0.8394217620629029,0.04864231295174839
+biovil,downscaling,4,solid_gray,No Finding,3,5119,0.4468854983276105,0.22758351240476657,0.7114670834147294,0.005665168978316077
+biovil,downscaling,4,solid_gray,No Finding,4,5119,0.6896189286444357,0.6688806407501465,0.6173080679820278,0.0
+biovil,downscaling,2,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.3103515625,0.608984375,0.298828125
+biovil,downscaling,2,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.17952725141629225,0.5837077554209806,0.11291267825747216
+biovil,downscaling,2,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.17679234225434656,0.530181676108615,0.022465325258839618
+biovil,downscaling,2,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.34694276225825355,0.5280328189099434,0.0009767532721234617
+biovil,downscaling,2,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.766946669271342,0.8290681773783942,0.0
+biovil,downscaling,2,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.4591796875,0.5416015625,0.456640625
+biovil,downscaling,2,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.4200039070130885,0.5739402226997461,0.4141433873803477
+biovil,downscaling,2,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.3754639578042586,0.5630005860519632,0.32428208634498923
+biovil,downscaling,2,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.4319202969329947,0.4371947646024614,0.08790779449111155
+biovil,downscaling,2,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.7310021488571987,0.15608517288532917,0.0
+biovil,downscaling,2,solid_gray,Effusion,0,5120,0.07946554341116885,0.3572265625,0.6775390625,0.3044921875
+biovil,downscaling,2,solid_gray,Effusion,1,5119,0.22097370231042476,0.27661652666536435,0.6186755225630006,0.16761086149638602
+biovil,downscaling,2,solid_gray,Effusion,2,5119,0.3489137314551595,0.3612033600312561,0.5999218597382301,0.06856807970306701
+biovil,downscaling,2,solid_gray,Effusion,3,5119,0.4928673988404843,0.3793709708927525,0.6186755225630006,0.001172103926548154
+biovil,downscaling,2,solid_gray,Effusion,4,5119,0.6807991278246069,0.46630201211174055,0.5889822230904473,0.0
+biovil,downscaling,2,solid_gray,Infiltration,0,5120,0.0391904086486926,0.418359375,0.5982421875,0.40390625
+biovil,downscaling,2,solid_gray,Infiltration,1,5119,0.13732748014747923,0.27661652666536435,0.7413557335417074,0.18128540730611448
+biovil,downscaling,2,solid_gray,Infiltration,2,5119,0.29159142258302134,0.2314905254932604,0.6458292635280328,0.007814026176987694
+biovil,downscaling,2,solid_gray,Infiltration,3,5119,0.47615755855239017,0.3340496190662239,0.4377808165657355,0.0
+biovil,downscaling,2,solid_gray,Infiltration,4,5119,0.6663574267810227,0.5796053916780621,0.5854659113108029,0.0
+biovil,downscaling,2,solid_gray,Mass,0,5120,0.07929365054602086,0.632421875,0.6369140625,0.3140625
+biovil,downscaling,2,solid_gray,Mass,1,5119,0.23669206370215196,0.8003516311779645,0.7876538386403594,0.017190857589372926
+biovil,downscaling,2,solid_gray,Mass,2,5119,0.37686960975745654,0.774565344793905,0.7397929283063098,0.0
+biovil,downscaling,2,solid_gray,Mass,3,5119,0.5014070404659946,0.7245555772611838,0.7476069544832975,0.0
+biovil,downscaling,2,solid_gray,Mass,4,5119,0.6568848907870722,0.5772611838249658,0.8013283844500879,0.0
+biovil,downscaling,2,solid_gray,Nodule,0,5120,0.049084744468198126,0.5150390625,0.5140625,0.5041015625
+biovil,downscaling,2,solid_gray,Nodule,1,5119,0.14583648549341385,0.5411213127563977,0.5381910529400273,0.4936511037311975
+biovil,downscaling,2,solid_gray,Nodule,2,5119,0.24609393063985513,0.5618284821254151,0.5583121703457706,0.3965618284821254
+biovil,downscaling,2,solid_gray,Nodule,3,5119,0.3640909834663988,0.5139675717913655,0.5133815198280914,0.12854073061144755
+biovil,downscaling,2,solid_gray,Nodule,4,5119,0.5437977172777108,0.5893729243992968,0.5960148466497363,0.006055870287165462
+biovil,downscaling,2,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.296875,0.7107421875,0.215625
+biovil,downscaling,2,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.17718304356319595,0.8138308263332682,0.016409454971674155
+biovil,downscaling,2,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.22016018753662825,0.6460246141824575,0.0003907013088493846
+biovil,downscaling,2,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.3608126587224067,0.4704043758546591,0.0
+biovil,downscaling,2,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.4756788435241258,0.6007032623559289,0.0
+biovil,downscaling,2,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.509765625,0.584765625,0.151953125
+biovil,downscaling,2,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.439343621801133,0.5471771830435632,0.005860519632740769
+biovil,downscaling,2,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.33619847626489546,0.5172885329165853,0.0
+biovil,downscaling,2,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.14963860128931433,0.5145536237546395,0.0
+biovil,downscaling,2,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.13127563977339324,0.4981441687829654,0.0
+biovil,downscaling,2,solid_gray,Consolidation,0,5120,0.07030834746851124,0.3611328125,0.6458984375,0.3474609375
+biovil,downscaling,2,solid_gray,Consolidation,1,5119,0.20970727172455486,0.29869115061535456,0.741551084196132,0.24301621410431726
+biovil,downscaling,2,solid_gray,Consolidation,2,5119,0.37857038571476564,0.5051767923422543,0.5950380933776128,0.22680210978706777
+biovil,downscaling,2,solid_gray,Consolidation,3,5119,0.5479047085690814,0.5952334440320375,0.6251220941590154,0.0033209611252197693
+biovil,downscaling,2,solid_gray,Consolidation,4,5119,0.7317984870473012,0.22289509669857394,0.2367649931627271,0.0
+biovil,downscaling,2,solid_gray,Edema,0,5120,0.053397283045896395,0.55625,0.5390625,0.5513671875
+biovil,downscaling,2,solid_gray,Edema,1,5119,0.16283715616718838,0.6501269779253761,0.563195936706388,0.6038288728267239
+biovil,downscaling,2,solid_gray,Edema,2,5119,0.2991210374705693,0.6427036530572378,0.6296151592107834,0.4174643485055675
+biovil,downscaling,2,solid_gray,Edema,3,5119,0.47393998839597384,0.6001172103926549,0.5798007423324868,0.08986130103535847
+biovil,downscaling,2,solid_gray,Edema,4,5119,0.6814838623192285,0.2928306309826138,0.2904864231295175,0.0
+biovil,downscaling,2,solid_gray,Emphysema,0,5120,0.046019837703124164,0.53671875,0.537109375,0.471875
+biovil,downscaling,2,solid_gray,Emphysema,1,5119,0.13653426767369686,0.6001172103926549,0.5999218597382301,0.3393240867356906
+biovil,downscaling,2,solid_gray,Emphysema,2,5119,0.23282011081416534,0.6608712639187341,0.6606759132643094,0.05723774174643485
+biovil,downscaling,2,solid_gray,Emphysema,3,5119,0.3574410668150012,0.6600898613010353,0.6612619652275835,0.0003907013088493846
+biovil,downscaling,2,solid_gray,Emphysema,4,5119,0.5694384800586735,0.49775346747411603,0.5036139871068568,0.0
+biovil,downscaling,2,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.5267578125,0.6470703125,0.318359375
+biovil,downscaling,2,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.5133815198280914,0.8083610080093768,0.060754053526079314
+biovil,downscaling,2,solid_gray,Fibrosis,2,5119,0.299188254945723,0.507325649540926,0.641922250439539,0.000586051963274077
+biovil,downscaling,2,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.48486032428208636,0.4192225043953897,0.0
+biovil,downscaling,2,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.46981832389138506,0.5762844305528424,0.0
+biovil,downscaling,2,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.490625,0.491015625,0.4640625
+biovil,downscaling,2,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.5151396757179136,0.5157257276811877,0.2777886305919125
+biovil,downscaling,2,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.6948622777886306,0.6975971869505763,0.017386208243797618
+biovil,downscaling,2,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.740965032232858,0.7507325649540926,0.0
+biovil,downscaling,2,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.5194373901152569,0.5756983785895683,0.0
+biovil,downscaling,2,solid_gray,Hernia,0,5120,0.0376804136083712,0.53828125,0.5380859375,0.2033203125
+biovil,downscaling,2,solid_gray,Hernia,1,5119,0.1257873609952241,0.556163313147099,0.5483492869701113,0.02852119554600508
+biovil,downscaling,2,solid_gray,Hernia,2,5119,0.2337566364973049,0.5651494432506349,0.543465520609494,0.004102363742918539
+biovil,downscaling,2,solid_gray,Hernia,3,5119,0.3934870371911115,0.6792342254346552,0.6706387966399687,0.0001953506544246923
+biovil,downscaling,2,solid_gray,Hernia,4,5119,0.6636819591449662,0.2598163703848408,0.48700918148075795,0.0
+biovil,downscaling,2,solid_gray,No Finding,0,5120,0.07563564749807045,0.421875,0.6978515625,0.187890625
+biovil,downscaling,2,solid_gray,No Finding,1,5119,0.19660383111173332,0.3660871263918734,0.7175229537018949,0.009376831412385232
+biovil,downscaling,2,solid_gray,No Finding,2,5119,0.301774143453146,0.37565930845868334,0.7007227974213713,0.000586051963274077
+biovil,downscaling,2,solid_gray,No Finding,3,5119,0.4468854983276105,0.36530572377417464,0.7122484860324282,0.0
+biovil,downscaling,2,solid_gray,No Finding,4,5119,0.6896189286444357,0.4092596210197304,0.777104903301426,0.0
+biovil,downscaling,1,solid_gray,Atelectasis,0,5120,0.0498772017389246,0.6931640625,0.6931640625,0.3416015625
+biovil,downscaling,1,solid_gray,Atelectasis,1,5119,0.13918743070781697,0.827896073451846,0.827896073451846,0.0
+biovil,downscaling,1,solid_gray,Atelectasis,2,5119,0.24009433547322337,0.8232076577456534,0.8234030084000782,0.0
+biovil,downscaling,1,solid_gray,Atelectasis,3,5119,0.38352442809757264,0.6440711076382106,0.6442664582926353,0.0
+biovil,downscaling,1,solid_gray,Atelectasis,4,5119,0.6584311273440316,0.1908575893729244,0.1908575893729244,0.0
+biovil,downscaling,1,solid_gray,Cardiomegaly,0,5120,0.032392868544472,0.5416015625,0.5416015625,0.1673828125
+biovil,downscaling,1,solid_gray,Cardiomegaly,1,5119,0.09877221511391818,0.5770658331705412,0.5770658331705412,0.000586051963274077
+biovil,downscaling,1,solid_gray,Cardiomegaly,2,5119,0.1807991440606051,0.632350068372729,0.632350068372729,0.0
+biovil,downscaling,1,solid_gray,Cardiomegaly,3,5119,0.34685924181681727,0.5590935729634694,0.5590935729634694,0.0
+biovil,downscaling,1,solid_gray,Cardiomegaly,4,5119,0.684772704286084,0.09240085954287947,0.09240085954287947,0.0
+biovil,downscaling,1,solid_gray,Effusion,0,5120,0.07946554341116885,0.6505859375,0.6505859375,0.309765625
+biovil,downscaling,1,solid_gray,Effusion,1,5119,0.22097370231042476,0.7366673178355148,0.7366673178355148,0.0
+biovil,downscaling,1,solid_gray,Effusion,2,5119,0.3489137314551595,0.6292244579019339,0.6292244579019339,0.0
+biovil,downscaling,1,solid_gray,Effusion,3,5119,0.4928673988404843,0.5553819105294002,0.5553819105294002,0.0
+biovil,downscaling,1,solid_gray,Effusion,4,5119,0.6807991278246069,0.4528228169564368,0.4528228169564368,0.0
+biovil,downscaling,1,solid_gray,Infiltration,0,5120,0.0391904086486926,0.583203125,0.583203125,0.1439453125
+biovil,downscaling,1,solid_gray,Infiltration,1,5119,0.13732748014747923,0.733346356710295,0.733346356710295,0.0
+biovil,downscaling,1,solid_gray,Infiltration,2,5119,0.29159142258302134,0.7798398124633718,0.7798398124633718,0.0
+biovil,downscaling,1,solid_gray,Infiltration,3,5119,0.47615755855239017,0.6714201992576675,0.6714201992576675,0.0
+biovil,downscaling,1,solid_gray,Infiltration,4,5119,0.6663574267810227,0.3797616722016019,0.3797616722016019,0.0
+biovil,downscaling,1,solid_gray,Mass,0,5120,0.07929365054602086,0.632421875,0.632421875,0.1017578125
+biovil,downscaling,1,solid_gray,Mass,1,5119,0.23669206370215196,0.8003516311779645,0.8003516311779645,0.0
+biovil,downscaling,1,solid_gray,Mass,2,5119,0.37686960975745654,0.7747606954483297,0.7747606954483297,0.0
+biovil,downscaling,1,solid_gray,Mass,3,5119,0.5014070404659946,0.7245555772611838,0.7245555772611838,0.0
+biovil,downscaling,1,solid_gray,Mass,4,5119,0.6568848907870722,0.5774565344793905,0.5774565344793905,0.0
+biovil,downscaling,1,solid_gray,Nodule,0,5120,0.049084744468198126,0.5150390625,0.5150390625,0.078515625
+biovil,downscaling,1,solid_gray,Nodule,1,5119,0.14583648549341385,0.5411213127563977,0.5411213127563977,0.0
+biovil,downscaling,1,solid_gray,Nodule,2,5119,0.24609393063985513,0.5618284821254151,0.5618284821254151,0.0
+biovil,downscaling,1,solid_gray,Nodule,3,5119,0.3640909834663988,0.5139675717913655,0.5139675717913655,0.0
+biovil,downscaling,1,solid_gray,Nodule,4,5119,0.5437977172777108,0.5893729243992968,0.5893729243992968,0.0
+biovil,downscaling,1,solid_gray,Pneumonia,0,5120,0.10248312573207356,0.7201171875,0.7201171875,0.0876953125
+biovil,downscaling,1,solid_gray,Pneumonia,1,5119,0.25369820652858927,0.8511428013283845,0.8511428013283845,0.0
+biovil,downscaling,1,solid_gray,Pneumonia,2,5119,0.39797614761366495,0.7896073451846064,0.7896073451846064,0.0
+biovil,downscaling,1,solid_gray,Pneumonia,3,5119,0.5430916441993747,0.626684899394413,0.626684899394413,0.0
+biovil,downscaling,1,solid_gray,Pneumonia,4,5119,0.6936870524979389,0.46395780425864425,0.46395780425864425,0.0
+biovil,downscaling,1,solid_gray,Pneumothorax,0,5120,0.10817107134779472,0.475,0.475,0.15390625
+biovil,downscaling,1,solid_gray,Pneumothorax,1,5119,0.29477926796940623,0.5446376245360421,0.5446376245360421,0.0
+biovil,downscaling,1,solid_gray,Pneumothorax,2,5119,0.4413245847735611,0.6780621215081071,0.6780621215081071,0.0
+biovil,downscaling,1,solid_gray,Pneumothorax,3,5119,0.5671551313169537,0.8802500488376636,0.8802500488376636,0.0
+biovil,downscaling,1,solid_gray,Pneumothorax,4,5119,0.7050298980353027,0.9105294002734909,0.9105294002734909,0.0
+biovil,downscaling,1,solid_gray,Consolidation,0,5120,0.07030834746851124,0.64140625,0.64140625,0.0845703125
+biovil,downscaling,1,solid_gray,Consolidation,1,5119,0.20970727172455486,0.7042391092010158,0.7042391092010158,0.0
+biovil,downscaling,1,solid_gray,Consolidation,2,5119,0.37857038571476564,0.48486032428208636,0.48486032428208636,0.0
+biovil,downscaling,1,solid_gray,Consolidation,3,5119,0.5479047085690814,0.3842547372533698,0.3842547372533698,0.0
+biovil,downscaling,1,solid_gray,Consolidation,4,5119,0.7317984870473012,0.7784723578823989,0.7784723578823989,0.0
+biovil,downscaling,1,solid_gray,Edema,0,5120,0.053397283045896395,0.441796875,0.441796875,0.05078125
+biovil,downscaling,1,solid_gray,Edema,1,5119,0.16283715616718838,0.34479390505958196,0.34479390505958196,0.0
+biovil,downscaling,1,solid_gray,Edema,2,5119,0.2991210374705693,0.3463567102949795,0.3463567102949795,0.0
+biovil,downscaling,1,solid_gray,Edema,3,5119,0.47393998839597384,0.3895292049228365,0.3895292049228365,0.0
+biovil,downscaling,1,solid_gray,Edema,4,5119,0.6814838623192285,0.7058019144364134,0.7046298105098652,0.0
+biovil,downscaling,1,solid_gray,Emphysema,0,5120,0.046019837703124164,0.537109375,0.537109375,0.101171875
+biovil,downscaling,1,solid_gray,Emphysema,1,5119,0.13653426767369686,0.6003125610470795,0.6003125610470795,0.0
+biovil,downscaling,1,solid_gray,Emphysema,2,5119,0.23282011081416534,0.6608712639187341,0.6608712639187341,0.0
+biovil,downscaling,1,solid_gray,Emphysema,3,5119,0.3574410668150012,0.6602852119554601,0.6602852119554601,0.0
+biovil,downscaling,1,solid_gray,Emphysema,4,5119,0.5694384800586735,0.49775346747411603,0.49775346747411603,0.0
+biovil,downscaling,1,solid_gray,Fibrosis,0,5120,0.05188814666547885,0.6365234375,0.6365234375,0.092578125
+biovil,downscaling,1,solid_gray,Fibrosis,1,5119,0.1589123295872114,0.8042586442664583,0.8042586442664583,0.0
+biovil,downscaling,1,solid_gray,Fibrosis,2,5119,0.299188254945723,0.7515139675717913,0.7515139675717913,0.0
+biovil,downscaling,1,solid_gray,Fibrosis,3,5119,0.4501405912864878,0.6690759914045712,0.6690759914045712,0.0
+biovil,downscaling,1,solid_gray,Fibrosis,4,5119,0.6586915515519323,0.4096503223285798,0.4096503223285798,0.0
+biovil,downscaling,1,solid_gray,Pleural Thickening,0,5120,0.06071265483132839,0.4908203125,0.4908203125,0.1625
+biovil,downscaling,1,solid_gray,Pleural Thickening,1,5119,0.18437401876253354,0.5151396757179136,0.5151396757179136,0.0
+biovil,downscaling,1,solid_gray,Pleural Thickening,2,5119,0.32525594595236074,0.6950576284430553,0.6950576284430553,0.0
+biovil,downscaling,1,solid_gray,Pleural Thickening,3,5119,0.4594912373464741,0.7411603828872827,0.7411603828872827,0.0
+biovil,downscaling,1,solid_gray,Pleural Thickening,4,5119,0.6294384761955553,0.5194373901152569,0.5194373901152569,0.0
+biovil,downscaling,1,solid_gray,Hernia,0,5120,0.0376804136083712,0.53828125,0.53828125,0.4466796875
+biovil,downscaling,1,solid_gray,Hernia,1,5119,0.1257873609952241,0.5559679624926743,0.5559679624926743,0.024809533111935924
+biovil,downscaling,1,solid_gray,Hernia,2,5119,0.2337566364973049,0.5651494432506349,0.5651494432506349,0.0
+biovil,downscaling,1,solid_gray,Hernia,3,5119,0.3934870371911115,0.6790388747802305,0.6790388747802305,0.0
+biovil,downscaling,1,solid_gray,Hernia,4,5119,0.6636819591449662,0.2598163703848408,0.2598163703848408,0.0
+biovil,downscaling,1,solid_gray,No Finding,0,5120,0.07563564749807045,0.722265625,0.722265625,0.1548828125
+biovil,downscaling,1,solid_gray,No Finding,1,5119,0.19660383111173332,0.8949013479195155,0.8949013479195155,0.0
+biovil,downscaling,1,solid_gray,No Finding,2,5119,0.301774143453146,0.8880640750146513,0.8880640750146513,0.0
+biovil,downscaling,1,solid_gray,No Finding,3,5119,0.4468854983276105,0.7888259425669076,0.7888259425669076,0.0
+biovil,downscaling,1,solid_gray,No Finding,4,5119,0.6896189286444357,0.33522172299277203,0.33522172299277203,0.0

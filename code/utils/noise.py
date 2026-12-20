@@ -23,6 +23,11 @@ REFERENCE = dict(gaussian='gaussian',uniform='uniform',salt_and_pepper='salt_and
 DAMAGE_TYPES=tuple(REFERENCE)
 SCALES=(1024,768,640,512,480,448,384,320,256,224,192,160,128,96,64,32,16,8,4,2,1)
 
+REFS=list(dict.fromkeys(REFERENCE.values()))
+# Keep the matrix and figure order independent of the cache generation order.
+PATHS=['gaussian','uniform','salt_and_pepper','grid_pattern','downscaling','contrast_increase','contrast_decrease','brightness_increase','brightness_decrease']
+
+def levels(path):return SCALES if path=='downscaling' else np.arange(21)/20
 
 def intensity_map(kind,level,mean):
     x=np.arange(256,dtype=float)

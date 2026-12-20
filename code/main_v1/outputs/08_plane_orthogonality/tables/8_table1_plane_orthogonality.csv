@@ -1,0 +1,5 @@
+model,distribution,global_phi,local_phi
+chexzero,uniform,85.0785,81.6012
+chexzero,gaussian,85.0400,81.5748
+biovil,uniform,57.8165,57.0206
+biovil,gaussian,61.3340,59.1924

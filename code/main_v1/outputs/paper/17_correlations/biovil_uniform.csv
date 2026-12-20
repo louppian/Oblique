@@ -1,0 +1,17 @@
+model,path,stage,basis,metric,n,rho,p_unadjusted
+biovil,uniform,intermediate,global,normalized_change,15,-0.6178571428571428,0.014103928406489474
+biovil,uniform,intermediate,global,keep,15,0.028571428571428564,0.9194899083821857
+biovil,uniform,intermediate,global,auroc,14,-0.4065934065934066,0.14910193900151342
+biovil,uniform,intermediate,global,auc_drop,14,-0.06373626373626373,0.828626422928612
+biovil,uniform,intermediate,local,normalized_change,15,-0.5714285714285713,0.02606319337636288
+biovil,uniform,intermediate,local,keep,15,0.08214285714285713,0.7710285652881772
+biovil,uniform,intermediate,local,auroc,14,-0.4197802197802198,0.13510107382914271
+biovil,uniform,intermediate,local,auc_drop,14,-0.1076923076923077,0.7140308087262492
+biovil,uniform,endpoint,global,normalized_change,15,-0.8392857142857142,9.136935846519936e-05
+biovil,uniform,endpoint,global,keep,15,0.2821428571428571,0.30828445682005556
+biovil,uniform,endpoint,global,auroc,14,-0.01978021978021978,0.9464892274080114
+biovil,uniform,endpoint,global,auc_drop,14,-0.4461538461538462,0.10980712780122508
+biovil,uniform,endpoint,local,normalized_change,15,-0.9964285714285712,2.4159793199703443e-15
+biovil,uniform,endpoint,local,keep,15,0.5499999999999999,0.033655357815007086
+biovil,uniform,endpoint,local,auroc,14,-0.12087912087912088,0.6806070200628929
+biovil,uniform,endpoint,local,auc_drop,14,-0.4241758241758242,0.13063731043811047

@@ -1,0 +1,8 @@
+model,path,level,reference,candidate,angle,sample_angle
+biovil,grid_pattern,1.0,grid_pattern,gaussian,86.7767600672408,86.80772425436446
+biovil,grid_pattern,1.0,grid_pattern,uniform,91.65774055768182,91.64254408406231
+biovil,grid_pattern,1.0,grid_pattern,salt_and_pepper,109.30060680450538,109.11761489755487
+biovil,grid_pattern,1.0,grid_pattern,grid_pattern,0.3512959388753487,8.309013269303065
+biovil,grid_pattern,1.0,grid_pattern,solid_gray,103.84695618583119,103.6896837344139
+biovil,grid_pattern,1.0,grid_pattern,white,100.44122956344191,100.32440804250867
+biovil,grid_pattern,1.0,grid_pattern,black,122.31704437613895,121.96244077068536

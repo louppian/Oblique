@@ -1,0 +1,31 @@
+model,distribution,disease,global_phi,local_phi
+biovil,uniform,Atelectasis,41.8015,54.4971
+biovil,uniform,Cardiomegaly,56.8852,70.8690
+biovil,uniform,Effusion,39.8289,45.1508
+biovil,uniform,Infiltration,64.3664,58.6181
+biovil,uniform,Mass,55.9493,51.5344
+biovil,uniform,Nodule,79.1705,71.1953
+biovil,uniform,Pneumonia,52.7026,47.3621
+biovil,uniform,Pneumothorax,35.7612,46.1535
+biovil,uniform,Consolidation,49.4891,45.4271
+biovil,uniform,Edema,54.9338,54.7783
+biovil,uniform,Emphysema,79.6899,69.4452
+biovil,uniform,Fibrosis,62.7940,57.7190
+biovil,uniform,Pleural Thickening,68.8397,60.2446
+biovil,uniform,Hernia,60.5005,64.7056
+biovil,uniform,No Finding,64.5346,57.6090
+biovil,gaussian,Atelectasis,48.0495,57.8853
+biovil,gaussian,Cardiomegaly,62.9615,71.4769
+biovil,gaussian,Effusion,42.2667,46.8201
+biovil,gaussian,Infiltration,70.7102,62.0503
+biovil,gaussian,Mass,59.8386,55.5064
+biovil,gaussian,Nodule,72.8375,69.4587
+biovil,gaussian,Pneumonia,57.7066,50.9106
+biovil,gaussian,Pneumothorax,35.9348,45.8310
+biovil,gaussian,Consolidation,52.4251,47.4047
+biovil,gaussian,Edema,55.4722,55.4493
+biovil,gaussian,Emphysema,81.8296,71.4133
+biovil,gaussian,Fibrosis,69.1445,61.3138
+biovil,gaussian,Pleural Thickening,73.6177,63.4290
+biovil,gaussian,Hernia,67.4938,67.6286
+biovil,gaussian,No Finding,69.7223,61.3079

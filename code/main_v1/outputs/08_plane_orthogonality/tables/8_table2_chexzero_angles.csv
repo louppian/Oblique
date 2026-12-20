@@ -1,0 +1,31 @@
+model,distribution,disease,global_phi,local_phi
+chexzero,uniform,Atelectasis,84.4845,82.8200
+chexzero,uniform,Cardiomegaly,86.4514,82.3171
+chexzero,uniform,Effusion,84.8074,80.7134
+chexzero,uniform,Infiltration,85.1010,80.7625
+chexzero,uniform,Mass,81.6806,78.3902
+chexzero,uniform,Nodule,83.6803,82.4008
+chexzero,uniform,Pneumonia,88.3600,82.4862
+chexzero,uniform,Pneumothorax,84.5139,83.4236
+chexzero,uniform,Consolidation,86.7303,79.3445
+chexzero,uniform,Edema,87.0801,79.2628
+chexzero,uniform,Emphysema,81.0849,78.7810
+chexzero,uniform,Fibrosis,87.2924,82.9055
+chexzero,uniform,Pleural Thickening,87.1465,85.3586
+chexzero,uniform,Hernia,85.0752,85.3572
+chexzero,uniform,No Finding,82.6881,79.6945
+chexzero,gaussian,Atelectasis,84.3695,82.7245
+chexzero,gaussian,Cardiomegaly,86.4452,82.3095
+chexzero,gaussian,Effusion,84.7407,80.6710
+chexzero,gaussian,Infiltration,85.0226,80.7162
+chexzero,gaussian,Mass,81.6624,78.3774
+chexzero,gaussian,Nodule,83.6491,82.3753
+chexzero,gaussian,Pneumonia,88.3061,82.4661
+chexzero,gaussian,Pneumothorax,84.4692,83.3834
+chexzero,gaussian,Consolidation,86.7390,79.3493
+chexzero,gaussian,Edema,87.1144,79.2795
+chexzero,gaussian,Emphysema,81.0120,78.7198
+chexzero,gaussian,Fibrosis,87.2466,82.8831
+chexzero,gaussian,Pleural Thickening,87.0881,85.3151
+chexzero,gaussian,Hernia,85.0912,85.3900
+chexzero,gaussian,No Finding,82.6434,79.6624
