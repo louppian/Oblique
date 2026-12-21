@@ -139,20 +139,21 @@ def validate_mimic():
 def validate_nih():
     from dataloader import nih
     root = nih.ROOT / 'data/NIH'
-    hashes = _checksums(root / 'SHA256SUMS.txt')
     _, paths, _, _ = cohort('nih_test')
-    if len(hashes) != len(paths):
-        raise ValueError('NIH checksum list does not match Test split')
+    # SHA256 of the project's NIH Test checksum list in test_list.txt order, LF endings.
+    expected = 'c7e9f6d015768fe5c8f3c37ffc5e5b596514cc606e8f3d1308ab6469554aa2ac'
+    digest = sha256()
 
     def check(path):
         name = path.relative_to(root).as_posix()
-        if sha256(path.read_bytes()).hexdigest() != hashes[name]:
-            raise ValueError(f'SHA256 mismatch: {name}')
+        return f'{sha256(path.read_bytes()).hexdigest()}  {name}\n'.encode('ascii')
 
     with ThreadPoolExecutor(4) as pool:
-        for _ in tqdm(pool.map(check, paths), total=len(paths), desc='NIH PNG'):
-            pass
-    print('nih_test', len(paths), 'verified', root / 'SHA256SUMS.txt')
+        for line in tqdm(pool.map(check, paths), total=len(paths), desc='NIH PNG'):
+            digest.update(line)
+    if digest.hexdigest() != expected:
+        raise ValueError('NIH Test PNG checksums or row order changed')
+    print('nih_test', len(paths), 'verified')
 
 
 if __name__ == '__main__':

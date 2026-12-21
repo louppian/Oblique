@@ -17,7 +17,6 @@ from utils.noise import PATHS,levels
 embedding=import_module('utils.4_embedding_cache')
 validation=import_module('utils.5_cache_validation')
 TRAIN=embedding.TRAIN
-VERSION='v4.3-geometry-1'
 
 
 def directory(cache):
@@ -56,26 +55,16 @@ def stage(x,raw,origin,clean):
     return mu,cov,cross,displacement
 
 
-def fit(cache,signature,ids,patients,entries):
+def fit(cache,signature,ids,patients):
     root=directory(cache)
     started=perf_counter()
-    def read(a,shape):
-        path=Path(a.filename)
-        key=path.relative_to(cache.root).as_posix()
-        if a.shape!=shape or a.dtype!=np.float32 or not a.flags.c_contiguous or a.offset+a.nbytes!=path.stat().st_size:
-            raise ValueError(f'Invalid Train embedding: {path}')
-        validation.verify({key:path},entries)
-        return a
-
-    from models.image_encoder import DIMS,canonical
-    shape=(len(ids),DIMS[canonical(cache.model)])
-    original=read(cache.image(TRAIN),shape)
+    original=cache.image(TRAIN)
     x=embedding.checked(original)
     mu=x.mean(0)
     clean=x.T@x/len(x)-np.outer(mu,mu)
     np.testing.assert_allclose(np.trace(clean),1-mu@mu,atol=1e-10)
     parts=[]
-    meta=dict(version=VERSION,model=cache.model,signature=signature,paths=PATHS)
+    meta=dict(model=cache.model,signature=signature,paths=PATHS)
     for kind in PATHS:
         part=root/f'.fit-{signature[:16]}-{kind}.npz'
         if not part.exists():
@@ -85,7 +74,7 @@ def fit(cache,signature,ids,patients,entries):
                 if raw.filename==original.filename:
                     rows.append((mu,clean,clean,np.zeros_like(clean)))
                 else:
-                    rows.append(stage(x,read(raw,shape),mu,clean))
+                    rows.append(stage(x,raw,mu,clean))
             data=dict(zip(('center','cov','cross','delta'),map(np.stack,zip(*rows))))
             data.update(trajectory(np.vstack([mu,data['center']])))
             npz(part,**meta,kind=kind,**data)
@@ -112,13 +101,12 @@ def fit(cache,signature,ids,patients,entries):
 
 def load(cache):
     """Verify portable estimates using the model's Train manifest, even without the image cache."""
-    entries=validation.read_manifest(cache,TRAIN)
-    _,signature=validation.train_inputs(cache,entries)
+    entries,signature=validation.train_manifest(cache)
     results=validation.estimate_files(cache)
     validation.verify(results,entries)
     with np.load(directory(cache)/'geometry.npz') as g,np.load(directory(cache)/'trajectories.npz') as t:
         for f in (g,t):
-            if str(f['model'])!=cache.model or str(f['version'])!=VERSION or str(f['signature'])!=signature:
+            if str(f['model'])!=cache.model or str(f['signature'])!=signature:
                 raise ValueError(f'Incompatible Train estimates: {cache.model}')
             np.testing.assert_array_equal(f['paths'],PATHS)
         if int(g['count'])!=validation.SIZES[TRAIN]:raise ValueError('Unexpected Train size')
@@ -130,18 +118,17 @@ def main(models=embedding.MODELS):
     with threadpool_limits(4):
         for model in models:
             cache=embedding.EmbeddingCache(model)
-            entries=validation.read_manifest(cache,TRAIN)
-            files,signature=validation.train_inputs(cache,entries)
-            validation.verify({k:p for k,p in files.items() if p.name in ('image_ids.npy','patient_ids.npy')},entries)
+            print(model,TRAIN,flush=True)
             ids,patients=validation.image_ids(cache,TRAIN)
             if base is None:base=ids,patients
             np.testing.assert_array_equal(ids,base[0])
             np.testing.assert_array_equal(patients,base[1])
+            entries,signature=validation.train_manifest(cache,prepare=True)
             if validation.estimate_files(cache).keys()<=entries.keys():
                 load(cache)
                 print(model,'verified existing estimates',flush=True)
                 continue
-            parts=fit(cache,signature,ids,patients,entries)
+            parts=fit(cache,signature,ids,patients)
             validation.register_estimates(cache,entries)
             for part in parts:part.unlink()
             print(model,'saved',directory(cache),flush=True)

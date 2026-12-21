@@ -8,6 +8,7 @@ import numpy as np
 
 if __package__ in (None, ''):
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from tqdm import tqdm
 from utils.noise import PATHS,REFS,levels
 
 embedding=import_module('utils.4_embedding_cache')
@@ -82,21 +83,29 @@ def save_manifest(path,entries,replace=False):
 
 def verify(files,entries):
     # Open only paths derived from the expected layout, including the two sibling NPZs.
-    for key,path in files.items():
+    for key,path in tqdm(files.items(),desc='SHA256',unit='file',disable=len(files)<10):
         if key not in entries or checksum(path)!=entries[key]:
             raise ValueError(f'SHA256 mismatch or missing entry: {path}')
 
 
-def train_inputs(cache,entries):
-    """Only clean/damaged Train images and their row and patient IDs enter the fit."""
+def train_manifest(cache,*,prepare=False):
+    """Initialize or verify Train inputs for step 6. Portable loading only reads the list."""
     folder=cache.root/'image'/TRAIN
-    paths=[folder/'image_ids.npy',folder/'patient_ids.npy']
-    paths.extend(p for _,p,_,_ in embedding.mimic_files([cache],TRAIN))
+    images={p for _,p,_,_ in embedding.mimic_files([cache],TRAIN)}
+    paths=images | {folder/'image_ids.npy',folder/'patient_ids.npy'}
     files={p.relative_to(cache.root).as_posix():p for p in paths}
-    missing=files.keys()-entries.keys()
-    if missing:raise ValueError(f'Missing Train checksums: {sorted(missing)[:5]}')
+    if prepare and not manifest_path(cache,TRAIN).exists():
+        from models.image_encoder import DIMS,canonical
+        shape=(SIZES[TRAIN],DIMS[canonical(cache.model)])
+        for p in images:embedding.check_array(p,shape)
+        entries=create_manifest(cache,TRAIN,images)
+    else:
+        entries=read_manifest(cache,TRAIN)
+        missing=files.keys()-entries.keys()
+        if missing:raise ValueError(f'Missing Train checksums: {sorted(missing)[:5]}')
+        if prepare:verify(files,entries)
     signature=sha256(manifest_bytes({k:entries[k] for k in files})).hexdigest()
-    return files,signature
+    return entries,signature
 
 
 def register_estimates(cache,entries):
@@ -183,15 +192,22 @@ def manifest_files(cache,dataset,arrays):
         raise ValueError(f'Missing embeddings: {arrays-files}')
     return files
 
+def create_manifest(cache,dataset,arrays):
+    files=sorted(manifest_files(cache,dataset,arrays))
+    entries={p.relative_to(cache.root).as_posix():checksum(p,p in arrays)
+             for p in tqdm(files,desc=f'{cache.model} {dataset} SHA256',unit='file')}
+    save_manifest(manifest_path(cache,dataset),entries)
+    return entries
+
+
 def check_cache(cache,dataset,base,*,create=False):
     arrays=validate(cache,dataset,base)
-    files={p.relative_to(cache.root).as_posix():p for p in manifest_files(cache,dataset,arrays)}
     path=manifest_path(cache,dataset)
     if create and not path.exists():
-        entries={k:checksum(p,p in arrays) for k,p in sorted(files.items())}
-        save_manifest(path,entries)
+        entries=create_manifest(cache,dataset,arrays)
     else:
         entries=read_manifest(cache,dataset)
+        files={p.relative_to(cache.root).as_posix():p for p in manifest_files(cache,dataset,arrays)}
         if dataset==TRAIN:
             results=estimate_files(cache)
             if results.keys()<=entries.keys():files.update(results)
@@ -199,10 +215,6 @@ def check_cache(cache,dataset,base,*,create=False):
         if diff:raise ValueError(f'{path}: missing or unexpected files: {sorted(diff)[:5]}')
         verify(files,entries)
     return sha256(manifest_bytes(entries)).hexdigest()
-
-
-def write_manifest(model,dataset):
-    return check_cache(embedding.EmbeddingCache(model),dataset,{},create=True)
 
 
 def main(datasets=tuple(SIZES),models=MODELS):

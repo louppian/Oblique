@@ -40,14 +40,6 @@ def read_cache(path):
     return value
 
 
-def load_cache(folder,names,expected=None):
-    """Read named NPY arrays; ordering expectations belong to the caller."""
-    result={name:read_cache(Path(folder)/f'{name}.npy') for name in names}
-    for name,values in (expected or {}).items():
-        if not np.array_equal(result[name],values): raise ValueError(f'Cache order mismatch: {name}')
-    return result
-
-
 class EmbeddingCache:
     def __init__(self,model):
         self.model=model
@@ -460,16 +452,13 @@ def prompts(dataset):
     return result
 
 
-def prepare_text(cache,dataset,legacy_noise=False):
+def prepare_text(cache,dataset):
     words=prompts(dataset)
     folder=cache.root/'text'/dataset
     if not (folder/'prompts.npy').exists() and any(folder.glob('*.npy')):
         raise ValueError(f'Missing original prompt order: {folder}')
     save_metadata(folder/'prompts.npy',words)
     build_texts(cache.model,words,folder/'embeddings.npy')
-    if legacy_noise:
-        # Earlier experiments also compare the text-only noise reference.
-        build_texts(cache.model,words,cache.root/'text_only_noise'/dataset/'embeddings.npy',noise=True)
 
 
 def prepare_images(cache,dataset,ids,labels,patients):
@@ -514,6 +503,7 @@ def _build(datasets):
     cohort=import_module('utils.2_data_validation').cohort
     check_cache=import_module('utils.5_cache_validation').check_cache
     caches=[EmbeddingCache(m) for m in MODELS]
+    for cache in caches:cache.build_references()
     index=None
     for dataset in datasets:
         if dataset not in (TRAIN,*TESTS):raise ValueError(dataset)
@@ -521,9 +511,7 @@ def _build(datasets):
         ids,rows,labels,patients=cohort(dataset,index)
         for cache in caches:
             prepare_images(cache,dataset,ids,labels,patients)
-            cache.build_references()
-            if dataset in TESTS:
-                prepare_text(cache,dataset,legacy_noise=dataset=='nih_test')
+            if dataset in TESTS:prepare_text(cache,dataset)
         # Decode each MIMIC batch once for the five concurrent image encoders.
         if dataset!='nih_test':build_files(rows,mimic_files(caches,dataset),dataset,64,9)
         for cache in caches:
