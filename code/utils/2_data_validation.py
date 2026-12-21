@@ -13,10 +13,7 @@ from tqdm import tqdm
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from dataloader import mimic_cxr
-
-MIMIC = ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Enlarged Cardiomediastinum',
-         'Fracture', 'Lung Lesion', 'Lung Opacity', 'Pleural Effusion', 'Pleural Other',
-         'Pneumonia', 'Pneumothorax', 'Support Devices']
+from dataloader.dataset import MIMIC
 
 MIMIC_COUNTS = {'mimic_train': (237972, 442664), 'mimic_test': (3403, 7459)}
 JPG_DIR = 'jpg/mimic-cxr-jpg-2.1.0/'

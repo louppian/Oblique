@@ -1,5 +1,7 @@
 # 데이터 로더
 
+[dataset.py](dataset.py)는 MIMIC과 NIH의 소견 목록, 프롬프트와 분석 모델 순서를 정의한다. `from dataloader.dataset import MODELS, CLASSES, TRAIN, prompts`로 불러온다.
+
 `from dataloader import load_dataset`의 이름은 `D:/Oblique/data`의 폴더명과 동일하다. 반환값은 해당 데이터 모듈이다. 영상 변환은 호출자가 전달한다.
 
 | 폴더 이름 | 코드 | 입력과 호출 |

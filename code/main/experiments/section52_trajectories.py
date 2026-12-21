@@ -31,9 +31,8 @@ def run(t,anchors,h,items,clean,M):
     length=t['arc'].sum(1)[:,None]
     energy=(t['arc'][:,:,None]*(t['tangent']@h.T)**2).sum(1)
     traj=np.sqrt(np.divide(energy,length,out=np.full_like(energy,np.nan),where=length>0))
-    var=project(t['cov'][:,:19],h)
-    cross=project(t['cross'][:,:19],h)
-    den=np.sqrt(np.maximum(var*project(clean,h),0))
+    cross=t['paired_cov'][:,:19]
+    den=np.sqrt(np.maximum(t['image_var'][:,:19]*clean,0))
     rho=np.divide(cross,den,out=np.full_like(cross,np.nan),where=den>1e-14)
     pair=np.arccos(rho.clip(-1,1)).mean(1)/np.pi
     rows=pd.DataFrame(dict(path=np.repeat(PATHS,len(h)),item=items*9,Trajectory=traj.ravel(),

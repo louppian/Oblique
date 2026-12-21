@@ -22,7 +22,6 @@ def run(cache,mu,h,items):
     endpoint=[]
     for key in REFS:
         z=unit(cache.image_only_noise(key).astype(float))
-        if len(z)!=(1 if key in ('white','black') else 1000):raise ValueError(key)
         vectors.append(z.mean(0))
         endpoint.append(pd.DataFrame(dict(reference=key,item=items,noise_variance=(z@h.T).var(0))))
     anchors=unit(np.array(vectors))

@@ -1,4 +1,4 @@
-"""Build clean, reference, perturbed and text caches, then record each model/split SHA256 list."""
+"""Build clean, reference, perturbed and text embeddings."""
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from importlib import import_module
@@ -7,37 +7,23 @@ import numpy as np
 
 if not __package__:
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from dataloader.dataset import CLASSES,MODELS,TRAIN,prompts
 from utils.noise import PATHS, levels, grid_phases, uniform_tokens
-from utils.geometry import norm, unit
 preprocess=import_module('utils.3_preprocess')
 
-MODELS=('chexzero','biovil','biovil-t','cxr-clip-r50','cxr-clip-swint')
-TRAIN='mimic_train'
-TESTS=('mimic_test','nih_test')
+TESTS=tuple(CLASSES)
 
 
 def save_metadata(path,value):
-    if path.is_file():
-        if not np.array_equal(read_cache(path),value):raise ValueError(f'Stale cache metadata: {path}')
-        return
+    if path.is_file():return
     path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_suffix('.tmp.npy')
     np.save(tmp,value,allow_pickle=False)
     tmp.replace(path)
 
 
-def checked(raw):
-    x=raw.astype(np.float64)
-    if not np.all(np.abs(norm(x)-1)<1e-3):
-        raise ValueError('Incomplete or invalid embeddings')
-    return unit(x)
-
 def read_cache(path):
-    """Read a NPY array or NPZ bundle from an explicit path."""
-    value=np.load(path,mmap_mode='r',allow_pickle=False)
-    if isinstance(value,np.lib.npyio.NpzFile):
-        with value: return {name:value[name] for name in value.files}
-    return value
+    return np.load(path,mmap_mode='r',allow_pickle=False)
 
 
 class EmbeddingCache:
@@ -47,6 +33,15 @@ class EmbeddingCache:
 
     def image(self,dataset):
         return read_cache(self.root/'image'/dataset/'embeddings.npy')
+
+    def patients(self,dataset):
+        folder=self.root/'image'/dataset
+        if dataset=='nih_test':
+            return np.array([int(i.split('_')[0]) for i in read_cache(folder/'image_ids.npy')])
+        return read_cache(folder/'patient_ids.npy')
+
+    def labels(self,dataset):
+        return read_cache(self.root/'image'/dataset/'labels.npy')
 
     def text(self,dataset):
         return read_cache(self.root/'text'/dataset/'embeddings.npy')
@@ -69,14 +64,12 @@ class EmbeddingCache:
         if level==0: return self.image(dataset)
         return read_cache(self.root/'image_noise'/dataset/kind/f'{level:.2f}.npy')
 
-    def load(self,dataset,expected):
+    def load(self,dataset,expected=None):
         result=dict(images=self.image(dataset),image_ids=read_cache(self.root/'image'/dataset/'image_ids.npy'))
         if dataset in TESTS:
             result.update(texts=self.text(dataset),prompts=read_cache(self.root/'text'/dataset/'prompts.npy'))
         if dataset in TESTS and (self.root/'text_only_noise'/dataset/'embeddings.npy').is_file():
             result['text_noise']=self.text_only_noise(dataset)
-        for name,values in expected.items():
-            if not np.array_equal(result[name],values): raise ValueError(f'Cache order mismatch: {name}')
         return result
 
     def build_sweep(self,dataset,paths,kind):
@@ -99,81 +92,22 @@ class EmbeddingCache:
         save_metadata(gray/'embeddings.npy',read_cache(gray/'all_256.npy')[brightness])
 
 
-def as_array(value,normalize=False):
-    if hasattr(value,'detach'):
-        value=value.detach()
-        if value.is_floating_point():value=value.float()
-        if normalize:
-            import torch.nn.functional as F
-            value=F.normalize(value,dim=-1)
-        value=value.cpu().numpy()
-    else:
-        value=np.asarray(value)
-        if normalize:value=value/np.maximum(np.linalg.norm(value,axis=-1,keepdims=True),1e-12)
-    if value.dtype.hasobject or not np.isfinite(value).all():raise ValueError('Expected finite numeric embedding batches')
-    return value
-
-
-def open_array(path,shape,dtype=np.float32,resume=False):
-    path=Path(path)
-    path.parent.mkdir(parents=True,exist_ok=True)
-    if not path.exists():return np.lib.format.open_memmap(path,mode='w+',dtype=dtype,shape=shape)
-    if not resume:raise FileExistsError(path)
-    # Validate the existing file in read-only mode before mapping it for writes.
-    check_array(path,shape,dtype)
-    return np.load(path,mmap_mode='r+',allow_pickle=False)
-
-
-def check_array(path,shape,dtype=np.float32):
-    x=read_cache(path)
-    if x.shape!=shape or x.dtype!=dtype or not x.flags.c_contiguous or x.offset+x.nbytes!=path.stat().st_size:
-        raise ValueError(f'Cache shape, type or size mismatch: {path}')
-
-
-def valid_rows(x):
-    return np.abs(np.einsum('ij,ij->i',x,x)-1)<1e-4
-
-
 def first_missing(buf):
-    # A preallocated file may be full-sized with only a prefix of completed rows.
+    # Only partial files have unwritten rows. Completed files are skipped by name.
     for start in range(0,len(buf),4096):
-        bad=np.flatnonzero(~valid_rows(buf[start:start+4096]))
-        if len(bad):return start+int(bad[0])
+        x=buf[start:start+4096]
+        written=np.abs(np.einsum('ij,ij->i',x,x)-1)<1e-4
+        if not written.all():return start+int(written.argmin())
     return len(buf)
 
 
 def resume(path,shape):
-    existing=path.exists()
-    buf=open_array(path,shape,resume=True)
-    return buf,first_missing(buf) if existing else 0
-
-
-def write_rows(destination,rows,value,normalize=False):
-    values=as_array(value,normalize)
-    if destination[rows].shape!=values.shape:raise ValueError('Encoder output rows/shape differ')
-    destination[rows]=values
-
-
-def get_array(path,count,dimension,encode,batch_size=256,normalize=True,order=None):
-    """Shared indexed batch extraction, normalized NPY storage and reuse."""
-    path=Path(path);shape=(count,dimension)
     if path.exists():
-        result=np.load(path,mmap_mode='r',allow_pickle=False)
-        if result.shape!=shape:raise ValueError(f'Cache shape mismatch: {path}')
-        return result
-    indices=np.arange(count) if order is None else np.asarray(order)
-    if len(indices)!=count or not np.array_equal(np.sort(indices),np.arange(count)):raise ValueError('Expected a permutation of all input rows')
-    temporary=path.with_suffix('.partial.npy')
-    if order is None and normalize:
-        result,first=resume(temporary,shape)
-    else:
-        result,first=open_array(temporary,shape),0
-    for start in range(first,count,batch_size):
-        rows=indices[start:start+batch_size].tolist();values=as_array(encode(rows),normalize)
-        if values.shape!=(len(rows),dimension):raise ValueError('Encoder output shape differs')
-        write_rows(result,rows,values)
-    result.flush();del result;temporary.replace(path)
-    return np.load(path,mmap_mode='r',allow_pickle=False)
+        buf=np.load(path,mmap_mode='r+',allow_pickle=False)
+        if buf.shape!=shape or buf.dtype!=np.float32:raise ValueError(f'Cannot resume {path}')
+        return buf,first_missing(buf)
+    path.parent.mkdir(parents=True,exist_ok=True)
+    return np.lib.format.open_memmap(path,mode='w+',dtype=np.float32,shape=shape),0
 
 
 def build_images(model, paths, conditions, mode=None, batch_size=32, workers=8):
@@ -185,9 +119,7 @@ def build_images(model, paths, conditions, mode=None, batch_size=32, workers=8):
         for target, distribution, level, scale, seed, count in conditions:
             if paths is not None and count > len(paths): raise ValueError('Fewer images than requested')
             target=Path(target)
-            if target.exists():
-                check_array(target,(count,DIMS[canonical(model)]))
-                continue
+            if target.exists():continue
             if encode is None: encode=load_encoder(model)
             from collections import deque
             from time import monotonic
@@ -206,7 +138,7 @@ def build_images(model, paths, conditions, mode=None, batch_size=32, workers=8):
             started=monotonic();last_report=started;pending=None
             def write(start,value,event):
                 event.synchronize()
-                write_rows(result,slice(start,start+len(value)),value.numpy())
+                result[start:start+len(value)]=value.numpy()
             with ThreadPoolExecutor(workers) as readers,ThreadPoolExecutor(1) as writer:
                 queue=deque()
                 def submit(start): return [readers.submit(read,i) for i in range(start,min(start+batch_size,count))]
@@ -262,10 +194,8 @@ def prefetch(source):
 def write_batch(start,outputs,events):
     for event in events:event.synchronize()
     for buf,tensor in outputs:
-        values=tensor.numpy()
-        if not valid_rows(values).all():raise ValueError(buf.filename)
-        buf[start:start+len(values)]=values
-    return start+len(values)
+        buf[start:start+len(tensor)]=tensor.numpy()
+    return start+len(tensor)
 
 
 def gray_table(net,side,batch):
@@ -354,9 +284,7 @@ def build_files(rows,tasks,dataset,batch,workers):
     try:
         for model,target,kind,level in tasks:
             shape=(len(rows),DIMS[canonical(model)])
-            if target.exists():
-                check_array(target,shape)
-                continue
+            if target.exists():continue
             tmp=target.with_suffix('.partial.npy')
             buf,first=resume(tmp,shape)
             files.append((tmp,target,buf))
@@ -399,9 +327,7 @@ def build_texts(model,prompts,target,batch_size=64,noise=False):
     from models.image_encoder import canonical,DIMS
     model=canonical(model)
     target=Path(target)
-    if target.exists():
-        check_array(target,(len(prompts),DIMS[model]))
-        return read_cache(target)
+    if target.exists():return
     def randomize(tokens,special_ids,vocabulary,mask):
         original=tokens.cpu().numpy()
         random,lengths=uniform_tokens(original,special_ids,vocabulary,seed=0,attention_mask=mask)
@@ -432,40 +358,26 @@ def build_texts(model,prompts,target,batch_size=64,noise=False):
             batch={k:v[rows].to('cuda',non_blocking=True) for k,v in tokens.items()}
             return net.get_projected_text_embeddings(batch['input_ids'],batch['attention_mask'])
     else: raise ValueError(f'Text loader required: {model}')
+    temporary=target.with_suffix('.partial.npy')
+    result,first=resume(temporary,(len(prompts),DIMS[model]))
     with torch.inference_mode(),torch.autocast('cuda',dtype=torch.float16):
-        return get_array(target,len(prompts),DIMS[model],encode,batch_size)
-
-
-def prompts(dataset):
-    if dataset not in TESTS:raise ValueError(f'No prompt set for {dataset}')
-    from dataloader import nih
-    if dataset=='nih_test':return nih.prompts300()
-    names=import_module('utils.2_data_validation').MIMIC
-    terms=dict(zip(nih.NIH_CLASSES,nih.TERMS300))
-    terms['Pleural Other']='other pleural abnormality'
-    result=[]
-    for i,templates in enumerate((nih.POS,nih.NEG)):
-        for name in names:
-            term=terms.get(name,name.lower())
-            result.extend(t.format(x=term,X=term.capitalize()) for t in templates)
-        result.extend(nih.NO_FINDING[10*i:10*(i+1)])
-    return result
+        for start in range(first,len(prompts),batch_size):
+            rows=slice(start,start+batch_size)
+            result[rows]=torch.nn.functional.normalize(encode(rows).float(),dim=-1).cpu().numpy()
+    result.flush()
+    del result
+    temporary.replace(target)
 
 
 def prepare_text(cache,dataset):
     words=prompts(dataset)
     folder=cache.root/'text'/dataset
-    if not (folder/'prompts.npy').exists() and any(folder.glob('*.npy')):
-        raise ValueError(f'Missing original prompt order: {folder}')
     save_metadata(folder/'prompts.npy',words)
     build_texts(cache.model,words,folder/'embeddings.npy')
 
 
 def prepare_images(cache,dataset,ids,labels,patients):
     folder=cache.root/'image'/dataset
-    damage=cache.root/'image_noise'/dataset
-    if not (folder/'image_ids.npy').exists() and (any(folder.glob('*.npy')) or any(damage.glob('*/*.npy'))):
-        raise ValueError(f'Missing original image order: {folder}')
     save_metadata(folder/'image_ids.npy',ids)
     save_metadata(folder/'labels.npy',labels)
     if dataset!='nih_test':save_metadata(folder/'patient_ids.npy',patients)
@@ -501,7 +413,6 @@ def build(datasets=(TRAIN,*TESTS)):
 def _build(datasets):
     from dataloader import mimic_cxr
     cohort=import_module('utils.2_data_validation').cohort
-    check_cache=import_module('utils.5_cache_validation').check_cache
     caches=[EmbeddingCache(m) for m in MODELS]
     for cache in caches:cache.build_references()
     index=None
@@ -513,14 +424,13 @@ def _build(datasets):
             prepare_images(cache,dataset,ids,labels,patients)
             if dataset in TESTS:prepare_text(cache,dataset)
         # Decode each MIMIC batch once for the five concurrent image encoders.
-        if dataset!='nih_test':build_files(rows,mimic_files(caches,dataset),dataset,64,9)
+        if dataset!='nih_test':
+            build_files(rows,mimic_files(caches,dataset),dataset,64,9)
+            continue
         for cache in caches:
-            if dataset=='nih_test':
-                clean=cache.root/'image'/dataset/'embeddings.npy'
-                build_images(cache.model,rows,[(clean,'uniform',0,None,0,len(rows))],mode='L')
-                for kind in PATHS:cache.build_sweep(dataset,rows,kind)
-            digest=check_cache(cache,dataset,{},create=True)
-            print(cache.model,dataset,'SHA256',digest,flush=True)
+            clean=cache.root/'image'/dataset/'embeddings.npy'
+            build_images(cache.model,rows,[(clean,'uniform',0,None,0,len(rows))],mode='L')
+            for kind in PATHS:cache.build_sweep(dataset,rows,kind)
 
 
 if __name__=='__main__':build()

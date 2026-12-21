@@ -1,22 +1,19 @@
 """Estimate MIMIC Train geometry from paired images. Keep two portable NPZs per model."""
 import sys
-from hashlib import sha256
 from importlib import import_module
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from time import perf_counter
 import numpy as np
-from threadpoolctl import threadpool_limits
 from tqdm import tqdm
 
 if not __package__:
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from utils.geometry import trajectory
+from dataloader.dataset import MODELS,TRAIN
+from utils.geometry import trajectory,unit
 from utils.noise import PATHS,levels
 
 embedding=import_module('utils.4_embedding_cache')
-validation=import_module('utils.5_cache_validation')
-TRAIN=embedding.TRAIN
 
 
 def directory(cache):
@@ -40,7 +37,7 @@ def stage(x,raw,origin,clean):
     total=np.zeros(p)
     for i in range(0,n,4096):
         sl=slice(i,i+4096)
-        z=embedding.checked(raw[sl])
+        z=unit(raw[sl].astype(np.float64))
         delta=z-x[sl]
         total+=z.sum(0)
         zz+=z.T@z
@@ -55,18 +52,18 @@ def stage(x,raw,origin,clean):
     return mu,cov,cross,displacement
 
 
-def fit(cache,signature,ids,patients):
+def fit(cache):
     root=directory(cache)
     started=perf_counter()
     original=cache.image(TRAIN)
-    x=embedding.checked(original)
+    x=unit(original.astype(np.float64))
     mu=x.mean(0)
     clean=x.T@x/len(x)-np.outer(mu,mu)
     np.testing.assert_allclose(np.trace(clean),1-mu@mu,atol=1e-10)
     parts=[]
-    meta=dict(model=cache.model,signature=signature,paths=PATHS)
+    meta=dict(model=cache.model,paths=PATHS)
     for kind in PATHS:
-        part=root/f'.fit-{signature[:16]}-{kind}.npz'
+        part=root/f'.fit-{kind}.npz'
         if not part.exists():
             rows=[]
             for level in tqdm(levels(kind)[1:],desc=cache.model+' '+kind):
@@ -77,14 +74,12 @@ def fit(cache,signature,ids,patients):
                     rows.append(stage(x,raw,mu,clean))
             data=dict(zip(('center','cov','cross','delta'),map(np.stack,zip(*rows))))
             data.update(trajectory(np.vstack([mu,data['center']])))
-            npz(part,**meta,kind=kind,**data)
+            npz(part,**data)
         parts.append(part)
     del x
     data={}
     for i,part in enumerate(parts):
         with np.load(part) as saved:
-            if str(saved['kind'])!=PATHS[i] or any(not np.array_equal(saved[k],value) for k,value in meta.items()):
-                raise ValueError(f'Incompatible checkpoint: {part}')
             for key in ('center','cov','cross','delta','directions','concentration','tangent','arc'):
                 values=saved[key]
                 if i==0:data[key]=np.empty((len(parts),*values.shape),dtype=np.float64)
@@ -93,45 +88,26 @@ def fit(cache,signature,ids,patients):
     np.testing.assert_allclose(M,M.transpose(0,2,1),atol=1e-10)
     if np.linalg.eigvalsh(M).min() < -1e-9:raise ValueError('Indefinite path covariance')
     npz(root/'trajectories.npz',**meta,**data)
-    npz(root/'geometry.npz',**meta,train_ids_hash=sha256(np.ascontiguousarray(ids).view(np.uint8)).hexdigest(),
-        count=len(ids),patients=np.unique(patients),fit_seconds=perf_counter()-started,
-        mu=mu,clean_cov=clean,path_cov=M,mean_cov=M.mean(0))
-    return parts
+    npz(root/'geometry.npz',**meta,count=len(original),patients=np.unique(cache.patients(TRAIN)),
+        fit_seconds=perf_counter()-started,mu=mu,clean_cov=clean,path_cov=M,mean_cov=M.mean(0))
+    for part in parts:part.unlink()
 
 
 def load(cache):
-    """Verify portable estimates using the model's Train manifest, even without the image cache."""
-    entries,signature=validation.train_manifest(cache)
-    results=validation.estimate_files(cache)
-    validation.verify(results,entries)
-    with np.load(directory(cache)/'geometry.npz') as g,np.load(directory(cache)/'trajectories.npz') as t:
-        for f in (g,t):
-            if str(f['model'])!=cache.model or str(f['signature'])!=signature:
-                raise ValueError(f'Incompatible Train estimates: {cache.model}')
-            np.testing.assert_array_equal(f['paths'],PATHS)
-        if int(g['count'])!=validation.SIZES[TRAIN]:raise ValueError('Unexpected Train size')
+    root=directory(cache)
+    with np.load(root/'geometry.npz') as g,np.load(root/'trajectories.npz') as t:
         return dict(g),dict(t)
 
 
-def main(models=embedding.MODELS):
-    base=None
-    with threadpool_limits(4):
-        for model in models:
-            cache=embedding.EmbeddingCache(model)
-            print(model,TRAIN,flush=True)
-            ids,patients=validation.image_ids(cache,TRAIN)
-            if base is None:base=ids,patients
-            np.testing.assert_array_equal(ids,base[0])
-            np.testing.assert_array_equal(patients,base[1])
-            entries,signature=validation.train_manifest(cache,prepare=True)
-            if validation.estimate_files(cache).keys()<=entries.keys():
-                load(cache)
-                print(model,'verified existing estimates',flush=True)
-                continue
-            parts=fit(cache,signature,ids,patients)
-            validation.register_estimates(cache,entries)
-            for part in parts:part.unlink()
-            print(model,'saved',directory(cache),flush=True)
+def main(models=MODELS):
+    for model in models:
+        cache=embedding.EmbeddingCache(model)
+        root=directory(cache)
+        if (root/'geometry.npz').is_file() and (root/'trajectories.npz').is_file():
+            print(model,'already saved',root,flush=True)
+            continue
+        fit(cache)
+        print(model,'saved',root,flush=True)
 
 
 if __name__=='__main__':

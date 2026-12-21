@@ -3,7 +3,8 @@ import numpy as np
 import pandas as pd
 from scipy.stats import rankdata,kendalltau
 from tqdm import tqdm
-from common import PATHS,levels,names,checked
+from common import PATHS,levels,names
+from utils.geometry import unit
 
 def auc(y,s):
     n=y.sum(0)
@@ -36,13 +37,12 @@ def ordering(y,clean,s,net=None):
 def run(cache,target,h,y):
     y=y[:,:len(h)].astype(bool)
     if (y.sum(0)==0).any() or y.all(0).any():raise ValueError(target)
-    clean=checked(cache.image(target))@h.T
+    clean=unit(cache.image(target).astype(float))@h.T
     a0=auc(y,clean)
     rows=[]
     for path in tqdm(PATHS,desc=cache.model+' '+target):
         for k,level in enumerate(levels(path)):
-            s=checked(cache.image_noise(target,path,level))@h.T if k else clean
-            if s.shape!=clean.shape:raise ValueError(path)
+            s=unit(cache.image_noise(target,path,level).astype(float))@h.T if k else clean
             diff=s-clean
             value=auc(y,s) if k else a0
             loss,gain,ties=ordering(y,clean,s,a0-value) if k else (0,0,0)

@@ -1,12 +1,7 @@
 """Model order, finding sets and paired prompts for the main analysis."""
-import sys
-from pathlib import Path
+from . import nih
 
-ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT.parent))
-from dataloader import nih
-
-MODELS=['chexzero','biovil','biovil-t','cxr-clip-r50','cxr-clip-swint']
+MODELS=('chexzero','biovil','biovil-t','cxr-clip-r50','cxr-clip-swint')
 MIMIC=['Atelectasis','Cardiomegaly','Consolidation','Edema','Enlarged Cardiomediastinum',
        'Fracture','Lung Lesion','Lung Opacity','Pleural Effusion','Pleural Other',
        'Pneumonia','Pneumothorax','Support Devices']

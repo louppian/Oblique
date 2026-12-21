@@ -8,7 +8,7 @@
 
 | 폴더 | 내용 |
 |---|---|
-| [experiments/](main/experiments/) | V4.3 본 실험 코드 10개와 그림·표 생성 코드 2개 |
+| [experiments/](main/experiments/) | 본 실험 코드와 그림·표 생성 코드 |
 | [outputs/](main/outputs/) | 본 분석의 CSV와 설정. Train 추정값은 `cache/train_estimation/<모델>/`에 저장한다. |
 | [figures/](main/figures/) | [make_figures.py](main/experiments/make_figures.py)가 만든 그림 |
 | [tables/](main/tables/) | [makes_tables.py](main/experiments/makes_tables.py)가 만든 표 |
@@ -20,27 +20,22 @@ Oblique 최상위에서 실행한다. 원본과 캐시가 준비된 단계는 �
 | 순서 | 코드 | 역할 |
 |---|---|---|
 | 1 | [1_mimic_to_parquet.py](utils/1_mimic_to_parquet.py) | 원본 JPG와 `metadata.zip`, `reports.zip`, `SHA256SUMS.txt`에서 누락된 p10–p19 JXL Parquet 생성 |
-| 2 | [2_data_validation.py](utils/2_data_validation.py) | MIMIC AP·PA Train/Test의 JPG 복원 후 공식 SHA-256과 대조. NIH Test PNG는 `data/NIH/SHA256SUMS.txt`와 대조 |
+| 2 | [2_data_validation.py](utils/2_data_validation.py) | MIMIC AP·PA Train/Test의 복원 JPG와 NIH Test PNG를 원본 SHA-256 기준값과 대조 |
 | 3 | [3_preprocess.py](utils/3_preprocess.py) | 4번이 불러오는 공통 이미지 전처리 |
-| 4 | [4_embedding_cache.py](utils/4_embedding_cache.py) | 모델별 이미지, 독립 노이즈, 이미지+노이즈와 텍스트 생성. `cache/<모델>/SHA256SUMS_<데이터셋>.txt`에 기록 |
-| 5 | [5_cache_validation.py](utils/5_cache_validation.py) | 모델 5개와 데이터셋 3개의 파일 목록, 메타데이터, SHA-256 검증 |
-| 6 | [6_train_estimation.py](utils/6_train_estimation.py) | MIMIC Train에서 추정하고 두 평가 데이터셋의 소견별 점수와 SHA-256 저장 |
+| 4 | [4_embedding_cache.py](utils/4_embedding_cache.py) | 모델별 원본 이미지, 독립 노이즈, 손상 이미지와 두 Test의 텍스트 임베딩 생성 |
+| 5 | [5_train_estimation.py](utils/5_train_estimation.py) | MIMIC Train 이미지 임베딩으로 평균과 공분산, 손상별 궤적 추정 |
 
-각 스크립트의 기본 실행은 전체 대상에 적용된다. 서버와 로컬을 나누면 아래처럼 데이터셋을 지정한다. 두 경우 모두 모델별 독립 노이즈를 공유한다. 서버에서는 두 Test의 텍스트만 추가로 준비한다.
+MIMIC Train 임베딩이 준비된 서버에서는 5번만 실행한다.
 
 ```sh
-# 서버에서 MIMIC Train을 준비하고 추정
-python -c "import sys, importlib as i; sys.path.insert(0,'code'); i.import_module('utils.4_embedding_cache').build(('mimic_train',))"
-python -c "import sys, importlib as i; sys.path.insert(0,'code'); i.import_module('utils.5_cache_validation').main(('mimic_train',))"
-python code/utils/6_train_estimation.py
+python code/utils/5_train_estimation.py
 ```
 
-모델별 `cache/train_estimation/<모델>/`에서 `SHA256SUMS.txt`와 목록에 포함된 `geometry.npz`, `trajectories.npz`, `sampling.npz`, `scores/*.npz`를 같은 상대 경로로 복사한다. `paths/`는 서버에서 중간 계산을 재개할 때 사용한다.
+모델별로 `cache/train_estimation/<모델>/geometry.npz`와 `trajectories.npz`를 로컬의 같은 경로로 복사한다. 5번은 두 파일이 모두 있는 모델을 건너뛴다.
+
+로컬 분석은 두 추정 파일, 독립 노이즈와 MIMIC Test·NIH Test 캐시를 읽어 소견별 점수를 계산한다. 두 추정 파일에는 전체 Train 통계가 들어 있다. 환자 재표본 분석은 별도이며 Figure 3C는 `outputs/stability_summary.csv`가 있을 때 표시한다.
 
 ```sh
-# 로컬에서 두 Test를 준비하고 동결한 추정값으로 분석
-python -c "import sys, importlib as i; sys.path.insert(0,'code'); i.import_module('utils.4_embedding_cache').build(('mimic_test','nih_test'))"
-python -c "import sys, importlib as i; sys.path.insert(0,'code'); i.import_module('utils.5_cache_validation').main(('mimic_test','nih_test'))"
 python code/main/experiments/analysis.py
 ```
 
@@ -65,10 +60,10 @@ NIH 실험의 공통 기준은 [Settings.md](main_v2/Settings.md)에 정리했�
 
 - `utils/3_preprocess.py`: 원본 회색조 혼합, uint8 변환, Lanczos 리사이즈, 0–1 변환과 3채널 복제.
 - [noise.py](utils/noise.py)에서 손상 경로 순서, 강도, 기준 입력과 노이즈를 정의한다.
-- [4_embedding_cache.py](utils/4_embedding_cache.py)에서 임베딩을 읽고 검증한다. V4.3 본 분석은 완성된 캐시를 읽기 전용으로 사용한다.
+- [4_embedding_cache.py](utils/4_embedding_cache.py)에서 임베딩을 생성하고 읽는다. 완성된 파일은 건너뛰고 미완성 파일은 이어서 생성한다.
 - [geometry.py](utils/geometry.py)에서 벡터 정규화, 각도, RMS와 평면 투영을 계산한다.
-- [common.py](main/experiments/common.py)는 실험 CSV를, 6번은 Train 추정 NPZ를 저장한다.
-- `dataloader/`: 실제 `data/`의 6개 데이터셋 폴더에 대응하는 로더. [데이터별 경로와 호출](dataloader/README.md).
+- [common.py](main/experiments/common.py)는 실험 CSV를, 5번은 Train 추정 NPZ를 저장한다.
+- [dataset.py](dataloader/dataset.py)에서 공통 모델 순서, 소견 목록과 프롬프트를 정의한다. [데이터별 경로와 호출](dataloader/README.md)을 참고한다.
 - `models/`: CheXzero·BioViL·CLIP·SigLIP·CARZero·BI_MCQ·Bi-EDL·MedKLIP 이미지 인코더.
 - [V1 실험 01–10](main_v1/experiments/) · [V2 실험 01–07](main_v2/experiments/). 캐시 생성·읽기는 `utils/4_embedding_cache.py`를 사용한다.
 

@@ -19,7 +19,7 @@ def run():
     data=read(TRAIN+'/trajectory_steps')
     ref=read(TRAIN+'/concentration')
     ranks=read('rankings')
-    s=read('stability_summary')
+    s=read('stability_summary') if (MAIN/'stability_summary.csv').is_file() else None
     out=ROOT/'figures'
     out.mkdir(exist_ok=True,parents=True)
     plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,
@@ -77,13 +77,15 @@ def run():
         a.scatter(g.pred_shift,g.obs_shift,s=10,alpha=.34,color=color,edgecolors='none')
         a.plot([-lim,lim],[-lim,lim],'--',lw=1,color='gray')
         a.set(xlim=(-lim,lim),ylim=(-lim,lim),title=label,xlabel='Predicted rank shift',ylabel='Observed rank shift')
+        if s is None:continue
         g=s[(s.target==target)&(s.outcome=='variance')&s.n.astype(str).str.isdigit()].copy()
         g['n']=g.n.astype(int)
         g=g.sort_values('n')
         ax[2].plot(g.n,g['rho_0.5'],marker='o',color=color,label=label)
         ax[2].fill_between(g.n.to_numpy(),g['rho_0.25'].to_numpy(),g['rho_0.75'].to_numpy(),alpha=.14,color=color)
-    ax[2].set(title='Sample stability',xlabel='Train patients',xscale='log',ylabel='Median Spearman correlation')
-    ax[2].legend(frameon=False)
+    if s is not None:
+        ax[2].set(title='Sample stability',xlabel='Train patients',xscale='log',ylabel='Median Spearman correlation')
+        ax[2].legend(frameon=False)
     f.suptitle('MIMIC Train   /   Transfer of margin variance rankings')
     save(f,'fig3_transfer')
 
