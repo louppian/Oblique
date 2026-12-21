@@ -31,3 +31,11 @@ def movement(delta,plane,length):
 
 def project(M,h):
     return np.einsum('di,...ij,dj->...d',h,M,h,optimize=True)
+
+def trajectory(means):
+    """Mean directions, concentrations and forward arcs including the clean step."""
+    directions=unit(means)
+    dot=(directions[:-1]*directions[1:]).sum(1)
+    tangent=directions[1:]-dot[:,None]*directions[:-1]
+    arc=np.where(norm(tangent)>1e-12,np.arccos(dot.clip(-1,1)),0)
+    return dict(directions=directions,concentration=norm(means),tangent=unit(tangent),arc=arc)

@@ -2,15 +2,17 @@
 from hashlib import sha256
 from importlib import import_module
 from pathlib import Path
+import re
 import sys
 import numpy as np
 
 if __package__ in (None, ''):
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from main.experiments.dataset import MODELS,CLASSES,TRAIN,prompts,nih
 from utils.noise import PATHS,REFS,levels
 
-MIMIC,NIH=CLASSES
+embedding=import_module('utils.4_embedding_cache')
+MODELS,TRAIN=embedding.MODELS,embedding.TRAIN
+MIMIC,NIH=embedding.TESTS
 SIZES={TRAIN:237972,MIMIC:3403,NIH:25596}
 
 def checksum(path,embedding=False):
@@ -35,58 +37,102 @@ def checksum(path,embedding=False):
         raise RuntimeError(f'Changed while hashing: {path}')
     return digest.hexdigest()
 
-def checksums(root,files,manifest,*,create=False,embeddings=()):
-    """Verify exactly the expected relative paths. Never rebaseline an existing manifest."""
-    keys=sorted(p.relative_to(root).as_posix() for p in files)
-    if not keys or len(keys)!=len(set(keys)):
-        raise ValueError(f'Invalid file set: {root}')
-    expected={}
-    if manifest.exists() or not create:
-        for line in manifest.read_text(encoding='ascii').splitlines():
-            value,key=line.split('  ',1)
-            if key in expected or len(value)!=64:
-                raise ValueError(f'Malformed SHA256 entry: {line}')
-            expected[key]=value
-        if set(keys)!=expected.keys():
-            diff=sorted(set(keys)^expected.keys())
-            raise ValueError(f'{manifest}: missing or unexpected files: {diff[:5]}')
-    lines=[]
-    for key in keys:
-        path=root/key
-        value=checksum(path,path in embeddings)
-        if expected and value!=expected[key]:
-            raise ValueError(f'SHA256 mismatch: {path}')
-        lines.append(f'{value}  {key}\n')
-    data=''.join(lines).encode('ascii')
-    if not expected:
-        from tempfile import TemporaryDirectory
-        import os
-        with TemporaryDirectory(dir=root) as folder:
-            tmp=Path(folder)/manifest.name
-            tmp.write_bytes(data)
-            os.link(tmp,manifest)
-    return sha256(data).hexdigest()
+def manifest_path(cache,dataset):
+    return cache.root/f'SHA256SUMS_{dataset}.txt'
+
+
+def estimate_files(cache):
+    root=cache.root.parent/'train_estimation'/cache.model
+    return {f'../train_estimation/{cache.model}/{name}':root/name
+            for name in ('geometry.npz','trajectories.npz')}
+
+
+def read_manifest(cache,dataset):
+    path=manifest_path(cache,dataset)
+    entries={}
+    for line in path.read_text(encoding='ascii').splitlines():
+        value,sep,key=line.partition('  ')
+        if not sep or not key or key in entries or not re.fullmatch('[0-9a-f]{64}',value):
+            raise ValueError(f'Malformed SHA256 entry in {path}: {line}')
+        entries[key]=value
+    if not entries:raise ValueError(f'Empty manifest: {path}')
+    if dataset==TRAIN:
+        # Earlier Train lists included both Test text banks. Keep the original image digests.
+        entries={k:v for k,v in entries.items() if not k.startswith(('text/mimic_test/','text/nih_test/'))}
+        results=set(estimate_files(cache))
+        if entries.keys() & results and not results<=entries.keys():
+            raise ValueError(f'Incomplete estimate checksums: {path}')
+    return entries
+
+
+def manifest_bytes(entries):
+    return ''.join(f'{entries[k]}  {k}\n' for k in sorted(entries)).encode('ascii')
+
+
+def save_manifest(path,entries,replace=False):
+    from tempfile import TemporaryDirectory
+    import os
+    with TemporaryDirectory(dir=path.parent) as folder:
+        tmp=Path(folder)/path.name
+        tmp.write_bytes(manifest_bytes(entries))
+        if replace:tmp.replace(path)
+        elif os.name=='nt':tmp.rename(path)  # Windows rename fails if the destination exists.
+        else:os.link(tmp,path)
+
+
+def verify(files,entries):
+    # Open only paths derived from the expected layout, including the two sibling NPZs.
+    for key,path in files.items():
+        if key not in entries or checksum(path)!=entries[key]:
+            raise ValueError(f'SHA256 mismatch or missing entry: {path}')
+
+
+def train_inputs(cache,entries):
+    """Only clean/damaged Train images and their row and patient IDs enter the fit."""
+    folder=cache.root/'image'/TRAIN
+    paths=[folder/'image_ids.npy',folder/'patient_ids.npy']
+    paths.extend(p for _,p,_,_ in embedding.mimic_files([cache],TRAIN))
+    files={p.relative_to(cache.root).as_posix():p for p in paths}
+    missing=files.keys()-entries.keys()
+    if missing:raise ValueError(f'Missing Train checksums: {sorted(missing)[:5]}')
+    signature=sha256(manifest_bytes({k:entries[k] for k in files})).hexdigest()
+    return files,signature
+
+
+def register_estimates(cache,entries):
+    """Append the two verified outputs without changing the input signature."""
+    results=estimate_files(cache)
+    hashes={key:checksum(p) for key,p in results.items()}
+    if entries.keys() & results.keys() or read_manifest(cache,TRAIN)!=entries:
+        raise RuntimeError(f'Train manifest changed: {cache.model}')
+    save_manifest(manifest_path(cache,TRAIN),{**entries,**hashes},replace=True)
+
+
+def image_ids(cache,dataset):
+    folder=cache.root/'image'/dataset
+    ids=np.load(folder/'image_ids.npy',allow_pickle=False)
+    n=SIZES[dataset]
+    if ids.shape!=(n,) or len(np.unique(ids))!=n:raise ValueError(folder)
+    patient=(np.array([int(i.split('_')[0]) for i in ids]) if dataset==NIH
+             else np.load(folder/'patient_ids.npy',allow_pickle=False))
+    if patient.shape!=(n,) or not np.issubdtype(patient.dtype,np.integer) or np.any(patient<=0):
+        raise ValueError(folder)
+    return ids,patient
+
 
 def inputs(cache,dataset):
     folder=cache.root/'image'/dataset
-    ids=np.load(folder/'image_ids.npy',allow_pickle=False)
+    ids,patient=image_ids(cache,dataset)
     labels=np.load(folder/'labels.npy',allow_pickle=False)
-    n=SIZES[dataset]
-    if ids.shape!=(n,) or len(np.unique(ids))!=n or labels.shape!=(n,len(CLASSES.get(dataset,CLASSES[MIMIC]))+1):
-        raise ValueError(folder)
-    if not np.isin(labels,[0,1]).all():
+    if labels.shape!=(len(ids),15 if dataset==NIH else 14) or not np.isin(labels,[0,1]).all():
         raise ValueError(folder)
     if dataset==NIH:
-        patient=np.array([int(i.split('_')[0]) for i in ids])
+        from dataloader import nih
         if (nih.ROOT/'data/NIH/Data_Entry_2017.csv').exists():
             np.testing.assert_array_equal(ids,nih.ids())
             np.testing.assert_array_equal(patient,nih.metadata().loc[ids,'Patient ID'].values)
             np.testing.assert_array_equal(labels,nih.labels(ids))
-    else:
-        patient=np.load(folder/'patient_ids.npy',allow_pickle=False)
-        if int(labels.sum())!={TRAIN:442664,MIMIC:7459}[dataset]:
-            raise ValueError(folder)
-    if patient.shape!=(n,) or not np.issubdtype(patient.dtype,np.integer) or np.any(patient<=0):
+    elif int(labels.sum())!={TRAIN:442664,MIMIC:7459}[dataset]:
         raise ValueError(folder)
     return ids,patient,labels
 
@@ -115,19 +161,18 @@ def validate(cache,dataset,base):
             register(cache.image_only_noise(kind),1000)
     ref=cache.root/'image_only_noise'
     register(np.load(ref/'solid_gray/all_256.npy',mmap_mode='r'),256)
-    for target in CLASSES if dataset==TRAIN else [dataset]:
-        text=cache.root/'text'/target
-        prompt=prompts(target)
-        np.testing.assert_array_equal(np.load(text/'prompts.npy'),prompt)
-        register(cache.text(target),len(prompt))
-    if dataset==NIH and (cache.root/'text_only_noise'/NIH/'embeddings.npy').exists():
-        register(cache.text_only_noise(NIH),len(prompts(NIH)))
+    if dataset!=TRAIN:
+        prompt=embedding.prompts(dataset)
+        np.testing.assert_array_equal(np.load(cache.root/'text'/dataset/'prompts.npy'),prompt)
+        register(cache.text(dataset),len(prompt))
+        if dataset==NIH and (cache.root/'text_only_noise'/NIH/'embeddings.npy').exists():
+            register(cache.text_only_noise(NIH),len(prompt))
     return arrays
 
 def manifest_files(cache,dataset,arrays):
     root=cache.root
     folders=[root/'image'/dataset,root/'image_noise'/dataset,root/'image_only_noise']
-    folders.extend(root/'text'/t for t in (CLASSES if dataset==TRAIN else [dataset]))
+    if dataset!=TRAIN:folders.append(root/'text'/dataset)
     if dataset==NIH:
         folders.append(root/'text_only_noise'/NIH)
     files={p for folder in folders for p in folder.rglob('*') if p.suffix in ('.npy','.npz','.json') and p.is_file()}
@@ -140,23 +185,35 @@ def manifest_files(cache,dataset,arrays):
 
 def check_cache(cache,dataset,base,*,create=False):
     arrays=validate(cache,dataset,base)
-    files=manifest_files(cache,dataset,arrays)
-    manifest=cache.root/f'SHA256SUMS_{dataset}.txt'
-    return checksums(cache.root,files,manifest,create=create,embeddings=arrays if create else ())
+    files={p.relative_to(cache.root).as_posix():p for p in manifest_files(cache,dataset,arrays)}
+    path=manifest_path(cache,dataset)
+    if create and not path.exists():
+        entries={k:checksum(p,p in arrays) for k,p in sorted(files.items())}
+        save_manifest(path,entries)
+    else:
+        entries=read_manifest(cache,dataset)
+        if dataset==TRAIN:
+            results=estimate_files(cache)
+            if results.keys()<=entries.keys():files.update(results)
+        diff=files.keys()^entries.keys()
+        if diff:raise ValueError(f'{path}: missing or unexpected files: {sorted(diff)[:5]}')
+        verify(files,entries)
+    return sha256(manifest_bytes(entries)).hexdigest()
+
 
 def write_manifest(model,dataset):
-    cache=import_module('utils.4_embedding_cache').EmbeddingCache(model)
-    return check_cache(cache,dataset,{},create=True)
+    return check_cache(embedding.EmbeddingCache(model),dataset,{},create=True)
+
 
 def main(datasets=tuple(SIZES),models=MODELS):
-    EmbeddingCache=import_module('utils.4_embedding_cache').EmbeddingCache
     base={}
     for model in models:
         for dataset in datasets:
-            digest=check_cache(EmbeddingCache(model),dataset,base)
+            digest=check_cache(embedding.EmbeddingCache(model),dataset,base)
             print(model,dataset,'SHA256 OK',digest,flush=True)
     if TRAIN in base and MIMIC in base and np.intersect1d(base[TRAIN][1],base[MIMIC][1]).size:
         raise ValueError('Train/Test patient overlap')
+
 
 if __name__=='__main__':
     main()

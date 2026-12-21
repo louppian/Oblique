@@ -12,8 +12,11 @@ import pandas as pd
 from tqdm import tqdm
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from dataloader import mimic_cxr, nih
-from main.experiments.dataset import MIMIC
+from dataloader import mimic_cxr
+
+MIMIC = ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Enlarged Cardiomediastinum',
+         'Fracture', 'Lung Lesion', 'Lung Opacity', 'Pleural Effusion', 'Pleural Other',
+         'Pneumonia', 'Pneumothorax', 'Support Devices']
 
 MIMIC_COUNTS = {'mimic_train': (237972, 442664), 'mimic_test': (3403, 7459)}
 JPG_DIR = 'jpg/mimic-cxr-jpg-2.1.0/'
@@ -49,6 +52,7 @@ def _frontal():
 def cohort(dataset, index=None):
     """Return IDs, ordered image sources, binary labels and patient IDs for step 4."""
     if dataset == 'nih_test':
+        from dataloader import nih
         ids = nih.ids()
         selected = set(ids)
         if len(ids) != 25596 or len(selected) != len(ids) or selected.intersection(nih.ids('train_val')):
@@ -96,8 +100,8 @@ def validate_mimic():
 
     index = mimic_cxr.index()
     work = []
-    manifests = {name: [] for name in MIMIC_COUNTS}
-    for name in manifests:
+    verified = dict.fromkeys(MIMIC_COUNTS, 0)
+    for name in verified:
         split = name.split('_')[1]
         ids, rows, _, patients = cohort(name, index)
         work.extend((row, name, int(pid), index[split][uid][1]) for row, uid, pid in zip(rows, ids, patients))
@@ -114,7 +118,7 @@ def validate_mimic():
         digest = sha256(jpg).hexdigest()
         if hashes[path] != digest:
             raise ValueError(f'SHA256 mismatch: {path}')
-        return dataset, f'{digest}  {path}\n'
+        return dataset
 
     columns = ['image_path', 'dicom_id', 'subject_id', 'study_id', 'jxl']
     with ThreadPoolExecutor(4) as pool, tqdm(total=len(work), desc='MIMIC JPEG') as progress:
@@ -122,24 +126,18 @@ def validate_mimic():
             with pq.ParquetFile(path) as file:
                 for group, items in groupby(part, key=lambda item: item[0].group):
                     batch = file.read_row_group(group, columns=columns)
-                    for name, line in pool.map(check, items):
-                        manifests[name].append(line)
+                    for name in pool.map(check, items):
+                        verified[name] += 1
                         progress.update()
 
-    for name, lines in manifests.items():
-        path = root / f'SHA256SUMS_{name}.txt'
-        text = ''.join(lines)
-        if path.exists():
-            if path.read_text(encoding='ascii') != text:
-                raise ValueError(f'Checksum or row order mismatch: {path}')
-        else:
-            tmp = path.with_suffix('.partial')
-            tmp.write_bytes(text.encode('ascii'))
-            tmp.replace(path)
-        print(name, len(lines), 'verified', path)
+    for name, count in verified.items():
+        if count != MIMIC_COUNTS[name][0]:
+            raise ValueError(f'Incomplete JPEG validation: {name}')
+        print(name, count, 'verified', root / 'SHA256SUMS.txt')
 
 
 def validate_nih():
+    from dataloader import nih
     root = nih.ROOT / 'data/NIH'
     hashes = _checksums(root / 'SHA256SUMS.txt')
     _, paths, _, _ = cohort('nih_test')

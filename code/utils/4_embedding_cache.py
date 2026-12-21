@@ -11,6 +11,10 @@ from utils.noise import PATHS, levels, grid_phases, uniform_tokens
 from utils.geometry import norm, unit
 preprocess=import_module('utils.3_preprocess')
 
+MODELS=('chexzero','biovil','biovil-t','cxr-clip-r50','cxr-clip-swint')
+TRAIN='mimic_train'
+TESTS=('mimic_test','nih_test')
+
 
 def save_metadata(path,value):
     if path.is_file():
@@ -74,10 +78,10 @@ class EmbeddingCache:
         return read_cache(self.root/'image_noise'/dataset/kind/f'{level:.2f}.npy')
 
     def load(self,dataset,expected):
-        result=dict(images=self.image(dataset),texts=self.text(dataset),
-                    image_ids=read_cache(self.root/'image'/dataset/'image_ids.npy'),
-                    prompts=read_cache(self.root/'text'/dataset/'prompts.npy'))
-        if (self.root/'text_only_noise'/dataset/'embeddings.npy').is_file():
+        result=dict(images=self.image(dataset),image_ids=read_cache(self.root/'image'/dataset/'image_ids.npy'))
+        if dataset in TESTS:
+            result.update(texts=self.text(dataset),prompts=read_cache(self.root/'text'/dataset/'prompts.npy'))
+        if dataset in TESTS and (self.root/'text_only_noise'/dataset/'embeddings.npy').is_file():
             result['text_noise']=self.text_only_noise(dataset)
         for name,values in expected.items():
             if not np.array_equal(result[name],values): raise ValueError(f'Cache order mismatch: {name}')
@@ -440,8 +444,23 @@ def build_texts(model,prompts,target,batch_size=64,noise=False):
         return get_array(target,len(prompts),DIMS[model],encode,batch_size)
 
 
+def prompts(dataset):
+    if dataset not in TESTS:raise ValueError(f'No prompt set for {dataset}')
+    from dataloader import nih
+    if dataset=='nih_test':return nih.prompts300()
+    names=import_module('utils.2_data_validation').MIMIC
+    terms=dict(zip(nih.NIH_CLASSES,nih.TERMS300))
+    terms['Pleural Other']='other pleural abnormality'
+    result=[]
+    for i,templates in enumerate((nih.POS,nih.NEG)):
+        for name in names:
+            term=terms.get(name,name.lower())
+            result.extend(t.format(x=term,X=term.capitalize()) for t in templates)
+        result.extend(nih.NO_FINDING[10*i:10*(i+1)])
+    return result
+
+
 def prepare_text(cache,dataset,legacy_noise=False):
-    from main.experiments.dataset import prompts
     words=prompts(dataset)
     folder=cache.root/'text'/dataset
     if not (folder/'prompts.npy').exists() and any(folder.glob('*.npy')):
@@ -470,7 +489,7 @@ def mimic_files(caches,dataset):
             yield from sweep_files(cache.model,cache.root/'image_noise'/dataset,kind,levels(kind)[1:])
 
 
-def build(datasets=('mimic_train','mimic_test','nih_test')):
+def build(datasets=(TRAIN,*TESTS)):
     """One writer per cache. Also respect active Linux A40/A6000 partial writers."""
     from contextlib import ExitStack
     root=Path(__file__).resolve().parents[2]/'cache'
@@ -491,21 +510,20 @@ def build(datasets=('mimic_train','mimic_test','nih_test')):
         _build(datasets)
 
 def _build(datasets):
-    from main.experiments.dataset import MODELS,CLASSES,TRAIN
     from dataloader import mimic_cxr
     cohort=import_module('utils.2_data_validation').cohort
-    write_manifest=import_module('utils.5_cache_validation').write_manifest
+    check_cache=import_module('utils.5_cache_validation').check_cache
     caches=[EmbeddingCache(m) for m in MODELS]
     index=None
     for dataset in datasets:
-        if dataset not in (TRAIN,*CLASSES):raise ValueError(dataset)
+        if dataset not in (TRAIN,*TESTS):raise ValueError(dataset)
         if dataset!='nih_test' and index is None:index=mimic_cxr.index()
         ids,rows,labels,patients=cohort(dataset,index)
         for cache in caches:
             prepare_images(cache,dataset,ids,labels,patients)
             cache.build_references()
-            for target in (CLASSES if dataset==TRAIN else (dataset,)):
-                prepare_text(cache,target,legacy_noise=dataset=='nih_test')
+            if dataset in TESTS:
+                prepare_text(cache,dataset,legacy_noise=dataset=='nih_test')
         # Decode each MIMIC batch once for the five concurrent image encoders.
         if dataset!='nih_test':build_files(rows,mimic_files(caches,dataset),dataset,64,9)
         for cache in caches:
@@ -513,7 +531,7 @@ def _build(datasets):
                 clean=cache.root/'image'/dataset/'embeddings.npy'
                 build_images(cache.model,rows,[(clean,'uniform',0,None,0,len(rows))],mode='L')
                 for kind in PATHS:cache.build_sweep(dataset,rows,kind)
-            digest=write_manifest(cache.model,dataset)
+            digest=check_cache(cache,dataset,{},create=True)
             print(cache.model,dataset,'SHA256',digest,flush=True)
 
 
