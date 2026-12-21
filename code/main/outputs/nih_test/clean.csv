@@ -1,0 +1,71 @@
+model,item,positive,negative,clean_auc,study,source,target
+chexzero,Atelectasis,3279,22317,0.6516950312133755,main,mimic_train,nih_test
+chexzero,Cardiomegaly,1069,24527,0.8335423709569145,main,mimic_train,nih_test
+chexzero,Pleural Effusion,4658,20938,0.7648544583630561,main,mimic_train,nih_test
+chexzero,Infiltration,6112,19484,0.6420253006964501,main,mimic_train,nih_test
+chexzero,Mass,1748,23848,0.640003488915688,main,mimic_train,nih_test
+chexzero,Nodule,1623,23973,0.5964547839671448,main,mimic_train,nih_test
+chexzero,Pneumonia,555,25041,0.665048923369278,main,mimic_train,nih_test
+chexzero,Pneumothorax,2665,22931,0.7358606040815979,main,mimic_train,nih_test
+chexzero,Consolidation,1815,23781,0.677568278864195,main,mimic_train,nih_test
+chexzero,Edema,925,24671,0.7809626796753383,main,mimic_train,nih_test
+chexzero,Emphysema,1093,24503,0.49394213132742226,main,mimic_train,nih_test
+chexzero,Fibrosis,435,25161,0.5209192113136231,main,mimic_train,nih_test
+chexzero,Pleural Thickening,1143,24453,0.6575238215658163,main,mimic_train,nih_test
+chexzero,Hernia,86,25510,0.7703755025389041,main,mimic_train,nih_test
+biovil,Atelectasis,3279,22317,0.673181392796138,main,mimic_train,nih_test
+biovil,Cardiomegaly,1069,24527,0.7001588863924726,main,mimic_train,nih_test
+biovil,Pleural Effusion,4658,20938,0.7989321178095538,main,mimic_train,nih_test
+biovil,Infiltration,6112,19484,0.6895739303412869,main,mimic_train,nih_test
+biovil,Mass,1748,23848,0.7030612740337929,main,mimic_train,nih_test
+biovil,Nodule,1623,23973,0.6224653818930976,main,mimic_train,nih_test
+biovil,Pneumonia,555,25041,0.7032233623344202,main,mimic_train,nih_test
+biovil,Pneumothorax,2665,22931,0.7516705103482403,main,mimic_train,nih_test
+biovil,Consolidation,1815,23781,0.6987586103358435,main,mimic_train,nih_test
+biovil,Edema,925,24671,0.7960117525007476,main,mimic_train,nih_test
+biovil,Emphysema,1093,24503,0.7218436460102221,main,mimic_train,nih_test
+biovil,Fibrosis,435,25161,0.572263039816684,main,mimic_train,nih_test
+biovil,Pleural Thickening,1143,24453,0.6780563989432618,main,mimic_train,nih_test
+biovil,Hernia,86,25510,0.6381578587512421,main,mimic_train,nih_test
+biovil-t,Atelectasis,3279,22317,0.6168446470587938,main,mimic_train,nih_test
+biovil-t,Cardiomegaly,1069,24527,0.6914946408118305,main,mimic_train,nih_test
+biovil-t,Pleural Effusion,4658,20938,0.7698421131377223,main,mimic_train,nih_test
+biovil-t,Infiltration,6112,19484,0.7003927146626417,main,mimic_train,nih_test
+biovil-t,Mass,1748,23848,0.6814698419893498,main,mimic_train,nih_test
+biovil-t,Nodule,1623,23973,0.6330920935672677,main,mimic_train,nih_test
+biovil-t,Pneumonia,555,25041,0.6934250891600837,main,mimic_train,nih_test
+biovil-t,Pneumothorax,2665,22931,0.653335551151374,main,mimic_train,nih_test
+biovil-t,Consolidation,1815,23781,0.7105331327426124,main,mimic_train,nih_test
+biovil-t,Edema,925,24671,0.7993333895688888,main,mimic_train,nih_test
+biovil-t,Emphysema,1093,24503,0.6121942086072774,main,mimic_train,nih_test
+biovil-t,Fibrosis,435,25161,0.5272843805433239,main,mimic_train,nih_test
+biovil-t,Pleural Thickening,1143,24453,0.6541011111393761,main,mimic_train,nih_test
+biovil-t,Hernia,86,25510,0.5485536907551074,main,mimic_train,nih_test
+cxr-clip-r50,Atelectasis,3279,22317,0.6963630582172706,main,mimic_train,nih_test
+cxr-clip-r50,Cardiomegaly,1069,24527,0.7936518900173127,main,mimic_train,nih_test
+cxr-clip-r50,Pleural Effusion,4658,20938,0.7864464627436106,main,mimic_train,nih_test
+cxr-clip-r50,Infiltration,6112,19484,0.6761845376754292,main,mimic_train,nih_test
+cxr-clip-r50,Mass,1748,23848,0.7491960668904588,main,mimic_train,nih_test
+cxr-clip-r50,Nodule,1623,23973,0.6340979489171159,main,mimic_train,nih_test
+cxr-clip-r50,Pneumonia,555,25041,0.6905116689709957,main,mimic_train,nih_test
+cxr-clip-r50,Pneumothorax,2665,22931,0.7415630364459886,main,mimic_train,nih_test
+cxr-clip-r50,Consolidation,1815,23781,0.6899143388655643,main,mimic_train,nih_test
+cxr-clip-r50,Edema,925,24671,0.7761828473522365,main,mimic_train,nih_test
+cxr-clip-r50,Emphysema,1093,24503,0.5741758230474533,main,mimic_train,nih_test
+cxr-clip-r50,Fibrosis,435,25161,0.5939564377820629,main,mimic_train,nih_test
+cxr-clip-r50,Pleural Thickening,1143,24453,0.6930276085546151,main,mimic_train,nih_test
+cxr-clip-r50,Hernia,86,25510,0.7180052510187523,main,mimic_train,nih_test
+cxr-clip-swint,Atelectasis,3279,22317,0.7149235864937232,main,mimic_train,nih_test
+cxr-clip-swint,Cardiomegaly,1069,24527,0.7494085573322281,main,mimic_train,nih_test
+cxr-clip-swint,Pleural Effusion,4658,20938,0.7742716684122635,main,mimic_train,nih_test
+cxr-clip-swint,Infiltration,6112,19484,0.6670239050688389,main,mimic_train,nih_test
+cxr-clip-swint,Mass,1748,23848,0.7421847952747263,main,mimic_train,nih_test
+cxr-clip-swint,Nodule,1623,23973,0.619583314346323,main,mimic_train,nih_test
+cxr-clip-swint,Pneumonia,555,25041,0.6480494151753287,main,mimic_train,nih_test
+cxr-clip-swint,Pneumothorax,2665,22931,0.679817738557053,main,mimic_train,nih_test
+cxr-clip-swint,Consolidation,1815,23781,0.6934858174969647,main,mimic_train,nih_test
+cxr-clip-swint,Edema,925,24671,0.7843711239917311,main,mimic_train,nih_test
+cxr-clip-swint,Emphysema,1093,24503,0.6642737586625593,main,mimic_train,nih_test
+cxr-clip-swint,Fibrosis,435,25161,0.5972699036595132,main,mimic_train,nih_test
+cxr-clip-swint,Pleural Thickening,1143,24453,0.6832312520252843,main,mimic_train,nih_test
+cxr-clip-swint,Hernia,86,25510,0.7048521783523105,main,mimic_train,nih_test

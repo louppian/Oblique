@@ -1,0 +1,4 @@
+target,patients,studies,images,role
+mimic_train,63169,213365.0,237972,Estimation
+mimic_test,289,3041.0,3403,Internal validation
+nih_test,2797,NA,25596,External validation

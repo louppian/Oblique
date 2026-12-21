@@ -18,6 +18,7 @@ ONLY=[s for s in CLASSES[NIH] if s not in COMMON and s!='Effusion']
 assert len(COMMON)==len(ONLY)==7 and 'Emphysema' in ONLY
 MAIN=ROOT/'outputs'
 KEY=['study','source','target','cohort']
+PAIRS=[('downscaling','contrast_decrease'),('salt_and_pepper','contrast_increase')]
 EmbeddingCache=import_module('utils.4_embedding_cache').EmbeddingCache
 
 def names(target):

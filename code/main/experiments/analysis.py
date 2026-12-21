@@ -1,105 +1,107 @@
-"""Evaluate the frozen Train estimates on MIMIC Test and NIH Test."""
+"""Compute Train geometry and frozen predictions before measuring either Test set."""
 from importlib import import_module
-from time import perf_counter
 import numpy as np
 import pandas as pd
-from common import (MAIN,MODELS,TRAIN,MIMIC,NIH,CLASSES,PATHS,COMMON,ONLY,METHODS,
-                    names,normals,save_report_inputs,EmbeddingCache,save)
-from utils.geometry import project
-import section51_references as references
-import section52_trajectories as trajectories
-import section53_displacement as displacement
-import section54_rankings as ranking
-import section55_generalization as generalization
-import section57_classification as classification
+from common import MAIN,MODELS,TRAIN,MIMIC,NIH,CLASSES,EmbeddingCache,save,save_report_inputs
+import section51_geometry as geometry
+import section52_references as references
+import section53_prediction as prediction
+import section54_generalization as generalization
+import section55_classification as classification
 
 estimation=import_module('utils.5_train_estimation')
 
-def source(cache):
-    g,t=estimation.load(cache)
-    bank=normals(cache)
-    items=names(MIMIC)+ONLY
-    h=np.vstack([bank[MIMIC],bank[NIH][[names(NIH).index(n) for n in ONLY]]])
-    mu,M=g['mu'],g['path_cov']
-    start=perf_counter()
-    clean=project(g['clean_cov'],h)
-    fixed=np.stack([np.sqrt(np.maximum(clean+(h@mu)**2,0)),clean,project(g['mean_cov'],h)])
-    path=project(M,h)
-    scores=np.concatenate([np.broadcast_to(fixed[:,None,:],(3,*path.shape)),path[None]])
-    result={target:(bank[target],scores[:,:,[items.index(n) for n in names(target)]]) for target in CLASSES}
-    elapsed=perf_counter()-start
-    anchors,outputs=references.run(cache,mu,h,items)
-    ev=outputs['endpoint_variance']
-    ev['clean_variance']=ev.item.map(dict(zip(items,clean)))
-    ev['endpoint_variance']=ev.clean_variance+ev.noise_variance
-    outputs['endpoint_ranks']=references.compare(ev)
-    t['mean_change']=(t['center']-mu)@h.T
-    t['image_var']=project(t['cov'],h)
-    t['paired_cov']=project(t['cross'],h)
-    t['variance']=np.maximum(t['image_var']+clean-2*t['paired_cov'],0)
-    t['rms2']=t['mean_change']**2+t['variance']
-    outputs.update(trajectories.run(t,anchors,h,items,clean,M))
-    outputs.update(displacement.run(t,M,h,items))
-    outputs['cost']=pd.DataFrame([dict(fit_or_reload_seconds=float(g['fit_seconds']),freeze_seconds=elapsed,
-        matrix_bytes=M.nbytes,float32_bytes=M.size*4)])
-    return outputs,result,(len(g['patients']),int(g['count']))
 
-def target_frame(cache,target,pred,labels,aux):
-    h,scores=pred
-    steps=classification.run(cache,target,h,labels)
-    keys=['model','path','item']
-    obs=steps.query('0<k<20').drop(columns=['k','level']).groupby(keys,as_index=False).mean(numeric_only=True)
-    frame=pd.DataFrame(dict(path=np.repeat(PATHS,len(h)),item=names(target)*9,
-                            **{m:v.ravel() for m,v in zip(METHODS,scores)}))
-    d=obs.merge(frame,on=['path','item'],validate='1:1').merge(
-        aux[['path','item','Trajectory','Pair']],on=['path','item'],validate='1:1')
-    if len(d)!=9*len(h):raise ValueError(target)
-    cohorts=[d.assign(cohort='full'),d[d.item.isin(COMMON)].assign(cohort='common7')]
-    if target==NIH:cohorts.append(d[d.item.isin(ONLY)].assign(cohort='nih_only7'))
-    return steps,obs,pd.concat(cohorts).assign(study='main',source=TRAIN,target=target)
+def train(caches):
+    folder=MAIN/TRAIN
+    roots={m:estimation.directory(c) for m,c in caches.items()}
+    def collect(reports):
+        for key in next(iter(reports.values())):
+            frame=pd.concat([report[key].assign(model=m) for m,report in reports.items()],ignore_index=True)
+            save(folder,key,frame)
 
-def main():
-    counts={}
-    sources={}
-    frozen={}
-    for m in MODELS:
-        cache=EmbeddingCache(m)
-        print('Loading Train estimates',m,flush=True)
-        report,frozen[m],counts[TRAIN]=source(cache)
-        for key,frame in report.items():
-            sources.setdefault(key,[]).append(frame.assign(study='main',source=TRAIN,target=TRAIN,
-                                                           cohort='source',model=m))
-    for key,frames in sources.items():save(MAIN/TRAIN,key,pd.concat(frames))
-    ranks=pd.concat(sources['endpoint_ranks'])
-    summary=ranks.groupby('label_set').agg(mean_rho=('rho','mean'),valid=('rho','count'),
-        identical=('identical','sum'),conditions=('path','size')).reset_index()
+    print('5.1 MIMIC Train geometry',flush=True)
+    steps,endpoints=[],[]
+    for m,root in roots.items():
+        with np.load(root/'trajectories.npz') as t:
+            frame,pairs=geometry.run(t)
+        steps.append(frame.assign(model=m))
+        endpoints.append(pairs.assign(model=m))
+    steps=pd.concat(steps,ignore_index=True)
+    save(folder,'endpoint_angles',pd.concat(endpoints,ignore_index=True))
+    save(folder,'geometry_summary',steps.groupby(['path','k'],sort=False,as_index=False).median(numeric_only=True))
+
+    print('5.2 Independent references',flush=True)
+    noise,reports={},{}
+    angles=[]
+    for m,root in roots.items():
+        with np.load(root/'geometry.npz') as g,np.load(root/'trajectories.npz') as t:
+            noise[m],reports[m]=references.run(caches[m],g['mu'],t['directions'])
+        angles.append(reports[m].pop('reference_steps').assign(model=m))
+    collect(reports)
+    refs=pd.concat([r['concentration'] for r in reports.values()])
+    save(folder,'concentration_summary',refs.groupby('reference',sort=False,as_index=False).R.median())
+    steps=steps.merge(pd.concat(angles),on=['model','path','k'],validate='1:1')
+    save(folder,'trajectory_steps',steps)
+    save(folder,'reference_summary',steps.groupby(['path','reference','k'],sort=False,as_index=False).angle.median())
+
+    print('5.3.1 Freezing finding scores',flush=True)
+    banks,reports={},{}
+    for m,root in roots.items():
+        with np.load(root/'geometry.npz') as g,np.load(root/'trajectories.npz') as t:
+            banks[m],reports[m]=prediction.predict(caches[m],g,t,noise.pop(m))
+    collect(reports)
+    ranks=pd.concat([r['endpoint_ranks'] for r in reports.values()])
+    summary=ranks.groupby('label_set',as_index=False).agg(mean_rho=('rho','mean'),valid=('rho','count'),
+        identical=('identical','sum'),conditions=('path','size'))
     summary['changed']=summary.conditions-summary.identical
-    save(MAIN/TRAIN,'endpoint_summary',summary)
-    all_data=[]
-    for target in CLASSES:
-        steps,obs=[],[]
-        for i,m in enumerate(MODELS):
-            cache=EmbeddingCache(m)
-            labels=cache.labels(target)
-            if i==0:counts[target]=len(np.unique(cache.patients(target))),len(labels)
-            s,o,d=target_frame(cache,target,frozen[m][target],labels,sources['trajectory_scores'][i])
-            steps.append(s)
-            obs.append(o)
-            all_data.append(d)
-        for key,frames in [('steps',steps),('observed',obs)]:
-            save(MAIN/target,key,pd.concat(frames).assign(study='main',source=TRAIN,target=target,cohort='full'))
-    # Study counts from the AP/PA split metadata in Table 1B.
-    splits={TRAIN:(213365,'Estimation'),MIMIC:(3041,'Internal validation'),NIH:(None,'External validation')}
-    save(MAIN,'datasets',[dict(target=d,patients=counts[d][0],studies=studies,images=counts[d][1],role=role)
-                          for d,(studies,role) in splits.items()])
-    metrics,_,_=ranking.run(MAIN,pd.concat(all_data),METHODS)
-    generalization.run(MAIN,metrics)
+    save(folder,'endpoint_summary',summary)
+    scores=pd.concat([r['predictions'].assign(model=m) for m,r in reports.items()],ignore_index=True)
+    return banks,scores
+
+
+def evaluate(caches,banks,scores,target):
+    rows=[classification.observe(c,target,banks[m][target]) for m,c in caches.items()]
+    clean,steps,observed=[pd.concat(parts,ignore_index=True).assign(study='main',source=TRAIN,target=target)
+                          for parts in zip(*rows)]
+    for key,frame in [('clean',clean),('steps',steps),('observed',observed)]:
+        save(MAIN/target,key,frame)
+    return prediction.cohorts(observed,scores,target)
+
+
+def study_inputs():
+    from dataloader import nih
     from models.image_encoder import SIZES,DIMS,canonical
+    frontal=import_module('utils.2_data_validation')._frontal()
+    datasets=[]
+    for target,split,role in [(TRAIN,'train','Estimation'),(MIMIC,'test','Internal validation')]:
+        rows=frontal[frontal.split==split]
+        datasets.append(dict(target=target,patients=rows.subject_id.nunique(),studies=rows.study_id.nunique(),
+                             images=len(rows),role=role))
+    patients=nih.metadata().loc[nih.ids(),'Patient ID']
+    datasets.append(dict(target=NIH,patients=patients.nunique(),studies=None,images=len(patients),role='External validation'))
+    save(MAIN,'datasets',datasets)
     arch=['ViT-B/32','ResNet-50','ResNet-50 + Transformer','ResNet-50','Swin-Tiny']
     text=['CLIP Transformer','CXR-BERT','CXR-BERT','BioClinicalBERT','BioClinicalBERT']
     model=pd.DataFrame([[canonical(m),a,t,DIMS[canonical(m)],SIZES[canonical(m)]] for m,a,t in zip(MODELS,arch,text)],
                        columns=['Model','Image','Text','Dim','Input'])
     save(MAIN,'models',model)
-    save_report_inputs(MAIN)
 
-if __name__=='__main__':main()
+
+def main():
+    caches={m:EmbeddingCache(m) for m in MODELS}
+    banks,scores=train(caches)
+    study_inputs()
+    print('5.3.2 Test margins and classification measurements',flush=True)
+    data=pd.concat([evaluate(caches,banks,scores,target) for target in CLASSES],ignore_index=True)
+    metrics,shifts=prediction.rankings(MAIN,data)
+    print('5.4 Paired comparisons and transfer',flush=True)
+    generalization.run(MAIN,metrics,shifts)
+    print('5.5 Classification robustness',flush=True)
+    classification.report(MAIN,data)
+    save_report_inputs(MAIN)
+    print('Saved',MAIN,flush=True)
+
+
+if __name__=='__main__':
+    main()

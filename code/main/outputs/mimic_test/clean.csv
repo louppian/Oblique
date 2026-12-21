@@ -1,0 +1,66 @@
+model,item,positive,negative,clean_auc,study,source,target
+chexzero,Atelectasis,764,2639,0.6820646405408998,main,mimic_train,mimic_test
+chexzero,Cardiomegaly,896,2507,0.7341141233118696,main,mimic_train,mimic_test
+chexzero,Consolidation,211,3192,0.7080616232524439,main,mimic_train,mimic_test
+chexzero,Edema,726,2677,0.7781237168780891,main,mimic_train,mimic_test
+chexzero,Enlarged Cardiomediastinum,143,3260,0.5622763739328156,main,mimic_train,mimic_test
+chexzero,Fracture,87,3316,0.4846581534323309,main,mimic_train,mimic_test
+chexzero,Lung Lesion,121,3282,0.5566903873368889,main,mimic_train,mimic_test
+chexzero,Lung Opacity,1098,2305,0.6355531058244333,main,mimic_train,mimic_test
+chexzero,Pleural Effusion,1095,2308,0.8225908691626505,main,mimic_train,mimic_test
+chexzero,Pleural Other,63,3340,0.547276874821785,main,mimic_train,mimic_test
+chexzero,Pneumonia,342,3061,0.6082520905334228,main,mimic_train,mimic_test
+chexzero,Pneumothorax,108,3295,0.7151801270162423,main,mimic_train,mimic_test
+chexzero,Support Devices,1211,2192,0.8297095662027522,main,mimic_train,mimic_test
+biovil,Atelectasis,764,2639,0.6538144109005275,main,mimic_train,mimic_test
+biovil,Cardiomegaly,896,2507,0.7057720525386062,main,mimic_train,mimic_test
+biovil,Consolidation,211,3192,0.7161179013885425,main,mimic_train,mimic_test
+biovil,Edema,726,2677,0.732852345919891,main,mimic_train,mimic_test
+biovil,Enlarged Cardiomediastinum,143,3260,0.5232099189154404,main,mimic_train,mimic_test
+biovil,Fracture,87,3316,0.555221635261983,main,mimic_train,mimic_test
+biovil,Lung Lesion,121,3282,0.6359708099777902,main,mimic_train,mimic_test
+biovil,Lung Opacity,1098,2305,0.659517798086839,main,mimic_train,mimic_test
+biovil,Pleural Effusion,1095,2308,0.8447136424428037,main,mimic_train,mimic_test
+biovil,Pleural Other,63,3340,0.5326489877388081,main,mimic_train,mimic_test
+biovil,Pneumonia,342,3061,0.6626518108403973,main,mimic_train,mimic_test
+biovil,Pneumothorax,108,3295,0.780284381498342,main,mimic_train,mimic_test
+biovil,Support Devices,1211,2192,0.7379194367929021,main,mimic_train,mimic_test
+biovil-t,Atelectasis,764,2639,0.6453425163029785,main,mimic_train,mimic_test
+biovil-t,Cardiomegaly,896,2507,0.7011666441107756,main,mimic_train,mimic_test
+biovil-t,Consolidation,211,3192,0.6886989392913564,main,mimic_train,mimic_test
+biovil-t,Edema,726,2677,0.762562117250201,main,mimic_train,mimic_test
+biovil-t,Enlarged Cardiomediastinum,143,3260,0.5572825947059076,main,mimic_train,mimic_test
+biovil-t,Fracture,87,3316,0.5214979964782386,main,mimic_train,mimic_test
+biovil-t,Lung Lesion,121,3282,0.6238133369594231,main,mimic_train,mimic_test
+biovil-t,Lung Opacity,1098,2305,0.6341235691792215,main,mimic_train,mimic_test
+biovil-t,Pleural Effusion,1095,2308,0.8113561722972705,main,mimic_train,mimic_test
+biovil-t,Pleural Other,63,3340,0.49367930805056554,main,mimic_train,mimic_test
+biovil-t,Pneumonia,342,3061,0.6372024201852775,main,mimic_train,mimic_test
+biovil-t,Pneumothorax,108,3295,0.7411763052885967,main,mimic_train,mimic_test
+biovil-t,Support Devices,1211,2192,0.7852840748129977,main,mimic_train,mimic_test
+cxr-clip-r50,Atelectasis,764,2639,0.6556227668341769,main,mimic_train,mimic_test
+cxr-clip-r50,Cardiomegaly,896,2507,0.7178761076129694,main,mimic_train,mimic_test
+cxr-clip-r50,Consolidation,211,3192,0.735394469586288,main,mimic_train,mimic_test
+cxr-clip-r50,Edema,726,2677,0.7941216422725574,main,mimic_train,mimic_test
+cxr-clip-r50,Enlarged Cardiomediastinum,143,3260,0.6176133682268652,main,mimic_train,mimic_test
+cxr-clip-r50,Fracture,87,3316,0.5647539619816148,main,mimic_train,mimic_test
+cxr-clip-r50,Lung Lesion,121,3282,0.707873147294786,main,mimic_train,mimic_test
+cxr-clip-r50,Lung Opacity,1098,2305,0.6305762004670293,main,mimic_train,mimic_test
+cxr-clip-r50,Pleural Effusion,1095,2308,0.8282321565648172,main,mimic_train,mimic_test
+cxr-clip-r50,Pleural Other,63,3340,0.6274165953806672,main,mimic_train,mimic_test
+cxr-clip-r50,Pneumonia,342,3061,0.6299321209481288,main,mimic_train,mimic_test
+cxr-clip-r50,Pneumothorax,108,3295,0.8070982970831225,main,mimic_train,mimic_test
+cxr-clip-r50,Support Devices,1211,2192,0.759353131573713,main,mimic_train,mimic_test
+cxr-clip-swint,Atelectasis,764,2639,0.6572436409952207,main,mimic_train,mimic_test
+cxr-clip-swint,Cardiomegaly,896,2507,0.7151493674853268,main,mimic_train,mimic_test
+cxr-clip-swint,Consolidation,211,3192,0.7376631745239877,main,mimic_train,mimic_test
+cxr-clip-swint,Edema,726,2677,0.8019677880444682,main,mimic_train,mimic_test
+cxr-clip-swint,Enlarged Cardiomediastinum,143,3260,0.6009631472821657,main,mimic_train,mimic_test
+cxr-clip-swint,Fracture,87,3316,0.4678119323932726,main,mimic_train,mimic_test
+cxr-clip-swint,Lung Lesion,121,3282,0.6579388701708795,main,mimic_train,mimic_test
+cxr-clip-swint,Lung Opacity,1098,2305,0.6395509089687818,main,mimic_train,mimic_test
+cxr-clip-swint,Pleural Effusion,1095,2308,0.8316500874464835,main,mimic_train,mimic_test
+cxr-clip-swint,Pleural Other,63,3340,0.6282054937743561,main,mimic_train,mimic_test
+cxr-clip-swint,Pneumonia,342,3061,0.6435241703299958,main,mimic_train,mimic_test
+cxr-clip-swint,Pneumothorax,108,3295,0.7455179002978699,main,mimic_train,mimic_test
+cxr-clip-swint,Support Devices,1211,2192,0.8199887587624392,main,mimic_train,mimic_test

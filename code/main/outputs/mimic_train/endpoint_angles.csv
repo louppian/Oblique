@@ -1,0 +1,11 @@
+first,second,angle,model
+downscaling,contrast_decrease,0.2599382494591825,chexzero
+salt_and_pepper,contrast_increase,41.209164934368225,chexzero
+downscaling,contrast_decrease,1.0933084583070714,biovil
+salt_and_pepper,contrast_increase,63.28153977556003,biovil
+downscaling,contrast_decrease,0.2927467080487807,biovil-t
+salt_and_pepper,contrast_increase,63.107015254796956,biovil-t
+downscaling,contrast_decrease,1.234695765039863,cxr-clip-r50
+salt_and_pepper,contrast_increase,73.41915250802651,cxr-clip-r50
+downscaling,contrast_decrease,0.5036456696687536,cxr-clip-swint
+salt_and_pepper,contrast_increase,81.7833822809708,cxr-clip-swint

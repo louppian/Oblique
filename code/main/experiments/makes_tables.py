@@ -13,30 +13,27 @@ def run():
     out=ROOT/'tables'
     out.mkdir(exist_ok=True,parents=True)
     def read(key):return pd.read_csv(MAIN/(key+'.csv'))
+    def fmt(x):
+        if pd.isna(x):return '--'
+        if isinstance(x,str):
+            if x.startswith('$') and x.endswith('$'):return x
+            return x.replace('_',r'\_').replace('%',r'\%').replace('&',r'\&').replace('#',r'\#')
+        if isinstance(x,(int,np.integer)):return str(x)
+        return f'{x:.4f}'
+
     def emit(name,panels):
         lines=[]
         for title,df in panels:
-            lines.extend([r'\par\noindent\textbf{'+title.replace('%',r'\%')+r'}\par',
+            lines.extend([r'\par\noindent\textbf{'+fmt(title)+r'}\par',
                           r'\begin{tabular}{l'+'r'*(len(df.columns)-1)+'}',r'\hline'])
             for row in [df.columns,*df.itertuples(index=False,name=None)]:
-                def fmt(x):
-                    if isinstance(x,str):
-                        if x.startswith('$') and x.endswith('$'):return x
-                        return x.replace('_',r'\_').replace('%',r'\%')
-                    if pd.isna(x):return '--'
-                    if isinstance(x,(int,np.integer)):return str(x)
-                    return f'{x:.4f}'
                 lines.append(' & '.join(map(fmt,row))+r' \\')
             lines.extend([r'\hline',r'\end{tabular}',r'\par'])
         (out/(name+'.tex')).write_text('\n'.join(lines)+'\n',encoding='utf8')
     s=read('metrics_summary')
     c=read('classification_summary')
     if not all(frame.study.eq('main').all() for frame in (s,c)):raise ValueError(MAIN)
-    def panel(data,methods,fields):
-        z=data.pivot(index='method',columns='outcome',values='rho').loc[methods,list(fields)]
-        return z.rename(columns=fields).reset_index()
     metrics={'variance':'Var','normalized_change':'RMS'}
-    cl={'flip':'Flip','correct_to_wrong':'C to W','auc_drop':'Drop','relative_drop':'Relative'}
     MIMIC,NIH=settings['mimic'],settings['nih']
     PATHS,REFERENCE=settings['paths'],settings['references']
     shift=read('shift_summary').query("outcome=='variance'")
@@ -57,29 +54,44 @@ def run():
                        columns=['Group','Path','Transformation','Limit','Reference']).iloc[[0,1,2,5,3,4,6,7,8]]
     emit('table2_corruptions',[('Corruptions',paths)])
     panels=[]
-    for value,title in [('rho','A. Spearman'),('overlap','B. Top 3 (%)')]:
+    for value,title,unit in [('rho',r'A. Spearman $\rho$',r'$\rho$'),('overlap','B. Overlap@3 (%)','(%)')]:
         fields={}
         for outcome,short in metrics.items():
             for target,tag in [(MIMIC,'MIMIC'),(NIH,'NIH')]:
                 selection=s[(s.target==target)&(s.cohort=='full')&(s.outcome==outcome)]
-                fields[tag+' '+short]=selection.set_index('method').loc[METHODS,value]
+                fields[f'{tag} {short} {unit}']=selection.set_index('method').loc[METHODS,value]
         frame=pd.DataFrame(fields)
         if value=='overlap':frame*=100
-        panels.append((title,frame.reset_index()))
-    cls=[]
-    for target in (MIMIC,NIH):
-        label='MIMIC Train to '+target.replace('_',' ')
-        y=c[(c.target==target)&(c.cohort=='full')]
-        cls.extend([(label+' predictors',panel(y,METHODS,cl)),
-                    (label+' observed',panel(y,['Observed Variance','Observed RMS'],cl))])
+        panels.append((title,frame.rename_axis('Method').reset_index()))
     emit('table3_prediction',panels)
-    d=d[(d.method==METHODS[-1])&(d.cohort=='full')&(d.outcome=='variance')&d.baseline.isin(METHODS[1:3])]
-    z=shift[shift.method==METHODS[-1]].merge(shift[shift.method==METHODS[1]][['target','cohort','shift_mae']],
-        on=['target','cohort'],suffixes=('','_fixed'))
-    z=z.merge(s[(s.method==METHODS[-1])&(s.outcome=='variance')][['target','cohort','rho']],on=['target','cohort'])
-    emit('table4_transfer',[('Paired differences',d[['target','baseline','median_delta','wins','ties','losses']]),
-        ('Transfer',z[['target','cohort','rho','shift_rho','valid_models','shift_mae_fixed','shift_mae']].rename(
-        columns={'valid_models':'N','shift_mae_fixed':'Fixed','shift_mae':'MAE','shift_rho':'Shift'}))])
+
+    d=d[(d.method==METHODS[-1])&(d.cohort=='full')&(d.outcome=='variance')].set_index(['baseline','target'])
+    rows=[]
+    for baseline in METHODS[1:3]:
+        pair=d.loc[baseline].loc[[MIMIC,NIH]]
+        wtl=pair[['wins','ties','losses']].astype(int).astype(str).agg('/'.join,axis=1)
+        rows.append(['Proposed vs '+baseline,*pair.median_delta,*wtl])
+    paired=pd.DataFrame(rows,columns=['Comparison',r'MIMIC $\Delta\rho$',r'NIH $\Delta\rho$','MIMIC W/T/L','NIH W/T/L'])
+    groups=[(MIMIC,'full'),(NIH,'full'),(MIMIC,'common7'),(NIH,'common7'),(NIH,'nih_only7')]
+    labels=['MIMIC full 13','NIH full 14','MIMIC common 7','NIH common 7','NIH only 7']
+    scores=s[(s.method==METHODS[-1])&(s.outcome=='variance')].set_index(['target','cohort'])
+    proposed=shift[shift.method==METHODS[-1]].set_index(['target','cohort'])
+    fixed=shift[shift.method==METHODS[1]].set_index(['target','cohort'])
+    transfer=pd.DataFrame({r'Variance $\rho$':scores.rho,r'Shift $\rho$':proposed.shift_rho,
+                           'Valid models':proposed.valid_models,'Fixed MAE':fixed.shift_mae,
+                           'Proposed MAE':proposed.shift_mae}).loc[groups]
+    transfer.insert(0,'Evaluation set',labels)
+    emit('table4_transfer',[('A. Paired differences in margin variance rankings',paired),
+                            ('B. Rank shifts and transfer to new findings',transfer)])
+
+    methods=[*METHODS,'Observed Variance','Observed RMS']
+    fields={'flip':r'Flip $\rho$','correct_to_wrong':r'Correct$\to$Wrong $\rho$',
+            'auc_drop':r'$\Delta$AUROC $\rho$','relative_drop':r'Relative $\Delta$AUROC $\rho$'}
+    cls=[]
+    for target,title in [(MIMIC,'A. MIMIC Test'),(NIH,'B. NIH Test')]:
+        y=c[(c.target==target)&(c.cohort=='full')]
+        panel=y.pivot(index='method',columns='outcome',values='rho').loc[methods,list(fields)]
+        cls.append((title,panel.rename(columns=fields).rename_axis('Method').reset_index()))
     emit('table5_classification',cls)
 
 if __name__=='__main__':

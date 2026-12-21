@@ -19,7 +19,6 @@ def run():
     data=read(TRAIN+'/trajectory_steps')
     ref=read(TRAIN+'/concentration')
     ranks=read('rankings')
-    s=read('stability_summary') if (MAIN/'stability_summary.csv').is_file() else None
     out=ROOT/'figures'
     out.mkdir(exist_ok=True,parents=True)
     plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,
@@ -69,23 +68,14 @@ def run():
     f.legend(*ax[1].get_legend_handles_labels(),loc='upper center',bbox_to_anchor=(.5,.005),ncol=5,frameon=False)
     f.suptitle('MIMIC Train   /   Median across five encoders')
     save(f,'fig2_geometry')
-    f,ax=plt.subplots(1,3,figsize=(12,4),layout='constrained')
+    f,ax=plt.subplots(1,2,figsize=(8.8,4),layout='constrained')
     r=ranks[(ranks.method==METHODS[-1])&(ranks.outcome=='variance')&(ranks.cohort=='full')]
-    for a,target,color,label in zip(ax,[MIMIC,NIH],[blue,orange],['MIMIC Test','NIH Test']):
+    for a,target,color,label in zip(ax,[MIMIC,NIH],[blue,orange],['A   MIMIC Test','B   NIH Test']):
         g=r[r.target==target]
         lim=max(abs(g.pred_shift).max(),abs(g.obs_shift).max(),1)*1.04
         a.scatter(g.pred_shift,g.obs_shift,s=10,alpha=.34,color=color,edgecolors='none')
         a.plot([-lim,lim],[-lim,lim],'--',lw=1,color='gray')
         a.set(xlim=(-lim,lim),ylim=(-lim,lim),title=label,xlabel='Predicted rank shift',ylabel='Observed rank shift')
-        if s is None:continue
-        g=s[(s.target==target)&(s.outcome=='variance')&s.n.astype(str).str.isdigit()].copy()
-        g['n']=g.n.astype(int)
-        g=g.sort_values('n')
-        ax[2].plot(g.n,g['rho_0.5'],marker='o',color=color,label=label)
-        ax[2].fill_between(g.n.to_numpy(),g['rho_0.25'].to_numpy(),g['rho_0.75'].to_numpy(),alpha=.14,color=color)
-    if s is not None:
-        ax[2].set(title='Sample stability',xlabel='Train patients',xscale='log',ylabel='Median Spearman correlation')
-        ax[2].legend(frameon=False)
     f.suptitle('MIMIC Train   /   Transfer of margin variance rankings')
     save(f,'fig3_transfer')
 

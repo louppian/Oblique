@@ -1,0 +1,11 @@
+study,source,target,cohort,outcome,changed,reordered,mean_hits,proposed_hits,changed_mean_hits,changed_proposed_hits,conditions
+main,mimic_train,mimic_test,common7,normalized_change,18,9,95,99,35,39,45
+main,mimic_train,mimic_test,common7,variance,18,9,107,111,36,40,45
+main,mimic_train,mimic_test,full,normalized_change,24,14,66,73,29,36,45
+main,mimic_train,mimic_test,full,variance,24,14,81,93,35,47,45
+main,mimic_train,nih_test,common7,normalized_change,18,9,91,93,33,35,45
+main,mimic_train,nih_test,common7,variance,18,9,96,100,34,38,45
+main,mimic_train,nih_test,full,normalized_change,29,4,59,66,35,42,45
+main,mimic_train,nih_test,full,variance,29,4,83,89,47,53,45
+main,mimic_train,nih_test,nih_only7,normalized_change,13,16,87,84,25,22,45
+main,mimic_train,nih_test,nih_only7,variance,13,16,96,95,30,29,45

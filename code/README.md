@@ -33,7 +33,7 @@ python code/utils/5_train_estimation.py
 
 모델별로 `cache/train_estimation/<모델>/geometry.npz`와 `trajectories.npz`를 로컬의 같은 경로로 복사한다. 5번은 두 파일이 모두 있는 모델을 건너뛴다.
 
-로컬 분석은 두 추정 파일, 독립 노이즈와 MIMIC Test·NIH Test 캐시를 읽어 소견별 점수를 계산한다. 두 추정 파일에는 전체 Train 통계가 들어 있다. 환자 재표본 분석은 별도이며 Figure 3C는 `outputs/stability_summary.csv`가 있을 때 표시한다.
+로컬 분석은 5.1에서 Train 추정 파일을, 5.2에서 독립 노이즈를 읽는다. 5.3.1에서 프롬프트를 적용해 사전 점수를 고정한다. 5.3.2와 5.5는 MIMIC Test·NIH Test에서 한 번 계산한 영상별 마진을 공유한다. 5.4에서는 손상별 순위 변화와 공통·고유 소견 전이를 비교한다. 데이터셋 통계는 MIMIC `metadata.zip`과 NIH `test_list.txt`, `Data_Entry_2017.csv`에서 집계한다. 실행 결과는 `main/outputs/`에 저장한다.
 
 ```sh
 python code/main/experiments/analysis.py

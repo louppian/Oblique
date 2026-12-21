@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 from common import KEY,METHODS,save
 
-def run(folder,metrics):
+def run(folder,metrics,shift):
     keys=KEY+['outcome']
     wide=metrics.pivot(index=keys+['model','path'],columns='method',values='rho')
     rows=[]
@@ -34,12 +34,9 @@ def run(folder,metrics):
     totals=grouped[['changed','reordered','mean_hits','proposed_hits','changed_mean_hits','changed_proposed_hits']].sum()
     totals['conditions']=grouped.size()
     save(folder,'top3_paired_summary',totals.reset_index())
-    shift=pd.read_csv(folder/'rank_shift.csv')
     mae=shift.pivot(index=keys+['model'],columns='method',values='mae')
     delta=(mae[METHODS[1]]-mae[proposed]).dropna().rename('mae_reduction').reset_index()
     save(folder,'mae_paired',delta)
     save(folder,'mae_paired_summary',delta.groupby(keys).mae_reduction.agg(
         improved=lambda x:(x>1e-12).sum(),tied=lambda x:(x.abs()<=1e-12).sum(),
         worse=lambda x:(x< -1e-12).sum(),valid='count').reset_index())
-    for cohort in ['common7','nih_only7']:
-        if cohort in metrics.cohort.values:save(folder,cohort,metrics[metrics.cohort==cohort])

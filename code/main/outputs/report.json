@@ -1,0 +1,40 @@
+{
+  "models": [
+    "chexzero",
+    "biovil",
+    "biovil-t",
+    "cxr-clip-r50",
+    "cxr-clip-swint"
+  ],
+  "methods": [
+    "Clean Margin",
+    "Clean Variance",
+    "Mean Covariance",
+    "Displacement Variance"
+  ],
+  "paths": [
+    "gaussian",
+    "uniform",
+    "salt_and_pepper",
+    "grid_pattern",
+    "downscaling",
+    "contrast_increase",
+    "contrast_decrease",
+    "brightness_increase",
+    "brightness_decrease"
+  ],
+  "references": {
+    "gaussian": "gaussian",
+    "uniform": "uniform",
+    "salt_and_pepper": "salt_and_pepper",
+    "contrast_increase": "salt_and_pepper",
+    "grid_pattern": "grid_pattern",
+    "downscaling": "solid_gray",
+    "contrast_decrease": "solid_gray",
+    "brightness_increase": "white",
+    "brightness_decrease": "black"
+  },
+  "train": "mimic_train",
+  "mimic": "mimic_test",
+  "nih": "nih_test"
+}
