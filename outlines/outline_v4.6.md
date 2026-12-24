@@ -26,7 +26,7 @@ MIMIC-CXR Test 3,403장과 NIH ChestX-ray14 Test 25,596장에서 각 예측값�
 
 # 2. Related Work
 
-**영상·텍스트 임베딩과 결정경계.** CLIP은 영상과 텍스트를 공통 공간에 배치하고 내적을 이용해 새로운 클래스의 점수를 구한다 [1]. 흉부 X선 VLM에서도 영상과 소견별 텍스트의 유사도로 제로샷 분류를 수행한다 [9–12]. Liang 등은 두 모달리티의 임베딩 분포 사이에 간격이 형성되는 과정을 분석했다 [2]. Chowers 등은 모달리티 간격의 방향이 각 모달리티 내부 변동과 직교할 때 간격이 작을수록 교란 후 최근접 이웃이 유지될 확률이 높아짐을 보였다 [3]. 제로샷 소견 판정에서는 긍정·부정 프롬프트의 점수 차이가 판정의 기준이다. 이에 따라 우리는 손상 변위 공분산의 고유방향과 두 프롬프트 집합이 정하는 결정경계 법선 사이의 각도를 분석한다.
+**영상·텍스트 임베딩과 결정경계.** CLIP은 영상과 텍스트를 공통 공간에 배치하고 내적을 이용해 새로운 클래스의 점수를 구한다 [1]. 흉부 X선 VLM에서도 영상과 소견별 텍스트의 유사도로 제로샷 분류를 수행한다 [9–12]. Liang 등은 두 모달리티의 임베딩 분포 사이에 간격이 형성되는 과정을 분석했다 [2]. Chowers 등은 두 모달리티의 평균을 잇는 방향이 각 모달리티 내부의 변동과 직교한다고 가정했다. 이 가정에서 한 모달리티의 임베딩을 질의로 두고 다른 모달리티의 후보 임베딩에 잡음을 더했다. 모달리티 간격을 줄이면 잡음을 더한 뒤에도 원래의 최근접 이웃이 유지될 확률이 높아짐을 보였다 [3]. 본 연구에서는 입력 영상에 손상을 가하고, 그에 따른 임베딩 변위가 소견별 긍정·부정 프롬프트의 점수 차이를 얼마나 바꾸는지 측정한다. 이를 위해 손상 변위 공분산의 고유방향과 소견별 결정경계 법선 사이의 각도를 분석한다.
 
 **손상에 따른 분산과 판정 변화.** ImageNet-C는 손상 유형과 강도에 따른 분류 오류를 측정한다. ImageNet-P는 연속적인 변환에서 인접한 영상끼리, 독립 잡음에서는 원본과 교란 영상을 비교해 판정 반전 확률을 구한다 [5]. Imam 등은 흉부 X선을 포함한 여러 의료 영상에서 합성 손상에 따른 VLM의 분류 강건성을 평가했다 [13]. Mint는 손상 강도가 높아질 때 영상 임베딩의 클래스 내·간 분산이 함께 감소하는 현상을 관찰하고 이를 테스트 시점 적응에 활용했다 [4]. 손상 후 영상들이 좁은 영역에 모여도 각 영상이 이동한 거리는 출발점에 따라 달라진다. 우리는 원본과 각 손상 단계의 대응을 유지해 이 변동을 측정하고 원본 판정이 바뀔 확률을 추정한다.
 
@@ -34,7 +34,7 @@ MIMIC-CXR Test 3,403장과 NIH ChestX-ray14 Test 25,596장에서 각 예측값�
 
 **라벨 없는 평가 집합에서의 성능 추정.** ATC는 라벨이 있는 검증 집합에서 신뢰도 임계값을 정하고 목표 집합에서 이를 넘는 표본의 비율로 정확도를 추정한다 [6]. Flühmann 등은 흉부 X선 분류기의 신뢰도 점수를 이용해 여러 임계값에서 참양성률과 거짓양성률을 추정하고 ROC 곡선을 적분해 AUROC를 구했다 [18]. Robbins 등은 텍스트 또는 합성 영상에서 얻은 점수의 순위를 실제 데이터의 클래스별 제로샷 정확도 순위와 비교했다 [17]. 본 연구가 순위를 구하는 시점에는 손상된 Test 영상의 출력이 아직 없다. Train에서 추정한 손상 전후 마진의 조건부 관계를 Test 원본 마진에 적용해 같은 영상 집합에서 손상 유형별로 변화가 큰 소견을 예측한다.
 
-**AUROC와 영상 쌍의 가중치.** AUROC는 양성 영상의 점수가 비양성 영상보다 높을 확률에 동점 확률의 절반을 더한 값이다 [19]. Lionetti 등은 판독자 간 의견 차이를 확률적 라벨로 반영해 의료 영상 모델의 AUROC를 평가했다 [20]. 우리 설정에서는 예측 시점에 Test 라벨을 쓰지 않으므로 원본 프롬프트 점수에서 양성 가중치를 구한다. VLM의 신뢰도 보정은 온도 설정에 영향을 받는다 [21]. 우리는 원본 점수로 정한 가중치를 모든 손상 단계에 고정하고, 순서 변화로 추정한 저하량이 실제 라벨로 측정한 AUROC 저하와 얼마나 일치하는지 검증한다.
+**AUROC와 영상 쌍의 가중치.** AUROC는 양성 영상의 점수가 비양성 영상보다 높을 확률에 동점 확률의 절반을 더한 값이다 [19]. Tu 등은 온도 조정으로 VLM의 신뢰도 보정 오차를 줄였다 [20]. 본 연구에서는 Test 라벨 없이 원본 영상의 긍정·부정 프롬프트 점수 차이와 모델별 온도로 양성 가중치를 구한다. 이 가중치를 모든 손상 단계에 고정하고, 영상 쌍의 순서 변화로 추정한 AUROC 저하량을 실제 라벨로 측정한 저하량과 비교한다.
 
 # 3. Method
 
@@ -183,7 +183,19 @@ $$
 
 ### 3.6.1 마진 변화 분산
 
-원본 마진이 $x$인 영상의 예상 변화량은 $\hat m_k(x)-x=(b_k-b_0)+(\beta_k-1)(x-b_0)$이다. 모든 영상에 공통인 이동량 $b_k-b_0$은 변화 분산에서 사라진다. Test 원본 마진 분산을 $v_{0,d}^Q=\operatorname{Var}_{i\sim Q}(x_i)$로 두고 전체분산법칙을 적용하면
+**Theorem 1. 원본 마진 분산 차이에 따른 보정.** 손상 경로 $a$와 소견 $d$를 고정한다. Train과 Test의 원본 마진 분산을 각각 $v_{0,d}^T>0$과 $v_{0,d}^Q$로 둔다. 각 단계에서 두 집합에 동일한 조건부 모형을 적용한다. 손상 마진의 조건부 평균은 $\hat m_k(x)=b_k+\beta_k(x-b_0)$이고 조건부 분산은 모든 원본 마진에서 $s_k^2$로 일정하다. $M_a=\overline{\Sigma_{\Delta,a,k}}$일 때 두 집합의 마진 변화 분산 예측값은 다음과 같다.
+
+$$
+\begin{aligned}
+\widehat V_{a,d}^{T}
+&=h_d^\top M_a h_d,\\
+\widehat V_{a,d}^{Q}
+&=h_d^\top M_a h_d+
+\overline{(\beta_{a,k,d}-1)^2}\,(v_{0,d}^{Q}-v_{0,d}^{T}).
+\end{aligned}
+$$
+
+**Proof.** 원본 마진 $x$에서 예상 변화량은 $\hat m_k(x)-x=(b_k-b_0)+(\beta_k-1)(x-b_0)$이다. 영상 간 분산을 구하면 공통 이동량 $b_k-b_0$은 사라진다. Test에서 $v_{0,d}^Q=\operatorname{Var}_{i\sim Q}(x_i)$이므로 마진 변화량에 전체분산법칙을 적용하면 다음 식을 얻는다.
 
 $$
 \widehat V_k^Q
@@ -191,17 +203,7 @@ $$
 =(\beta_k-1)^2v_{0,d}^Q+s_k^2.
 $$
 
-첫 항은 영상별 예상 변화량의 분산이고, 둘째 항은 원본 마진이 주어졌을 때 남는 분산이다. 3.5.2절에서 구한 Train의 변화 분산도 같은 형태이므로 두 값의 차이는 $(\beta_k-1)^2(v_{0,d}^Q-v_{0,d}^T)$이다. 손상 경로와 소견 첨자를 복원하고 $M_a=\overline{\Sigma_{\Delta,a,k}}$로 두면 다음 두 식을 얻는다.
-
-$$
-\boxed{\begin{aligned}
-\widehat V_{a,d}^{T}
-&=h_d^\top M_a h_d,\\
-\widehat V_{a,d}^{Q}
-&=h_d^\top M_a h_d+
-\overline{(\beta_{a,k,d}-1)^2}\,(v_{0,d}^{Q}-v_{0,d}^{T}).
-\end{aligned}}
-$$
+첫 항은 영상별 예상 변화량의 분산이고, 둘째 항은 원본 마진이 주어졌을 때의 잔차 분산이다. Train에서도 같은 식이 성립하므로 두 예측값의 차이는 $(\beta_k-1)^2(v_{0,d}^Q-v_{0,d}^T)$이다. 3.5.1절에서 Train의 단계별 변화 분산은 $h_d^\top\Sigma_{\Delta,a,k}h_d$이다. 이를 중간 19단계에 걸쳐 평균하면 $h_d^\top M_a h_d$가 되고, 단계별 차이를 평균하면 두 번째 식의 보정항을 얻는다.
 
 두 집합의 원본 마진 분산이 같으면 두 예측값이 일치한다. 기울기가 1에 가까운 단계일수록 원본 분산 차이의 영향은 작다. 기울기가 0에 가까운 단계에서는 그 차이가 거의 그대로 반영된다.
 
@@ -220,12 +222,12 @@ $$
 Train 기준에서는 $F_k$를 분포 $T$에 대해 적분한다. 이는 3.5.2절의 결합분포에서 $P(X\ge0,Y_k<0)+P(X<0,Y_k\ge0)$를 구하는 것과 같다. 조건부 판정 반전율은 각 Test 영상의 실제 출발 위치에서 같은 확률을 구해 평균한다.
 
 $$
-\boxed{\begin{aligned}
+\begin{aligned}
 \widehat F_k^T&=\mathbb E_{X\sim T}[F_k(X)],&
 \widehat F^T&=\overline{\widehat F_k^T},\\
 \widehat F_k^Q&=\frac1{N_Q}\sum_{i=1}^{N_Q}F_k(x_i),&
 \widehat F^Q&=\overline{\widehat F_k^Q}.
-\end{aligned}}
+\end{aligned}
 $$
 
 변화량의 분산에서 사라졌던 공통 이동량이 여기서는 $\hat m_{ik}$를 통해 작용한다. 예를 들어 원본에서 양성인 두 영상의 예상 손상 마진이 각각 $0$과 $2s_k$이면 판정 반전 확률은 각각 50%와 약 2.28%다. 같은 이동을 겪더라도 경계 부근에 영상이 얼마나 모여 있는지에 따라 반전율이 달라진다.
@@ -259,19 +261,17 @@ $$
 \Phi\!\left(\frac{\beta_k(x_i-x_j)}{\sqrt{2}\,s_k}\right)}{W}.
 $$
 
-$x_i>x_j$인 한 쌍을 보자. 손상으로 순서가 바뀌면 $i$를 양성으로 보는 방향에서 $\omega_{ij}$만큼 잃고 반대 방향에서 $\omega_{ji}$만큼 얻는다. 순손실은 $\omega_{ij}-\omega_{ji}=p_i-p_j$이다. 원본 마진이 같으면 두 가중치도 같아 저하량에 대한 기여는 0이다.
-
-따라서 원본 마진이 $x,x'$인 두 영상의 양방향 기여를 합친 기대 손실은 다음과 같다.
+**Theorem 2. 가중 AUROC 저하의 영상 쌍별 분해.** 단계 $k$에서 원본 마진이 주어졌을 때 각 영상의 잔차가 서로 독립이고 공통 분포 $\mathcal N(0,s_k^2)$를 따르며 $s_k>0$이라고 가정한다. 원본 마진에 대해 단조 증가하는 함수 $p$로 정한 가중치를 손상 후에도 고정한다. 원본 마진이 $x,x'$인 한 쌍에서 양방향 기여를 합한 기대 손실은 다음과 같다.
 
 $$
 G_k(x,x')=\lvert p(x)-p(x')\rvert\,
 \Phi\!\left(-\frac{\beta_k\lvert x-x'\rvert}{\sqrt{2}\,s_k}\right).
 $$
 
-Train 기준에서는 $X,X'$를 $T$에서 독립적으로 추출하고 $\bar p_T=\mathbb E_{X\sim T}[p(X)]$로 둔다. 두 영상이 독립이므로 한 방향의 기대 가중치는 $\bar p_T(1-\bar p_T)$이고 양방향의 합은 그 두 배다. Test에서는 서로 다른 두 영상을 한 번씩 합산하고, 분모 $W$에는 그 쌍의 양방향 가중치를 모두 포함한다.
+Train에서는 $X,X'$를 $T$에서 독립적으로 추출하고 $\bar p_T=\mathbb E_{X\sim T}[p(X)]$로 둔다. $0<\bar p_T<1$이고 $W>0$일 때 Train 기준과 Test 원본 마진을 반영한 AUROC 저하 예측값은 다음과 같다.
 
 $$
-\boxed{\begin{aligned}
+\begin{aligned}
 \widehat{\Delta A}_k^T
 &=\frac{\mathbb E_{(X,X')\sim T\otimes T}[G_k(X,X')]}
 {2\bar p_T(1-\bar p_T)},&
@@ -279,10 +279,14 @@ $$
 \widehat{\Delta A}_k^Q
 &=\frac{1}{W}\sum_{i<j}G_k(x_i,x_j),&
 \widehat{\Delta A}^Q&=\overline{\widehat{\Delta A}_k^Q}.
-\end{aligned}}
+\end{aligned}
 $$
 
-여기서 $\widehat{\Delta A}_k^Q=\widehat A_0^Q-\widehat A_k^Q$이다. Table 4A의 ‘Train AUROC 저하’와 ‘가중 AUROC 저하’는 같은 함수 $p$를 사용한다. 두 예측에서 달라지는 것은 원본 마진 간격과 양성 가중치를 계산할 때 쓰는 영상 쌍의 분포다. 두 저하 예측값은 모두 0 이상이다.
+여기서 $\widehat{\Delta A}_k^Q=\widehat A_0^Q-\widehat A_k^Q$이다. 두 예측값은 모두 0 이상이다.
+
+**Proof.** $x_i>x_j$인 영상 쌍의 순서가 바뀌면 $i$를 양성으로 보는 방향에서 $\omega_{ij}$만큼 잃고 반대 방향에서 $\omega_{ji}$만큼 얻는다. 두 방향의 가중치 차이는 $\omega_{ij}-\omega_{ji}=p_i-p_j$이다. 여기에 순서 반전 확률 $\Phi(-\beta_k(x_i-x_j)/(\sqrt{2}\,s_k))$을 곱하면 기대 손실을 얻는다. $x_i<x_j$이면 두 영상의 역할을 바꾸고, $x_i=x_j$이면 양방향 가중치가 같아 순손실이 0이다. 따라서 세 경우 모두 영상 쌍의 기대 손실은 $G_k(x_i,x_j)$이다.
+
+Test에서는 각 쌍을 $i<j$에 대해 한 번씩 합산하고 양방향 가중치의 총합 $W$로 나눈다. Train에서는 두 영상이 독립이므로 한 방향의 기대 가중치가 $\bar p_T(1-\bar p_T)$이고 양방향의 합은 그 두 배다. $G_k$가 항상 0 이상이고 두 분모가 양수이므로 단계별 저하량과 그 평균도 0 이상이다.
 
 **Train 기댓값의 계산.** $v_k>0$일 때 $Z=(X-b_0)/\sqrt{v_0^T}$, $r_k=c_k/\sqrt{v_0^T v_k}$로 둔다. 한 영상의 $Z$를 고정하면 독립적으로 뽑은 상대 영상보다 마진이 클 확률은 원본에서 $\Phi(Z)$, 손상 후에는 $\Phi(r_k Z/\sqrt{2-r_k^2})$이다. 방향별 가중치 $p(X)(1-p(X'))$를 전개하면 $p(X)p(X')$가 곱해진 항은 두 영상의 순서를 바꿀 때 부호가 뒤집혀 기댓값이 0이다. 따라서 Train 저하량은 다음 일차원 적분으로 계산할 수 있다.
 
@@ -293,7 +297,7 @@ p(X)\left\{\Phi(Z)-\Phi\!\left(\frac{r_k Z}{\sqrt{2-r_k^2}}\right)\right\}
 \right]}{\bar p_T(1-\bar p_T)}.
 $$
 
-**잔차 분산이 0인 단계.** $s_k=0$이면 $\hat m_k(x)$의 부호로 판정하고 $g(\hat m_k(x)-\hat m_k(x'))$로 순서와 동점을 처리한다. $v_k=0$이면 모든 손상 마진이 같아 손상 후 AUROC는 0.5다. Downscaling에서 모델 입력 해상도와 같은 단계는 원본 임베딩을 재사용하므로 두 입력 조건에서 세 변화량이 모두 0이다.
+**잔차 분산이 0인 단계.** $s_k=0$이면 $\hat m_k(x)\ge 0$일 때 양성으로 판정하고 $g(\hat m_k(x)-\hat m_k(x'))$로 순서와 동점을 처리한다. 이때 $G_k(x,x')$의 $\Phi$ 항은 $g(-\beta_k\lvert x-x'\rvert)$로 대체한다. $v_k=0$이면 모든 손상 마진이 같아 손상 후 AUROC는 0.5다. Downscaling에서 모델 입력 해상도와 같은 단계는 원본 임베딩을 재사용하므로 두 입력 조건에서 세 변화량이 모두 0이다.
 
 # 4. Experimental Setup
 
@@ -301,7 +305,7 @@ $$
 
 CheXzero [9], BioViL [10], BioViL-T [11], CXR-CLIP-R50과 CXR-CLIP-SwinT [12]를 사용한다. 다섯 모델은 영상과 텍스트 임베딩의 내적으로 소견을 판정하며 인코더, 입력 크기, 임베딩 차원이 다르다. BioViL-T에는 단일 영상을 입력한다. 모델별 구성은 Table 1A에 정리한다.
 
-MIMIC-CXR [7]의 공식 Train에서 AP·PA 정면 영상 237,972장(63,169명, 213,365건의 검사)을 사용한다. 추정 단위는 영상이다. 영상마다 원본과 9개 경로의 손상 영상을 짝지으며, 각 모델에 같은 영상과 손상 조건을 적용한다.
+MIMIC-CXR [7]의 영상, 메타데이터와 공식 분할은 PhysioNet이 배포한 [MIMIC-CXR-JPG v2.1.0](https://physionet.org/content/mimic-cxr-jpg/2.1.0/)에서 가져왔다. 공식 Train 분할에서 영상 메타데이터의 ViewPosition이 AP 또는 PA인 정면 영상 237,972장(63,169명, 213,365건의 검사)을 사용한다. 추정 단위는 영상이다. 영상마다 원본과 9개 경로의 손상 영상을 짝지으며, 각 모델에 같은 영상과 손상 조건을 적용한다.
 
 ## 4.2 Estimation on MIMIC Train
 
@@ -317,7 +321,9 @@ MIMIC Train에서 9개 경로의 원본($k=0$), 중간 단계($k=1,\ldots,19$), 
 
 ### 4.4.1 MIMIC-CXR Test and NIH ChestX-ray14 Test
 
-MIMIC Train에서 추정한 관계를 MIMIC Test의 새 환자 영상과 NIH Test의 외부 영상에 적용한다. 각 평가 집합의 소견에 대해 Train 통계만 사용한 예측과 Test 원본 마진을 반영한 예측을 모두 계산한 뒤 손상 결과와 대조한다. MIMIC Test는 Train과 같은 AP·PA 기준을 적용하며 두 집합의 환자 중복은 0명이다. MIMIC의 공식 검증 분할은 제외한다. NIH [8]는 공식 Test 목록을 사용하며 영상 ID를 원본 메타데이터의 Patient ID에 연결해 환자 수를 집계했다.
+MIMIC Train에서 추정한 관계를 MIMIC Test의 새 환자 영상과 NIH Test의 외부 영상에 적용한다. 각 평가 집합의 소견에 대해 Train 통계만 사용한 예측과 Test 원본 마진을 반영한 예측을 모두 계산한 뒤 손상 결과와 대조한다. MIMIC-CXR-JPG의 공식 Test 분할에는 Train과 같은 AP·PA 기준을 적용한다. 두 집합의 환자 중복은 0명이며 공식 검증 분할은 제외한다.
+
+외부 검증에는 Wang 등 [8]의 ChestX-ray8을 14개 소견으로 확장한 [NIH ChestX-ray14](https://nihcc.app.box.com/v/ChestXray-NIHCC)를 사용한다. 공식 Test 목록의 영상 25,596장 전체를 평가하며, 영상 ID를 메타데이터의 Patient ID에 연결해 환자 2,797명을 확인했다.
 
 **Table 1. Models and datasets**
 
@@ -379,9 +385,9 @@ NIH의 Effusion을 Pleural Effusion에 대응시킨다. 공통 집합은 두 데
 
 소견별 긍정 10개와 부정 10개의 프롬프트를 사용하고 No Finding은 순위에서 제외한다. MIMIC 전체 13개, NIH 전체 14개, 두 데이터셋의 공통 소견 각각 7개, NIH 고유 7개를 별도로 평가한다. 무작위 Top-3 일치율은 각각 23.0769%, 21.4286%, 42.8571%다. 공통 소견에는 동일한 법선을 사용한다.
 
-분류 평가에는 각 데이터셋의 소견 라벨을 사용한다. MIMIC-CXR은 CheXpert labeler의 값이 1인 경우를 양성으로, 불확실·미기재를 포함한 나머지를 비양성으로 묶는다. NIH는 공식 Finding Labels를 사용한다.
+MIMIC-CXR-JPG v2.1.0에서 제공하는 검사 단위 CheXpert 라벨을 검사 ID로 해당 검사의 각 영상에 연결한다. 소견별 라벨이 1이면 양성으로, 불확실·미기재를 포함한 나머지는 비양성으로 분류한다. NIH ChestX-ray14에서는 영상별 Finding Labels에 해당 소견이 포함되면 양성으로 분류한다.
 
-두 AUROC 저하 예측에 공통으로 적용한 $1/\tau$는 CheXzero 79.4570, CXR-CLIP-R50 23.4761, CXR-CLIP-SwinT 24.1571이다. 세 값은 각각의 체크포인트에서 구했다. BioViL은 [10]의 $\tau=0.5$를 적용했다. **BioViL-T는 동일한 $\tau=0.5$를 가정했다.** 온도는 두 방법의 양성 가중치 계산에만 사용한다.
+Train 기준과 Test 원본 마진을 반영한 AUROC 저하 예측에서 모델별 온도 $\tau$는 양성 가중치 $p(x)$를 계산할 때만 사용한다. 체크포인트에서 구한 $1/\tau$는 CheXzero 79.4570, CXR-CLIP-R50 23.4761, CXR-CLIP-SwinT 24.1571이다. BioViL의 양성 가중치 계산에는 원 논문 [10]의 영상·언어 대조학습 온도 $\tau_2=0.5$를 적용했다. **BioViL-T에는 BioViL과 같은 $\tau=0.5$를 가정했다.**
 
 ## 4.6 Evaluation Protocol
 
@@ -654,23 +660,22 @@ MIMIC Train에서 추정한 손상 전후의 관계에 Test 원본 마진을 반
 # References
 
 1. Radford et al. [Learning Transferable Visual Models From Natural Language Supervision](https://proceedings.mlr.press/v139/radford21a.html). ICML, 2021.
-2. Liang et al. [Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning](https://arxiv.org/abs/2203.02053). NeurIPS, 2022.
+2. Liang et al. [Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/702f4db7543a7432431df588d57bc7c9-Abstract-Conference.html). NeurIPS, 2022.
 3. Chowers et al. [Is the Modality Gap a Bug or a Feature? A Robustness Perspective](https://openaccess.thecvf.com/content/CVPR2026/papers/Chowers_Is_the_Modality_Gap_a_Bug_or_a_Feature_A_CVPR_2026_paper.pdf). CVPR, 2026.
 4. Bao et al. [Mint: A Simple Test-Time Adaptation of Vision-Language Models against Common Corruptions](https://proceedings.neurips.cc/paper_files/paper/2025/file/54df19dc823e2cacff6d26640bac6c10-Paper-Conference.pdf). NeurIPS, 2025.
-5. Hendrycks and Dietterich. [Benchmarking Neural Network Robustness to Common Corruptions and Perturbations](https://arxiv.org/abs/1903.12261). ICLR, 2019.
-6. Garg et al. [Leveraging Unlabeled Data to Predict Out-of-Distribution Performance](https://arxiv.org/abs/2201.04234). ICLR, 2022.
+5. Hendrycks and Dietterich. [Benchmarking Neural Network Robustness to Common Corruptions and Perturbations](https://openreview.net/forum?id=HJz6tiCqYm). ICLR, 2019.
+6. Garg et al. [Leveraging Unlabeled Data to Predict Out-of-Distribution Performance](https://openreview.net/forum?id=o_HsiMPYh_x). ICLR, 2022.
 7. Johnson et al. [MIMIC-CXR, a De-identified Publicly Available Database of Chest Radiographs with Free-text Reports](https://pubmed.ncbi.nlm.nih.gov/31831740/). Scientific Data, 2019.
-8. Wang et al. [ChestX-ray8: Hospital-scale Chest X-ray Database and Benchmarks on Weakly-Supervised Classification and Localization of Common Thorax Diseases](https://arxiv.org/abs/1705.02315). CVPR, 2017.
+8. Wang et al. [ChestX-ray8: Hospital-scale Chest X-ray Database and Benchmarks on Weakly-Supervised Classification and Localization of Common Thorax Diseases](https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf). CVPR, 2017.
 9. Tiu et al. [Expert-level Detection of Pathologies from Unannotated Chest X-ray Images via Self-supervised Learning](https://pubmed.ncbi.nlm.nih.gov/36109605/). Nature Biomedical Engineering, 2022.
 10. Boecking et al. [Making the Most of Text Semantics to Improve Biomedical Vision–Language Processing](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136960001.pdf). ECCV, 2022.
-11. Bannur et al. [Learning to Exploit Temporal Structure for Biomedical Vision-Language Processing](https://arxiv.org/abs/2301.04558). CVPR, 2023.
-12. You et al. [CXR-CLIP: Toward Large Scale Chest X-ray Language-Image Pre-training](https://arxiv.org/abs/2310.13292). MICCAI, 2023.
-13. Imam et al. [On the Robustness of Medical Vision-Language Models: Are they Truly Generalizable?](https://arxiv.org/abs/2505.15425). MIUA, 2025.
+11. Bannur et al. [Learning to Exploit Temporal Structure for Biomedical Vision-Language Processing](https://openaccess.thecvf.com/content/CVPR2023/papers/Bannur_Learning_To_Exploit_Temporal_Structure_for_Biomedical_Vision-Language_Processing_CVPR_2023_paper.pdf). CVPR, 2023.
+12. You et al. [CXR-CLIP: Toward Large Scale Chest X-ray Language-Image Pre-training](https://doi.org/10.1007/978-3-031-43895-0_10). MICCAI, LNCS 14221, 101–111, 2023.
+13. Imam et al. [On the Robustness of Medical Vision-Language Models: Are They Truly Generalizable?](https://doi.org/10.1007/978-3-031-98688-8_17). MIUA 2025, LNCS 15916, 233–256, 2026.
 14. Wang et al. [Implicit Semantic Data Augmentation for Deep Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/15f99f2165aa8c86c9dface16fefd281-Abstract.html). NeurIPS, 2019.
 15. Lu et al. [Prompt Distribution Learning](https://openaccess.thecvf.com/content/CVPR2022/papers/Lu_Prompt_Distribution_Learning_CVPR_2022_paper.pdf). CVPR, 2022.
-16. Baumann et al. [Post-hoc Probabilistic Vision-Language Models](https://openreview.net/pdf?id=XLiUcvHfzS). ICLR, 2026.
-17. Robbins et al. [Will It Zero-Shot? Predicting Zero-Shot Classification Performance For Arbitrary Queries](https://arxiv.org/abs/2601.17535). IEEE ICDM Workshops, 2025.
-18. Flühmann et al. [Label-free Estimation of Clinically Relevant Performance Metrics under Distribution Shifts](https://arxiv.org/abs/2507.22776). UNSURE at MICCAI, 2025.
+16. Baumann et al. [Post-hoc Probabilistic Vision-Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8d35d225230a9d77b29c1dd300e48ad9-Abstract-Conference.html). ICLR, 2026.
+17. Robbins et al. [Will It Zero-Shot?: Predicting Zero-Shot Classification Performance for Arbitrary Queries](https://doi.org/10.1109/ICDMW69685.2025.00181). IEEE ICDM Workshops, 1513–1523, 2025.
+18. Flühmann et al. [Label-Free Estimation of Clinically Relevant Performance Metrics Under Distribution Shifts](https://doi.org/10.1007/978-3-032-06593-3_8). UNSURE at MICCAI 2025, LNCS 16166, 81–90, 2026.
 19. Hanley and McNeil. [The Meaning and Use of the Area under a Receiver Operating Characteristic (ROC) Curve](https://pubmed.ncbi.nlm.nih.gov/7063747/). Radiology 143(1), 29–36, 1982.
-20. Lionetti et al. [Clinical Uncertainty Impacts Machine Learning Evaluations](https://arxiv.org/abs/2509.22242). ML4H, Findings Track, 2025.
-21. Tu et al. [An Empirical Study Into What Matters for Calibrating Vision-Language Models](https://proceedings.mlr.press/v235/tu24a.html). ICML, 2024.
+20. Tu et al. [An Empirical Study Into What Matters for Calibrating Vision-Language Models](https://proceedings.mlr.press/v235/tu24a.html). ICML, 2024.
