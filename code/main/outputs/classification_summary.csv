@@ -1,49 +1,29 @@
 study,source,target,cohort,method,outcome,rho_pooled45,valid,positive,rho,models
-main,mimic_train,mimic_test,full,Clean Margin,auc_drop,0.21428571428571427,45,33,0.12087912087912088,5
-main,mimic_train,mimic_test,full,Clean Margin,correct_to_wrong,0.005494505494505494,45,23,-0.016483516483516484,5
-main,mimic_train,mimic_test,full,Clean Margin,flip,-0.3021978021978022,45,11,-0.40659340659340654,5
-main,mimic_train,mimic_test,full,Clean Margin,relative_drop,0.13736263736263735,45,29,0.13186813186813187,5
-main,mimic_train,mimic_test,full,Clean Variance,auc_drop,0.14835164835164835,45,33,0.12637362637362637,5
-main,mimic_train,mimic_test,full,Clean Variance,correct_to_wrong,0.12087912087912088,45,29,0.10989010989010989,5
-main,mimic_train,mimic_test,full,Clean Variance,flip,-0.13736263736263735,45,14,-0.13736263736263735,5
-main,mimic_train,mimic_test,full,Clean Variance,relative_drop,0.0934065934065934,45,31,0.010989010989010988,5
-main,mimic_train,mimic_test,full,Displacement Variance,auc_drop,0.1758241758241758,45,33,0.18131868131868134,5
-main,mimic_train,mimic_test,full,Displacement Variance,correct_to_wrong,0.30769230769230765,45,31,0.2582417582417582,5
-main,mimic_train,mimic_test,full,Displacement Variance,flip,0.049450549450549455,45,27,0.08241758241758242,5
-main,mimic_train,mimic_test,full,Displacement Variance,relative_drop,0.14835164835164835,45,30,0.021978021978021976,5
-main,mimic_train,mimic_test,full,Mean Covariance,auc_drop,0.18131868131868134,45,32,0.17032967032967034,5
-main,mimic_train,mimic_test,full,Mean Covariance,correct_to_wrong,0.16483516483516483,45,30,0.16483516483516483,5
-main,mimic_train,mimic_test,full,Mean Covariance,flip,-0.016483516483516484,45,20,0.04395604395604395,5
-main,mimic_train,mimic_test,full,Mean Covariance,relative_drop,0.09890109890109891,45,29,0.08241758241758242,5
-main,mimic_train,mimic_test,full,Observed RMS,auc_drop,0.1758241758241758,45,32,0.22527472527472525,5
-main,mimic_train,mimic_test,full,Observed RMS,correct_to_wrong,0.26373626373626374,45,33,0.15384615384615383,5
-main,mimic_train,mimic_test,full,Observed RMS,flip,0.35714285714285715,45,38,0.23626373626373626,5
-main,mimic_train,mimic_test,full,Observed RMS,relative_drop,0.13736263736263735,45,33,0.12087912087912088,5
-main,mimic_train,mimic_test,full,Observed Variance,auc_drop,0.35714285714285715,45,42,0.4230769230769231,5
-main,mimic_train,mimic_test,full,Observed Variance,correct_to_wrong,0.35714285714285715,45,33,0.42857142857142855,5
-main,mimic_train,mimic_test,full,Observed Variance,flip,0.07692307692307691,45,27,0.049450549450549455,5
-main,mimic_train,mimic_test,full,Observed Variance,relative_drop,0.3021978021978022,45,39,0.34065934065934067,5
-main,mimic_train,nih_test,full,Clean Margin,auc_drop,0.2835164835164835,45,34,0.2835164835164835,5
-main,mimic_train,nih_test,full,Clean Margin,correct_to_wrong,0.006593406593406593,45,23,-0.07252747252747253,5
-main,mimic_train,nih_test,full,Clean Margin,flip,-0.16483516483516483,45,13,-0.1032967032967033,5
-main,mimic_train,nih_test,full,Clean Margin,relative_drop,0.16923076923076924,45,37,0.14285714285714285,5
-main,mimic_train,nih_test,full,Clean Variance,auc_drop,0.22637362637362637,45,34,0.22637362637362637,5
-main,mimic_train,nih_test,full,Clean Variance,correct_to_wrong,0.12087912087912088,45,30,0.07692307692307693,5
-main,mimic_train,nih_test,full,Clean Variance,flip,-0.02417582417582418,45,21,-0.02417582417582418,5
-main,mimic_train,nih_test,full,Clean Variance,relative_drop,0.15604395604395604,45,33,0.2527472527472528,5
-main,mimic_train,nih_test,full,Displacement Variance,auc_drop,0.2,45,36,0.27472527472527475,5
-main,mimic_train,nih_test,full,Displacement Variance,correct_to_wrong,0.08131868131868132,45,27,0.054945054945054944,5
-main,mimic_train,nih_test,full,Displacement Variance,flip,0.14725274725274726,45,28,0.14725274725274726,5
-main,mimic_train,nih_test,full,Displacement Variance,relative_drop,0.2043956043956044,45,34,0.23956043956043957,5
-main,mimic_train,nih_test,full,Mean Covariance,auc_drop,0.14285714285714285,45,37,0.26593406593406593,5
-main,mimic_train,nih_test,full,Mean Covariance,correct_to_wrong,0.04615384615384615,45,25,0.006593406593406593,5
-main,mimic_train,nih_test,full,Mean Covariance,flip,0.032967032967032975,45,25,0.08131868131868132,5
-main,mimic_train,nih_test,full,Mean Covariance,relative_drop,0.16483516483516483,45,32,0.221978021978022,5
-main,mimic_train,nih_test,full,Observed RMS,auc_drop,0.17362637362637365,45,31,0.24395604395604395,5
-main,mimic_train,nih_test,full,Observed RMS,correct_to_wrong,0.02417582417582418,45,24,0.1076923076923077,5
-main,mimic_train,nih_test,full,Observed RMS,flip,0.4065934065934066,45,41,0.4197802197802198,5
-main,mimic_train,nih_test,full,Observed RMS,relative_drop,0.24395604395604395,45,33,0.2923076923076923,5
-main,mimic_train,nih_test,full,Observed Variance,auc_drop,0.27472527472527475,45,39,0.2967032967032967,5
-main,mimic_train,nih_test,full,Observed Variance,correct_to_wrong,0.06373626373626373,45,26,0.02857142857142857,5
-main,mimic_train,nih_test,full,Observed Variance,flip,0.08131868131868132,45,25,0.16483516483516483,5
-main,mimic_train,nih_test,full,Observed Variance,relative_drop,0.23956043956043957,45,38,0.23956043956043957,5
+main,mimic_train,mimic_test,full,Conditional Flip Rate,auc_drop,-0.14835164835164835,45,13,-0.14835164835164835,5
+main,mimic_train,mimic_test,full,Conditional Flip Rate,correct_to_wrong,0.14835164835164835,45,28,0.049450549450549455,5
+main,mimic_train,mimic_test,full,Conditional Flip Rate,flip,0.9725274725274725,45,45,0.9725274725274725,5
+main,mimic_train,mimic_test,full,Conditional Flip Rate,relative_drop,-0.07142857142857142,45,19,-0.07142857142857142,5
+main,mimic_train,mimic_test,full,Conditional Margin Variance,auc_drop,0.3516483516483516,45,41,0.4010989010989011,5
+main,mimic_train,mimic_test,full,Conditional Margin Variance,correct_to_wrong,0.3516483516483516,45,37,0.2747252747252747,5
+main,mimic_train,mimic_test,full,Conditional Margin Variance,flip,0.06043956043956044,45,27,0.021978021978021976,5
+main,mimic_train,mimic_test,full,Conditional Margin Variance,relative_drop,0.30769230769230765,45,37,0.22527472527472525,5
+main,mimic_train,mimic_test,full,Train AUROC Drop,auc_drop,0.23626373626373626,45,37,0.23076923076923078,5
+main,mimic_train,mimic_test,full,Train Flip Rate,flip,0.6538461538461539,45,38,0.46703296703296704,5
+main,mimic_train,mimic_test,full,Weighted AUROC Drop,auc_drop,0.26373626373626374,45,40,0.26373626373626374,5
+main,mimic_train,mimic_test,full,Weighted AUROC Drop,correct_to_wrong,0.46703296703296704,45,37,0.45604395604395603,5
+main,mimic_train,mimic_test,full,Weighted AUROC Drop,flip,-0.016483516483516484,45,22,-0.13736263736263735,5
+main,mimic_train,mimic_test,full,Weighted AUROC Drop,relative_drop,0.22527472527472525,45,34,0.21428571428571427,5
+main,mimic_train,nih_test,full,Conditional Flip Rate,auc_drop,0.054945054945054944,45,24,0.054945054945054944,5
+main,mimic_train,nih_test,full,Conditional Flip Rate,correct_to_wrong,0.006593406593406593,45,23,0.14725274725274726,5
+main,mimic_train,nih_test,full,Conditional Flip Rate,flip,0.9384615384615385,45,45,0.9428571428571428,5
+main,mimic_train,nih_test,full,Conditional Flip Rate,relative_drop,0.16923076923076924,45,28,0.16923076923076924,5
+main,mimic_train,nih_test,full,Conditional Margin Variance,auc_drop,0.23076923076923075,45,38,0.23076923076923075,5
+main,mimic_train,nih_test,full,Conditional Margin Variance,correct_to_wrong,0.09010989010989012,45,27,-0.04175824175824176,5
+main,mimic_train,nih_test,full,Conditional Margin Variance,flip,0.14285714285714285,45,30,0.18681318681318684,5
+main,mimic_train,nih_test,full,Conditional Margin Variance,relative_drop,0.26153846153846155,45,35,0.24835164835164836,5
+main,mimic_train,nih_test,full,Train AUROC Drop,auc_drop,0.1076923076923077,45,29,0.1032967032967033,5
+main,mimic_train,nih_test,full,Train Flip Rate,flip,0.5384615384615385,45,43,0.5252747252747253,5
+main,mimic_train,nih_test,full,Weighted AUROC Drop,auc_drop,0.1824175824175824,45,30,0.0989010989010989,5
+main,mimic_train,nih_test,full,Weighted AUROC Drop,correct_to_wrong,-0.054945054945054944,45,19,-0.054945054945054944,5
+main,mimic_train,nih_test,full,Weighted AUROC Drop,flip,-0.04615384615384615,45,19,-0.04615384615384615,5
+main,mimic_train,nih_test,full,Weighted AUROC Drop,relative_drop,0.11208791208791209,45,32,0.1032967032967033,5

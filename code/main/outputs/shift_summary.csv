@@ -1,41 +1,6 @@
-study,source,target,cohort,method,outcome,shift_rho,valid_models,shift_mae
-main,mimic_train,mimic_test,common7,Clean Margin,normalized_change,NA,0,0.9135802469135802
-main,mimic_train,mimic_test,common7,Clean Margin,variance,NA,0,0.6208112874779541
-main,mimic_train,mimic_test,common7,Clean Variance,normalized_change,NA,0,0.9135802469135802
-main,mimic_train,mimic_test,common7,Clean Variance,variance,NA,0,0.6208112874779541
-main,mimic_train,mimic_test,common7,Displacement Variance,normalized_change,0.27398655147571355,5,0.9488536155202821
-main,mimic_train,mimic_test,common7,Displacement Variance,variance,0.4781585883331776,5,0.5714285714285715
-main,mimic_train,mimic_test,common7,Mean Covariance,normalized_change,NA,0,0.9135802469135802
-main,mimic_train,mimic_test,common7,Mean Covariance,variance,NA,0,0.6208112874779541
-main,mimic_train,mimic_test,full,Clean Margin,normalized_change,NA,0,2.03988603988604
-main,mimic_train,mimic_test,full,Clean Margin,variance,NA,0,1.242165242165242
-main,mimic_train,mimic_test,full,Clean Variance,normalized_change,NA,0,2.03988603988604
-main,mimic_train,mimic_test,full,Clean Variance,variance,NA,0,1.242165242165242
-main,mimic_train,mimic_test,full,Displacement Variance,normalized_change,0.337193980840921,5,2.0018993352326686
-main,mimic_train,mimic_test,full,Displacement Variance,variance,0.6364158263741213,5,0.8584995251661919
-main,mimic_train,mimic_test,full,Mean Covariance,normalized_change,NA,0,2.03988603988604
-main,mimic_train,mimic_test,full,Mean Covariance,variance,NA,0,1.242165242165242
-main,mimic_train,nih_test,common7,Clean Margin,normalized_change,NA,0,0.8218694885361553
-main,mimic_train,nih_test,common7,Clean Margin,variance,NA,0,0.6031746031746033
-main,mimic_train,nih_test,common7,Clean Variance,normalized_change,NA,0,0.8218694885361553
-main,mimic_train,nih_test,common7,Clean Variance,variance,NA,0,0.6031746031746033
-main,mimic_train,nih_test,common7,Displacement Variance,normalized_change,0.3044242958361461,5,0.818342151675485
-main,mimic_train,nih_test,common7,Displacement Variance,variance,0.37109463520795216,5,0.744268077601411
-main,mimic_train,nih_test,common7,Mean Covariance,normalized_change,NA,0,0.8218694885361553
-main,mimic_train,nih_test,common7,Mean Covariance,variance,NA,0,0.6031746031746033
-main,mimic_train,nih_test,full,Clean Margin,normalized_change,NA,0,2.0758377425044094
-main,mimic_train,nih_test,full,Clean Margin,variance,NA,0,1.162257495590829
-main,mimic_train,nih_test,full,Clean Variance,normalized_change,NA,0,2.0758377425044094
-main,mimic_train,nih_test,full,Clean Variance,variance,NA,0,1.162257495590829
-main,mimic_train,nih_test,full,Displacement Variance,normalized_change,0.2894257100957996,5,2.019400352733686
-main,mimic_train,nih_test,full,Displacement Variance,variance,0.49223774861041786,5,1.402116402116402
-main,mimic_train,nih_test,full,Mean Covariance,normalized_change,NA,0,2.0758377425044094
-main,mimic_train,nih_test,full,Mean Covariance,variance,NA,0,1.162257495590829
-main,mimic_train,nih_test,nih_only7,Clean Margin,normalized_change,NA,0,1.2063492063492065
-main,mimic_train,nih_test,nih_only7,Clean Margin,variance,NA,0,0.5149911816578484
-main,mimic_train,nih_test,nih_only7,Clean Variance,normalized_change,NA,0,1.2063492063492065
-main,mimic_train,nih_test,nih_only7,Clean Variance,variance,NA,0,0.5149911816578484
-main,mimic_train,nih_test,nih_only7,Displacement Variance,normalized_change,0.17563402179040005,5,1.27336860670194
-main,mimic_train,nih_test,nih_only7,Displacement Variance,variance,0.4701575220690214,5,0.6102292768959435
-main,mimic_train,nih_test,nih_only7,Mean Covariance,normalized_change,NA,0,1.2063492063492065
-main,mimic_train,nih_test,nih_only7,Mean Covariance,variance,NA,0,0.5149911816578484
+study,source,target,cohort,method,outcome,shift_rho,valid_models,shift_mae,fixed_mae
+main,mimic_train,mimic_test,common7,Conditional Margin Variance,variance,0.8210568158534617,5,0.2574955908289242,0.6208112874779541
+main,mimic_train,mimic_test,full,Conditional Margin Variance,variance,0.869237334269614,5,0.5280151946818613,1.242165242165242
+main,mimic_train,nih_test,common7,Conditional Margin Variance,variance,0.6003532677887128,5,0.54320987654321,0.6031746031746033
+main,mimic_train,nih_test,full,Conditional Margin Variance,variance,0.6687428265994111,5,1.075837742504409,1.162257495590829
+main,mimic_train,nih_test,nih_only7,Conditional Margin Variance,variance,0.6516490147539046,5,0.5537918871252204,0.5149911816578484

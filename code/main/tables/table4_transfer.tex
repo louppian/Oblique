@@ -1,0 +1,25 @@
+\par\noindent\textbf{A. Effect of including clean test margins}\par
+\begin{tabular}{lrrrr}
+\hline
+Prediction & MIMIC $\rho$ & MIMIC $\Delta\rho$ & NIH $\rho$ & NIH $\Delta\rho$ \\
+Train Margin Variance & 0.8462 & --- & 0.6264 & --- \\
+Conditional Margin Variance & \textbf{0.9890} & +0.1319 & \textbf{0.9385} & +0.1319 \\
+Train Flip Rate & 0.4670 & --- & 0.5253 & --- \\
+Conditional Flip Rate & \textbf{0.9725} & +0.3132 & \textbf{0.9429} & +0.3429 \\
+Train AUROC Drop & 0.2308 & --- & \textbf{0.1033} & --- \\
+Weighted AUROC Drop & \textbf{0.2637} & +0.0275 & 0.0989 & +0.0176 \\
+\hline
+\end{tabular}
+\par
+\par\noindent\textbf{B. Rank shifts and transfer to new findings}\par
+\begin{tabular}{lrrrrr}
+\hline
+Evaluation set & Variance $\rho$ & Shift $\rho$ & Valid models & Fixed MAE & Proposed MAE \\
+MIMIC full 13 & 0.9890 & 0.8692 & 5/5 & 1.2422 & 0.5280 \\
+NIH full 14 & 0.9385 & 0.6687 & 5/5 & 1.1623 & 1.0758 \\
+MIMIC common 7 & 1.0000 & 0.8211 & 5/5 & 0.6208 & 0.2575 \\
+NIH common 7 & 0.9643 & 0.6004 & 5/5 & 0.6032 & 0.5432 \\
+NIH only 7 & 0.9643 & 0.6516 & 5/5 & 0.5150 & 0.5538 \\
+\hline
+\end{tabular}
+\par

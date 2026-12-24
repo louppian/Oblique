@@ -1,43 +1,73 @@
-"""Project frozen Train statistics, then compare with observed Test rankings."""
+"""Frozen Train estimates, clean Test predictions and finding-wise rankings."""
 from itertools import combinations
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr,rankdata
-from common import (KEY,METHODS,PATHS,PAIRS,REFERENCE,CLASSES,MIMIC,NIH,COMMON,ONLY,
-                    names,normals,save)
-from utils.geometry import project
+from common import (KEY,METHODS,TRAIN_METHODS,LOGIT_SCALE,PATHS,PAIRS,REFERENCE,CLASSES,
+                    MIMIC,NIH,COMMON,ONLY,names,prompt_vectors,save)
+from conditional import train_predictions,test_predictions
+from utils.geometry import project,unit
 
 PRIMARY=['variance','normalized_change']
 
 
+def prediction_frame(items,methods,values):
+    frame=pd.DataFrame(dict(path=np.repeat(PATHS,len(items)),item=items*len(PATHS)))
+    for method,value in zip(methods,values,strict=True):
+        if not np.isfinite(value).all():raise ValueError(method)
+        frame[method]=value.ravel()
+    return frame
+
+
 def predict(cache,g,t,noise):
-    bank=normals(cache)
+    if list(g['paths'])!=PATHS or list(t['paths'])!=PATHS:raise ValueError('Train path order')
+    vectors=prompt_vectors(cache)
+    bank={q:unit(w) for q,w in vectors.items()}
     items=names(MIMIC)+ONLY
-    h=np.vstack([bank[MIMIC],bank[NIH][[names(NIH).index(n) for n in ONLY]]])
+    w=np.vstack([vectors[MIMIC],vectors[NIH][[names(NIH).index(n) for n in ONLY]]])
+    h=unit(w)
+    scale=np.linalg.norm(w,axis=1)*LOGIT_SCALE[cache.model]
+    if (scale<=0).any():raise ValueError('Degenerate prompt direction')
     mu=g['mu']
     clean=project(g['clean_cov'],h)
-    fixed=[np.sqrt(np.maximum(clean+(h@mu)**2,0)),clean,project(g['mean_cov'],h)]
+    if (clean<=0).any():raise ValueError('Nonpositive Train margin variance')
     path=project(g['path_cov'],h)
-    r=t['concentration'][...,None]
+    center=t['center']
     dirs=t['directions']
+    r=t['concentration'][...,None]
     radial=(r[:,1:]-r[:,:1])*(dirs[:,:1]@h.T)
     angular=r[:,1:]*((dirs[:,1:]-dirs[:,:1])@h.T)
-    mean_change=(t['center']-mu)@h.T
+    mean_change=(center-mu)@h.T
     np.testing.assert_allclose(radial+angular,mean_change,atol=1e-10)
     margin=pd.DataFrame(dict(path=np.repeat(PATHS,20*len(h)),k=np.tile(np.repeat(np.arange(1,21),len(h)),len(PATHS)),
         item=items*(20*len(PATHS)),concentration_change=radial.ravel(),direction_change=angular.ravel(),
         mean_change=mean_change.ravel()))
-    arc=t['arc']
-    length=arc.sum(1)[:,None]
-    energy=(arc[...,None]*(t['tangent']@h.T)**2).sum(1)
-    traj=np.sqrt(np.divide(energy,length,out=np.full_like(energy,np.nan),where=length>0))
-    cov=project(t['cross'][:,:19],h)
-    den=np.sqrt(np.maximum(project(t['cov'][:,:19],h)*clean,0))
-    rho=np.divide(cov,den,out=np.full_like(cov,np.nan),where=den>1e-14)
-    pair=np.arccos(rho.clip(-1,1)).mean(1)/np.pi
-    predicted=pd.DataFrame(dict(path=np.repeat(PATHS,len(h)),item=items*len(PATHS),
-        **{k:np.tile(v,len(PATHS)) for k,v in zip(METHODS[:3],fixed)},
-        **{METHODS[-1]:path.ravel()},Trajectory=traj.ravel(),Pair=pair.ravel()))
+
+    # Train NPZs index steps 1..20. Omit the endpoint but keep identity steps.
+    b0,bk=h@mu,center[:,:19]@h.T
+    vk=project(t['cov'][:,:19],h)
+    c=project(t['cross'][:,:19],h)
+    # Cache reuse at the original downscaling resolution implies X==Y.
+    same=((center[:,:19]==mu).all(-1) & (np.abs(clean+vk-2*c).max(-1)<1e-14))
+    bk[same],vk[same],c[same]=b0,clean,clean
+    beta=c/clean
+    s2=vk-beta*c
+    if np.min(s2)<-1e-10:raise ValueError('Invalid conditional variance')
+    s2=np.where(s2<1e-14,0.,s2)
+    vk=np.maximum(vk,0.)
+    np.testing.assert_allclose(path,(clean+vk-2*c).mean(1),atol=1e-12)
+    train_flip,train_drop=train_predictions(b0,bk,clean,vk,c,scale)
+    predicted=prediction_frame(items,TRAIN_METHODS,(path,train_flip,train_drop))
+    scores={}
+    for target in CLASSES:
+        labels=names(target)
+        ix=[items.index(n) for n in labels]
+        x=unit(cache.image(target).astype(float))@bank[target].T
+        values=test_predictions(x,b0[ix],bk[...,ix],beta[...,ix],s2[...,ix],scale[ix])
+        corrected=path[:,ix]+((beta[...,ix]-1)**2).mean(1)*(x.var(0)-clean[ix])
+        np.testing.assert_allclose(values[0],corrected,atol=1e-12)
+        frame=prediction_frame(labels,METHODS,values)
+        scores[target]=frame.merge(predicted,on=['path','item'],validate='1:1')
     shared=[]
     for a,b in PAIRS:
         x,y=path[PATHS.index(a)],path[PATHS.index(b)]
@@ -56,12 +86,13 @@ def predict(cache,g,t,noise):
             x,y=rankdata(-d.clean_variance),rankdata(-d.endpoint_variance)
             comparison.append(dict(label_set=target,path=kind,reference=ref,identical=np.array_equal(x,y),
                 rho=np.corrcoef(x,y)[0,1] if np.ptp(x) and np.ptp(y) else np.nan))
-    return bank,dict(predictions=predicted,endpoint_variance=endpoint,endpoint_ranks=pd.DataFrame(comparison),
+    return bank,scores,dict(predictions=predicted,endpoint_variance=endpoint,endpoint_ranks=pd.DataFrame(comparison),
         shared_reference=pd.concat(shared,ignore_index=True),mean_margin_components=margin)
 
 
 def cohorts(observed,predicted,target):
     data=observed.merge(predicted,on=['model','path','item'],validate='1:1')
+    if len(data)!=len(observed) or len(data)!=len(predicted):raise ValueError(f'Unmatched {target} predictions')
     groups=[data.assign(cohort='full'),data[data.item.isin(COMMON)].assign(cohort='common7')]
     if target==NIH:groups.append(data[data.item.isin(ONLY)].assign(cohort='nih_only7'))
     return pd.concat(groups,ignore_index=True)
@@ -95,22 +126,24 @@ def rankings(folder,data):
         frame=g.set_index(['path','item'])
         def matrix(field):
             return frame[field].unstack().loc[PATHS,items].to_numpy()
-        for outcome in PRIMARY:
+        for outcome in (PRIMARY if info['cohort']=='full' else ['variance']):
             y=matrix(outcome)
             ry=rankdata(-y,axis=1)
             dy=len(PATHS)*ry-ry.sum(0)
             for i,j in combinations(range(len(PATHS)),2):
                 pairs.append(dict(**info,path=PATHS[i],other=PATHS[j],outcome=outcome,rho=score(y[i],y[j])[0]))
-            predictors=METHODS+(['Trajectory'] if outcome=='normalized_change' and info['cohort']=='full' else [])
-            for method in predictors:
+            methods=METHODS if info['cohort']=='full' else [METHODS[0]]
+            if outcome=='variance' and info['cohort']=='full':
+                methods=methods+[TRAIN_METHODS[0]]
+            for method in methods:
                 x=matrix(method)
                 base=dict(**info,outcome=outcome,method=method)
-                if method in METHODS:
+                if method==METHODS[0] and outcome=='variance':
                     rx=rankdata(-x,axis=1)
-                    # Keep integer multiples of half ranks for exact ties before Spearman.
+                    # Center before correlating. Scaling by nine preserves exact ties.
                     dx=len(PATHS)*rx-rx.sum(0)
                     shifts.append(dict(**base,rho=score(dx.ravel(),dy.ravel())[0],
-                                       mae=abs(dx-dy).mean()/len(PATHS)))
+                                       mae=abs(dx-dy).mean()/len(PATHS),fixed_mae=abs(dy).mean()/len(PATHS)))
                     ranks.append(pd.DataFrame(dict(**base,path=np.repeat(PATHS,len(items)),item=np.tile(items,len(PATHS)),
                         predicted=x.ravel(),observed=y.ravel(),pred_rank=rx.ravel(),obs_rank=ry.ravel(),
                         pred_shift=dx.ravel()/len(PATHS),obs_shift=dy.ravel()/len(PATHS))))
@@ -133,5 +166,5 @@ def rankings(folder,data):
     save(folder,'by_model',model)
     save(folder,'metrics_summary',overall)
     save(folder,'shift_summary',shifts.groupby(KEY+['method','outcome'],as_index=False).agg(
-        shift_rho=('rho','median'),valid_models=('rho','count'),shift_mae=('mae','median')))
+        shift_rho=('rho','median'),valid_models=('rho','count'),shift_mae=('mae','median'),fixed_mae=('fixed_mae','median')))
     return metrics,shifts

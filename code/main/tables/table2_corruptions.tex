@@ -1,0 +1,16 @@
+\par\noindent\textbf{Corruption paths and expected convergence directions}\par
+\begin{tabular}{lllll}
+\hline
+Group & Corruption & Transformation & Limit & Expected reference \\
+Continuous noise & Gaussian & $(1-\lambda)X+\lambda G$ & Gaussian noise & Gaussian \\
+Continuous noise & Uniform & $(1-\lambda)X+\lambda U$ & Uniform noise & Uniform \\
+Binary & Salt-and-pepper & $(1-M_\lambda)X+M_\lambda B$ & Random binary image & S\&P \\
+Binary & Contrast increase & $C(\alpha(X-\bar X)+\bar X)$ & Image-dependent binary pattern & S\&P \\
+Periodic & Grid & $(1-\lambda)X+\lambda[\frac12+\frac14(\cos(2\pi x/32+\psi_x)+\cos(2\pi y/32+\psi_y))]$ & Periodic grid & Grid \\
+Solid & Downscaling & $R_S(R_s(X))$ & Downsampled gray & Solid gray \\
+Solid & Contrast decrease & $(1-\lambda)(X-\bar X)+\bar X$ & Image mean gray & Solid gray \\
+Solid & Brightness increase & $C(X+\lambda)$ & White & White \\
+Solid & Brightness decrease & $C(X-\lambda)$ & Black & Black \\
+\hline
+\end{tabular}
+\par

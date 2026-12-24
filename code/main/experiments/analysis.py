@@ -1,4 +1,4 @@
-"""Compute Train geometry and frozen predictions before measuring either Test set."""
+"""Predict from frozen Train moments and clean Test images, then measure outcomes."""
 from importlib import import_module
 import numpy as np
 import pandas as pd
@@ -45,18 +45,23 @@ def train(caches):
     save(folder,'trajectory_steps',steps)
     save(folder,'reference_summary',steps.groupby(['path','reference','k'],sort=False,as_index=False).angle.median())
 
-    print('5.3.1 Freezing finding scores',flush=True)
+    print('5.3.1 Train and clean Test predictions',flush=True)
     banks,reports={},{}
+    scores={q:[] for q in CLASSES}
     for m,root in roots.items():
+        print('  Predicting',m,flush=True)
         with np.load(root/'geometry.npz') as g,np.load(root/'trajectories.npz') as t:
-            banks[m],reports[m]=prediction.predict(caches[m],g,t,noise.pop(m))
+            banks[m],by_target,reports[m]=prediction.predict(caches[m],g,t,noise.pop(m))
+        for target,frame in by_target.items():scores[target].append(frame.assign(model=m))
     collect(reports)
     ranks=pd.concat([r['endpoint_ranks'] for r in reports.values()])
     summary=ranks.groupby('label_set',as_index=False).agg(mean_rho=('rho','mean'),valid=('rho','count'),
         identical=('identical','sum'),conditions=('path','size'))
     summary['changed']=summary.conditions-summary.identical
     save(folder,'endpoint_summary',summary)
-    scores=pd.concat([r['predictions'].assign(model=m) for m,r in reports.items()],ignore_index=True)
+    for target,parts in scores.items():
+        scores[target]=pd.concat(parts,ignore_index=True)
+        save(MAIN/target,'predictions',scores[target])
     return banks,scores
 
 
@@ -93,12 +98,15 @@ def main():
     banks,scores=train(caches)
     study_inputs()
     print('5.3.2 Test margins and classification measurements',flush=True)
-    data=pd.concat([evaluate(caches,banks,scores,target) for target in CLASSES],ignore_index=True)
+    data=pd.concat([evaluate(caches,banks,scores[target],target) for target in CLASSES],ignore_index=True)
+    summarize(data)
+
+
+def summarize(data):
     metrics,shifts=prediction.rankings(MAIN,data)
-    print('5.4 Paired comparisons and transfer',flush=True)
-    generalization.run(MAIN,metrics,shifts)
-    print('5.5 Classification robustness',flush=True)
-    classification.report(MAIN,data)
+    print('5.4-5.5 Classification metrics, matched comparisons and transfer',flush=True)
+    classification_metrics=classification.report(MAIN,data)
+    generalization.run(MAIN,metrics,classification_metrics,shifts)
     save_report_inputs(MAIN)
     print('Saved',MAIN,flush=True)
 

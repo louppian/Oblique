@@ -1,0 +1,22 @@
+\par\noindent\textbf{A. Model architecture}\par
+\begin{tabular}{lllrr}
+\hline
+Model & Image encoder & Text encoder & Dimension & Input \\
+CheXzero & ViT-B/32 & CLIP Transformer & 512 & 224 \\
+BioViL & ResNet-50 & CXR-BERT & 128 & 480 \\
+BioViL-T & ResNet-50 + Transformer & CXR-BERT & 128 & 448 \\
+CXR-CLIP-R50 & ResNet-50 & BioClinicalBERT & 512 & 224 \\
+CXR-CLIP-SwinT & Swin-Tiny & BioClinicalBERT & 512 & 224 \\
+\hline
+\end{tabular}
+\par
+\par\noindent\textbf{B. Dataset splits [7,8]}\par
+\begin{tabular}{lrrrl}
+\hline
+Dataset & Patients & Studies & Images & Role \\
+MIMIC Train & 63,169 & 213,365 & 237,972 & Geometry and estimation \\
+MIMIC Test & 289 & 3,041 & 3,403 & Internal validation \\
+NIH Test & 2,797 & --- & 25,596 & External validation \\
+\hline
+\end{tabular}
+\par

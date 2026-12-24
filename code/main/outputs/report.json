@@ -1,4 +1,5 @@
 {
+  "outline": "4.6",
   "models": [
     "chexzero",
     "biovil",
@@ -7,11 +8,27 @@
     "cxr-clip-swint"
   ],
   "methods": [
-    "Clean Margin",
-    "Clean Variance",
-    "Mean Covariance",
-    "Displacement Variance"
+    "Conditional Margin Variance",
+    "Conditional Flip Rate",
+    "Weighted AUROC Drop"
   ],
+  "train_methods": [
+    "Train Margin Variance",
+    "Train Flip Rate",
+    "Train AUROC Drop"
+  ],
+  "outcomes": [
+    "variance",
+    "flip",
+    "auc_drop"
+  ],
+  "logit_scale": {
+    "chexzero": 79.45700098559658,
+    "biovil": 2.0,
+    "biovil-t": 2.0,
+    "cxr-clip-r50": 23.476096488359815,
+    "cxr-clip-swint": 24.157084798581224
+  },
   "paths": [
     "gaussian",
     "uniform",

@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import rankdata,kendalltau
 from tqdm import tqdm
-from common import PATHS,levels,names,KEY,METHODS,save
+from common import PATHS,levels,names,KEY,METHODS,TRAIN_METHODS,OUTCOMES,save
 from section53_prediction import score,summarize
 from utils.geometry import unit
 
@@ -74,17 +74,16 @@ def observe(cache,target,h):
 
 def report(folder,data):
     rows=[]
-    fields=METHODS+['variance','normalized_change']
-    labels={'variance':'Observed Variance','normalized_change':'Observed RMS'}
+    baseline=dict(zip(OUTCOMES,TRAIN_METHODS))
     for tag,group in data[data.cohort=='full'].groupby(KEY+['model','path'],sort=False):
         info=dict(zip(KEY+['model','path'],tag))
         for outcome in ['flip','correct_to_wrong','auc_drop','relative_drop']:
-            for field in fields+(['Pair'] if outcome=='flip' else []):
+            for field in METHODS+([baseline[outcome]] if outcome in baseline else []):
                 rho,p=score(group[field].to_numpy(),group[outcome].to_numpy())
-                rows.append(dict(**info,method=labels.get(field,field),outcome=outcome,rho=rho,p=p))
+                rows.append(dict(**info,method=field,outcome=outcome,rho=rho,p=p))
     metrics=pd.DataFrame(rows)
     model,overall=summarize(metrics)
     save(folder,'classification_metrics',metrics)
     save(folder,'classification_by_model',model)
-    save(folder,'classification_summary',overall[overall.method!='Pair'])
-    save(folder,'pair_flip',overall[overall.method=='Pair'])
+    save(folder,'classification_summary',overall)
+    return metrics
