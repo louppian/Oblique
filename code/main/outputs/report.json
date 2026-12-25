@@ -1,5 +1,5 @@
 {
-  "outline": "4.6",
+  "outline": "5",
   "models": [
     "chexzero",
     "biovil",
@@ -17,6 +17,30 @@
     "Train Flip Rate",
     "Train AUROC Drop"
   ],
+  "inputs": {
+    "1": [
+      "Train Margin Variance",
+      "Train Flip Rate",
+      "Train AUROC Drop"
+    ],
+    "2": [
+      "Conditional Margin Variance",
+      "Conditional Flip Rate",
+      "Weighted AUROC Drop"
+    ],
+    "3": [
+      "Conditional Margin Variance",
+      "Conditional Flip Rate",
+      "Clean-label AUROC Drop"
+    ]
+  },
+  "diagnostic": {
+    "cohort": "full",
+    "method": "Clean-label AUROC Drop",
+    "labels": "clean_test",
+    "outcome": "auc_drop"
+  },
+  "intermediate_steps": 19,
   "outcomes": [
     "variance",
     "flip",

@@ -1,0 +1,3 @@
+study,source,target,cohort,outcome,changed,reordered,variance_hits,weighted_hits,changed_variance_hits,changed_weighted_hits,conditions
+main,mimic_train,mimic_test,full,variance,43,2,128,55,122,49,45
+main,mimic_train,nih_test,full,variance,41,4,111,61,100,50,45

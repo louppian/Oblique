@@ -1,0 +1,6 @@
+study,source,target,cohort,method,outcome,shift_rho,valid_models,shift_mae,fixed_mae
+main,mimic_train,mimic_test,common7,Conditional Margin Variance,variance,0.8210568158534617,5,0.2574955908289242,0.6208112874779541
+main,mimic_train,mimic_test,full,Conditional Margin Variance,variance,0.869237334269614,5,0.5280151946818613,1.242165242165242
+main,mimic_train,nih_test,common7,Conditional Margin Variance,variance,0.6003532677887128,5,0.54320987654321,0.6031746031746033
+main,mimic_train,nih_test,full,Conditional Margin Variance,variance,0.6687428265994111,5,1.075837742504409,1.162257495590829
+main,mimic_train,nih_test,nih_only7,Conditional Margin Variance,variance,0.6516490147539046,5,0.5537918871252204,0.5149911816578484

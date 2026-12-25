@@ -1,0 +1,14 @@
+\par\noindent\textbf{Additional test encodings per model before cache reuse}\par
+\begin{tabular}{lll}
+\hline
+Item & Direct evaluation & Clean-label prediction \\
+Clean embeddings and labels & Used & Used \\
+Clean AUROC & Measured & Measured \\
+Train corruption statistics & Unneeded & Required \\
+Generate and encode corrupted images & Each stage & Omitted \\
+Corrupted AUROC & Measured & Estimated from pair probabilities \\
+MIMIC Test additional encodings & 581,913 & 0 \\
+NIH Test additional encodings & 4,376,916 & 0 \\
+\hline
+\end{tabular}
+\par

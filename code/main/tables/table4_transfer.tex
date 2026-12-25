@@ -1,13 +1,13 @@
-\par\noindent\textbf{A. Effect of including clean test margins}\par
-\begin{tabular}{lrrrr}
+\par\noindent\textbf{A. Contributions of clean images and labels to finding-level rankings}\par
+\begin{tabular}{llrrrrr}
 \hline
-Prediction & MIMIC $\rho$ & MIMIC $\Delta\rho$ & NIH $\rho$ & NIH $\Delta\rho$ \\
-Train Margin Variance & 0.8462 & --- & 0.6264 & --- \\
-Conditional Margin Variance & \textbf{0.9890} & +0.1319 & \textbf{0.9385} & +0.1319 \\
-Train Flip Rate & 0.4670 & --- & 0.5253 & --- \\
-Conditional Flip Rate & \textbf{0.9725} & +0.3132 & \textbf{0.9429} & +0.3429 \\
-Train AUROC Drop & 0.2308 & --- & \textbf{0.1033} & --- \\
-Weighted AUROC Drop & \textbf{0.2637} & +0.0275 & 0.0989 & +0.0176 \\
+Dataset & Outcome & 1. Name $\rho$ & 2. Add images $\rho$ & 3. Add labels $\rho$ & $\Delta\rho_{2,1}$ & $\Delta\rho_{3,2}$ \\
+MIMIC & Margin change variance & 0.8462 & \textbf{0.9890} & --- & +0.1319 & --- \\
+ & Decision flip rate & 0.4670 & \textbf{0.9725} & --- & +0.3132 & --- \\
+ & AUROC drop & 0.2308 & 0.2637 & \textbf{0.7747} & +0.0275 & \textbf{+0.5330} \\
+NIH & Margin change variance & 0.6264 & \textbf{0.9385} & --- & +0.1319 & --- \\
+ & Decision flip rate & 0.5253 & \textbf{0.9429} & --- & +0.3429 & --- \\
+ & AUROC drop & 0.1033 & 0.0989 & \textbf{0.5780} & +0.0176 & \textbf{+0.5231} \\
 \hline
 \end{tabular}
 \par
@@ -20,6 +20,34 @@ NIH full 14 & 0.9385 & 0.6687 & 5/5 & 1.1623 & 1.0758 \\
 MIMIC common 7 & 1.0000 & 0.8211 & 5/5 & 0.6208 & 0.2575 \\
 NIH common 7 & 0.9643 & 0.6004 & 5/5 & 0.6032 & 0.5432 \\
 NIH only 7 & 0.9643 & 0.6516 & 5/5 & 0.5150 & 0.5538 \\
+\hline
+\end{tabular}
+\par
+\par\noindent\textbf{C. Common and NIH-only findings}\par
+\begin{tabular}{llrrrl}
+\hline
+Set & Outcome & Name $\rho$ & Images + name $\rho$ & $\Delta\rho$ & Up / equal / down \\
+MIMIC common 7 & Margin change variance & 0.8214 & \textbf{1.0000} & +0.1071 & 41 / 2 / 2 \\
+MIMIC common 7 & Decision flip rate & 0.1786 & \textbf{0.9643} & +0.5357 & 40 / 1 / 4 \\
+MIMIC common 7 & AUROC drop & \textbf{0.0714} & 0.0000 & 0.0000 & 20 / 16 / 9 \\
+NIH common 7 & Margin change variance & 0.7500 & \textbf{0.9643} & +0.1071 & 38 / 4 / 3 \\
+NIH common 7 & Decision flip rate & 0.3214 & \textbf{0.8571} & +0.5000 & 40 / 1 / 4 \\
+NIH common 7 & AUROC drop & 0.0714 & 0.0714 & 0.0000 & 17 / 19 / 9 \\
+NIH only 7 & Margin change variance & 0.6429 & \textbf{0.9643} & +0.2143 & 38 / 4 / 3 \\
+NIH only 7 & Decision flip rate & 0.6786 & \textbf{0.8929} & +0.1071 & 34 / 4 / 7 \\
+NIH only 7 & AUROC drop & 0.0000 & \textbf{0.0357} & 0.0000 & 16 / 20 / 9 \\
+\hline
+\end{tabular}
+\par
+\par\noindent\textbf{D. NIH-only findings by model}\par
+\begin{tabular}{lrrrrrr}
+\hline
+Model & Var 1 $\rho$ & Var 2 $\rho$ & Var $\Delta\rho$ & Flip 1 $\rho$ & Flip 2 $\rho$ & Flip $\Delta\rho$ \\
+CheXzero & 0.8571 & 0.9643 & +0.1429 & 0.8571 & 0.8929 & +0.0357 \\
+BioViL & 0.4286 & 0.9286 & +0.5000 & 0.5357 & 0.7857 & +0.0714 \\
+BioViL-T & 0.6429 & 0.9643 & +0.2857 & 0.8214 & 0.9643 & +0.1786 \\
+CXR-CLIP-R50 & 0.6429 & 0.9643 & +0.2500 & 0.6786 & 0.9643 & +0.3214 \\
+CXR-CLIP-SwinT & 0.8214 & 0.9643 & +0.1429 & 0.6786 & 0.8929 & +0.1786 \\
 \hline
 \end{tabular}
 \par

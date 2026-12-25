@@ -1,0 +1,6 @@
+study,source,target,cohort,outcome,improved,tied,worse,valid
+main,mimic_train,mimic_test,common7,variance,5,0,0,5
+main,mimic_train,mimic_test,full,variance,5,0,0,5
+main,mimic_train,nih_test,common7,variance,4,0,1,5
+main,mimic_train,nih_test,full,variance,4,0,1,5
+main,mimic_train,nih_test,nih_only7,variance,3,1,1,5

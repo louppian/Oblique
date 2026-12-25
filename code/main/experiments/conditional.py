@@ -1,4 +1,4 @@
-"""Outline 3.6. Predictions use frozen Train moments and clean margins only."""
+"""Outline v5, sections 3.4 and 4.3. Label-free predictions and the clean-label diagnostic."""
 import numpy as np
 from scipy.integrate import quad
 from scipy.signal import correlate
@@ -25,7 +25,7 @@ def train_predictions(b0,bk,v0,vk,c,scale):
     """Project first, then average the 19 middle stages of each path."""
     flip=np.vectorize(gaussian_flip,otypes=[float])(b0,bk,v0,vk,c)
     r=np.divide(c,np.sqrt(v0*vk),out=np.zeros_like(c),where=vk>0).clip(-1,1)
-    # Integrate the normal expectation in 3.6.3 on [-10,10] in standard units.
+    # Integrate the normal expectation in section 3.4 on [-10,10] in standard units.
     z,w=roots_legendre(288)
     z*=10
     w*=10*np.exp(-.5*z*z)/np.sqrt(2*np.pi)
@@ -60,10 +60,17 @@ def pair_drop(x,scale,beta,s):
     live=s>0
     if not live.any():return result
     slopes=beta[live]/(2*s[live])
-    width=x[-1]-x[0]
+    result[live]=(mass-signed_gap_sum(x,p,1.,slopes))/(2*W)
+    return result.clip(0,1)
+
+
+def signed_gap_sum(x,first,second,slopes):
+    """Sum first[i] * second[j] * erf(slope * (x[i] - x[j])) for each stage."""
+    width=np.ptp(x)
+    if not width:return np.zeros_like(slopes)
     # Eight-point Lagrange interpolation, <=1/50 step in the erf argument.
     bins=max(1024,int(np.ceil(50*width*np.max(np.abs(slopes)))))
-    u=(x-x[0])*(bins/width)
+    u=(x-x.min())*(bins/width)
     left=np.floor(u).astype(int)
     t=u-left+3
     counts=np.zeros(bins+8)
@@ -72,14 +79,29 @@ def pair_drop(x,scale,beta,s):
         a=np.ones_like(t)
         for k in range(8):
             if k!=j:a*=(t-k)/(j-k)
-        counts+=np.bincount(left+j,weights=a,minlength=len(counts))
-        weights+=np.bincount(left+j,weights=a*p,minlength=len(counts))
+        counts+=np.bincount(left+j,weights=a*second,minlength=len(counts))
+        weights+=np.bincount(left+j,weights=a*first,minlength=len(counts))
     corr=correlate(weights,counts,mode='full',method='fft')
     mid=len(counts)-1
     signed=corr[mid+1:]-corr[:mid][::-1]
     gaps=np.arange(1,mid+1)*(width/bins)
-    result[live]=(mass-erf(slopes[:,None]*gaps)@signed)/(2*W)
-    return result.clip(0,1)
+    values=np.empty_like(slopes)
+    for start in range(0,len(slopes),48):
+        part=slice(start,start+48)
+        values[part]=erf(slopes[part,None]*gaps)@signed
+    return values
+
+
+def labeled_auc(x,pos,beta,s2,baseline):
+    """Section 4.3. Compare each positive with all nonpositives of the same finding."""
+    # With a deterministic slope the order is preserved, reversed or entirely tied.
+    expected=.5+np.sign(beta)*(baseline-.5)
+    live=s2>0
+    if live.any():
+        slopes=beta[live]/(2*np.sqrt(s2[live]))
+        pairs=int(pos.sum())*int((~pos).sum())
+        expected[live]=.5+.5*signed_gap_sum(x,pos,~pos,slopes)/pairs
+    return expected
 
 
 def test_predictions(clean,b0,bk,beta,s2,scale):

@@ -1,0 +1,57 @@
+{
+  "outline": "4.6",
+  "models": [
+    "chexzero",
+    "biovil",
+    "biovil-t",
+    "cxr-clip-r50",
+    "cxr-clip-swint"
+  ],
+  "methods": [
+    "Conditional Margin Variance",
+    "Conditional Flip Rate",
+    "Weighted AUROC Drop"
+  ],
+  "train_methods": [
+    "Train Margin Variance",
+    "Train Flip Rate",
+    "Train AUROC Drop"
+  ],
+  "outcomes": [
+    "variance",
+    "flip",
+    "auc_drop"
+  ],
+  "logit_scale": {
+    "chexzero": 79.45700098559658,
+    "biovil": 2.0,
+    "biovil-t": 2.0,
+    "cxr-clip-r50": 23.476096488359815,
+    "cxr-clip-swint": 24.157084798581224
+  },
+  "paths": [
+    "gaussian",
+    "uniform",
+    "salt_and_pepper",
+    "grid_pattern",
+    "downscaling",
+    "contrast_increase",
+    "contrast_decrease",
+    "brightness_increase",
+    "brightness_decrease"
+  ],
+  "references": {
+    "gaussian": "gaussian",
+    "uniform": "uniform",
+    "salt_and_pepper": "salt_and_pepper",
+    "contrast_increase": "salt_and_pepper",
+    "grid_pattern": "grid_pattern",
+    "downscaling": "solid_gray",
+    "contrast_decrease": "solid_gray",
+    "brightness_increase": "white",
+    "brightness_decrease": "black"
+  },
+  "train": "mimic_train",
+  "mimic": "mimic_test",
+  "nih": "nih_test"
+}

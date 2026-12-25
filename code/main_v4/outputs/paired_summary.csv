@@ -1,0 +1,7 @@
+study,source,target,cohort,outcome,baseline,method,train_rho,test_rho,median_delta,conditions
+main,mimic_train,mimic_test,full,auc_drop,Train AUROC Drop,Weighted AUROC Drop,0.23076923076923078,0.26373626373626374,0.02747252747252743,45
+main,mimic_train,mimic_test,full,flip,Train Flip Rate,Conditional Flip Rate,0.46703296703296704,0.9725274725274725,0.3131868131868132,45
+main,mimic_train,mimic_test,full,variance,Train Margin Variance,Conditional Margin Variance,0.8461538461538461,0.989010989010989,0.13186813186813173,45
+main,mimic_train,nih_test,full,auc_drop,Train AUROC Drop,Weighted AUROC Drop,0.1032967032967033,0.0989010989010989,0.017582417582417575,45
+main,mimic_train,nih_test,full,flip,Train Flip Rate,Conditional Flip Rate,0.5252747252747253,0.9428571428571428,0.34285714285714286,45
+main,mimic_train,nih_test,full,variance,Train Margin Variance,Conditional Margin Variance,0.6263736263736264,0.9384615384615385,0.13186813186813184,45

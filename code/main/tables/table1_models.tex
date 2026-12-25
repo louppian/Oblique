@@ -1,12 +1,12 @@
-\par\noindent\textbf{A. Model architecture}\par
-\begin{tabular}{lllrr}
+\par\noindent\textbf{A. Model architecture and rationale for selection}\par
+\begin{tabular}{lllrrl}
 \hline
-Model & Image encoder & Text encoder & Dimension & Input \\
-CheXzero & ViT-B/32 & CLIP Transformer & 512 & 224 \\
-BioViL & ResNet-50 & CXR-BERT & 128 & 480 \\
-BioViL-T & ResNet-50 + Transformer & CXR-BERT & 128 & 448 \\
-CXR-CLIP-R50 & ResNet-50 & BioClinicalBERT & 512 & 224 \\
-CXR-CLIP-SwinT & Swin-Tiny & BioClinicalBERT & 512 & 224 \\
+Model & Image encoder & Text encoder & Dimension & Input & Selection rationale \\
+CheXzero & ViT-B/32 & CLIP Transformer & 512 & 224 & Global CLIP model \\
+BioViL & ResNet-50 & CXR-BERT & 128 & 480 & Medical text and single-image training \\
+BioViL-T & ResNet-50 + Transformer & CXR-BERT family & 128 & 448 & Single-image inference after temporal training \\
+CXR-CLIP-R50 & ResNet-50 & BioClinicalBERT & 512 & 224 & CNN with CXR-CLIP training \\
+CXR-CLIP-SwinT & Swin-Tiny & BioClinicalBERT & 512 & 224 & Transformer with CXR-CLIP training \\
 \hline
 \end{tabular}
 \par

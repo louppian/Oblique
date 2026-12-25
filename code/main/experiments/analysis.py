@@ -1,13 +1,12 @@
-"""Predict from frozen Train moments and clean Test images, then measure outcomes."""
+"""Outline v5. Freeze label-free predictions before the diagnostic and observed evaluation."""
 from importlib import import_module
 import numpy as np
 import pandas as pd
-from common import MAIN,MODELS,TRAIN,MIMIC,NIH,CLASSES,EmbeddingCache,save,save_report_inputs
+from common import MAIN,MODELS,TRAIN,MIMIC,NIH,CLASSES,LABELED,EmbeddingCache,save,save_report_inputs
 import section51_geometry as geometry
-import section52_references as references
-import section53_prediction as prediction
-import section54_generalization as generalization
-import section55_classification as classification
+import section52_prediction as prediction
+import section53_generalization as generalization
+import section54_classification as classification
 
 estimation=import_module('utils.5_train_estimation')
 
@@ -31,12 +30,12 @@ def train(caches):
     save(folder,'endpoint_angles',pd.concat(endpoints,ignore_index=True))
     save(folder,'geometry_summary',steps.groupby(['path','k'],sort=False,as_index=False).median(numeric_only=True))
 
-    print('5.2 Independent references',flush=True)
+    print('5.1 Independent references',flush=True)
     noise,reports={},{}
     angles=[]
     for m,root in roots.items():
         with np.load(root/'geometry.npz') as g,np.load(root/'trajectories.npz') as t:
-            noise[m],reports[m]=references.run(caches[m],g['mu'],t['directions'])
+            noise[m],reports[m]=geometry.references(caches[m],g['mu'],t['directions'])
         angles.append(reports[m].pop('reference_steps').assign(model=m))
     collect(reports)
     refs=pd.concat([r['concentration'] for r in reports.values()])
@@ -45,13 +44,13 @@ def train(caches):
     save(folder,'trajectory_steps',steps)
     save(folder,'reference_summary',steps.groupby(['path','reference','k'],sort=False,as_index=False).angle.median())
 
-    print('5.3.1 Train and clean Test predictions',flush=True)
-    banks,reports={},{}
+    print('5.2 Label-free predictions from names alone and with clean images',flush=True)
+    banks,reports,inputs={},{},{}
     scores={q:[] for q in CLASSES}
     for m,root in roots.items():
         print('  Predicting',m,flush=True)
         with np.load(root/'geometry.npz') as g,np.load(root/'trajectories.npz') as t:
-            banks[m],by_target,reports[m]=prediction.predict(caches[m],g,t,noise.pop(m))
+            banks[m],by_target,inputs[m],reports[m]=prediction.predict(caches[m],g,t,noise.pop(m))
         for target,frame in by_target.items():scores[target].append(frame.assign(model=m))
     collect(reports)
     ranks=pd.concat([r['endpoint_ranks'] for r in reports.values()])
@@ -59,10 +58,26 @@ def train(caches):
         identical=('identical','sum'),conditions=('path','size'))
     summary['changed']=summary.conditions-summary.identical
     save(folder,'endpoint_summary',summary)
-    for target,parts in scores.items():
-        scores[target]=pd.concat(parts,ignore_index=True)
-        save(MAIN/target,'predictions',scores[target])
-    return banks,scores
+    scores={target:pd.concat(parts,ignore_index=True) for target,parts in scores.items()}
+    return banks,scores,inputs
+
+
+def diagnose(caches,inputs,scores):
+    """Add input 3 only after inputs 1 and 2 are fixed for both Test sets."""
+    print('5.4 Clean-label diagnostic on the full finding sets',flush=True)
+    keys=['model','path','item']
+    predictions={}
+    for target in CLASSES:
+        parts=[generalization.diagnostic(target,c.labels(target),*inputs[m][target]).assign(model=m)
+               for m,c in caches.items()]
+        frame=pd.concat(parts,ignore_index=True)
+        merged=scores[target].merge(frame[keys+[LABELED]],on=keys,validate='1:1')
+        if len(merged)!=len(frame) or len(merged)!=len(scores[target]):
+            raise ValueError(f'Unmatched diagnostic predictions for {target}')
+        save(MAIN/target,'diagnostic',frame)
+        save(MAIN/target,'predictions',merged)
+        predictions[target]=merged
+    return predictions
 
 
 def evaluate(caches,banks,scores,target):
@@ -95,18 +110,20 @@ def study_inputs():
 
 def main():
     caches={m:EmbeddingCache(m) for m in MODELS}
-    banks,scores=train(caches)
+    banks,scores,inputs=train(caches)
+    predictions=diagnose(caches,inputs,scores)
+    del inputs
     study_inputs()
-    print('5.3.2 Test margins and classification measurements',flush=True)
-    data=pd.concat([evaluate(caches,banks,scores[target],target) for target in CLASSES],ignore_index=True)
+    print('5.4 Observed Test margins, decision flips and AUROC',flush=True)
+    data=pd.concat([evaluate(caches,banks,predictions[target],target) for target in CLASSES],ignore_index=True)
     summarize(data)
 
 
 def summarize(data):
-    metrics,shifts=prediction.rankings(MAIN,data)
-    print('5.4-5.5 Classification metrics, matched comparisons and transfer',flush=True)
-    classification_metrics=classification.report(MAIN,data)
-    generalization.run(MAIN,metrics,classification_metrics,shifts)
+    print('5.2-5.4 Finding ranks, matched comparisons and classification',flush=True)
+    shifts=prediction.rankings(MAIN,data)
+    generalization.run(MAIN,data,shifts)
+    classification.report(MAIN,data)
     save_report_inputs(MAIN)
     print('Saved',MAIN,flush=True)
 

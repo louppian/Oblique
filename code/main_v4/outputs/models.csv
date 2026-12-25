@@ -1,0 +1,6 @@
+Model,Image,Text,Dim,Input
+CheXzero,ViT-B/32,CLIP Transformer,512,224
+BioViL,ResNet-50,CXR-BERT,128,480
+BioViL-T,ResNet-50 + Transformer,CXR-BERT,128,448
+CXR-CLIP-R50,ResNet-50,BioClinicalBERT,512,224
+CXR-CLIP-SwinT,Swin-Tiny,BioClinicalBERT,512,224
